@@ -14,6 +14,7 @@ for f in $SRC/*.shp; do
 done
 cd $ROOT
 $PY scripts/build_base.py $GJ
+$PY scripts/fix_anduin.py
 mkdir -p web/tiles
 $PY scripts/build_dem.py $GJ all
 $PY scripts/build_terrain.py

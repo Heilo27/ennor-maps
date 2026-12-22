@@ -41,3 +41,20 @@ def round_geom(g):
     g = dict(g)
     g["coordinates"] = _round(g["coordinates"])
     return g
+
+
+def catmull(pts, n=8, closed=True):
+    out = []
+    m = len(pts)
+    for i in range(m if closed else m - 1):
+        p0, p1, p2, p3 = pts[(i - 1) % m], pts[i], pts[(i + 1) % m], pts[(i + 2) % m]
+        if not closed:
+            p0 = pts[max(i - 1, 0)]
+            p3 = pts[min(i + 2, m - 1)]
+        for j in range(n):
+            t = j / n
+            t2, t3 = t * t, t * t * t
+            out.append(tuple(0.5 * ((2 * p1[c]) + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3) for c in (0, 1)))
+    if not closed:
+        out.append(tuple(pts[-1]))
+    return out

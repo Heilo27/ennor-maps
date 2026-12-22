@@ -39,7 +39,7 @@ SUMMITS = [
     dict(name="Erebor south spur east", pt=(2.36, 1.58), h=1900.0, r=5.0, p=1.2),
 ]
 
-VOLCANO = dict(name="Orodruin", pt=(2.11, -3.032), mound_r=14.0, mound_h=760.0, rim_r=1.4, cone_r=4.5, cone_h=680.0, rim_total=1370.0, crater_depth=130.0)
+VOLCANO = dict(name="Orodruin", pt=(2.11, -3.032), mound_r=6.5, mound_h=780.0, rim_r=0.9, cone_r=2.6, cone_h=945.0, rim_total=1560.0, crater_depth=320.0)
 
 SUMMIT_NAMES = {"Mindolluin", "Starkhorn", "Dwimorberg", "Thrihyrne", "Erebor", "Orodruin"}
 

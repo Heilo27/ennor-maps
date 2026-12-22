@@ -107,6 +107,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         window.isReleasedWhenClosed = false
         window.center()
         window.setFrameAutosaveName("MiddleEarthMainWindow")
+        if env["MEMAP_SELFTEST"] != nil { window.level = .floating }
         window.makeKeyAndOrderFront(nil)
 
         buildMenu()

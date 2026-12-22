@@ -4,6 +4,7 @@ ROOT = Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
 sys.path.insert(0, str(ROOT / 'scripts'))
 import geo
+from geo import catmull
 from shapely.geometry import Point, Polygon, LineString, MultiLineString, MultiPoint, MultiPolygon, box, mapping, shape
 from shapely.ops import unary_union, voronoi_diagram, substring, nearest_points
 from shapely import affinity
@@ -113,23 +114,6 @@ GATES = {k: pol(R[k], GATE_ANG[k]) for k in range(1, 7)}
 CIT_GATE = pol(R[7], CIT_GATE_ANG)
 FEN_GATE = (-0.15, 0.0)
 GATEWORD = {1: "First", 2: "Second", 3: "Third", 4: "Fourth", 5: "Fifth", 6: "Sixth"}
-
-
-def catmull(pts, n=8, closed=True):
-    out = []
-    m = len(pts)
-    for i in range(m if closed else m - 1):
-        p0, p1, p2, p3 = pts[(i - 1) % m], pts[i], pts[(i + 1) % m], pts[(i + 2) % m]
-        if not closed:
-            p0 = pts[max(i - 1, 0)]
-            p3 = pts[min(i + 2, m - 1)]
-        for j in range(n):
-            t = j / n
-            t2, t3 = t * t, t * t * t
-            out.append(tuple(0.5 * ((2 * p1[c]) + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3) for c in (0, 1)))
-    if not closed:
-        out.append(tuple(pts[-1]))
-    return out
 
 
 FOOT_N = [(0.08, 0.70), (-0.12, 0.575), (-0.232, 0.498), (-0.289, 0.370), (-0.299, 0.251), (-0.274, 0.146), (-0.219, 0.071), (-0.165, 0.018)]
@@ -567,16 +551,6 @@ def outward(p):
         nx, ny = -nx, -ny
     return pt, nx, ny
 
-
-river_ctrl = [(11.73, -3.27), (10.2, -3.05), (8.6, -2.95), (7.2, -2.9), (5.8, -2.78), (4.6, -2.55)]
-for p in [(3.65, -1.79), (3.01, -2.07), (2.45, -2.26), (2.09, -2.66), (1.72, -3.23), (1.16, -3.48)]:
-    pt, nx, ny = outward(p)
-    river_ctrl.append((pt.x + nx * 0.12, pt.y + ny * 0.12))
-river_ctrl += [(0.6, -4.0), (0.0, -4.55), (-0.57, -5.12)]
-ANDUIN = LineString(catmull(river_ctrl, 8, closed=False))
-F("mt-anduin-harlond", "river", ANDUIN, "Course of the Anduin where it bends sharply west about the hills of Emyn Arnen and the out-wall of the Pelennor rises upon its very brink above the Harlond (RK V.1, line 227). The base-map channel runs more than a league further south here and contradicts the text; this reach follows the text.",
-  SRC, positioning="text-derived", part="anduin")
-print("anduin drawn, distance from wall start to river", round(ANDUIN.distance(Point(2.45, -2.26)), 3))
 
 road_kinds = ("road", "lane", "causeway", "track", "path")
 existing_roads = []

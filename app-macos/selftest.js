@@ -1,0 +1,38 @@
+const me = window.__me;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const settle = async (limit) => {
+  const start = performance.now();
+  while (me.map.isMoving() && performance.now() - start < limit) await sleep(100);
+  return !me.map.isMoving();
+};
+const get = async (u) => {
+  try {
+    const r = await fetch(u);
+    return r.status + " " + (r.headers.get("content-type") || "") + " " + (await r.arrayBuffer()).byteLength;
+  } catch (e) {
+    return "ERR " + e;
+  }
+};
+const entered = await me.earth.enter();
+await settle(8000);
+const pitchAfterEnter = me.map.getPitch();
+me.earth.toggleTilt();
+await settle(4000);
+const pitchAfterFlatten = me.map.getPitch();
+me.earth.toggleTilt();
+await settle(4000);
+const pitchAfterTilt = me.map.getPitch();
+me.map.jumpTo({ center: [-1.1455, -0.546], zoom: 10.2, pitch: 62, bearing: 20 });
+await settle(8000);
+const gl = me.map.getCanvas();
+return JSON.stringify({
+  entered, active: me.earth.isActive(), terrain: !!me.map.getTerrain(), loaded: me.map.loaded(),
+  pitchAfterEnter, pitchAfterFlatten, pitchAfterTilt, pitchAfterJump: me.map.getPitch(),
+  imagery: await get("tiles/imagery/10/508/513.webp"),
+  imageryFmt: await get("tiles/imagery/11/1017/1027.webp"),
+  dem: await get("tiles/terrain/10/508/513.png"),
+  seaTile: await get("tiles/imagery/10/486/486.webp"),
+  seaDem: await get("tiles/terrain/9/243/243.png"),
+  earthJson: await get("tiles/earth.json"),
+  canvas: gl.width + "x" + gl.height,
+});
