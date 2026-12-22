@@ -12,6 +12,17 @@ open http://localhost:8765
 
 After you edit a gazetteer file, run `python3.14 scripts/validate_gazetteer.py && python3.14 scripts/build_index.py`.
 
+## Mac app
+
+A stand-alone macOS app wraps `web/` in a single WKWebView window. It serves the bundled files through a custom `middleearth://` scheme, so it needs no server and no network.
+
+```sh
+app-macos/build.sh            # builds dist/Middle-earth.app and dist/Middle-earth.zip (needs Xcode command line tools)
+open dist/Middle-earth.app
+```
+
+The build copies the current `web/` folder, including `data/` and `tiles/`, into the app, so run `scripts/build_all.sh` first. `dist/` is gitignored because it bundles the derived base data (see the licensing note below). The app is ad-hoc signed; on another Mac, right-click and choose Open the first time.
+
 ## Features
 
 Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map and Terrain modes, and a scale bar in miles and leagues.

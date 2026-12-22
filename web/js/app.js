@@ -1,3 +1,4 @@
+import { installPinchZoom } from "./pinch.js";
 import { buildStyle, POI_LAYERS, AREA_LAYERS } from "./style.js";
 import { loadCore, loadElevation } from "./data.js";
 import { registerIcons } from "./icons.js";
@@ -471,6 +472,7 @@ async function main() {
   hash.flush();
   dismissLoading();
 
+  installPinchZoom(map);
   window.__me = { map, core, directions, journeys, measure, panels, openPlace };
 }
 
