@@ -241,7 +241,7 @@
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
    ],
-   "position_note": "TT IV.8: \"the white bridge. Here the road, gleaming faintly, passed over the stream in the midst of the valley\". Placed where the base Morgul road crosses the base Morgulduin, about 0.8 mi north-west of the city, in the valley bottom below the gate.",
+   "position_note": "TT IV.8: \"the white bridge. Here the road, gleaming faintly, passed over the stream in the midst of the valley\". Placed where the base Morgul road crosses the base Morgulduin, about 1.2 mi north-west of the city, in the valley bottom below the gate.",
    "details": "Carven figures stood at the bridge's head, in forms human and bestial. The water ran silent and steamed with a deadly cold vapour. Frodo staggered onto the threshold of the bridge, and Sam and Gollum pulled him back; they left by a gap in the wall beside the road, near the near bank, onto a narrow path. The Morgul-host crossed the bridge."
   },
   {
@@ -608,18 +608,22 @@
    "kind": "pool",
    "rank": 8,
    "coords": [
-    1.70359,
-    -3.23256
+    2.0133,
+    -2.8482
    ],
    "positioning": "inferred",
-   "summary": "A cistern on the orc-road in the plain; cisterns were built at long intervals along it. Sam found one whose stale water was muddied by orcs.",
+   "summary": "A cistern on the orc-road to the Dark Tower, one of several built at long intervals for troops sent in haste through the waterless regions. Sam found stale water in one, muddied by the orcs, a day before the hobbits' last halt.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.3 Mount Doom"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "On the orc-road in the plain; position approximate."
+   "position_note": "RK VI.3: cisterns \"at long intervals\" on the orc-road to the Dark Tower; Sam found water in one \"a day ago\" at the night halt before the Mountain, and had followed that road until Appendix B's 22 March, when they left it where the Mountain lay due south. Placed on the road about a day's march (12 mi) west of the road-leaving point (rk6-md-road-leaving), on the straight line from the Isenmouthe; the old point lay in the Morgai trough, 60 mi from the road. Inferred; no distance is given."
   },
   {
    "id": "mordor-udun",
@@ -926,7 +930,7 @@
     2.60066,
     -4.08498
    ],
-   "positioning": "canon-map",
+   "positioning": "inferred",
    "summary": "The great slave-worked fields away south in the wide realm of Mordor, beyond the fumes of the Mountain by the dark sad waters of Lake Núrnen.",
    "sources": [
     {
@@ -938,7 +942,8 @@
      "ref": "VI.5 The Steward and the King"
     }
    ],
-   "details": "After the war Aragorn gave the lands about Lake Núrnen to the freed slaves."
+   "details": "After the war Aragorn gave the lands about Lake Núrnen to the freed slaves.",
+   "position_note": "The name Nurn is the map's label and does not occur in the text. RK VI.2 puts \"the great slave-worked fields away south in this wide realm, beyond the fumes of the Mountain by the dark sad waters of Lake Núrnen\"; VI.5 gives \"all the lands about Lake Núrnen\" to the freed slaves. Placed south of Orodruin on the west side of Lake Núrnen (mordor-sea-nurnen), 114 mi west of the lake's map point; the text gives no distance or bearing beyond south and by the lake."
   },
   {
    "id": "mordor-sea-nurnen",
@@ -992,7 +997,7 @@
     "Pass of the Spider",
     "Spider's Pass"
    ],
-   "position_note": "RK VI.1: Sam stands in the cleft where he put on the Ring and looks down on the tower, whose lowest tier is \"two hundred feet below where Sam now stood\", with the narrow upper way running by stair and steep path to the tower-gate; so the Cleft lies a short way west of the tower, on the mountain side, not 6 miles away. Placed 0.8 mi west of the tower and just east of Torech Ungol; the earlier point is superseded."
+   "position_note": "RK VI.1: Sam stands in the cleft where he put on the Ring and looks down on the tower, whose lowest tier is \"two hundred feet below where Sam now stood\", with the narrow upper way running by stair and steep path to the tower-gate; so the Cleft lies a short way west of the tower, on the mountain side, not 6 miles away. Placed about 1 mi west of the tower, between Torech Ungol (1.4 mi to the west) and the tower; the earlier point is superseded."
   },
   {
    "id": "mordor-isenmouthe-gate",

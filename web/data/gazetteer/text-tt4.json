@@ -11,9 +11,9 @@
     -1.87
    ],
    "positioning": "inferred",
-   "position_note": "Tied at the stump nearest the brink at the head of the gully; the existing gazetteer puts the rope cliff at gondor-emyn-muil-cliff, so the stump sits at that point.",
-   "summary": "The stump nearest the cliff brink to which Sam made fast the Elvish rope; the rope was left hanging there when Gollum was drawn down after them.",
-   "details": "The rope is about thirty ells long. Sam looped it round the stump and tied the other end round his own waist before going over the edge, and Frodo lowered him.",
+   "position_note": "The text puts the stumps at the head of the gully: \"old broken stumps straggled on almost to the cliff's brink\", and Sam braced his feet against one \"a yard or two from the edge\". The rope was made fast to the one nearest the brink, so the stump sits at the gully's mouth on the brink of the 18-fathom cliff, at gondor-emyn-muil-cliff, with the existing gazetteer rope cliff.",
+   "summary": "The stump nearest the cliff brink at the foot of the gully, to which Sam made fast the Elvish rope before Frodo lowered him over the edge. The rope came loose of its own accord when Sam called to it from below, so he took it with them.",
+   "details": "The rope is about thirty ells, or eighteen fathoms, the height Frodo guessed for the cliff here. Sam went down first with the end tied about his waist and Frodo paying it out, then Frodo followed with the rope about his waist and fast above. Sam first braced himself against a stump a yard or two from the edge when he hauled Frodo up from the ledge in the storm.",
    "quote": "made it fast over the stump nearest to the brink",
    "sources": [
     {
@@ -32,10 +32,31 @@
     -1.87
    ],
    "positioning": "inferred",
-   "position_note": "The text puts it on the face of the same cliff, somewhere below the brink; placed beside the stump.",
-   "summary": "The one awkward spot on the descent where there was no ledge and the wall was undercut, where Sam slipped and swung out on the rope.",
-   "details": "Near the foot the cliff is slightly undercut again, so that Gollum could not find a hold and had to be lowered or dropped the last stretch.",
+   "position_note": "The text puts the awkward spot somewhere on the face of the gully cliff below the brink, with no more precision. It is placed at the foot of the stump, and the east cliff line in peaks.json is drawn through it.",
+   "summary": "The one awkward spot on Sam's descent where there was no ledge and the wall was sheer and undercut for a short space, where he slipped and swung out on the rope.",
+   "details": "Frodo, lowering him, kept the line steady. When he followed, Frodo found two places where smooth rock gave no hold even for his fingers and the ledges were far apart, and trusted wholly to the rope there.",
    "quote": "There was one awkward spot, where there was no ledge and the wall was sheer and even undercut for a short space",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gollum-descent-face",
+   "name": "Cliff face where Gollum came down",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.04018,
+    -1.8728
+   ],
+   "positioning": "inferred",
+   "position_note": "The text puts Gollum's climb on the cliff south of the gully, where the cliff \"now rose again, higher and more sheer as they went back\" southwards along the line of the foot; he was three-quarters down with fifty feet or less to go, so the face is about 200 ft. How far south is not given; 0.3 mi is a judgment from the hobbits going away from the cliff to a fissure, then back south along it until worn out.",
+   "summary": "The sheer, almost smooth moonlit face down which Gollum crept head first, three-quarters of the way and fifty feet or less above the foot, until a dozen feet from the ground the wall was undercut and he fell.",
+   "details": "From the boulder at its foot the hobbits watched him come down; Sam crossed the space to the cliff-foot in a couple of leaps and was on him as he fell.",
+   "quote": "the cliff was slightly undercut, and even Gollum could not find a hold of any kind",
    "sources": [
     {
      "work": "TT",
@@ -49,12 +70,12 @@
    "kind": "rock",
    "rank": 8,
    "coords": [
-    1.04053,
-    -1.87018
+    1.04027,
+    -1.8728
    ],
    "positioning": "inferred",
-   "position_note": "\"under the lee of a boulder lying not far from the foot of the precipice\"; the cliff is about eighteen fathoms, so a few hundred feet east of the brink.",
-   "summary": "The large boulder in the rubble at the cliff foot where the hobbits huddled for the night and watched Gollum come down the face head first.",
+   "position_note": "\"under the lee of a boulder lying not far from the foot of the precipice\". The hobbits had gone away from the cliff to a fissure and came back south along its foot, where it rose higher than at the gully, so the boulder is south of the gully at the foot of Gollum's face. Gollum fell right above their heads and Sam crossed to the foot in a couple of leaps, so it is a few yards out from the foot, about 60 ft east of the face.",
+   "summary": "The large boulder in the rubble near the cliff foot where the hobbits sat worn out, then crouched in its shadow to watch Gollum come down the face head first.",
    "quote": "under the lee of a boulder lying not far from the foot of the precipice",
    "sources": [
     {
@@ -73,15 +94,16 @@
     -1.91058
    ],
    "positioning": "inferred",
-   "position_note": "Journeys place the fall of the cliff-top and Gollum's capture here; the text only says the hollow lay among jagged pinnacles on the outer edge of the Emyn Muil, before they followed the ridge north.",
-   "summary": "The stony hollow and nook among the jagged pinnacles on the eastern brink of the Emyn Muil where Frodo and Sam slept and from which they first looked out on the marshes.",
-   "details": "From it they saw the livid festering marshes, the mist at the cliff-foot and the dark line of mountains to the south and east.",
+   "position_note": "The text says only that after standing on the brink of a tall cliff on the third evening the hobbits \"went down into a stony hollow\" and slept in a nook among jagged pinnacles. Next day the outer ridge kept bending north and they went several miles downhill, so the hollow is placed about 5 mi south-south-west of the gully head, back from the brink; the distance is a judgment.",
+   "summary": "The stony hollow with a nook among great jagged pinnacles of weathered rock, just back from the brink, where Frodo and Sam slept, turn and turn about, sheltered from the easterly wind.",
+   "details": "They turned away from the brink at dusk of the third evening. From the brink they had seen the livid festering marshes, the cliff's feet wrapped in mist and, south and east, a dark line like distant mountains of motionless smoke with a red gleam on its rim.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.1 The Taming of Sméagol"
     }
-   ]
+   ],
+   "quote": "went down into a stony hollow"
   },
   {
    "id": "tt4-gully-rest",
@@ -89,18 +111,20 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    1.22487,
-    -2.14774
+    1.117,
+    -1.98
    ],
    "positioning": "inferred",
-   "position_note": "The gully walls were low at the rest place (a tall man's height) with dry flat stone shelves; taken half way along the gully, with the water channel on the far side.",
-   "summary": "Where the gully walls were low enough to climb and had wide flat shelves of dry stone, the hobbits rested a day beside the water channel.",
+   "position_note": "Moved from a point 2 mi short of the stream's end. The text gives no distance; the hobbits left the brink at nightfall of Feb 29 and rested at the first dawn, so one part-night of walking (about 6-7 hours at the hobbits' pace, roughly 12-15 miles) along a gully that then ran 'southward more or less' with the walls still low enough to climb ('not much more than a tall man's height'); the second full night's march then brought them to the stream's end. Placed about 15 miles along the gully from the descent.",
+   "summary": "Where the gully walls had dwindled to little more than a tall man's height and showed wide flat shelves of dry stone, the hobbits rested at the first grey light.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Gollum had led them south along the stony stream bed from the brink; as the gully turned eastward it broadened and grew shallower. They rested at the foot of its rocky wall and set out again at nightfall.",
+   "quote": "wide flat shelves of dry stone"
   },
   {
    "id": "tt4-marsh-stream-end",
@@ -133,15 +157,16 @@
     -2.1565
    ],
    "positioning": "inferred",
-   "position_note": "Reached on the third day of the marsh crossing, before the midst of the marshes; taken just north of the existing Dead Marshes point.",
-   "summary": "A great brown reed-thicket in whose borders the hobbits squatted to rest in deep silence, only the seed-heads quivering.",
+   "position_note": "Reached on the third day of the journey with Gollum, between the stream's end and the midst of the marshes. The text gives no distance; taken just north of the existing Dead Marshes point.",
+   "summary": "A great brown reed-thicket in whose borders the hobbits squatted to rest on the third day with Gollum, in a deep silence broken only by the quiver of empty seed-plumes.",
    "quote": "the borders of a great brown reed-thicket",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Gollum halted them when the sun climbed and he flinched from even its faint ghost. There were no birds, only snakes and worms and things in the pools. They went on before evening and came to the midst of the marshes after dark."
   },
   {
    "id": "tt4-black-mere",
@@ -153,15 +178,16 @@
     -2.16701
    ],
    "positioning": "inferred",
-   "position_note": "In the very midst of the marshes the fens open into wide stagnant meres; the black mere with the dead faces is passed at night, crawling right round it and crossing by island tussocks. Taken near the existing Dead Marshes point.",
-   "summary": "The black mere in the midst of the Dead Marshes, where pale faces gleam under the water and the hobbits crawl round its edge by night.",
-   "quote": "wide stagnant meres",
+   "position_note": "Reached after dark on the third day, when they had come to the very midst of the Dead Marshes. The text gives no distance; taken near the existing Dead Marshes point.",
+   "summary": "The black mere in the midst of the Dead Marshes, where Sam saw dead faces in the water and the hobbits crawled round its end by night.",
+   "quote": "crawling or hopping from one treacherous island tussock to another",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Pale lights wandered over the fen. Sam fell and looked into the water of the dark mere and saw dead faces. Gollum crawled away to the right to find a path round it; at the end of the mere they crossed from one island tussock to another and were fouled almost to their necks."
   },
   {
    "id": "tt4-firmer-ground",
@@ -173,14 +199,16 @@
     -2.17227
    ],
    "positioning": "inferred",
-   "position_note": "The text says there was firmer ground after the black mere, where the Nazgûl passed overhead; no distance given.",
-   "summary": "The firmer ground south and east of the black mere where the hobbits lay in the night while the Nazgûl wheeled and cried above them.",
+   "position_note": "The text says only that they reached firmer ground late in the night after crossing the mere, then followed a long lane between high reeds; no distance or direction is given. Placed a short way past the mere on the line toward the Morannon.",
+   "summary": "The firmer ground the hobbits reached late in the night after the black mere, where Gollum recovered his bearings, until the wind and the Nazgûl's cry stopped them.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Gollum went on almost at a trot down a long lane between high reeds, then halted to sniff the air. The moon broke through, the Nazgûl passed over twice, and the hobbits lay grovelling on the cold earth.",
+   "quote": "It was late in the night when at length they reached firmer ground again."
   },
   {
    "id": "tt4-black-stone",
@@ -192,14 +220,16 @@
     -2.1898
    ],
    "positioning": "inferred",
-   "position_note": "They shelter under a black stone on the morning after the marshes end; taken on the dry flats.",
-   "summary": "A black stone on the dry flats at the end of the marshes under which the hobbits and Gollum took shelter from the dawn.",
+   "position_note": "They cowered under it while the grey light lasted on the morning after the marshes ended, in dread of the Nazgûl. The text gives no distance; taken on the dry flats just past the marsh edge.",
+   "summary": "A black stone on the dry flats where the marshes died away, under which the hobbits cowered at the grey light for fear of the winged shape overhead.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "At daybreak the marshes were dying into dead peats and wide flats of dry cracked mud, with the land rising in long shallow slopes toward Sauron's gate. For two more nights after this they struggled on.",
+   "quote": "they cowered under a black stone like worms"
   },
   {
    "id": "tt4-gasping-pools",
@@ -211,15 +241,16 @@
     -2.48337
    ],
    "positioning": "inferred",
-   "position_note": "On the fifth morning of the crossing the hobbits come to the Desolation; the pools lie west of the slag-heaps. The text gives no distance.",
-   "summary": "The gasping pools choked with ash and crawling muds, sickly white and grey, that lie in the land before the Morannon.",
+   "position_note": "They halt on the fifth morning since leaving the Emyn Muil with the mountains' outlying hills 'scarce a dozen miles away'. The text gives no other bearing on the pools. The present point is only about 6 miles from the Morannon hills, so the dozen-mile figure is not met; see audit-crossfile.",
+   "summary": "The gasping pools choked with ash and crawling muds, sickly white and grey, seen at dawn of the fifth morning when the hobbits halted at the edge of the Desolation.",
    "quote": "The gasping pools were choked with ash and crawling muds",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Mountains reared before them, with huge buttresses and broken hills at the nearest scarce a dozen miles away. Nothing lived there; high mounds of crushed and powdered rock stood in endless rows."
   },
   {
    "id": "tt4-slag-mound-rest",
@@ -231,14 +262,16 @@
     -2.48512
    ],
    "positioning": "inferred",
-   "position_note": "They sit under a mound of slag with foul fumes before finding the pit; placed in the field of mounds west of the Gate. Not a named hill.",
-   "summary": "A mound of crushed rock and slag under which Gollum led the hobbits to sit, with fumes rising from it, before they crept to the pit.",
+   "position_note": "They sit beneath it before crawling after Gollum to the pit; the text gives no distance between the two, so it is set a short way west of the pit's neighbourhood in the field of mounds. Not a named hill.",
+   "summary": "A mound of slag in whose shadow the hobbits sat without speaking until its fumes choked them, before they crawled after Gollum to the pit.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
     }
-   ]
+   ],
+   "details": "Foul fumes leaked out of the mound, catching their throats. Gollum rose first, spluttering and cursing, and crawled away on all fours; Frodo and Sam followed him to the wide pit.",
+   "quote": "under the shadow of a mound of slag"
   },
   {
    "id": "tt4-day-pit",
@@ -271,7 +304,7 @@
     -2.47898
    ],
    "positioning": "inferred",
-   "position_note": "\"Beneath the hills on either side the rock was bored into a hundred caves and maggot-holes\"; the hills are the two that thrust forward from the mouth of the pass, so the caves are put under the north hill near Narchost.",
+   "position_note": "\"Beneath the hills on either side the rock was bored into a hundred caves and maggot-holes\"; the hills are the two sheer hills thrust forward from the mouth of the pass, so caves lie under both. The marker is put under the north hill near Narchost; the south hill has the same.",
    "summary": "The hundred caves and maggot-holes bored into the rock under the two hills of the Teeth, where a host of orcs waited to issue out like black ants.",
    "quote": "the rock was bored into a hundred caves and maggot-holes",
    "sources": [
@@ -279,7 +312,8 @@
      "work": "TT",
      "ref": "IV.3 The Black Gate Is Closed"
     }
-   ]
+   ],
+   "details": "Orcs lurked in them ready to issue at a signal, so that none could pass the Teeth of Mordor and not feel their bite unless summoned by Sauron or knowing the passwords."
   },
   {
    "id": "tt4-western-watch-foundations",
@@ -291,15 +325,16 @@
     -2.48969
    ],
    "positioning": "inferred",
-   "position_note": "Stands in the midst of the trench-like valley below the hollow; the text says the road bends sharply round this tower, then runs into a narrow defile not far below the hollow. Placed east of the hollow where the road from the Gate comes to the valley.",
-   "summary": "The black foundations of an old watch-tower in the midst of the long valley below the hobbits' hollow, round which the road to the south bends sharply.",
+   "position_note": "TT IV.3: in the midst of a long trench-like valley below the hollow, which the road from the Gate rounds sharply before it enters a narrow defile not far below the hollow. The text gives no distance or bearing. Kept 0.6 mi from the Gate on the road line, but the text's order (Gate, tower, defile, hollow) puts the tower on the hobbits' side of the rampart while this point lies about 0.6 mi east of the rampart line; unresolved, see audit-crossfile.",
+   "summary": "The black foundations of the western watch-tower in the midst of the long trench-like valley below the hobbits' hollow, round which the road from the Gate bends sharply.",
    "quote": "the black foundations of the western watch-tower",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.3 The Black Gate Is Closed"
     }
-   ]
+   ],
+   "details": "From the hollow Frodo saw the road that ran toward him bend round the tower, enter a narrow defile and pass not far below the hollow, then turn west to skirt the mountain shoulders and go south."
   },
   {
    "id": "tt4-heath-hide",
@@ -1062,8 +1097,8 @@
    ],
    "positioning": "inferred",
    "position_note": "The road bends south under a great shoulder of rock seen from afar, rounds it, and springs east again, climbing steeply; the ring of trees lies west of it. Placed about two miles east of the Cross-roads, south of the road line.",
-   "summary": "The black shoulder of the mountains round which the Morgul road bends southward and then east, a short way beyond the Cross-roads.",
-   "details": "Not a named peak; it hides the vale until the road rounds it.",
+   "summary": "The great shoulder of rock seen from the ring of trees. The road bends away south until it passes right under it, then rounds it and springs east to climb steeply.",
+   "details": "Not a named peak. The road runs straight for a while from the ring of trees, bends south to the shoulder, and rounds it before the climb begins. The vale is not seen until Frodo, feeling the way steepen, looks up.",
    "quote": "Black and forbidding it loomed above them",
    "sources": [
     {
@@ -1083,14 +1118,15 @@
    ],
    "positioning": "inferred",
    "position_note": "As Frodo feels the way become steep after rounding the shoulder, he sees the city across the long-tilted valley; placed on the road at the start of the existing Morgul road feature.",
-   "summary": "The first sight of the Ringwraiths' city across a deep gulf of shadow, where Frodo cowers against the stony bank.",
+   "summary": "The first sight of Minas Morgul, once the road is climbing east of the shoulder. Frodo sees the city of the Ringwraiths up the valley and cowers against the stony bank.",
    "quote": "He cowered against the stony bank.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Seen as he is \"feeling the way become steep\" after the Cross-roads and the shoulder. The corpse-light of the city wavers over the walls, and Gollum drags the hobbits on toward the white bridge."
   },
   {
    "id": "tt4-bridge-figures",
@@ -1110,7 +1146,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "They stand at the head of the bridge, which springs \"From mead to mead\" over a silent, steaming stream in the midst of the valley; the vapour is deadly cold."
   },
   {
    "id": "tt4-wall-gap",
@@ -1130,7 +1167,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Not far from the near bank, after Sam has caught Frodo at the threshold of the bridge. The narrow path beyond gleams faintly, as the road does, until it climbs above the meads and goes dark, winding up into the northern sides of the valley."
   },
   {
    "id": "tt4-rock-hump",
@@ -1150,7 +1188,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "From the top of the hump Frodo, seated on a stone, watches the host of Morgul march out of the city and over the bridge below, led by the Wraith-king. The ledge ahead crawls up the sheer southward face of the mountain."
   },
   {
    "id": "tt4-valley-bay",
@@ -1170,7 +1209,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "The path is no more than a wide ledge with the chasm on its right; it disappears into blackness above. Frodo says he must rest before venturing on to it."
   },
   {
    "id": "tt4-first-stair-mouth",
@@ -1190,7 +1230,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Gollum calls it the Straight Stair: steep as a ladder, with a wall on either side, narrow uneven steps, some broken. It ends in a deep dark passage that runs on up at a gentler slope without steps."
   },
   {
    "id": "tt4-upper-shelf",
@@ -1210,7 +1251,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "The wall on their right fails after the long passage (the passage \"seemed to go on for miles\"). Gollum leads close under the cliff over blocks and lumps of fallen stone; the second stair, the Winding Stair, begins where a wall looms up again."
   },
   {
    "id": "tt4-great-ravine",
@@ -1230,7 +1272,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Seen from the Winding Stair, where it crawls sideways right to the edge of the dark chasm. The stair does not delve into the mountain-side; the cliff-face slopes back and the path winds to and fro across it."
   },
   {
    "id": "tt4-piers-and-crevices",
@@ -1250,7 +1293,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Reached after the final short straight flight of the Winding Stair. The path has veered away from the main pass in the great ravine and keeps to the bottom of a lesser cleft."
   },
   {
    "id": "tt4-hobbits-last-meal",
@@ -1270,7 +1314,8 @@
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
-   ]
+   ],
+   "details": "Frodo and Sam sit a little way within, Gollum crouched near the opening. They eat some of the food of Gondor and wafers of the waybread of the Elves and drink sparingly. The next stage, up the long ravine to the great grey wall, is \"a mile or so, perhaps\" (IV.9)."
   },
   {
    "id": "tt4-sighting-of-tower",
@@ -1278,13 +1323,13 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.642,
-    -3.2345
+    1.638,
+    -3.2349
    ],
    "positioning": "inferred",
-   "position_note": "Frodo looking up sees the topmost ridge with a cleft between two black shoulders, a horn of stone on each; the left (north) one a black tower poised above the outer pass.",
+   "position_note": "Seen from the lesser cleft after the final flight and before the halt, while the crown of the road is \"still far ahead, and still high above\". Frodo looks up at the cleft in the topmost ridge between two black shoulders with a horn of stone on each; the horn on the left is tall and slender, with a red light, a black tower poised above the outer pass. Placed a little west of the halting place; the text gives the order, not the distance.",
    "summary": "The cleft in the topmost ridge between two black shoulders, with a horn of stone on either shoulder; the left one is a tower.",
-   "details": "Cirith Ungol, as Frodo first sees it.",
+   "details": "The red light burns in the left horn, or else the glow of the land beyond shines through a hole. Sam: \"So this secret way of yours is guarded after all.\" Gollum: \"All ways are watched, yes.\" The hobbits then look for a corner out of the wind.",
    "quote": "a cleft was outlined in the topmost ridge",
    "sources": [
     {
@@ -1399,11 +1444,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.6643,
+    1.6618,
     -3.2312
    ],
    "positioning": "inferred",
-   "position_note": "After six steps beyond the lair opening \"the tunnel forked, or so it seemed\"; the left opening is blocked and they take the right. Placed a short distance beyond the lair opening.",
+   "position_note": "After six steps beyond the lair opening, \"almost at once\" the tunnel \"forked, or so it seemed\"; the left opening is blocked and they take the right. Placed about 60 yards beyond the lair opening, on the tunnel line. The earlier placement, 0.2 mi on, contradicted \"almost at once\".",
    "summary": "The place where the tunnel seems to fork, the left mouth blocked by a fallen stone or a blind, the right the way.",
    "quote": "The tunnel forked, or so it seemed",
    "sources": [
@@ -1419,8 +1464,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.6643,
-    -3.2308
+    1.6618,
+    -3.231
    ],
    "positioning": "inferred",
    "position_note": "\"the opening on the left was blocked: either it was a blind, or else some great stone had fallen in the passage\".",
@@ -1439,11 +1484,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.665,
+    1.662,
     -3.2312
    ],
    "positioning": "inferred",
-   "position_note": "They go on only a few yards beyond the fork before Shelob's sound is heard behind; later they run back and forth between the web and the lair opening; this marks the stand with the Phial.",
+   "position_note": "They have \"not gone more than a few yards\" beyond the fork before Shelob's sound is heard behind; they then back away, flee and stand again with the Phial, so the stand lies a little back toward the lair. This marks the stand, a few tens of yards east of the fork.",
    "summary": "The stretch of tunnel where Frodo raises the Phial and Shelob's many eyes are driven back.",
    "quote": "a gurgling, bubbling noise, and a long venomous hiss",
    "sources": [
@@ -1451,7 +1496,8 @@
      "work": "TT",
      "ref": "IV.9 Shelob's Lair"
     }
-   ]
+   ],
+   "details": "The eyes advance as they back away; Frodo flees, then stands, lifts the Phial and Sting, and walks down to meet them. The eyes dim and go dark, and a great bulk heaves its shadow between. The hobbits then turn back and run up the tunnel to the web."
   },
   {
    "id": "tt4-web-barrier",
@@ -1484,7 +1530,7 @@
     -3.2306
    ],
    "positioning": "inferred",
-   "position_note": "The tunnel's end is the outlet where the web hung; Sam looks back to \"the dark arch of the tunnel\" as he runs; placed just beyond the web.",
+   "position_note": "The tunnel's end is the outlet where the web hung; Sam looks back to \"the dark arch of the tunnel\" as he runs; placed just beyond the web. The text calls the run from the web to the Cleft \"A short race, a sprinter's course\" in Frodo's hopeful eyes; the map distance is about 0.6 mi and is an inference, not a text figure.",
    "summary": "The dark arch of the tunnel through which the hobbits come out in the shadow beneath the cliff at the summit of the wall.",
    "quote": "the dark arch of the tunnel",
    "sources": [
@@ -1706,8 +1752,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.6644,
-    -3.2309
+    1.6618,
+    -3.231
    ],
    "positioning": "inferred",
    "position_note": "Sam finds that \"the great block was shaped like a heavy door, and was less than twice his own height\", with a dark blank space above, in the opening that had been blocked; the Orcs go through \"back towards the tower\".",
@@ -1916,7 +1962,7 @@
      "name": "Rubble at the cliff foot",
      "kind": "area",
      "positioning": "inferred",
-     "note": "A wilderness of boulders and rough stones, wet and slippery, where the ground still fell away sharply; extent not given.",
+     "note": "A wilderness of boulders and rough stones, wet and slippery, where the ground still fell away sharply; extent not given; the polygon reaches 0.08 mi south of the foot of the descent face so that it holds the boulder where the hobbits reach the bottom.",
      "sources": [
       {
        "work": "TT",
@@ -1938,11 +1984,11 @@
        ],
        [
         1.04175,
-        -1.87263
+        -1.87335
        ],
        [
         1.04018,
-        -1.87263
+        -1.87335
        ],
        [
         1.04018,
@@ -4219,7 +4265,7 @@
      "name": "The orc passage from the stone door to the Undergate",
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Past the stone door a \"winding tunnel\" that \"twisted and turned constantly\", running \"straight at last, up an incline\" to double doors \"far below the high horn of the tower\"; the length is a guess from the two end points, the blocked left opening and the existing Undergate.",
+     "note": "Past the stone door a \"winding tunnel\" that \"twisted and turned constantly\", running \"straight at last, up an incline\" to double doors \"far below the high horn of the tower\"; the length is a guess from the two end points, the blocked left opening, now 60 yards beyond the lair opening and the existing Undergate.",
      "sources": [
       {
        "work": "TT",
@@ -4233,8 +4279,8 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.6644,
-       -3.2309
+       1.6618,
+       -3.231
       ],
       [
        1.666,

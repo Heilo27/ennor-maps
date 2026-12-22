@@ -17,7 +17,7 @@
       ],
       "positioning": "canon-map",
       "summary": "The Redhorn, northernmost of the three Mountains of Moria, with the Redhorn Gate beneath its far side. The Fellowship was driven back from its snows.",
-      "details": "The Dwarvish name is Barazinbar. Gandalf's plan was to climb the pass called the Redhorn Gate under the far side of Caradhras and come down by the Dimrill Stair. No height is given in the text.",
+      "details": "The Dwarvish name is Barazinbar. Gandalf's plan was to climb the pass called the Redhorn Gate under the far side of Caradhras and come down by the Dimrill Stair. No height in feet is given, but the text makes it one of three white, snow-capped peaks standing above the Dimrill glen, the furthest of them from the dale; the Fellowship was turned back by snow on its flank.",
       "quote": "Caradhras was called the Cruel, and had an ill name",
       "sources": [
         {
@@ -42,7 +42,7 @@
       ],
       "positioning": "canon-map",
       "summary": "Silvertine, the white mountain above Moria, with the Doors of Durin in its western flank; on its summit Gandalf fought the Balrog.",
-      "details": "Gimli names the Dwarvish form Zirakzigil. The Balrog fight ends on the peak, which Appendix B calls the Battle of the Peak.",
+      "details": "Gimli names the Dwarvish form Zirakzigil. Seen from the Dimrill Dale it is the nearest of the three white peaks above the glen, Celebdil, Fanuidhol, Caradhras. The Balrog fight ends on the peak, which Appendix B calls the Battle of the Peak.",
       "quote": "There upon Celebdil was a lonely window in the snow",
       "sources": [
         {
@@ -76,7 +76,7 @@
       "positioning": "inferred",
       "position_note": "FR II.6 Lothlorien: standing high on the west side of the Dimrill Dale and looking north, Gandalf's company sees three white peaks in the order Celebdil, Fanuidhol, Caradhras, with Caradhras the furthest. The viewer faces north, so the order is nearest to furthest, south to north, which puts Fanuidhol between the other two. Placed at their midpoint. The base map label stands east of Caradhras, which cannot give this order from the dale's west side, so the text overrides it.",
       "summary": "Cloudyhead, the grey peak between Celebdil and Caradhras, one of the three Mountains of Moria above Dimrill Dale.",
-      "details": "The Misty Mountains divide at the three peaks, and between their arms lies the Dimrill Dale.",
+      "details": "The Misty Mountains divide at the three peaks, and between their arms lies the Dimrill Dale. From the dale it is the middle of the three white peaks above the glen.",
       "quote": "Yonder stands Barazinbar, the Redhorn, cruel Caradhras; and beyond him are Silvertine and Cloudyhead: Celebdil the White, and Fanuidhol the Grey",
       "sources": [
         {
@@ -186,10 +186,10 @@
       "kind": "rock",
       "rank": 5,
       "coords": [
-        0.3419,
-        0.78584
+        0.39628,
+        0.78626
       ],
-      "positioning": "canon-map",
+      "positioning": "inferred",
       "summary": "The great rock standing in the Anduin where Beorn's steps climb from the river, on which Gandalf and the company were set down by the eagles.",
       "details": "Beorn's word carrock means a rock of this kind, and this one is the Carrock because it is the only one near his home.",
       "quote": "That Somebody made the steps on the great rock—the Carrock I believe he calls it.",
@@ -198,7 +198,8 @@
           "work": "H",
           "ref": "VII Queer Lodgings"
         }
-      ]
+      ],
+      "position_note": "H 7 Queer Lodgings: the great rock stands in the path of the river, which loops about it, with a ford of flat stones to the grass-land beyond the stream; Gandalf later says the stream joined the Great River miles south of the Carrock and that goblins will not cross the Great River north of it. Moved 5.3 mi east from the base-map point, which lies 6 mi west of the Anduin, onto the base river line."
     },
     {
       "id": "peaks-weathertop",
@@ -427,11 +428,11 @@
       "kind": "peak",
       "rank": 6,
       "coords": [
-        1.65407,
-        -3.23253
+        1.64375,
+        -3.1975
       ],
       "positioning": "inferred",
-      "position_note": "RK VI.2 The Land of Shadow: Sam in the trough, looking west, sees a white star peeping among the cloud-wrack above a dark tor high up in the mountains. The viewer faces west, the tor is in the Ephel Duath crest across the trough; placed 5 mi west of the trough floor on bearing 262, so high behind the pass ridge. Pure inference: the text gives no distance and no name.",
+      "position_note": "RK VI.2 The Land of Shadow: after the second sleep Sam crawls from the bramble hiding place and sees, \"Far above the Ephel Dúath in the West\", a white star peeping among the cloud-wrack above a dark tor high up in the mountains. The viewer faces due west, so the tor lies due west of the hiding place [1.6788,-3.1975], 4 mi out, high in the range behind the pass ridge. The text gives no distance and no name; the 4 mi is a judgment.",
       "summary": "A dark tor high in the Ephel Duath over which Sam saw a white star twinkle, the sign that Sauron's shadow could not endure for ever.",
       "quote": "peeping among the cloud-wrack above a dark tor high up in the mountains, Sam saw a white star twinkle for a while.",
       "sources": [
@@ -910,11 +911,11 @@
       "kind": "pass",
       "rank": 5,
       "coords": [
-        -0.709,
-        0.556
+        -0.07657,
+        0.86796
       ],
       "positioning": "inferred",
-      "position_note": "H IV does not locate the pass. The company went east from Rivendell by the Great East Road; the point is where the base-map road crosses the range. Low confidence.",
+      "position_note": "H IV gives no distance but places the pass directly above the goblin cave: the company sheltered 'high up in a narrow place' in the storm, then slept in a cave nearby and were taken down into the goblin tunnels. Placed at the base-map High Pass point, 1.0 mi from the cave (the High Pass cave); text-derived from the narrative sequence, no coordinates in the text. Previous point (-0.709, 0.556) was the Rivendell road crossing and has no basis in H IV.",
       "summary": "The high pass where the company was caught in the stone-giants' storm before the goblin cave.",
       "details": "Their path ran along a narrow place with a dreadful fall into a dim valley at one side.",
       "quote": "They were high up in a narrow place, with a dreadful fall into a dim valley at one side of them.",
@@ -1008,7 +1009,7 @@
           "name": "Spur thrust eastward like a wall",
           "kind": "ridge",
           "positioning": "inferred",
-          "note": "RK VI.2: a high barren spur thrusts east from the main range to meet the arm of the Ered Lithui, leaving the gap of Carach Angren.",
+          "note": "RK VI.2: a high barren spur thrusts east from the main range to meet the arm of the Ered Lithui, leaving the gap of Carach Angren. The eastern end stops at [1.7565,-2.7395], just west of the earth-wall fence, so the gap between the two ends is about 1 mi, matching the narrow gap.",
           "sources": [
             {
               "work": "RK",
@@ -1029,8 +1030,8 @@
               -2.737
             ],
             [
-              1.745,
-              -2.74
+              1.7565,
+              -2.7395
             ]
           ]
         }
@@ -1042,7 +1043,7 @@
           "name": "Arm of the Ered Lithui",
           "kind": "ridge",
           "positioning": "inferred",
-          "note": "RK VI.2: to meet the spur there stretches from the northern range a long jutting arm, and between the ends is the Isenmouthe. Drawn from the base map's Ered Lithui line south to the gap.",
+          "note": "RK VI.2: to meet the spur there stretches from the northern range a long jutting arm, and between the ends is the Isenmouthe. Drawn from the base map's Ered Lithui line south to the gap. The southern end stops at [1.768,-2.7315], just east of the earth-wall fence, so the gap between the two ends is about 1 mi, matching the narrow gap.",
           "sources": [
             {
               "work": "RK",
@@ -1063,8 +1064,8 @@
               -2.64
             ],
             [
-              1.775,
-              -2.728
+              1.768,
+              -2.7315
             ]
           ]
         }
