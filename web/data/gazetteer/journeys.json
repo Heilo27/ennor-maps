@@ -16,7 +16,7 @@
     "Beorn (lends ponies)"
    ],
    "color": "#e37400",
-   "summary": "Bilbo sets out from Bag End with Gandalf and the thirteen Dwarves of Thorin's company, passes the Trollshaws, Rivendell and the Misty Mountains, is rescued from the goblins and the wargs by the Eagles, rests with Beorn, crosses Mirkwood, floats down the Forest River to Lake-town and reaches the Lonely Mountain. After the Battle of Five Armies he returns by the same lands to Rivendell and Bag End. The Hobbit gives few calendar dates, so most legs carry a seasonal date such as TA 2941 (spring) and every position between named stops is interpolated.",
+   "summary": "Bilbo sets out from Bag End with Gandalf and the thirteen Dwarves of Thorin's company, passes Rivendell and the Misty Mountains, is rescued from the goblins and wargs by the Eagles, rests with Beorn, crosses Mirkwood, floats down the Forest River to Lake-town and reaches the Lonely Mountain. After the Battle of Five Armies he returns by the edge of Mirkwood, round its northern end, to Beorn and then to Rivendell and Bag End. The Hobbit gives few calendar dates: legs carry only the dates and day-counts the text states, otherwise a season or an event as the text supports, and every position between named stops is interpolated.",
    "sources": [
     {
      "work": "H",
@@ -97,7 +97,7 @@
    ],
    "legs": [
     {
-     "date": "TA 2941 (spring)",
+     "date": "TA 2941 (just before May)",
      "to": "Beyond Bywater",
      "camp": false,
      "path": [
@@ -118,7 +118,7 @@
        0.3975
       ]
      ],
-     "summary": "The morning after the unexpected party Bilbo runs out without a handkerchief, hurries through Hobbiton and Bywater, and overtakes the Dwarves just beyond the Water. The text gives no calendar date here, so the date is seasonal and the position beyond Bywater is interpolated.",
+     "summary": "Bilbo reads the Dwarves' note after 10.45, runs out without hat, stick or money, crosses the Water and reaches the inn at Bywater on the stroke of eleven, where the company waits on ponies. They ride off on a fine morning just before May. The text gives no calendar date; the position beyond Bywater is interpolated.",
      "sources": [
       {
        "work": "H",
@@ -127,7 +127,7 @@
      ]
     },
     {
-     "date": "TA 2941 (spring)",
+     "date": "TA 2941 (May)",
      "to": "The Lone-lands",
      "camp": true,
      "path": [
@@ -396,7 +396,7 @@
        0.4262
       ]
      ],
-     "summary": "The company rides east out of the Shire into the lands where hobbits seldom go, and the weather turns wet and cheerless. Seasonal date; position along the Great East Road interpolated.",
+     "summary": "Over several days the company passes out of the hobbit-lands into the Lone-lands, where there are no people and no inns and the roads grow worse. One wet evening near the end of May (Bilbo grumbles that it will soon be June) they cross an ancient stone bridge over a swollen river, and Gandalf is found to be missing. Position along the way interpolated.",
      "sources": [
       {
        "work": "H",
@@ -405,7 +405,7 @@
      ]
     },
     {
-     "date": "TA 2941 (spring)",
+     "date": "TA 2941 (late May)",
      "to": "The stone trolls",
      "camp": true,
      "path": [
@@ -446,7 +446,7 @@
        0.4306
       ]
      ],
-     "summary": "Bilbo is sent to a firelight in the trees and is caught by three trolls; Gandalf keeps them arguing until dawn turns them to stone. Seasonal date.",
+     "summary": "Bilbo is sent toward a firelight in the trees and is caught by three trolls; Gandalf, hidden, imitates their voices and keeps them quarrelling until dawn turns them to stone.",
      "sources": [
       {
        "work": "H",
@@ -455,7 +455,7 @@
      ]
     },
     {
-     "date": "TA 2941 (spring)",
+     "date": "TA 2941 (late May)",
      "to": "The trolls' cave",
      "camp": true,
      "path": [
@@ -468,7 +468,7 @@
        0.43146
       ]
      ],
-     "summary": "The company finds the trolls' cave and takes gold, and Thorin and Gandalf take swords; Bilbo takes a small knife, later called Sting. Seasonal date.",
+     "summary": "Following the trolls' tracks the company opens their cave with a key Bilbo found, takes food, and buries the pots of gold near the track by the river. Thorin and Gandalf each take a sword, and Bilbo a knife in a leather sheath that serves him as a short sword.",
      "sources": [
       {
        "work": "H",
@@ -477,7 +477,7 @@
      ]
     },
     {
-     "date": "TA 2941 (spring)",
+     "date": "TA 2941 (June)",
      "to": "Rivendell",
      "camp": true,
      "path": [
@@ -582,7 +582,7 @@
        0.4889
       ]
      ],
-     "summary": "Following Gandalf's lead the company comes down into the hidden valley of Rivendell and is welcomed in the house of Elrond. Seasonal date; the road follows the Great East Road, position interpolated.",
+     "summary": "After days of camping under the stars, a river ford and a long climb over a broken heath, Gandalf follows a path marked with white stones to the edge of a steep drop. At dusk the company zigzags down into the hidden valley of Rivendell, is greeted by singing Elves, and crosses a narrow stone bridge to the Last Homely House. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -591,7 +591,7 @@
      ]
     },
     {
-     "date": "TA 2941 (until Midsummer Eve)",
+     "date": "TA 2941 (June, until Midsummer Eve)",
      "to": "Rivendell",
      "camp": false,
      "path": [
@@ -604,7 +604,7 @@
        0.48886
       ]
      ],
-     "summary": "The company rests in the Last Homely House while Elrond reads the moon-letters on Thorin's map. The text says they stayed until Midsummer Eve.",
+     "summary": "The company stays at least fourteen days in the Last Homely House. Elrond names the swords from the trolls' lair Orcrist and Glamdring, and on Midsummer Eve, by a crescent moon, reads the moon-letters on Thorin's map, which tell of the grey stone and the last light of Durin's Day on the keyhole.",
      "sources": [
       {
        "work": "H",
@@ -613,7 +613,7 @@
      ]
     },
     {
-     "date": "TA 2941 (Midsummer Eve)",
+     "date": "TA 2941 (Midsummer morning onward)",
      "to": "A cave in the High Pass",
      "camp": true,
      "path": [
@@ -638,7 +638,7 @@
        0.5
       ]
      ],
-     "summary": "The company leaves Rivendell on Midsummer Eve and climbs for some days into the Misty Mountains by the High Pass; a storm and stone-giants drive them to shelter in a cave. Position interpolated.",
+     "summary": "The company rides away from Rivendell on Midsummer morning. After long days of climbing a hard path a thunder-storm catches them high in a narrow place, with stone-giants hurling rocks across the valley, and they shelter for the night in a dry cave found by Fili and Kili. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -647,7 +647,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; Monday night or Tuesday morning)",
      "to": "Goblin-town",
      "camp": true,
      "path": [
@@ -676,7 +676,7 @@
        0.9263
       ]
      ],
-     "summary": "Goblins burst from the back of the cave, seize the company and drive them down through the mountain to the Great Goblin's hall. Bilbo is knocked senseless in the dark; Gandalf escapes. Position of the tunnels interpolated.",
+     "summary": "A crack opens at the back of the cave and goblins seize Bilbo, the Dwarves and the ponies; Gandalf's flash kills several and he slips in behind them. The prisoners are driven down to the Great Goblin's hall, where Thorin's sword is recognised and Gandalf kills the Great Goblin and leads them away through the tunnels. Bilbo, carried on Dori's back, is lost when Dori is grabbed in the dark; he knocks his head and remembers nothing. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -685,7 +685,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; between Tuesday and Thursday)",
      "to": "Gollum's lake",
      "camp": true,
      "path": [
@@ -698,7 +698,7 @@
        0.92074
       ]
      ],
-     "summary": "Separated from the others, Bilbo finds a ring in the tunnels and then plays a riddle-game with Gollum on the shore of his underground lake. Position interpolated.",
+     "summary": "Bilbo wakes alone in the dark, finds a ring in the tunnel, and comes to an underground lake where he plays the riddle-game with Gollum, who lives on an island of rock. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -707,7 +707,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; Thursday)",
      "to": "The goblins' back door",
      "camp": true,
      "path": [
@@ -720,7 +720,7 @@
        0.9218
       ]
      ],
-     "summary": "Bilbo slips away from Gollum wearing the ring, follows the passage to the goblins' back door, and squeezes out into the open air. Position interpolated.",
+     "summary": "Bilbo slips on the ring, leaps over Gollum and flees along the passage to the goblins' back door, where armed goblins sit guard. Invisible, he squeezes through the nearly shut door, losing his buttons, and runs down steps into a narrow valley between tall mountains. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -729,7 +729,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; Thursday night)",
      "to": "Eagles' Eyrie",
      "camp": true,
      "path": [
@@ -746,7 +746,7 @@
        0.8779
       ]
      ],
-     "summary": "Bilbo rejoins the Dwarves and Gandalf; they flee downhill and are treed by wolves, until the Eagles carry them to their eyrie. Position of the tree-climb interpolated.",
+     "summary": "Bilbo wanders until the sun sinks behind the mountains and rejoins the Dwarves and Gandalf, who tells him it is Thursday and that they were captured on Monday night or Tuesday morning. After dusk wargs gather and the company takes to the trees; Gandalf sets fire to them with burning pine-cones, goblins join the wargs, and the Eagles carry the company by night to an eyrie and the Great Shelf, where they eat and sleep. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -755,7 +755,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; Friday)",
      "to": "Carrock",
      "camp": true,
      "path": [
@@ -768,7 +768,7 @@
        0.7858
       ]
      ],
-     "summary": "The Eagles carry the company across the Anduin valley and set them down on the Carrock, where Gandalf says Beorn lives nearby.",
+     "summary": "In the early morning the Eagles carry the company out over the lands and set them down on the Carrock, a great rock in a river with steps down to a stony ford. Gandalf says they are a few miles north of the path they meant to follow and that someone he knows lives not far away.",
      "sources": [
       {
        "work": "H",
@@ -777,7 +777,7 @@
      ]
     },
     {
-     "date": "TA 2941 (early summer)",
+     "date": "TA 2941 (summer; Friday)",
      "to": "Beorn's house",
      "camp": true,
      "path": [
@@ -790,7 +790,7 @@
        0.8123
       ]
      ],
-     "summary": "Gandalf leads them down the steps and over the ford to Beorn's house, where they are received after Gandalf has told his tale in pieces; position between the Carrock and the house is interpolated.",
+     "summary": "Gandalf leads them over the ford and through oak and elm land to the house of Beorn, who takes the dwarves in by twos as Gandalf tells the tale in pieces; they sup and sleep in his hall. Position between the Carrock and the house interpolated.",
      "sources": [
       {
        "work": "H",
@@ -799,7 +799,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late summer or early autumn)",
+     "date": "TA 2941 (summer)",
      "to": "The Forest Gate",
      "camp": true,
      "path": [
@@ -816,7 +816,7 @@
        0.7685
       ]
      ],
-     "summary": "Beorn lends ponies and provisions and sets them on the way to Mirkwood; they ride to the Forest Gate and Gandalf takes his leave there. Position of the ride interpolated and the date is seasonal.",
+     "summary": "After two nights Beorn lends ponies and a horse and gives food for weeks, and they ride off soon after midday, north and then north-west. They camp two nights in the open, reach the eaves of Mirkwood on the afternoon of the fourth day of riding, and Gandalf leaves them the next morning while the ponies go back. Position of the ride interpolated.",
      "sources": [
       {
        "work": "H",
@@ -829,7 +829,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late summer or early autumn)",
+     "date": "TA 2941 (summer)",
      "to": "The Enchanted River",
      "camp": true,
      "path": [
@@ -846,7 +846,7 @@
        0.765
       ]
      ],
-     "summary": "The company follows the Elven-path into the forest and reaches the enchanted stream; Bombur falls in and sleeps. Position interpolated.",
+     "summary": "The company follows the forest path for days of dark and stillness with food running low, and finds it barred by a black stream. They haul over a boat by rope and hook; a hart bowls Bombur into the water and he falls into an enchanted sleep. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -855,7 +855,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late summer or early autumn)",
+     "date": "TA 2941 (as autumn comes on)",
      "to": "Wood-elves' feasting glade",
      "camp": true,
      "path": [
@@ -868,7 +868,7 @@
        0.75972
       ]
      ],
-     "summary": "Across the stream the Dwarves see firelight and feasting, which vanishes each time they approach. Position as placed in the map data.",
+     "summary": "Days beyond the stream, once Bombur has woken in the oak valley, the company sees red lights and feasting among the trees to the left of the path. Each time they leave the path toward them the lights vanish and they are scattered in darkness. Position as placed in the map data.",
      "sources": [
       {
        "work": "H",
@@ -877,7 +877,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late summer or early autumn)",
+     "date": "TA 2941 (as autumn comes on)",
      "to": "The spiders' web",
      "camp": true,
      "path": [
@@ -898,7 +898,7 @@
        1.08
       ]
      ],
-     "summary": "Lost from the path, the Dwarves are caught by the giant spiders; Bilbo uses the ring, kills spiders with Sting and frees them. Position interpolated.",
+     "summary": "Separated from the others, Bilbo kills a giant spider and names his sword Sting, then finds the Dwarves bound in webs. With the ring and taunting songs he draws the spiders away and, with Sting, frees them.",
      "sources": [
       {
        "work": "H",
@@ -907,7 +907,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late summer or early autumn)",
+     "date": "TA 2941 (as autumn comes on)",
      "to": "Elvenking's Halls",
      "camp": true,
      "path": [
@@ -924,7 +924,7 @@
        1.371
       ]
      ],
-     "summary": "Wood-elves take the Dwarves prisoner and bring them across the bridge into the Elvenking's halls; only Bilbo, invisible, remains free. Position of the march interpolated.",
+     "summary": "The day after the spider-fight the starving company wanders on until Wood-elves take them prisoner and drive them across the bridge into the Elvenking's halls. Bilbo, invisible, slips in at the last moment and stays free; Thorin is already held in a separate cell. Position of the march interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1014,7 +1014,7 @@
        1.1553
       ]
      ],
-     "summary": "Bilbo hides the Dwarves in barrels, which are thrown through the trapdoor into the Forest River; he rides one himself and they float down to Lake-town. Position along the river interpolated.",
+     "summary": "On the night of a great autumn feast Bilbo steals the butler's keys, frees the prisoners and packs the Dwarves into empty wine-barrels, which the Elves push through trapdoors into the underground stream; it joins the Forest River beyond the palace. Bilbo, wet and clinging to a barrel, floats out with them. The barrels are roped together near the forest's eastern edge, rafted to Lake-town next day and reach it at sunset. Position along the river interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1036,7 +1036,7 @@
        1.16016
       ]
      ],
-     "summary": "The company is taken ashore and welcomed by the Master and the people of Lake-town, who remember the old songs; they are lodged and feasted.",
+     "summary": "Thorin declares himself to the Master, and the people, who remember the old songs, welcome and feast the company. They are lodged and recover within a week, and stay about a fortnight in all.",
      "sources": [
       {
        "work": "H",
@@ -1045,8 +1045,8 @@
      ]
     },
     {
-     "date": "TA 2941 (autumn)",
-     "to": "Erebor",
+     "date": "TA 2941 (late autumn)",
+     "to": "Under the Mountain's southern spur",
      "camp": true,
      "path": [
       [
@@ -1070,7 +1070,7 @@
        1.6605
       ]
      ],
-     "summary": "After a time in Lake-town the company goes up the Long Lake and the River Running in boats, lands, and makes for the western side of the Mountain to search for the secret door. Position interpolated.",
+     "summary": "After the fortnight three boats leave the town although autumn is far on. In two days they row up the Long Lake into the River Running and at the end of the third day, some miles upriver, land on the western bank where the ponies wait. Next day they go north-west and make their first camp on the western side of the great southern spur ending in Ravenhill. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1096,7 +1096,7 @@
        1.616
       ]
      ],
-     "summary": "On Durin's Day the setting sun lights the keyhole and the door opens; Bilbo goes down alone twice, first to steal a cup and then to speak with Smaug and notice the bare place in his armour. Position inside the Mountain interpolated.",
+     "summary": "After searching the western slopes the company finds a hidden path to a grassy bay under a smooth wall. On the evening of Durin's Day, with a thin new moon in the sky, the last ray of the setting sun lights the keyhole as the thrush knocks, and the door opens. That night Bilbo goes down alone and steals a great two-handled cup from the sleeping Smaug; next day he goes down again, speaks with Smaug and notices the bare place in his armour. Position inside the Mountain interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1110,7 +1110,7 @@
     },
     {
      "date": "TA 2941 (late autumn)",
-     "to": "Erebor",
+     "to": "Ravenhill guard-post",
      "camp": true,
      "path": [
       [
@@ -1122,8 +1122,12 @@
        1.66052
       ]
      ],
-     "summary": "Smaug, enraged, breaks out of the Mountain and flies to destroy Lake-town. Bilbo and the Dwarves stay at the Mountain. Positions interpolated.",
+     "summary": "That evening Smaug smashes the tunnel door and flies in fury to Lake-town, where Bard shoots him by night. The Dwarves wait in the dark tunnel for days, then enter the hall, find Smaug away and Bilbo takes the Arkenstone. Two nights and a day after the door was smashed they leave by the Front Gate and take shelter in the guard-chamber on Ravenhill. Positions interpolated.",
      "sources": [
+      {
+       "work": "H",
+       "ref": "12 Inside Information"
+      },
       {
        "work": "H",
        "ref": "13 Not at Home"
@@ -1148,7 +1152,7 @@
        1.6215
       ]
      ],
-     "summary": "Bilbo goes out by night to the camp of the Elves and Men with the Arkenstone, to give it to Bard as a means of ending the quarrel with Thorin. Position of the camp interpolated.",
+     "summary": "On a black moonless night, with Dain's Dwarves less than two days' march off, Bilbo lets himself down the wall of the blocked Gate by rope and carries the Arkenstone to the camp of the Elves and Men, where he gives it to Bard and the Elvenking and meets Gandalf. He is back before midnight. Position of the camp interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1157,7 +1161,7 @@
      ]
     },
     {
-     "date": "TA 2941 (late autumn)",
+     "date": "TA 2941 (as winter comes on)",
      "to": "Erebor",
      "camp": false,
      "path": [
@@ -1170,17 +1174,29 @@
        1.66052
       ]
      ],
-     "summary": "The armies of the Dwarves, Elves and Men are joined by Goblins and Wargs and fight the Battle of Five Armies; Thorin is mortally wounded and Bilbo is found among the fallen. Positions interpolated.",
+     "summary": "Bard shows the Arkenstone to Thorin, who sends Bilbo away. Next morning Dain's Dwarves arrive and a fight is imminent until Gandalf warns of Goblins and Wargs coming from the north. In the Battle of Five Armies Goblins and Wargs are met by Elves, Men and Dwarves, until the Eagles and Beorn turn it. Bilbo wears the ring and is struck senseless by a stone; Thorin, mortally wounded, makes peace with him before dying. Positions interpolated.",
      "sources": [
       {
        "work": "H",
+       "ref": "15 The Gathering of the Clouds"
+      },
+      {
+       "work": "H",
+       "ref": "16 A Thief in the Night"
+      },
+      {
+       "work": "H",
        "ref": "17 The Clouds Burst"
+      },
+      {
+       "work": "H",
+       "ref": "18 The Return Journey"
       }
      ]
     },
     {
      "date": "TA 2941 (winter)",
-     "to": "The Forest Gate",
+     "to": "The northern edge of Mirkwood",
      "camp": true,
      "path": [
       [
@@ -1296,7 +1312,7 @@
        0.7685
       ]
      ],
-     "summary": "After the burial of Thorin and the sharing of the treasure Bilbo and Gandalf start for home. The text says they went back through the same lands, Mirkwood among them, and names no stops, so the line follows the outward route in reverse and every position is interpolated. Date seasonal.",
+     "summary": "After some days Thorin is buried under the Mountain and Bilbo takes two small chests of silver and gold. He rides with Gandalf behind the Elvenking's host, with Beorn beside them, to the borders of Mirkwood north of where the Forest River runs out. They will not enter the wood but go along its edge and round its northern end, between the forest and the Grey Mountains; the text names no stops, so the line is not drawn from the text and every position is interpolated.",
      "sources": [
       {
        "work": "H",
@@ -1305,7 +1321,7 @@
      ]
     },
     {
-     "date": "TA 2941 (winter)",
+     "date": "TA 2941 (midwinter)",
      "to": "Beorn's house",
      "camp": false,
      "path": [
@@ -1322,7 +1338,7 @@
        0.8123
       ]
      ],
-     "summary": "Bilbo and Gandalf ride from the edge of Mirkwood to Beorn's house, where the text has them spend the midwinter feast. Position of the ride interpolated; date seasonal.",
+     "summary": "Gandalf and Bilbo come by midwinter, along both edges of the Forest, to Beorn's door and stay there. Yule-tide is warm and merry, with men coming from far and wide to feast at Beorn's bidding, and they remain until spring.",
      "sources": [
       {
        "work": "H",
@@ -1376,16 +1392,20 @@
        0.4889
       ]
      ],
-     "summary": "In spring they pass over the Misty Mountains and reach the valley of Rivendell on the first of May; Gandalf and Bilbo take rest there. Positions in the mountains interpolated.",
+     "summary": "In spring they leave Beorn and come to the pass where the goblins had caught them, and at morning look back on Mirkwood and the Lonely Mountain. On May the First, in the evening, they come down to Rivendell to the singing of the Elves. Gandalf tells Elrond their tale, including the council that drove the Necromancer from the south of Mirkwood, and they rest a week. Positions in the mountains interpolated.",
      "sources": [
       {
        "work": "H",
        "ref": "18 The Return Journey"
+      },
+      {
+       "work": "H",
+       "ref": "19 The Last Stage"
       }
      ]
     },
     {
-     "date": "TA 2942 (early summer)",
+     "date": "TA 2942 (May to June)",
      "to": "The trolls' cave",
      "camp": true,
      "path": [
@@ -1490,11 +1510,11 @@
        0.4315
       ]
      ],
-     "summary": "Leaving Rivendell with Gandalf and Elrond's counsel, Bilbo rides west along the Great East Road, and they stop to dig up the trolls' gold. Position interpolated.",
+     "summary": "After a week Bilbo and Gandalf leave Rivendell in wind and rain, cross the swollen ford at the edge of the Wild at evening and ride on over the old road, this time with no trolls. Not far from the road they dig up the trolls' gold, still hidden and untouched, and share it. Position interpolated.",
      "sources": [
       {
        "work": "H",
-       "ref": "18 The Return Journey"
+       "ref": "19 The Last Stage"
       }
      ]
     },
@@ -1800,7 +1820,7 @@
        0.4189
       ]
      ],
-     "summary": "Bilbo rides home through the Shire, which he finds unchanged, and arrives at Bag End on 22 June to find his goods being auctioned.",
+     "summary": "Bilbo and Gandalf come in sight of his own Hill, cross the bridge and pass the mill, and reach Bag End near lunchtime in the middle of the auction of his effects, advertised for June 22, as he has been presumed dead.",
      "sources": [
       {
        "work": "H",
@@ -1822,7 +1842,7 @@
     "Glorfindel (from Oct 18)"
    ],
    "color": "#d93025",
-   "summary": "Frodo leaves Bag End with Sam and Pippin, is joined by Merry at Crickhollow, passes the Old Forest and Barrow-downs to Bree, and with Strider as guide reaches Rivendell by Weathertop and the Ford of Bruinen. Dates follow Appendix B; days the text does not fix are stage legs with interpolated positions.",
+   "summary": "Frodo leaves Bag End with Sam and Pippin, is joined by Merry at Crickhollow, passes the Old Forest and Barrow-downs to Bree, and with Strider as guide reaches Rivendell by Weathertop and the Ford of Bruinen. Dates follow Appendix B where it gives them and are otherwise counted from the narrative; stage legs have interpolated positions.",
    "sources": [
     {
      "work": "App",
@@ -1854,7 +1874,7 @@
     },
     {
      "work": "FR",
-     "ref": "I.9 At the Sign of The Prancing Pony"
+     "ref": "I.9 At the Sign of the Prancing Pony"
     },
     {
      "work": "FR",
@@ -1872,7 +1892,7 @@
    "legs": [
     {
      "date": "TA 3018 Sep 23",
-     "to": "First camp, beyond Bywater",
+     "to": "Fir-wood camp in the Green Hill Country",
      "camp": true,
      "path": [
       [
@@ -1888,7 +1908,7 @@
        0.3712
       ]
      ],
-     "summary": "Frodo, Sam and Pippin leave Bag End at dusk, pass through Hobbiton and Bywater and strike across the fields towards Woody End, camping in a wood after a few hours. Camp position interpolated.",
+     "summary": "Frodo, Sam and Pippin leave Bag End at nightfall and avoid the village, cutting across the fields. They cross the Water by a plank-bridge west of Hobbiton and the great road from the Brandywine Bridge a mile or two to the south, then bend south-east into the Green Hill Country. Near midnight they camp in a dry fir-wood on a hill-top. Camp position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -1910,7 +1930,7 @@
        0.2503
       ]
      ],
-     "summary": "The hobbits are overtaken by a Black Rider on the road, and that night fall in with Gildor Inglorion and his Elves, who feed them and give counsel before they sleep. Date and position interpolated from Appendix B.",
+     "summary": "Next morning they follow the road over the hills towards the Woody End. A Black Rider comes up behind them and they hide beside the road, then keep off it. That night, on the lane through the oak-wood towards Woodhall, they fall in with Gildor Inglorion and his Elves, who feed them, give counsel and let them sleep. Appendix B has no entry for the day; the date is counted from the narrative. Position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -1921,7 +1941,7 @@
     {
      "date": "TA 3018 Sep 25",
      "to": "Farmer Maggot's farm",
-     "camp": true,
+     "camp": false,
      "path": [
       [
        -4.25583,
@@ -1932,7 +1952,7 @@
        0.24888
       ]
      ],
-     "summary": "They meet Farmer Maggot on the way and spend the night at his farm after he warns them of a Rider. Position interpolated from the stated route.",
+     "summary": "In the afternoon Farmer Maggot meets them on his land, tells them that a black-cloaked rider came to his door asking for Baggins, and gives them supper. Position interpolated from the stated route.",
      "sources": [
       {
        "work": "FR",
@@ -1958,7 +1978,7 @@
        0.2841
       ]
      ],
-     "summary": "Maggot drives them in his cart to the Bucklebury Ferry. They cross the Brandywine at dusk and reach Frodo's new house at Crickhollow, where Merry and Fatty Bolger await. Day and position interpolated.",
+     "summary": "After supper Maggot drives them in his waggon through the dark and fog to the Ferry lane, where they meet Merry. They cross the Brandywine on the ferry by night and walk on to Frodo's new house at Crickhollow, where Fatty Bolger opens the door. Position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -1992,7 +2012,7 @@
        0.1614
       ]
      ],
-     "summary": "The four hobbits go through the Hay Gate into the Old Forest, are caught by Old Man Willow and rescued by Tom Bombadil, who takes them to his house. Day follows Appendix B; positions along the way interpolated.",
+     "summary": "Early in the morning Merry leads them out through the tunnel-gate in the High Hay into the Old Forest. Old Man Willow traps Merry and Pippin; Tom Bombadil rescues them and brings them to his house after dark. Date from Appendix B; positions along the way interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -2022,11 +2042,15 @@
        0.16226
       ]
      ],
-     "summary": "The hobbits stay a second night in Bombadil's house while he tells of the Old Forest and the Barrow-wights.",
+     "summary": "The hobbits stay a second night in Bombadil's house. It rains all day, and Tom tells long tales of the Forest, the Barrow-downs and the Barrow-wights.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.7 In the House of Tom Bombadil"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -2052,11 +2076,15 @@
        0.1864
       ]
      ],
-     "summary": "They go out onto the Barrow-downs in the fog, are separated, and the barrow-wight takes them. Bombadil rescues them and they take weapons from the barrow. Positions on the downs interpolated.",
+     "summary": "They leave Tom's house in the morning and ride on to the Barrow-downs. In the fog they rest at midday by a standing stone and sleep, then wake separated and the barrow-wight takes them. Frodo spends the night in the barrow. Positions on the downs interpolated.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.8 Fog on the Barrow-downs"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -2078,7 +2106,7 @@
        0.406
       ]
      ],
-     "summary": "They ride on to the East Road and reach Bree at night, lodging at the Prancing Pony, where they meet Strider.",
+     "summary": "Bombadil frees them at dawn and gives each a dagger from the barrow hoard. They ride out of the Downs with him and reach the East Road at sunset, where Tom leaves them. They come to Bree after dark and lodge at the Prancing Pony, where they meet Strider.",
      "sources": [
       {
        "work": "FR",
@@ -2086,7 +2114,7 @@
       },
       {
        "work": "FR",
-       "ref": "I.9 At the Sign of The Prancing Pony"
+       "ref": "I.9 At the Sign of the Prancing Pony"
       },
       {
        "work": "App",
@@ -2116,7 +2144,7 @@
        0.4793
       ]
      ],
-     "summary": "Strider leads the hobbits out of Bree by the back way, away from the roads, past Combe and Archet and into the Chetwood. Camp position interpolated.",
+     "summary": "The ponies are stolen in the night, and after a delay of over three hours Strider leads them out of Bree by the South-gate with Bill Ferny's pony. They follow the Road for some miles, then take a narrow track north into the wooded valley, steering towards Archet to pass it on the east and take a wandering course to shake off pursuit. Camp position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -2125,11 +2153,15 @@
       {
        "work": "FR",
        "ref": "I.11 A Knife in the Dark"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
     {
-     "date": "TA 3018 Oct 1-5",
+     "date": "TA 3018 Oct 1-6",
      "to": "Midgewater Marshes to Weathertop",
      "camp": true,
      "path": [
@@ -2154,11 +2186,15 @@
        0.4409
       ]
      ],
-     "summary": "Strider takes them south of the road through the Midgewater Marshes, tormented by midges, then up to the hill of Weathertop. Stage leg; days within it and the camps are interpolated.",
+     "summary": "On the third day out from Bree they leave the Chetwood and enter the Midgewater Marshes, where midges and neekerbreekers torment them. They see lightning-like flashes in the east on the night of Oct 3. They leave the marshes on the fifth day, reach the line of hills on Oct 5 and follow an old path south along their feet, coming to Weathertop from the north at midday on Oct 6. Stage leg; camps interpolated.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.11 A Knife in the Dark"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ],
      "distance_note": "about 85 map miles; Appendix B places the attack on the camp on Oct 6"
@@ -2177,7 +2213,7 @@
        0.44175
       ]
      ],
-     "summary": "On the hill the Nazgul attack at night. Frodo puts on the Ring and is wounded by a Morgul-knife. Strider and the hobbits drive off the Riders with fire.",
+     "summary": "From the hill-top Strider finds Gandalf's runes G3 and sees Riders on the Road, so they shelter in the dell on the west flank. That night the Black Riders attack. Frodo puts on the Ring and is stabbed in the shoulder with a Morgul-knife; Strider and the hobbits drive the Riders off with fire.",
      "sources": [
       {
        "work": "FR",
@@ -2215,11 +2251,15 @@
        0.4262
       ]
      ],
-     "summary": "Strider leads them east and south of the road, using athelas for the wound, across rough country towards the Hoarwell. Stage leg; daily positions interpolated.",
+     "summary": "At first light they leave Weathertop with Frodo on the pony and go south, crossing the Road for wood and cover. Strider uses athelas on the wound. After four more days, on the sixth day, they turn north-east and see the wooded valley of the Hoarwell. Stage leg; daily positions interpolated.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.12 Flight to the Ford"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ],
      "distance_note": "about 100 map miles from Weathertop"
@@ -2238,7 +2278,7 @@
        0.4262
       ]
      ],
-     "summary": "They cross the Last Bridge over the Hoarwell (Mitheithel) and Strider leads them on east along the Road. Appendix B dates the crossing Oct 13.",
+     "summary": "Early in the morning they return to the Road and cross the Last Bridge over the Hoarwell (Mitheithel) unopposed; Strider finds an elf-stone on it. A mile beyond, he turns them north into a ravine, leaving the Road. Appendix B dates the crossing Oct 13.",
      "sources": [
       {
        "work": "FR",
@@ -2251,8 +2291,8 @@
      ]
     },
     {
-     "date": "TA 3018 Oct 14-17",
-     "to": "The stone trolls and the Trollshaws",
+     "date": "TA 3018 Oct 13-18",
+     "to": "The stone trolls (midday, Oct 18)",
      "camp": true,
      "path": [
       [
@@ -2264,11 +2304,15 @@
        0.43058
       ]
      ],
-     "summary": "The party keeps to the Road and the hills of the Trollshaws, passing the stone trolls on the way. Frodo grows worse. Stage leg; positions interpolated.",
+     "summary": "North of the Road they wander for days through pathless hills, in rain, climbing out of narrow dales until Strider finds they have gone too far north. Frodo grows worse. They turn back to the Road and at midday on Oct 18 come on the stone trolls in a glade. Stage leg; positions interpolated.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.12 Flight to the Ford"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -2286,7 +2330,7 @@
        0.43
       ]
      ],
-     "summary": "Glorfindel, sent from Rivendell, meets them at dusk and gives Frodo his horse. Appendix B dates the meeting Oct 18. Position interpolated.",
+     "summary": "In the afternoon they go on down the woods and reach a high bank above the Road. At dusk Glorfindel, sent from Rivendell, meets them, heals Frodo's pain somewhat and gives him his white horse. They march on into the night and sleep in the heather. Appendix B dates the meeting Oct 18. Position interpolated.",
      "sources": [
       {
        "work": "App",
@@ -2312,7 +2356,7 @@
        0.41
       ]
      ],
-     "summary": "The company hastens along the road with the Riders behind them. Position interpolated.",
+     "summary": "After about five hours of sleep they take the Road again with Glorfindel urging them on, and cover almost twenty miles before nightfall, camping where the Road bends down towards the valley. Position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -2338,7 +2382,7 @@
        0.4897
       ]
      ],
-     "summary": "Frodo is borne across the Ford of Bruinen with the Riders pressing behind. The river rises and sweeps the Riders away, and he is carried to Rivendell.",
+     "summary": "They go on early; in the late afternoon the Black Riders ride down on them. Frodo, on Glorfindel's horse, is carried across the Ford of Bruinen, and the river rises and sweeps the Riders away. He wakes in Rivendell on Oct 24.",
      "sources": [
       {
        "work": "FR",
@@ -2368,7 +2412,7 @@
     "Bill the pony"
    ],
    "color": "#1a73e8",
-   "summary": "The Nine Walkers leave Rivendell on Dec 25, TA 3018, go south by Hollin, fail to cross Caradhras, pass through Moria, rest in Lothlorien and go down the Anduin by boat to Parth Galen, where the Fellowship breaks on Feb 26, TA 3019.",
+   "summary": "The Nine Walkers leave Rivendell on Dec 25, TA 3018, go south by Hollin, fail to cross Caradhras, pass through Moria, rest in Lothlórien and go down the Anduin by boat to Parth Galen, where the Fellowship breaks on Feb 26, TA 3019.",
    "sources": [
     {
      "work": "App",
@@ -2384,11 +2428,11 @@
     },
     {
      "work": "FR",
-     "ref": "II.5 The Bridge of Khazad-dum"
+     "ref": "II.5 The Bridge of Khazad-dûm"
     },
     {
      "work": "FR",
-     "ref": "II.6 Lothlorien"
+     "ref": "II.6 Lothlórien"
     },
     {
      "work": "FR",
@@ -2396,7 +2440,7 @@
     },
     {
      "work": "FR",
-     "ref": "II.8 Farewell to Lorien"
+     "ref": "II.8 Farewell to Lórien"
     },
     {
      "work": "FR",
@@ -2405,12 +2449,16 @@
     {
      "work": "FR",
      "ref": "II.10 The Breaking of the Fellowship"
+    },
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
     }
    ],
    "legs": [
     {
-     "date": "TA 3018 Dec 25 - TA 3019 Jan 7",
-     "to": "Hollin",
+     "date": "TA 3018 Dec 25 - TA 3019 Jan 8",
+     "to": "Hollin (the holly ridge)",
      "camp": true,
      "path": [
       [
@@ -2434,7 +2482,7 @@
        -0.33
       ]
      ],
-     "summary": "The Company leaves Rivendell at dusk and travels south-west by night and by day, keeping to the high ground and hidden from watchers, down the western side of the Misty Mountains. Daily positions interpolated.",
+     "summary": "The Company leaves Rivendell at dusk, crosses the Ford of Bruinen, leaves the Road and goes south by narrow paths west of the Misty Mountains. They sleep through the middle of the day in hollows and thickets and march from the evening through the night. After a fortnight, at dawn on Jan 8 at the end of a night-march, they reach a ridge of ancient holly-trees on the border of Hollin. Daily positions interpolated.",
      "sources": [
       {
        "work": "App",
@@ -2448,8 +2496,8 @@
      "distance_note": "Gandalf reckons it forty-five leagues (135 miles) as the crow flies from Rivendell to Hollin; on the base map the two points are only about 113 miles apart along the drawn path"
     },
     {
-     "date": "TA 3019 Jan 8-10",
-     "to": "Hollin",
+     "date": "TA 3019 Jan 8-11",
+     "to": "Dell at the foot of Caradhras",
      "camp": true,
      "path": [
       [
@@ -2465,7 +2513,7 @@
        -0.4
       ]
      ],
-     "summary": "The Company halts in the land of Hollin, where they watch crebain flying overhead and Gandalf decides to try the pass of Caradhras. Position interpolated.",
+     "summary": "They rest in the holly ridge on Jan 8 and watch the crebain pass overhead, so they put out the fire and set out at dusk, turning half east towards Caradhras along the remains of an ancient road. They march two more nights, climbing, and by the third morning (Jan 11) Caradhras stands before them. In the afternoon Gandalf and Aragorn decide to try the Redhorn Gate. Positions interpolated.",
      "sources": [
       {
        "work": "App",
@@ -2479,7 +2527,7 @@
     },
     {
      "date": "TA 3019 Jan 10-12",
-     "to": "Redhorn Pass on Caradhras",
+     "to": "Slopes of Caradhras below the Redhorn Gate",
      "camp": true,
      "path": [
       [
@@ -2499,8 +2547,12 @@
        -0.55
       ]
      ],
-     "summary": "They climb the mountain by the road above the Hollin stairs and are met by wind and snow, until they can go no further. Positions on the slope interpolated.",
+     "summary": "At dusk on Jan 11 they set out up the old road, each carrying wood, and by midnight reach the flanks of the mountain. Snow falls and then a blizzard; they halt under a cliff, light a fire and are snowed in until dawn on Jan 12. Appendix B gives Jan 11 and 12 for the snow. Positions on the slope interpolated.",
      "sources": [
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
+      },
       {
        "work": "FR",
        "ref": "II.3 The Ring Goes South"
@@ -2509,7 +2561,7 @@
     },
     {
      "date": "TA 3019 Jan 12-13",
-     "to": "Western walls of Moria",
+     "to": "Walls of Moria (West-gate)",
      "camp": true,
      "path": [
       [
@@ -2529,7 +2581,7 @@
        -0.7095
       ]
      ],
-     "summary": "Gandalf decides to turn back. They descend in the cold, are hunted by wolves in the night, and reach the Walls of Moria at the western side at nightfall of Jan 13. Appendix B gives Jan 13 for the wolves and the West-gate.",
+     "summary": "On Jan 12 they cut back down through the drifts and halt at evening; Gandalf proposes Moria. Wolves attack in the night, and Gandalf's fire on the hill routs them by dawn on Jan 13. Gandalf leads them to the dry bed of the Sirannon and the Walls of Moria, and at nightfall on Jan 13 opens the doors. The Watcher in the Water seizes Frodo and the Company flees inside as the doors are dragged shut. Appendix B gives Jan 13 for the wolves and the West-gate.",
      "sources": [
       {
        "work": "App",
@@ -2559,7 +2611,7 @@
        -0.67128
       ]
      ],
-     "summary": "Inside Moria, after the Watcher in the Water closes the gate behind them, the Company walks through the dark halls and camps in the Twenty-first Hall. Position in the mines interpolated.",
+     "summary": "After nightfall on Jan 13 they sleep in a guard-chamber by a well while Gandalf keeps watch. On Jan 14 he takes the right-hand passage and they climb and march about fifteen miles east in a straight line (twenty walked), until they reach a great pillared hall and camp there. Gandalf later names it the Twenty-first Hall of the North-end. Position in the mines interpolated.",
      "sources": [
       {
        "work": "App",
@@ -2605,7 +2657,7 @@
        -0.8538
       ]
      ],
-     "summary": "They pass the Chamber of Mazarbul and cross the Bridge of Khazad-dum, where Gandalf falls, then leave by the East-gate into Dimrill Dale and flee past Mirrormere and down the Dimrill Stair, camping late at the river Nimrodel.",
+     "summary": "On Jan 15 they find the Chamber of Mazarbul and Balin's tomb, are attacked by Orcs and a cave-troll, and flee down to the Second Hall and the Bridge of Khazad-dûm, where Gandalf falls with the Balrog. They leave by the Great Gates one hour after noon into Dimrill Dale, pass the Mirrormere, follow the Silverlode downstream and come after dark to the edge of Lothlórien and the stream Nimrodel.",
      "sources": [
       {
        "work": "App",
@@ -2613,7 +2665,11 @@
       },
       {
        "work": "FR",
-       "ref": "II.5 The Bridge of Khazad-dum"
+       "ref": "II.5 The Bridge of Khazad-dûm"
+      },
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
       }
      ]
     },
@@ -2639,7 +2695,7 @@
        -0.7126
       ]
      ],
-     "summary": "The Company follows the Nimrodel down, is met by Haldir, and is led blindfold to the City of the Galadhrim, Caras Galadhon, on Jan 17. Positions interpolated.",
+     "summary": "They spend the rest of the night in a tree by Nimrodel, where Haldir finds them. On Jan 16 Haldir and his brother Rúmil take them south along the Silverlode, across it on ropes into the Naith of Lórien, and on blindfold; they sleep a night in the wood. On Jan 17 the bandages are removed at Cerin Amroth and they reach Caras Galadhon at evening. Positions interpolated.",
      "sources": [
       {
        "work": "App",
@@ -2647,7 +2703,7 @@
       },
       {
        "work": "FR",
-       "ref": "II.6 Lothlorien"
+       "ref": "II.6 Lothlórien"
       },
       {
        "work": "FR",
@@ -2669,11 +2725,15 @@
        -0.7
       ]
      ],
-     "summary": "The Company rests in Lothlorien until Feb 16. Positions here are not tracked day by day; the leg marks the stay about Caras Galadhon.",
+     "summary": "The Company is lodged at Caras Galadhon and received by Celeborn and Galadriel. The text gives no count of days (Sam recalls three nights for certain, 'never a whole month'). Appendix B dates the Mirror of Galadriel Feb 15. Positions here are not tracked day by day; the leg marks the stay about Caras Galadhon.",
      "sources": [
       {
        "work": "FR",
        "ref": "II.7 The Mirror of Galadriel"
+      },
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
       },
       {
        "work": "App",
@@ -2683,7 +2743,7 @@
     },
     {
      "date": "TA 3019 Feb 16",
-     "to": "The Naith of Lórien (Egladil)",
+     "to": "West bank of the Anduin below the Silverlode",
      "camp": true,
      "path": [
       [
@@ -2703,7 +2763,7 @@
        -0.75
       ]
      ],
-     "summary": "After the gifts and the farewell feast, the Company sets out in three grey boats from the City and goes down the Celebrant to the point of land where it meets the Anduin. Appendix B dates the farewell Feb 16. Position of the first camp interpolated.",
+     "summary": "After the morning meal on Feb 16 the Company leaves the fountain lawn with Haldir and walks about ten miles to the hythe on the Silverlode, where three grey boats wait. At noon the Lord and Lady hold a parting feast and give their gifts. The boats go down the Silverlode into the Great River and south, and the Company camps that night on the west bank. Appendix B dates the farewell Feb 16.",
      "sources": [
       {
        "work": "App",
@@ -2711,12 +2771,16 @@
       },
       {
        "work": "FR",
-       "ref": "II.8 Farewell to Lorien"
+       "ref": "II.8 Farewell to Lórien"
+      },
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
       }
      ]
     },
     {
-     "date": "TA 3019 Feb 17-22",
+     "date": "TA 3019 Feb 17-23",
      "to": "The Great River above Sarn Gebir",
      "camp": true,
      "path": [
@@ -2949,7 +3013,7 @@
        -1.6012
       ]
      ],
-     "summary": "The boats go down the Anduin through the Brown Lands, past Emyn Muil in the east, with a boat's watch kept. Daily positions interpolated; the stage ends above the rapids of Sarn Gebir.",
+     "summary": "The boats go down the Anduin; the enemy shows no sign for two days. On the third day the trees fail and the Brown Lands lie to the east. At dusk on Feb 19 Sam sees a log with eyes, and that night Frodo and Aragorn watch Gollum come. After that the country turns stony and hilly as they near the Emyn Muil. They rest by day on Feb 23 and set out by night. Daily positions interpolated; the stage ends above the rapids of Sarn Gebir.",
      "sources": [
       {
        "work": "FR",
@@ -2960,7 +3024,7 @@
     },
     {
      "date": "TA 3019 Feb 23",
-     "to": "Sarn Gebir",
+     "to": "Bay above Sarn Gebir",
      "camp": true,
      "path": [
       [
@@ -2976,7 +3040,7 @@
        -1.7064
       ]
      ],
-     "summary": "Orcs attack the boats near Sarn Gebir. Legolas shoots down a winged creature in the night. Appendix B dates the attack Feb 23.",
+     "summary": "On the eighth night, Feb 23, they venture down the river in the dark and are carried towards the eastern bank near the rapids. Orcs shoot at them from the shore. They get away upstream, and Legolas shoots down a winged creature in the night. Appendix B dates the attack Feb 23.",
      "sources": [
       {
        "work": "App",
@@ -2990,7 +3054,7 @@
     },
     {
      "date": "TA 3019 Feb 24",
-     "to": "Camp below Sarn Gebir",
+     "to": "Pool below the Sarn Gebir portage",
      "camp": true,
      "path": [
       [
@@ -3050,7 +3114,7 @@
        -1.9692
       ]
      ],
-     "summary": "The Company goes on down the river between the cliffs of the Emyn Muil. Camp position interpolated.",
+     "summary": "In the fog on Feb 24 Aragorn and Legolas scout and find the old portage-way. The Company carries the boats and baggage past the rapids, which are little more than a mile long, and spends the night at a pool at the south end of the portage. Camp position interpolated.",
      "sources": [
       {
        "work": "FR",
@@ -3108,7 +3172,7 @@
        -2.258
       ]
      ],
-     "summary": "The boats pass the Argonath, the pillars of the Kings, into the lake Nen Hithoel, and the Company lands at Parth Galen on the western shore, below Amon Hen, to decide the road. Appendix B dates the passage Feb 25.",
+     "summary": "On Feb 25 they start at first light keeping close to the western side, pass the Argonath, the Pillars of the Kings, into the lake Nen Hithoel, and at nightfall land at Parth Galen on the western shore below Amon Hen. Appendix B dates the passage Feb 25.",
      "sources": [
       {
        "work": "App",
@@ -3138,7 +3202,7 @@
        -2.24048
       ]
      ],
-     "summary": "Frodo and Sam cross the lake alone as Boromir is slain and Merry and Pippin are taken. The Fellowship is broken. The leg marks the shore.",
+     "summary": "Boromir tries to take the Ring from Frodo; Frodo escapes with it and Sam follows. Boromir is slain defending Merry and Pippin, who are taken by Orcs. Frodo and Sam paddle down the western arm of the River past Tol Brandir and land on the southern slopes of Amon Lhaw. The Fellowship is broken. The leg marks the shore.",
      "sources": [
       {
        "work": "App",
@@ -3147,6 +3211,10 @@
       {
        "work": "FR",
        "ref": "II.10 The Breaking of the Fellowship"
+      },
+      {
+       "work": "TT",
+       "ref": "III.1 The Departure of Boromir"
       }
      ]
     }
@@ -3161,7 +3229,7 @@
     "Gollum (from Feb 29 to Mar 25)"
    ],
    "color": "#a50e0e",
-   "summary": "After the Fellowship breaks, Frodo and Sam cross Nen Hithoel, struggle through the Emyn Muil, are guided by Gollum across the Dead Marshes to the Black Gate, then by way of Ithilien, Henneth Annun, the Cross-roads and the Stairs of Cirith Ungol to Mordor. The Ring is unmade on Mar 25, TA 3019, and the Eagles bear them to Cormallen. Dates follow Appendix B; days the text does not fix are stage legs with interpolated positions.",
+   "summary": "After the Fellowship breaks, Frodo and Sam cross Nen Hithoel, struggle through the Emyn Muil, are guided by Gollum across the Dead Marshes to the Black Gate, then by way of Ithilien, Henneth Annûn, the Cross-roads and the Stairs of Cirith Ungol to Mordor. The Ring is unmade on Mar 25, TA 3019, and the Eagles bear them to Cormallen. Dates follow Appendix B; days the text does not fix are stage legs with interpolated positions.",
    "sources": [
     {
      "work": "App",
@@ -3173,7 +3241,7 @@
     },
     {
      "work": "TT",
-     "ref": "IV.1 The Taming of Smeagol"
+     "ref": "IV.1 The Taming of Sméagol"
     },
     {
      "work": "TT",
@@ -3226,12 +3294,16 @@
     {
      "work": "RK",
      "ref": "VI.4 The Field of Cormallen"
+    },
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
     }
    ],
    "legs": [
     {
      "date": "TA 3019 Feb 26",
-     "to": "East shore of Nen Hithoel",
+     "to": "Southern slopes of Amon Lhaw",
      "camp": true,
      "path": [
       [
@@ -3251,15 +3323,15 @@
        -2.28
       ]
      ],
-     "summary": "Frodo slips away alone in a boat, Sam races into the water after him and is hauled aboard, and the two paddle across the lake to its eastern shore. Positions on the water interpolated.",
+     "summary": "Frodo slips away alone in a boat. Sam, running after him, falls into the River; Frodo pulls him out and will not leave him. They paddle down the western arm past Tol Brandir, cross the current eastward and land on the southern slopes of Amon Lhaw. Appendix B has them enter the eastern Emyn Muil on Feb 26. Positions on the water interpolated.",
      "sources": [
-      {
-       "work": "App",
-       "ref": "B The Tale of Years"
-      },
       {
        "work": "FR",
        "ref": "II.10 The Breaking of the Fellowship"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -3289,7 +3361,7 @@
      "sources": [
       {
        "work": "TT",
-       "ref": "IV.1 The Taming of Smeagol"
+       "ref": "IV.1 The Taming of Sméagol"
       }
      ]
     },
@@ -3311,11 +3383,15 @@
        -2.03
       ]
      ],
-     "summary": "Frodo and Sam climb down a cliff by Sam's elven rope and at night fall in with Gollum, who has followed them from Moria; they bind him with the rope and take him as their guide. Appendix B dates the meeting Feb 29. Position interpolated.",
+     "summary": "Frodo and Sam climb down a cliff by Sam's elven rope and that night take Gollum, who has followed them since Moria, binding him with the rope; Frodo then takes him as their guide. Appendix B dates the meeting Feb 29. Position interpolated.",
      "sources": [
       {
        "work": "TT",
-       "ref": "IV.1 The Taming of Smeagol"
+       "ref": "IV.1 The Taming of Sméagol"
+      },
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
       },
       {
        "work": "App",
@@ -3362,7 +3438,7 @@
      ]
     },
     {
-     "date": "TA 3019 Mar 3-4",
+     "date": "TA 3019 Mar 3-5",
      "to": "Before the Black Gate",
      "camp": true,
      "path": [
@@ -3379,7 +3455,7 @@
        -2.4834
       ]
      ],
-     "summary": "They cross the dry waste before Mordor and reach the slag-mounds beside the Morannon on Mar 4, where Frodo sees that the Black Gate is shut and guarded. Day of arrival follows Appendix B; the days before are interpolated.",
+     "summary": "They cross the dry waste before Mordor; Appendix B has them at the slag-mounds on Mar 4. They rest through that day in a pit, go on at dusk and reach the Morannon before dawn on Mar 5, where they see the Gate shut and guarded. Days before Mar 4 are interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -3393,7 +3469,7 @@
     },
     {
      "date": "TA 3019 Mar 5-7",
-     "to": "Henneth Annun",
+     "to": "Henneth Annûn",
      "camp": true,
      "path": [
       [
@@ -3417,7 +3493,7 @@
        -2.8843
       ]
      ],
-     "summary": "At dusk on Mar 5 Frodo turns away from the Gate and Gollum leads him south into Ithilien. The hobbits are found by Faramir's Rangers and taken to the hidden refuge of Henneth Annun on the evening of Mar 7. Intermediate positions interpolated.",
+     "summary": "At dusk on Mar 5 Frodo turns away from the Gate and Gollum leads him south, keeping the road on their left, then down on to it for the second night. At dawn on Mar 7 they reach the first fair country of Ithilien; Faramir's Rangers find them there and bring them blindfolded to Henneth Annûn in the evening of Mar 7. Intermediate positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -3439,7 +3515,7 @@
     },
     {
      "date": "TA 3019 Mar 8",
-     "to": "Henneth Annun",
+     "to": "Henneth Annûn",
      "camp": true,
      "path": [
       [
@@ -3451,7 +3527,7 @@
        -2.8834
       ]
      ],
-     "summary": "Frodo spends the day at the refuge, speaks with Faramir and sees Gollum at the Forbidden Pool; at dawn they depart blindfolded. Appendix B gives Mar 8 for leaving the refuge.",
+     "summary": "Before dawn on Mar 8 Faramir takes Frodo to see Gollum fishing in the Forbidden Pool and declares his judgment. After morning food they leave the refuge, blindfolded, as Appendix B says on Mar 8.",
      "sources": [
       {
        "work": "TT",
@@ -3462,13 +3538,17 @@
        "ref": "IV.6 The Forbidden Pool"
       },
       {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      },
+      {
        "work": "App",
        "ref": "B The Tale of Years"
       }
      ]
     },
     {
-     "date": "TA 3019 Mar 9",
+     "date": "TA 3019 Mar 8-9",
      "to": "Near the Morgul-road",
      "camp": true,
      "path": [
@@ -3489,7 +3569,7 @@
        -3.2
       ]
      ],
-     "summary": "Faramir sends them on south through Ithilien under escort and, at dusk on Mar 9, they reach the Morgul-road near the Cross-roads. Position of the camp interpolated.",
+     "summary": "From the refuge Faramir sends them south through the woods of Ithilien. They march seven leagues or more on Mar 8, camp in the wood, and at dusk on Mar 9 reach its southern edge above the Morgul-road. Position of the camp interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -3523,7 +3603,7 @@
        -3.2683
       ]
      ],
-     "summary": "They come to the Cross-roads at dawn, see the sun on the head of the broken statue, and then turn east along the road to the Morgul Vale. Appendix B gives Mar 10 for passing the Cross-roads.",
+     "summary": "At sunset on Mar 10 they come into the ring of trees at the Cross-roads, where the last light shows the broken statue's head crowned with flowers. They then take the road east towards the Morgul Vale. Appendix B gives Mar 10 for passing the Cross-roads.",
      "sources": [
       {
        "work": "TT",
@@ -3536,7 +3616,7 @@
      ]
     },
     {
-     "date": "TA 3019 Mar 11",
+     "date": "TA 3019 Mar 10-11",
      "to": "The Stairs of Cirith Ungol",
      "camp": true,
      "path": [
@@ -3549,11 +3629,15 @@
        -3.22818
       ]
      ],
-     "summary": "They are drawn to the bridge before Minas Morgul, are led by Gollum on the path to the Stairs, and begin to climb. Position on the slope interpolated.",
+     "summary": "On the night of Mar 10 they come to the bridge before Minas Morgul and see the Morgul-host set out, as Appendix B records for Mar 10. Gollum leads them on a path beside the valley to the Stairs, and they climb the Straight Stair and the Winding Stair. Position on the slope interpolated.",
      "sources": [
       {
        "work": "TT",
        "ref": "IV.8 The Stairs of Cirith Ungol"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -3601,7 +3685,7 @@
        -3.22906
       ]
      ],
-     "summary": "Shelob stings Frodo; Sam fights her and takes the Ring. Orcs find Frodo and bear him into the Tower of Cirith Ungol. Appendix B gives Mar 13.",
+     "summary": "Orcs of Cirith Ungol find Frodo, who is stung and helpless, and bear him into the Tower; Sam, who has fought Shelob and taken the Ring, is shut out. Appendix B gives Mar 13 for Frodo's capture.",
      "sources": [
       {
        "work": "TT",
@@ -3631,7 +3715,7 @@
        -3.22906
       ]
      ],
-     "summary": "Sam enters the Tower, passes through the fighting among the Orcs and finds Frodo in the high chamber. Appendix B gives Mar 14.",
+     "summary": "Sam passes the Watchers at the gate with Galadriel's phial. He finds the courtyard strewn with Orcs slain in their quarrel, climbs the Tower and finds Frodo in the high chamber. Appendix B gives Mar 14.",
      "sources": [
       {
        "work": "RK",
@@ -3657,7 +3741,7 @@
        -3.2203
       ]
      ],
-     "summary": "Disguised as Orcs, Frodo and Sam leave the Tower, pass the gate and go down towards the road and then north along the Morgai. Appendix B gives Mar 15.",
+     "summary": "Disguised as Orcs, Frodo and Sam leave the Tower and flee down the road past the way-meeting. They leap from the bridge into the thorns of the Morgai and go down into the valley, then turn north. Appendix B gives Mar 15.",
      "sources": [
       {
        "work": "RK",
@@ -3695,7 +3779,7 @@
        -2.7398
       ]
      ],
-     "summary": "They travel north along the ridge of the Morgai under the Shadow and see the Isenmouthe on Mar 18. Stage leg; daily positions interpolated.",
+     "summary": "From the Morgai on Mar 16 they look out over Gorgoroth to Mount Doom. Finding the crest impassable they go back down into the trough and north along its eastern edge, passing an orc-hold. At dawn on Mar 18 they come in sight of the Isenmouthe and Durthang. Stage leg; daily positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -3708,8 +3792,8 @@
      ]
     },
     {
-     "date": "TA 3019 Mar 19-21",
-     "to": "Along the road to Barad-dur",
+     "date": "TA 3019 Mar 18-21",
+     "to": "Along the road to Barad-dûr",
      "camp": true,
      "path": [
       [
@@ -3725,11 +3809,15 @@
        -2.86
       ]
      ],
-     "summary": "They join an Orc-host marching east, are swept along with it and flee from it into the waste. They follow Sauron's road to the east towards Barad-dur. Stage leg; daily positions interpolated.",
+     "summary": "On the night of Mar 18 an Orc company overtakes them on the road from Durthang to Udûn and drives them along. In the jostling of troops before the gate of Udûn they slip away (Appendix B: Mar 19). They creep towards the northern foothills, then follow the most easterly road to the Dark Tower until Mar 22. Stage leg; daily positions interpolated.",
      "sources": [
       {
        "work": "RK",
        "ref": "VI.2 The Land of Shadow"
+      },
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
       },
       {
        "work": "App",
@@ -3755,7 +3843,7 @@
        -2.98
       ]
      ],
-     "summary": "On Mar 22 they leave the road and turn south across Gorgoroth for the Mountain. On Mar 23 they cast away their arms and gear, and take only the Ring, water and a little food. Positions interpolated.",
+     "summary": "On Mar 22 they leave the road and turn south across Gorgoroth for the Mountain. On Mar 23 they cast away their Orc-gear, arms and the contents of their packs, keeping a cloak, a coil of rope, Sting, the phial, the last waybread and water. Positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -3781,7 +3869,7 @@
        -3.032
       ]
      ],
-     "summary": "On Mar 24 they come to the foot of the Mountain and, with Sam carrying Frodo, climb it. On Mar 25 Frodo at the Sammath Naur claims the Ring and Gollum falls with it into the Fire. Appendix B gives Mar 25.",
+     "summary": "On Mar 24 they make the last journey to the foot of the Mountain. On Mar 25 Sam carries Frodo up Sauron's Road to the Sammath Naur, where Frodo claims the Ring and Gollum falls with it into the Fire. Appendix B gives Mar 25.",
      "sources": [
       {
        "work": "RK",
@@ -3837,10 +3925,10 @@
     "Pippin",
     "Treebeard",
     "Gandalf (from Mar 5)",
-    "Theoden (Merry, from Mar 5)"
+    "Théoden (Merry, from Mar 5)"
    ],
    "color": "#188038",
-   "summary": "Merry and Pippin are taken by the Uruk-hai at Parth Galen, escape into Fangorn when the Rohirrim destroy the Orcs, are carried by Treebeard to Wellinghall and take part in the Entmoot and the march on Isengard. Then the road divides: Pippin rides with Gandalf to Minas Tirith, and Merry goes with King Theoden to Dunharrow. The Pippin legs come first; the Merry legs follow and begin again at Isengard. Dates follow Appendix B; interpolated positions are marked.",
+   "summary": "Merry and Pippin are taken by the Uruk-hai at Parth Galen, escape into Fangorn when the Rohirrim destroy the Orcs, are carried by Treebeard to Wellinghall and take part in the Entmoot and the march on Isengard. Then the road divides: Pippin rides with Gandalf to Minas Tirith, and Merry goes with King Théoden by way of the Hornburg to Dunharrow. The Pippin legs come first; the Merry legs follow and begin again at Isengard. Dates follow Appendix B; interpolated positions are marked.",
    "sources": [
     {
      "work": "App",
@@ -3863,6 +3951,10 @@
      "ref": "III.8 The Road to Isengard"
     },
     {
+     "work": "RK",
+     "ref": "V.2 The Passing of the Grey Company"
+    },
+    {
      "work": "TT",
      "ref": "III.9 Flotsam and Jetsam"
     },
@@ -3872,7 +3964,7 @@
     },
     {
      "work": "TT",
-     "ref": "III.11 The Palantir"
+     "ref": "III.11 The Palantír"
     },
     {
      "work": "RK",
@@ -3956,7 +4048,7 @@
        -1.8622
       ]
      ],
-     "summary": "The Orcs go on across the plains of Rohan towards Isengard and Fangorn, still driving their captives. Eomer's Riders overtake them outside Fangorn on Feb 28. Positions interpolated.",
+     "summary": "The Orcs go on across the plains of Rohan towards Isengard and Fangorn, still driving their captives. Éomer's Riders overtake them outside Fangorn on Feb 28. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4007,7 +4099,7 @@
      ]
     },
     {
-     "date": "TA 3019 Feb 29 - Mar 1",
+     "date": "TA 3019 Feb 29",
      "to": "Wellinghall",
      "camp": true,
      "path": [
@@ -4020,7 +4112,7 @@
        -1.57
       ]
      ],
-     "summary": "Treebeard carries the hobbits to Wellinghall, his house at the foot of the mountain, where they rest and tell their tale.",
+     "summary": "Treebeard carries the hobbits all day to Wellinghall, his house at the foot of the mountain, where they arrive at dusk, drink his draught and tell their tale.",
      "sources": [
       {
        "work": "TT",
@@ -4042,7 +4134,7 @@
        -1.629
       ]
      ],
-     "summary": "The Ents gather at the Derndingle and hold their Entmoot, which begins on Feb 30 and ends on Mar 2 with the decision to march against Isengard. The hobbits remain with Treebeard. Appendix B dates the start Feb 30 and the march Mar 2.",
+     "summary": "The Ents gather at the Derndingle and hold their Entmoot, which begins on Feb 30 and ends on Mar 2 with the decision to march against Isengard. Treebeard attends the moot while the hobbits stay in the care of the young Ent Bregalad. Appendix B dates the start Feb 30 and the march Mar 2.",
      "sources": [
       {
        "work": "TT",
@@ -4076,7 +4168,7 @@
        -1.6887
       ]
      ],
-     "summary": "The Ents march on Isengard through the evening and night and break its walls on Mar 3, flooding the Ring of Isengard. Positions on the march interpolated.",
+     "summary": "The Ents march on Isengard, singing as they go, and reach it at night on Mar 2. They break its walls and, with the Isen dammed and loosed, flood the Ring; Appendix B has the destruction complete on Mar 3. Positions on the march interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4106,11 +4198,15 @@
        -1.68437
       ]
      ],
-     "summary": "The hobbits take up quarters in the guard-room above the gate of Isengard and feast on the stores of the ruined tower until Theoden, Gandalf and Aragorn arrive on Mar 5. Appendix B dates the arrival Mar 5.",
+     "summary": "The hobbits take up quarters in the guard-room by the gate-tunnel of Isengard and feast on the stores of the ruined tower until Théoden, Gandalf and Aragorn arrive on Mar 5. Appendix B dates the arrival Mar 5.",
      "sources": [
       {
        "work": "TT",
        "ref": "III.8 The Road to Isengard"
+      },
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
       },
       {
        "work": "App",
@@ -4172,11 +4268,11 @@
        -3.4237
       ]
      ],
-     "summary": "After the palantir is seized, Gandalf takes Pippin on Shadowfax and rides from Isengard towards Gondor, by night and day over the plains of Rohan. Appendix B dates their departure Mar 5 and arrival at Minas Tirith Mar 9. Daily positions interpolated.",
+     "summary": "From the camp at Dol Baran, on the night of Mar 5 after the palantír is seized, Gandalf takes Pippin on Shadowfax. They cross the Fords of Isen within the hour and reach Edoras at dawn, then ride on by night and day to Minas Tirith. Appendix B dates their departure Mar 5 and arrival Mar 9. Daily positions interpolated.",
      "sources": [
       {
        "work": "TT",
-       "ref": "III.11 The Palantir"
+       "ref": "III.11 The Palantír"
       },
       {
        "work": "RK",
@@ -4189,8 +4285,8 @@
      ]
     },
     {
-     "date": "TA 3019 Mar 5-9 (Merry)",
-     "to": "Edoras",
+     "date": "TA 3019 Mar 5-6 (Merry)",
+     "to": "The Hornburg",
      "camp": true,
      "path": [
       [
@@ -4210,15 +4306,11 @@
        -2.4847
       ]
      ],
-     "summary": "Merry, who has sworn service to the King, stays with Theoden's company and rides with him from Isengard towards Edoras. This leg begins again at Isengard, so the route divides here. Dates are Appendix B's for the King's company; positions interpolated.",
+     "summary": "Merry rides with Théoden's company from Isengard. Riding with Aragorn through the night of Mar 5, he passes the Fords of Isen and comes to the Hornburg at dawn on Mar 6, where he swears his service to the King. This leg begins again at Isengard, so the route divides here. Appendix B gives Mar 6 for Théoden setting out from the Hornburg; positions interpolated.",
      "sources": [
       {
-       "work": "TT",
-       "ref": "III.8 The Road to Isengard"
-      },
-      {
        "work": "RK",
-       "ref": "V.3 The Muster of Rohan"
+       "ref": "V.2 The Passing of the Grey Company"
       },
       {
        "work": "App",
@@ -4244,7 +4336,7 @@
        -2.7268
       ]
      ],
-     "summary": "The King rides on from Edoras up Harrowdale to Dunharrow. Appendix B gives Mar 6 for the King's going to Harrowdale and Mar 9 for his being at Dunharrow.",
+     "summary": "From the Hornburg the King rides by mountain paths, not by Edoras, for nearly three days, and comes down into Harrowdale at dusk on Mar 9 and to Dunharrow. Appendix B gives Mar 6 for the King's setting out for Harrowdale and Mar 9 for his coming to Dunharrow.",
      "sources": [
       {
        "work": "RK",
@@ -4269,7 +4361,7 @@
     "The Grey Company (from Mar 6)"
    ],
    "color": "#9334e6",
-   "summary": "Aragorn, Legolas and Gimli pursue the Orcs who took Merry and Pippin from the Emyn Muil across Rohan to Fangorn, meet Eomer and then Gandalf the White, ride to Edoras and Helm's Deep, and see Isengard. Aragorn then takes the Paths of the Dead from Dunharrow, summons the Oathbreakers to Erech, rides through Lamedon to Linhir and Pelargir, and sails with the captured fleet to the Harlond. Dates follow Appendix B; interpolated positions are marked.",
+   "summary": "Aragorn, Legolas and Gimli pursue the Orcs who took Merry and Pippin from the Emyn Muil across Rohan to Fangorn, meet Éomer and then Gandalf the White, ride to Edoras and Helm's Deep, and see Isengard. Aragorn then takes the Paths of the Dead from Dunharrow, summons the Oathbreakers to Erech, rides through Lamedon to Linhir and Pelargir, and sails with the captured fleet to the Harlond. Dates follow Appendix B; interpolated positions are marked.",
    "sources": [
     {
      "work": "App",
@@ -4305,23 +4397,11 @@
     },
     {
      "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
-    },
-    {
-     "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
-    },
-    {
-     "work": "RK",
      "ref": "V.9 The Last Debate"
     },
     {
      "work": "RK",
-     "ref": "V.1 Minas Tirith"
-    },
-    {
-     "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
+     "ref": "V.6 The Battle of the Pelennor Fields"
     }
    ],
    "legs": [
@@ -4351,7 +4431,7 @@
        -1.64
       ]
      ],
-     "summary": "After Boromir dies the three hunters take the swift boat and follow the Orcs, climbing the Emyn Muil from Parth Galen. Aragorn stands on the western cliff at sunrise on Feb 27. Positions interpolated.",
+     "summary": "After Boromir dies the three hunters carry the last boat up among the trees, leave Parth Galen in the late afternoon of Feb 26 and follow the Orcs' trail on foot into the Emyn Muil. At sunrise on Feb 27 Aragorn stands on the western cliff. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4369,7 +4449,7 @@
     },
     {
      "date": "TA 3019 Feb 27-30",
-     "to": "Where Eomer met Aragorn",
+     "to": "Where Éomer met Aragorn",
      "camp": true,
      "path": [
       [
@@ -4393,7 +4473,7 @@
        -1.8447
       ]
      ],
-     "summary": "They run west over the plains of Rohan, following the trail of the Orcs towards Fangorn. On Feb 30 they meet Eomer and his Riders returning from the pursuit. Positions interpolated.",
+     "summary": "They follow the trail of the Orcs north-west over the plains of Rohan towards Fangorn, taking little rest. On Feb 30 they meet Éomer and his Riders returning from the pursuit. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4408,7 +4488,7 @@
     },
     {
      "date": "TA 3019 Feb 30 - Mar 1",
-     "to": "The hill where Gandalf met the three hunters",
+     "to": "Treebeard's Hill, Fangorn",
      "camp": true,
      "path": [
       [
@@ -4424,7 +4504,7 @@
        -1.8622
       ]
      ],
-     "summary": "Eomer lends horses and the hunters ride to the field where the Orcs were slain, then follow the trail towards Fangorn. On Mar 1 Gandalf the White meets them at the forest's edge. Positions interpolated.",
+     "summary": "Éomer lends Aragorn and Legolas the horses Hasufel and Arod, and the hunters ride to the field where the Orcs were slain and camp under the eaves of Fangorn. On Mar 1 they enter the forest and on Treebeard's Hill Gandalf the White appears to them. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4462,7 +4542,7 @@
        -2.4847
       ]
      ],
-     "summary": "Gandalf takes the hunters out of Fangorn on Shadowfax and the three horses, and they ride to Edoras. Appendix B records that Gandalf heals Theoden on Mar 2. Positions interpolated.",
+     "summary": "Gandalf calls Shadowfax, who comes with Hasufel and Arod, and carries the hunters out of Fangorn, wading the river and riding south over the plain through the day and night. They come to Edoras at sunrise on Mar 2, and Appendix B records that Gandalf heals Théoden that day. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4504,7 +4584,7 @@
        -2.2622
       ]
      ],
-     "summary": "The King and his people ride from Edoras to the Hornburg at Helm's Deep, and Aragorn, Legolas and Gimli fight in the battle of the night of Mar 3. Positions interpolated.",
+     "summary": "On Mar 2 the King and his people ride from Edoras towards the Fords of Isen and, on Gandalf's word, turn south to Helm's Deep. Aragorn, Legolas and Gimli fight in the battle of the Hornburg in the night of Mar 3. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -4554,7 +4634,7 @@
        -1.6887
       ]
      ],
-     "summary": "After the battle the King and Gandalf, with Aragorn, Legolas and Gimli, ride to Isengard, which the Ents have broken. Appendix B dates the arrival Mar 5.",
+     "summary": "The King and Gandalf, with Aragorn, Legolas and Gimli, leave Helm's Deep in the afternoon of Mar 4, camp by the dry bed of the Isen, and on Mar 5 come to Isengard, which the Ents have broken. Appendix B dates the arrival Mar 5.",
      "sources": [
       {
        "work": "TT",
@@ -4596,7 +4676,7 @@
        -2.7268
       ]
      ],
-     "summary": "Aragorn rides with Elladan, Elrohir and the Grey Company to Dunharrow, arriving at nightfall on Mar 7, according to Appendix B. Positions interpolated.",
+     "summary": "Aragorn, Legolas and Gimli ride back to the Hornburg with the King overnight; on the way Halbarad's Dúnedain, with Elladan and Elrohir, find them at the Fords of Isen. Aragorn sets out from the Hornburg on Mar 6 with the Grey Company, comes to Edoras in the afternoon of Mar 7, and reaches Dunharrow at nightfall that day (Appendix B). Positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -4626,15 +4706,11 @@
        -2.8635
       ]
      ],
-     "summary": "Aragorn enters the Dark Door under the Dwimorberg and takes the Paths of the Dead, and the company reaches the Stone of Erech at midnight on Mar 8 according to Appendix B.",
+     "summary": "At daybreak on Mar 8 Aragorn leads the Grey Company through the Door of the Dead under the Dwimorberg onto the Paths of the Dead, comes out into the Morthond vale, and reaches the Stone of Erech just before midnight, where he summons the Oathbreakers (Appendix B: midnight on Mar 8).",
      "sources": [
       {
        "work": "RK",
        "ref": "V.2 The Passing of the Grey Company"
-      },
-      {
-       "work": "RK",
-       "ref": "V.3 The Muster of Rohan"
       },
       {
        "work": "App",
@@ -4660,8 +4736,12 @@
        -3.4739
       ]
      ],
-     "summary": "The Grey Company rides from Erech through Lamedon, past Calembel, with the Dead behind them. Aragorn crosses the Ringlo on Mar 10. Positions interpolated.",
+     "summary": "The Grey Company rides from Erech on Mar 9 over Tarlang's Neck into Lamedon and comes at sunset to Calembel on the Ciril, with the Shadow Host behind them. On Mar 10, the day without dawn, they cross the Ciril and the Ringló (Appendix B). Positions interpolated.",
      "sources": [
+      {
+       "work": "RK",
+       "ref": "V.2 The Passing of the Grey Company"
+      },
       {
        "work": "RK",
        "ref": "V.9 The Last Debate"
@@ -4818,7 +4898,7 @@
        -4.1929
       ]
      ],
-     "summary": "The company comes to Linhir by the end of Mar 11, after the Dead have driven the Corsairs from the town.",
+     "summary": "The company comes to Linhir above the mouth of the Gilrain on Mar 11. The men of Lamedon and the Umbar and Harad invaders who contest the fords flee at the cry that the King of the Dead is come, and Aragorn crosses the Gilrain into Lebennin.",
      "sources": [
       {
        "work": "RK",
@@ -4940,7 +5020,7 @@
        -4.2684
       ]
      ],
-     "summary": "Aragorn rides on to Pelargir, where on Mar 13 the Dead drive off the Corsairs and he captures the ships.",
+     "summary": "On Mar 12 Aragorn drives the enemy before him over Lebennin towards Pelargir. On Mar 13 he reaches Pelargir, the Dead terrify the Umbar fleet's crews, and he captures the ships.",
      "sources": [
       {
        "work": "RK",
@@ -5054,7 +5134,7 @@
        -3.4656
       ]
      ],
-     "summary": "Aragorn sails up the Anduin in the captured fleet with the Rangers, and reaches the Harlond on the morning of Mar 15 as the battle of the Pelennor is fought. Appendix B places the sailing of the fleet on Mar 14 and its arrival on Mar 15; Pelargir to the Harlond is forty-two leagues.",
+     "summary": "The captured fleet sets out from Pelargir on the morning of Mar 14, with the Dúnedain aboard, and Aragorn reaches the Harlond in the third hour of the morning of Mar 15, unfurling the standard as the battle of the Pelennor Fields is fought. Gimli's account in V.9 places the sailing on the morning of Mar 14 and the arrival on Mar 15. Pelargir to the Harlond is forty-two leagues.",
      "sources": [
       {
        "work": "RK",
@@ -5062,7 +5142,7 @@
       },
       {
        "work": "RK",
-       "ref": "V.10 The Black Gate Opens"
+       "ref": "V.6 The Battle of the Pelennor Fields"
       },
       {
        "work": "App",
@@ -5082,7 +5162,7 @@
     "Pippin (from Mar 5)"
    ],
    "color": "#5f6368",
-   "summary": "Gandalf, newly returned as the White, rides with King Theoden from Edoras to Helm's Deep, takes part in the defence of the Hornburg, goes with the King to the ruins of Isengard, and then rides to Minas Tirith on Shadowfax with Pippin. Only the stages the texts state are drawn; positions between them are interpolated.",
+   "summary": "Gandalf, newly returned as the White, rides with King Théoden from Edoras towards Helm's Deep, leaves the host on Shadowfax to seek Erkenbrand and returns at dawn of Mar 4, goes with the King to the ruins of Isengard, and then rides to Minas Tirith on Shadowfax with Pippin. Only the stages the texts state are drawn; positions between them are interpolated.",
    "sources": [
     {
      "work": "App",
@@ -5106,7 +5186,11 @@
     },
     {
      "work": "TT",
-     "ref": "III.11 The Palantir"
+     "ref": "III.10 The Voice of Saruman"
+    },
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
     },
     {
      "work": "RK",
@@ -5140,7 +5224,7 @@
        -2.2622
       ]
      ],
-     "summary": "After healing Theoden at Edoras on Mar 2, Gandalf rides west with the King and his people to the Hornburg. During the night battle of Mar 3 he rides away to seek Erkenbrand and returns with the Westfold men at dawn; position of that errand not stated, so not drawn. Positions on the ride interpolated.",
+     "summary": "After healing Théoden at Edoras on Mar 2, Gandalf rides west with the King and his people. On the evening of Mar 3, as the host nears Helm's Deep, he leaves on Shadowfax to seek Erkenbrand, and returns with the Westfold men at dawn on Mar 4. The place of that errand is not stated, so it is not drawn. Positions on the ride interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -5190,7 +5274,7 @@
        -1.6887
       ]
      ],
-     "summary": "With Theoden, Aragorn and the rest Gandalf leaves Helm's Deep on Mar 4 and rides to the ruins of Isengard, where he parleys with Saruman from the tower. Appendix B gives Mar 5 for the arrival. Positions interpolated.",
+     "summary": "With Théoden, Aragorn and the rest Gandalf leaves Helm's Deep in the afternoon of Mar 4 and rides to the ruins of Isengard, where he parleys with Saruman at Orthanc. Appendix B gives Mar 5 for the arrival. Positions interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -5264,11 +5348,11 @@
        -3.4237
       ]
      ],
-     "summary": "Gandalf takes Pippin on Shadowfax and rides from Isengard to Minas Tirith, arriving on Mar 9 according to Appendix B. Daily positions interpolated.",
+     "summary": "Gandalf takes Pippin on Shadowfax and sets out on Mar 5 from the camp at Dol Baran. At dawn on Mar 6 they pass the silent town of Edoras, and they come to Minas Tirith on Mar 9 according to Appendix B. Daily positions interpolated.",
      "sources": [
       {
        "work": "TT",
-       "ref": "III.11 The Palantir"
+       "ref": "III.11 The Palantír"
       },
       {
        "work": "RK",
@@ -5293,7 +5377,7 @@
     "The Riders of Rohan"
    ],
    "color": "#b06000",
-   "summary": "King Théoden rides from Edoras to Dunharrow, where the Rohirrim gather, then leads the host east along the foothills of the White Mountains, camps under Min-Rimmon, passes through the Drúadan Forest and the Grey Wood and charges into the Pelennor Fields on the morning of Mar 15. Dates follow Appendix B; positions between stated stops are interpolated.",
+   "summary": "King Théoden rides from the Hornburg by mountain paths to Dunharrow, where the Rohirrim gather, then leads the host by Edoras and east along the Great West Road, camps under Min-Rimmon, passes through the Drúadan Forest and the Grey Wood and charges into the Pelennor Fields at dawn on Mar 15. Dates follow Appendix B; positions between stated stops are interpolated.",
    "sources": [
     {
      "work": "App",
@@ -5301,11 +5385,11 @@
     },
     {
      "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
+     "ref": "V.2 The Passing of the Grey Company"
     },
     {
      "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
+     "ref": "V.3 The Muster of Rohan"
     },
     {
      "work": "RK",
@@ -5335,8 +5419,12 @@
        -2.7268
       ]
      ],
-     "summary": "Théoden rides from Edoras to Harrowdale on Mar 6 and is at Dunharrow on Mar 9, where Éowyn waits for the muster. Positions interpolated.",
+     "summary": "Théoden sets out from the Hornburg for Harrowdale on Mar 6, riding by mountain paths, and comes to Dunharrow at dusk on Mar 9, where Éowyn awaits him and the Rohirrim are gathered. Positions interpolated.",
      "sources": [
+      {
+       "work": "RK",
+       "ref": "V.2 The Passing of the Grey Company"
+      },
       {
        "work": "RK",
        "ref": "V.3 The Muster of Rohan"
@@ -5369,7 +5457,7 @@
        -3.0048
       ]
      ],
-     "summary": "The muster is held on Mar 10 and the host sets out from Dunharrow towards Gondor. On Mar 12 the King makes camp beneath Min-Rimmon, as Appendix B records. Positions between are interpolated.",
+     "summary": "The muster is held on Mar 10 and the host rides from Dunharrow to Edoras, which it reaches at noon, and on east, camping that night in the willow-thickets where the Snowbourn joins the Entwash, twelve leagues east of Edoras. On Mar 12 the King makes camp beneath Min-Rimmon, as Appendix B records. Positions between are interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5403,7 +5491,7 @@
        -3.16
       ]
      ],
-     "summary": "The host passes on on and comes into the Drúadan Forest, where the Woses guide the Riders by the hidden paths. Position within the forest interpolated.",
+     "summary": "On Mar 13 the host comes to the Drúadan Forest and bivouacs in the pine-woods about Eilenach Beacon. That night Ghân-buri-Ghân of the Woses offers to guide the Riders by a hidden way, the Stonewain Valley, around the road held by the enemy. Position within the forest interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5433,7 +5521,7 @@
        -3.295
       ]
      ],
-     "summary": "The Riders come out of the Drúadan Forest by the Stonewain Valley and reach the Grey Wood, a few miles from the Pelennor, in the night before the battle. Appendix B puts the Grey Wood on Mar 14.",
+     "summary": "On Mar 14, led by the Woses over the wooded ridges and down the Stonewain Valley, the host comes late in the afternoon to the grey thickets of the Grey Wood beyond Amon Dîn, where it rests until night. Appendix B puts the arrival at the Grey Wood on Mar 14.",
      "sources": [
       {
        "work": "RK",
@@ -5459,7 +5547,7 @@
        -3.40617
       ]
      ],
-     "summary": "At dawn the horns sound and the Rohirrim ride down upon the Pelennor Fields; King Théoden dies in the charge and the battle is fought on Mar 15.",
+     "summary": "The host sets out from the Grey Wood by night, reaches the out-walls of the Pelennor and rides down upon the Pelennor Fields at cockcrow on Mar 15, before sunrise. King Théoden is slain in the charge and the battle is fought on Mar 15.",
      "sources": [
       {
        "work": "RK",
@@ -5490,15 +5578,11 @@
     "Galadriel and Celeborn (to Sep 13)"
    ],
    "color": "#00897b",
-   "summary": "After the crowning, the hobbits ride north with the funeral escort of King Théoden to Edoras, rest at Helm's Deep, pass Isengard, overtake Saruman, journey to Rivendell and then by the Great East Road to Bree and on to the Shire, where the Scouring ends at Bywater on Nov 3. In TA 3021 Frodo and his friends ride from Hobbiton to the Grey Havens. Dates follow Appendix B; positions between stated stops are interpolated, and the place where Saruman was overtaken and where Galadriel and Celeborn parted are not drawn.",
+   "summary": "After the crowning, the hobbits ride north with the funeral escort of King Théoden to Edoras, rest at Helm's Deep, pass Isengard, overtake Saruman, journey to Rivendell and then by the Great East Road to Bree and on to the Shire, where the Scouring ends at Bywater on Nov 3. In TA 3021 Frodo and Sam ride from Hobbiton to the Grey Havens. Dates follow Appendix B; positions between stated stops are interpolated, and the texts name no place where Saruman was overtaken.",
    "sources": [
     {
      "work": "App",
      "ref": "B The Tale of Years"
-    },
-    {
-     "work": "RK",
-     "ref": "VI.5 The Steward and the King"
     },
     {
      "work": "RK",
@@ -5519,7 +5603,7 @@
    ],
    "legs": [
     {
-     "date": "TA 3019 Jul 19 - Aug 7",
+     "date": "TA 3019 Jul 22 - Aug 7",
      "to": "Edoras",
      "camp": true,
      "path": [
@@ -5568,7 +5652,7 @@
        -2.4847
       ]
      ],
-     "summary": "The escort bearing King Théoden sets out from Minas Tirith on Jul 19, with the hobbits among the guests, and reaches Edoras on Aug 7. Positions interpolated.",
+     "summary": "The escort bearing King Théoden sets out from Minas Tirith on Jul 22, with the hobbits among the guests, and after fifteen days of journey reaches Edoras on Aug 7. Positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5678,7 +5762,7 @@
        -1.6887
       ]
      ],
-     "summary": "After the two days at Helm's Deep the company rides on to Isengard, which they reach on Aug 22. Positions interpolated.",
+     "summary": "After the two days at Helm's Deep the company rides through Deeping-coomb to Isengard, where Treebeard greets them, and on Aug 22 they take leave of the King of the West at sunset. Positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5724,7 +5808,7 @@
        -1.0
       ]
      ],
-     "summary": "From Isengard the company turns north on the road towards Eriador and on Aug 28 overtakes Saruman. The text does not name the place, so the position is interpolated.",
+     "summary": "From Isengard the company follows the Isen west and through the Gap of Rohan, then turns north along the borders of Dunland with the Misty Mountains on their right hand. On the sixth day since parting from the King, Aug 28, at sundown they overtake Saruman and Wormtongue. The text does not name the place, so the position is interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5770,7 +5854,7 @@
        -0.33
       ]
      ],
-     "summary": "They journey north through the lands before the Misty Mountains and on Sep 6 come in sight of the mountains above Moria. Position interpolated; Hollin is a derived point not named in the texts for this day.",
+     "summary": "The next day they go on into northern Dunland and in early September come to the old ford of the Swanfleet, east of its falls. They pass into Eregion (Hollin) and on Sep 6 see Caradhras, Celebdil and Fanuidhol from a camp on a low hill, near the Gates of Moria. Positions interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -5808,15 +5892,11 @@
        0.4889
       ]
      ],
-     "summary": "Celeborn and Galadriel part from the company on Sep 13, and the rest go on to Rivendell, arriving on Sep 21. The place of the parting is not drawn. Positions interpolated.",
+     "summary": "The company tarries seven days at that camp. On Sep 13 Celeborn and Galadriel part from the others, who ride on to Rivendell and reach it one evening on Sep 21. Positions interpolated.",
      "sources": [
       {
        "work": "RK",
        "ref": "VI.6 Many Partings"
-      },
-      {
-       "work": "RK",
-       "ref": "VI.7 Homeward Bound"
       },
       {
        "work": "App",
@@ -5838,8 +5918,12 @@
        0.39762
       ]
      ],
-     "summary": "The hobbits and Gandalf leave Rivendell on Oct 5 and cross the Ford of Bruinen on Oct 6.",
+     "summary": "The hobbits and Gandalf leave Rivendell on Oct 5, and on Oct 6 they come to the Ford of Bruinen, where Frodo is ill at ease, a year after the wound.",
      "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.6 Many Partings"
+      },
       {
        "work": "RK",
        "ref": "VI.7 Homeward Bound"
@@ -6140,7 +6224,7 @@
        0.406
       ]
      ],
-     "summary": "They ride west along the Great East Road and come to Bree at nightfall on Oct 28. Positions between the ford and Bree are interpolated.",
+     "summary": "They ride west from the ford at leisure, pass Weathertop and the Chetwood, and come in rain to the South-gate of Bree at nightfall on Oct 28. Positions between the ford and Bree are interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -6202,11 +6286,15 @@
        0.3908
       ]
      ],
-     "summary": "The hobbits leave Bree on Oct 30 and come to the Brandywine Bridge at dark, where they are stopped by the gate-keepers.",
+     "summary": "The hobbits stay a day at Bree and leave on Oct 30. Where the Road passes the place where they took leave of Tom Bombadil, Gandalf turns aside to visit him, and the four hobbits ride on to the Brandywine Bridge, which they reach after nightfall and find barred by gates.",
      "sources": [
       {
        "work": "RK",
        "ref": "VI.7 Homeward Bound"
+      },
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
       },
       {
        "work": "App",
@@ -6248,7 +6336,7 @@
        0.3906
       ]
      ],
-     "summary": "The travellers ride on into the Shire and are arrested at Frogmorton on Nov 1.",
+     "summary": "The travellers ride on along the Road into the Shire and are stopped and arrested by Shirriffs at the east end of Frogmorton on Nov 1.",
      "sources": [
       {
        "work": "RK",
@@ -6302,7 +6390,7 @@
        0.3975
       ]
      ],
-     "summary": "The hobbits ride to Bywater on Nov 2, and on Nov 3 the Battle of Bywater ends the Scouring.",
+     "summary": "The hobbits are marched from Frogmorton towards Bywater and ride on ahead of the Shirriffs, coming to Bywater at sunset on Nov 2. On Nov 3 the Battle of Bywater ends the Scouring.",
      "sources": [
       {
        "work": "RK",
@@ -6332,7 +6420,7 @@
        0.25
       ]
      ],
-     "summary": "Frodo sets out from Hobbiton on Sep 21 and on Sep 22 meets the Keepers at the Woody End. Position within the Woody End interpolated.",
+     "summary": "Frodo and Sam set out from Hobbiton on Sep 21, take the Stock Road towards the Woody End, camp in the Green Hills, and on Sep 22 ride down into the Woody End, where they meet the Keepers of the Rings. Position within the Woody End interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -6518,7 +6606,7 @@
        0.3782
       ]
      ],
-     "summary": "Frodo and his companions ride west to the Grey Havens, where they come to Mithlond on Sep 29, and Frodo sails with Gandalf, Elrond and Galadriel.",
+     "summary": "Frodo and Sam ride on west with Elrond, Galadriel, Bilbo and the Elves, through the Shire by night, to the Grey Havens, which they reach on Sep 29. Círdan and Gandalf await them at Mithlond, Merry and Pippin ride up as they are about to depart, and Frodo sails with Gandalf, Elrond, Galadriel and Bilbo.",
      "sources": [
       {
        "work": "RK",

@@ -11,11 +11,11 @@
     0.41886
    ],
    "positioning": "inferred",
-   "summary": "Bilbo Baggins's hobbit-hole at the top of the Hill, later Frodo's home; the starting point of the Ring's journey.",
+   "summary": "Bilbo Baggins's comfortable hobbit-hole at the top of the Hill above Hobbiton, later Frodo's home; the Ring's journey out of the Shire begins here.",
    "sources": [
     {
      "work": "H",
-     "ref": "1 An Unexpected Party"
+     "ref": "I An Unexpected Party"
     },
     {
      "work": "FR",
@@ -24,19 +24,27 @@
     {
      "work": "FR",
      "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
    "position_note": "Placed on The Hill base point at Hobbiton. Text puts Bag End at the top of the Hill, with Bagshot Row below it and the Water in the valley to the south.",
-   "details": "Bilbo's smial is described as a comfortable, well-furnished tunnel dwelling with round windows looking out over the garden and the meadows toward the river. Frodo sold it to the Sackville-Bagginses before leaving, and in the Scouring it was occupied by Lotho and Saruman's ruffians.",
+   "details": "Bilbo's smial is a tunnel dwelling whose best rooms have deep-set round windows looking over his garden and the meadows sloping down to the river. Frodo sold it to the Sackville-Bagginses before he left; in the Scouring it was held by Lotho, called Pimple, and then by the ruffians' chief, the Boss, and the Hill was cluttered with huts.",
    "quote": "In a hole in the ground there lived a hobbit.",
    "events": [
     {
      "date": "TA 3001 Sep 22",
-     "text": "Bilbo's Farewell Party is held in the Party Field below Bag End; Bilbo leaves the Shire."
+     "text": "Bilbo's farewell feast is held in the Party Field below Bag End; Bilbo vanishes from the party."
     },
     {
      "date": "TA 3018 Sep 23",
-     "text": "Frodo, Sam and Pippin leave Bag End to begin the journey to Rivendell."
+     "text": "Frodo leaves Bag End with Sam and Pippin (Appendix B)."
     }
    ]
   },
@@ -50,7 +58,7 @@
     0.41728
    ],
    "positioning": "inferred",
-   "summary": "The row of hobbit-holes below Bag End where Hamfast Gamgee (the Gaffer) and Sam live at number 3.",
+   "summary": "The row of hobbit-holes below Bag End, where the Gaffer, Hamfast Gamgee, and his son Sam live at number 3.",
    "sources": [
     {
      "work": "FR",
@@ -58,11 +66,15 @@
     },
     {
      "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    },
+    {
+     "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
    "position_note": "Placed a short way down the Hill from Bag End, to the south-west. The texts say only that the Row lies below Bag End.",
-   "details": "In the Scouring the Row was torn up, and Sam found his father turned out of his home."
+   "details": "In the Scouring the Row was a yawning sand and gravel quarry, and Sam's old Gaffer had been turned out of it and lodged in one of the Chief's Men's new houses a mile from the end of Bywater."
   },
   {
    "id": "eriador-party-field",
@@ -74,15 +86,19 @@
     0.41597
    ],
    "positioning": "inferred",
-   "summary": "The big meadow below Bag End where Bilbo's Farewell Party and its pavilion and fireworks were held.",
+   "summary": "The large field south of Bilbo's front door where his farewell party, with its great pavilion and fireworks, was held.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.1 A Long-expected Party"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
     }
    ],
    "position_note": "Placed in the meadows south of Bag End, down the Hill, between the Hill and the Water. The text calls it the large field near Bag End.",
-   "details": "Bilbo's 111th birthday party filled the field with tents, lanterns and a great pavilion, with the Party Tree standing in it. Gandalf's fireworks were part of the evening, and Bilbo vanished after his speech."
+   "details": "The party filled the field with tents and lanterns and a great pavilion that enclosed the Party Tree. Gandalf's fireworks were the high point of the evening, and Bilbo vanished after his speech."
   },
   {
    "id": "eriador-party-tree",
@@ -94,7 +110,7 @@
     0.41571
    ],
    "positioning": "inferred",
-   "summary": "The great tree in the Party Field under which Bilbo's party was centred.",
+   "summary": "The tree in the Party Field, inside the great pavilion, under which Bilbo gave his farewell speech.",
    "sources": [
     {
      "work": "FR",
@@ -103,10 +119,14 @@
     {
      "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
     }
    ],
    "position_note": "Placed in the Party Field. The text names the tree as part of the field but gives no spot.",
-   "details": "In the Scouring it had been cut down,  later a mallorn grew in the Party Field from Galadriel's gift."
+   "details": "In the Scouring it was lopped and dead. After the war Sam planted the little silver-shelled seed from Galadriel's box in the Party Field where the tree had once stood, and it grew into a mallorn."
   },
   {
    "id": "eriador-hobbiton-mill",
@@ -118,73 +138,7 @@
     0.4071
    ],
    "positioning": "inferred",
-   "summary": "The old watermill on the Water at Hobbiton, kept by the Sandyman family; Ted Sandyman was the miller's son.",
-   "sources": [
-    {
-     "work": "FR",
-     "ref": "I.2 The Shadow of the Past"
-    },
-    {
-     "work": "RK",
-     "ref": "VI.8 The Scouring of the Shire"
-    }
-   ],
-   "alt_names": [
-    "Sandyman's Mill"
-   ],
-   "position_note": "Placed on the Water at Hobbiton, upstream of the village. The text puts the mill on the Water at Hobbiton, owned by the Sandymans.",
-   "details": "In the Scouring it was replaced by a larger, noisier mill filled with wheels and machinery that fouled the Water with its waste."
-  },
-  {
-   "id": "eriador-old-grange",
-   "name": "The Old Grange",
-   "kind": "house",
-   "rank": 7,
-   "coords": [
-    -4.33152,
-    0.4136
-   ],
-   "positioning": "inferred",
-   "summary": "A place in Hobbiton that the Scouring chapter names among the things the ruffians ruined.",
-   "sources": [
-    {
-     "work": "RK",
-     "ref": "VI.8 The Scouring of the Shire"
-    }
-   ],
-   "position_note": "Placed down the Hill from Bag End on the north side of the Water, as the text says. Exact position is a guess.",
-   "details": "The text says it was pulled down in the Scouring and replaced by sheds."
-  },
-  {
-   "id": "eriador-ivy-bush",
-   "name": "The Ivy Bush",
-   "kind": "inn",
-   "rank": 7,
-   "coords": [
-    -4.31643,
-    0.40438
-   ],
-   "positioning": "inferred",
-   "summary": "A small inn on the Bywater road, where Sam and Ted Sandyman talked of Elves and Ents with the Gaffer before Gandalf returned.",
-   "sources": [
-    {
-     "work": "FR",
-     "ref": "I.2 The Shadow of the Past"
-    }
-   ],
-   "position_note": "Placed halfway along the Bywater Road between Hobbiton and Bywater. The text names it a tavern on the Bywater road."
-  },
-  {
-   "id": "eriador-green-dragon",
-   "name": "The Green Dragon",
-   "kind": "inn",
-   "rank": 7,
-   "coords": [
-    -4.2974,
-    0.39792
-   ],
-   "positioning": "inferred",
-   "summary": "The inn at Bywater, known to the hobbits of Hobbiton and Bywater.",
+   "summary": "The watermill of Hobbiton on the Water, kept by the Sandymans; Sandyman was the Hobbiton miller and Ted Sandyman his son.",
    "sources": [
     {
      "work": "FR",
@@ -196,10 +150,93 @@
     },
     {
      "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    },
+    {
+     "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "position_note": "Placed at the edge of Bywater, near the Pool. The text says it is the Bywater inn."
+   "alt_names": [
+    "Sandyman's Mill"
+   ],
+   "position_note": "Placed on the Water at Hobbiton, upstream of the village. The text puts the mill on the Water at Hobbiton, owned by the Sandymans.",
+   "details": "Pimple knocked the old mill down soon after he came to Bag End and had a great brick building put up astride the stream, which it fouled with a steaming outflow."
+  },
+  {
+   "id": "eriador-old-grange",
+   "name": "The Old Grange",
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -4.33152,
+    0.4136
+   ],
+   "positioning": "inferred",
+   "summary": "A building on the west side of the Hill road above the bridge in Hobbiton, which the ruffians knocked down and replaced with tarred sheds.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Placed down the Hill from Bag End, south-south-west of it. The text puts the Old Grange on the west side of the Hill road, seen looking up the Hill after crossing the bridge; the exact spot is a guess.",
+   "details": "Seen from the bridge, the Old Grange on the west side had been knocked down, and its place was taken by rows of tarred sheds; all the chestnuts were gone."
+  },
+  {
+   "id": "eriador-ivy-bush",
+   "name": "The Ivy Bush",
+   "kind": "inn",
+   "rank": 7,
+   "coords": [
+    -4.31643,
+    0.40438
+   ],
+   "positioning": "inferred",
+   "summary": "A small inn on the Bywater road, where the Gaffer held forth to an audience about Bilbo and Frodo.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    },
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "position_note": "Placed halfway along the Bywater Road between Hobbiton and Bywater. The text calls it a small inn on the Bywater road."
+  },
+  {
+   "id": "eriador-green-dragon",
+   "name": "The Green Dragon",
+   "kind": "inn",
+   "rank": 7,
+   "coords": [
+    -4.2974,
+    0.39792
+   ],
+   "positioning": "inferred",
+   "summary": "The inn at Bywater, where Sam and Ted Sandyman talked of Ents and Elves in the spring of Frodo's fiftieth year.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    },
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Placed at the edge of Bywater, near the Pool. The text says it is the Bywater inn.",
+   "details": "In the Scouring it was the last house on the Hobbiton side of Bywater, lifeless with broken windows and large ill-favoured Men lounging outside."
   },
   {
    "id": "eriador-bywater-pool",
@@ -211,11 +248,15 @@
     0.40827
    ],
    "positioning": "canon-map",
-   "summary": "The pool formed by the Water at Bywater.",
+   "summary": "The grey pool beside Bywater, in which Sam and the Cotton children paddled as youngsters.",
    "sources": [
     {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    },
+    {
      "work": "RK",
-     "ref": "VI.8 The Scouring of the Shire"
+     "ref": "VI.3 Mount Doom"
     }
    ],
    "position_note": "Taken from the pool drawn on the Shire map in the base data."
@@ -230,7 +271,7 @@
     0.26686
    ],
    "positioning": "inferred",
-   "summary": "The Shire's museum at Michel Delving, a long storehouse for mathoms, gifts that hobbits had no use for.",
+   "summary": "The Shire's museum at Michel Delving, where weapons and other things hobbits had no use for were gathered.",
    "sources": [
     {
      "work": "FR",
@@ -238,10 +279,15 @@
     },
     {
      "work": "FR",
-     "ref": "I.1 A Long-expected Party"
+     "ref": "Prologue 4 Of the Finding of the Ring"
+    },
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
     }
    ],
-   "position_note": "Placed in Michel Delving, the Shire's chief town. The text says the Mathom-house was in Michel Delving; its spot in the town is not given."
+   "position_note": "Placed in Michel Delving, the Shire's chief town. The text says the Mathom-house was in Michel Delving; its spot in the town is not given.",
+   "details": "Bilbo lent it his coat of mithril-mail, and Gandalf supposed it still gathering dust there years later."
   },
   {
    "id": "eriador-great-smials",
@@ -253,18 +299,23 @@
     0.2698
    ],
    "positioning": "inferred",
-   "summary": "The great tunnelled hall of the Took family and the Thain, in the Green Hill Country near Tuckborough.",
+   "summary": "The ancestral, many-tunnelled mansion of the Tooks in the Green Hills near Tuckborough.",
    "sources": [
     {
      "work": "FR",
      "ref": "Prologue 1 Concerning Hobbits"
     },
     {
+     "work": "FR",
+     "ref": "Prologue 4 Of the Finding of the Ring"
+    },
+    {
      "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "position_note": "Placed beside Tuckborough. The text says the Tooks dwell in the Great Smials near Tuckborough in the Green Hill Country."
+   "position_note": "Placed beside Tuckborough. The text puts the Great Smials in the Green Hills with Tuckborough (FR Prologue 1, RK VI.8).",
+   "details": "A copy of the Red Book was kept there, and its library held much on Númenor and the rise of Sauron. In the Scouring the ruffians could not get at the Tooks in their deep holes there, and Pippin went to the Smials at Tuckborough to raise the Tookland."
   },
   {
    "id": "eriador-three-farthing-stone",
@@ -276,14 +327,19 @@
     0.38281
    ],
    "positioning": "inferred",
-   "summary": "The old boundary stone near the middle of the Shire, where three of the Farthings meet.",
+   "summary": "The boundary stone of the Shire's Farthings, as near the centre of the Shire as no matter.",
    "sources": [
     {
-     "work": "FR",
-     "ref": "Prologue 1 Of the Ordering of the Shire"
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
     }
    ],
-   "position_note": "Placed on the East Road between Waymeet and Frogmorton, where the Stone is drawn on the Shire map. Its exact spot was not checked against the map."
+   "position_note": "Placed on the East Road between Waymeet and Frogmorton, where the Stone is drawn on the Shire map. The text has the travellers do nearly fourteen miles from Frogmorton to the Stone, and Frogmorton is about eighteen miles from Bywater, which puts the Stone about 4 miles from Bywater; the coordinate is further.",
+   "details": "Sam cast the last of Galadriel's dust into the air here with his blessing."
   },
   {
    "id": "eriador-brandywine-bridge",
@@ -295,18 +351,18 @@
     0.39085
    ],
    "positioning": "canon-map",
-   "summary": "The great stone bridge of many arches (the Bridge of Stonebows) where the East Road crosses the Brandywine into the Shire.",
+   "summary": "The Great Bridge, the Bridge of Stonebows, built in the days of the North Kingdom, where the East Road crosses the Brandywine into the Shire.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 1 Of the Ordering of the Shire"
+     "ref": "Prologue 1 Concerning Hobbits"
     },
     {
      "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "details": "In the Scouring the bridge was barred with a gate and a notice, and the Bridge Gate was guarded by Shirriffs."
+   "details": "The hobbits had to keep it in repair. In the Scouring there was a great spiked gate at either end, a notice reading 'No admittance between sundown and sunrise', and a Bridge-house of new narrow-windowed buildings beyond."
   },
   {
    "id": "eriador-far-downs",
@@ -318,14 +374,19 @@
     0.26518
    ],
    "positioning": "text-derived",
-   "summary": "The Far Downs at the Shire's western edge, beyond which lie the Tower Hills and the Grey Havens.",
+   "summary": "The Far Downs at the Shire's western edge, forty leagues from the Brandywine Bridge.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 1 Of the Ordering of the Shire"
+     "ref": "Prologue 1 Concerning Hobbits"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
     }
    ],
-   "position_note": "The Prologue gives forty leagues (120 miles) from the Far Downs to the Brandywine Bridge; placed that far west of the Bridge along the East Road."
+   "position_note": "The Prologue gives forty leagues (120 miles) from the Far Downs to the Brandywine Bridge; placed that far west of the Bridge along the East Road.",
+   "details": "Beyond the Far Downs lie the Tower Hills and, further, Mithlond."
   },
   {
    "id": "eriador-white-downs",
@@ -337,14 +398,18 @@
     0.26817
    ],
    "positioning": "inferred",
-   "summary": "The hills in the western Shire on which Michel Delving stands.",
+   "summary": "The hills of the western Shire on which Michel Delving, the chief township, stands.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 1 Of the Ordering of the Shire"
+     "ref": "Prologue 1 Concerning Hobbits"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
     }
    ],
-   "position_note": "Michel Delving is said to lie on the White Downs. The extent is unknown; centred a little off the town."
+   "position_note": "Michel Delving is said to lie on the White Downs; the travellers at the end go about their south skirts on the way west. The extent is unknown; centred a little off the town."
   },
   {
    "id": "eriador-elostirion",
@@ -356,22 +421,23 @@
     0.47288
    ],
    "positioning": "inferred",
-   "summary": "The tall tower of Emyn Beraid in which the Palantír was kept that looks only to the sea.",
+   "summary": "The tallest of the three Elf-towers of Emyn Beraid, the Tower Hills, in which the Seeing Stone was set.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 1 Of the Ordering of the Shire"
+     "ref": "Prologue 1 Concerning Hobbits"
     },
     {
-     "work": "RK",
-     "ref": "VI.9 The Grey Havens"
+     "work": "Silm",
+     "ref": "Of the Rings of Power and the Third Age"
     },
     {
-     "work": "UT",
-     "ref": "IV.3 The Palantíri"
+     "work": "App",
+     "ref": "App A"
     }
    ],
-   "position_note": "Placed on the Tower Hills base point. The text puts Elostirion on the highest of the three Towers, west of the Shire."
+   "position_note": "Placed on the Tower Hills base point. The text says the tallest tower stood furthest away from the Shire, alone on a green mound, beyond the western marches (FR Prologue 1).",
+   "details": "The Prologue says it stood alone on a green mound, furthest from the Shire, and the hobbits of the Westfarthing said the Sea could be seen from its top, though none climbed it. Its Stone looks towards the Gulf of Lune."
   },
   {
    "id": "eriador-havens",
@@ -383,11 +449,15 @@
     0.37775
    ],
    "positioning": "inferred",
-   "summary": "The harbour of Mithlond, from which the last ship sailed over the Sea.",
+   "summary": "The Grey Havens, Mithlond, in the long firth of Lune, where the Ringbearers left Middle-earth.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.9 The Grey Havens"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
    "alt_names": [
@@ -397,9 +467,10 @@
    "events": [
     {
      "date": "TA 3021 Sep 29",
-     "text": "Frodo and Bilbo, with Gandalf, Elrond and Galadriel, sail from the Grey Havens over the Sea."
+     "text": "They come to the Grey Havens; Frodo and Bilbo depart over the Sea with the Three Keepers (Appendix B)."
     }
-   ]
+   ],
+   "details": "Círdan the Shipwright dwelt there."
   },
   {
    "id": "eriador-golden-perch",
@@ -411,14 +482,14 @@
     0.3338
    ],
    "positioning": "inferred",
-   "summary": "The inn at Stock whose ale Pippin praised.",
+   "summary": "The inn at Stock, whose ale Pippin was counting on, calling it the best beer in the Eastfarthing.",
    "sources": [
     {
      "work": "FR",
-     "ref": "I.3 Three is Company"
+     "ref": "I.4 A Short Cut to Mushrooms"
     }
    ],
-   "position_note": "Placed at Stock. The text names the Golden Perch as the Stock inn; its street is not given."
+   "position_note": "Placed at Stock. The text puts the Golden Perch at Stock, where the road from the Bridge meets the Causeway; its street is not given."
   },
   {
    "id": "eriador-gildor-meeting",
@@ -430,15 +501,15 @@
     0.2503
    ],
    "positioning": "inferred",
-   "summary": "A woodland place in Woody End where Frodo, Sam and Pippin camped and heard Gildor Inglorion's company singing a hymn to Elbereth.",
+   "summary": "A lane in Woody End where Frodo, Sam and Pippin met Gildor Inglorion's company of Elves, who then led them some miles to a woodland hall.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.3 Three is Company"
     }
    ],
-   "position_note": "Placed in Woody End, which the three hobbits reached walking from Hobbiton and where the text says they met the Elves. The exact glade is not named.",
-   "details": "Gildor's Elves, who were passing through the Shire on their way to the Grey Havens, shared food and fire with the hobbits and gave Frodo counsel and a warning that the Enemy's servants were abroad."
+   "position_note": "Placed in Woody End, where the text has the hobbits meet the Elves in a lane. The Elves then took them some miles to woods on the hills above Woodhall; Woodhall is not in this file.",
+   "details": "The Elves took them to a hall roofed with boughs on the hills above Woodhall, where they ate, drank and slept by a wood-fire between tree-trunk pillars, and heard a song to Elbereth. Gildor said they were tarrying a while before they returned over the Great Sea, and warned Frodo that the Black Riders are servants of the Enemy."
   },
   {
    "id": "eriador-bamfurlong",
@@ -450,7 +521,7 @@
     0.24888
    ],
    "positioning": "inferred",
-   "summary": "The farm of Farmer Maggot, who gave the hobbits mushrooms and a cart-ride to the Ferry.",
+   "summary": "Farmer Maggot's farm, where the hobbits were given mushrooms and then driven in a waggon towards the Ferry.",
    "sources": [
     {
      "work": "FR",
@@ -458,14 +529,14 @@
     },
     {
      "work": "FR",
-     "ref": "I.2 The Shadow of the Past"
+     "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
    "alt_names": [
     "Bamfurlong"
    ],
-   "position_note": "Placed in the Marish, the low land east of the Shire near the Brandywine. The text puts Maggot's farm in the Marish and the hobbits reach it from Woody End.",
-   "details": "Frodo had been afraid of the farm as a boy because of the farmer's dogs. Maggot warned the party that a rider in black had asked for Baggins."
+   "position_note": "Placed in the Marish near the Brandywine. The text puts Maggot's farm in the Marish, on the Causeway road; Maggot's lane meets the Causeway after a mile or two, and he drove the hobbits five miles or more to the Ferry lane.",
+   "details": "As a boy Frodo had been afraid of the farm because of Maggot's dogs. Maggot told them a rider in black had asked for Baggins, and drove them five miles or more to the entrance of the Ferry lane."
   },
   {
    "id": "eriador-bucklebury-ferry",
@@ -477,7 +548,7 @@
     0.29051
    ],
    "positioning": "inferred",
-   "summary": "The ferry over the Brandywine to Buckland, reached from the Marish by the Causeway; the hobbits crossed it at dusk while a Black Rider was abroad.",
+   "summary": "The ferry over the Brandywine to Buckland, reached from the Marish by the Causeway; the hobbits crossed at night in fog while a Black Rider was abroad.",
    "sources": [
     {
      "work": "FR",
@@ -488,7 +559,8 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed at the Brandywine nearest to Bucklebury, on the Marish side. The text puts the ferry on the river between the Marish and Buckland."
+   "position_note": "Placed at the Brandywine nearest to Bucklebury, on the Marish side. The text puts the ferry on the river between the Marish and Buckland.",
+   "details": "The Ferry lane runs about a hundred yards from posts at the Causeway to the landing-stage. Merry waited there with the boat, and a black shape had been seen on the landing-stage."
   },
   {
    "id": "eriador-brandy-hall",
@@ -500,7 +572,7 @@
     0.29149
    ],
    "positioning": "inferred",
-   "summary": "The huge smial of the Brandybucks and Master of Buckland, in a hill of Bucklebury.",
+   "summary": "The huge smial of the Brandybucks on a low hill in Buckland, with three large front-doors and about a hundred windows.",
    "sources": [
     {
      "work": "FR",
@@ -511,8 +583,8 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed on Buck Hill beside Bucklebury. The text says Brandy Hall is the great smial of the Brandybucks in Buckland, built into the hill above the village.",
-   "details": "The Prologue credits Gorhendad Oldbuck with settling Buckland and beginning Brandy Hall."
+   "position_note": "Placed on Buck Hill beside Bucklebury. The text puts Brandy Hall on a low hill with Bucklebury clustering in the banks and slopes behind it.",
+   "details": "Gorhendad Oldbuck crossed the river and built and excavated it; Bucklebury, the chief village of Buckland, clusters in the banks and slopes behind it."
   },
   {
    "id": "eriador-crickhollow",
@@ -524,18 +596,19 @@
     0.28405
    ],
    "positioning": "inferred",
-   "summary": "The small house in Buckland that Frodo bought as the cover for his leaving; Merry and Fatty Bolger prepared it for him.",
+   "summary": "The small house in Buckland that Frodo bought, with Merry's help, as the cover for his leaving the Shire.",
    "sources": [
     {
      "work": "FR",
-     "ref": "I.5 A Conspiracy Unmasked"
+     "ref": "I.3 Three is Company"
     },
     {
      "work": "FR",
-     "ref": "I.6 The Old Forest"
+     "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed east of Bucklebury toward the Hay. The text says Frodo's new house stood in the country east of Bucklebury, but its distance is not stated."
+   "position_note": "Placed east of Bucklebury toward the Hay. Merry rode ten miles north to Brandywine Bridge from here, and the lane runs two miles from Bucklebury.",
+   "details": "Merry and Fatty Bolger moved the last cart-load in. The house lies about half a mile from the junction of its lane with the main Buckland road, two miles along the lane from Bucklebury, in an out-of-the-way corner."
   },
   {
    "id": "eriador-hay-gate",
@@ -547,18 +620,23 @@
     0.29106
    ],
    "positioning": "inferred",
-   "summary": "The gate in the High Hay, on the road east of Bucklebury, through which the hobbits entered the Old Forest.",
+   "summary": "A gate in the High Hay of Buckland, named once in the Scouring when Merry asks Hob Hayward about his post there.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.5 A Conspiracy Unmasked"
     },
     {
-     "work": "FR",
-     "ref": "I.6 The Old Forest"
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "RK",
+     "ref": "App F"
     }
    ],
-   "position_note": "Placed in the middle of the High Hay on Buckland's east side where the Old Forest meets the Hay."
+   "position_note": "Placed in the middle of the High Hay on Buckland's east side. The text puts the North-gate at the Hay's northern end, by the Bridge, about ten miles from Crickhollow; this position is a midpoint, not that spot.",
+   "details": "The index of the book lists Buckland Gate, Hay Gate and North-gate under one head. The North-gate stands where the Hedge runs down to the riverbank just this side of the Brandywine Bridge."
   },
   {
    "id": "eriador-bonfire-glade",
@@ -570,14 +648,15 @@
     0.28843
    ],
    "positioning": "inferred",
-   "summary": "A glade named in the Old Forest chapter, reached on the Forest path not far inside the Hay.",
+   "summary": "A clearing in the Old Forest named by Merry, reached from the tunnel under the Hedge by a path leading east and a little north.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.6 The Old Forest"
     }
    ],
-   "position_note": "Placed in the Old Forest a little way along the path from Hay Gate. The chapter names the glade but gives no distance from the Hay."
+   "position_note": "Placed in the Old Forest a little way along the path from the Hay. The text puts the Glade at the start of a broad path not far from the tunnel under the Hedge, a wide bare space not far inside.",
+   "details": "The Bucklanders cut down hundreds of trees, made a great bonfire and burned a strip east of the Hedge after the trees attacked it. Merry mistakes the wide circular space the hobbits come to for the glade: 'or I hope so'."
   },
   {
    "id": "eriador-old-man-willow",
@@ -589,7 +668,7 @@
     0.20937
    ],
    "positioning": "inferred",
-   "summary": "The huge malevolent willow on the bank of the Withywindle in the Old Forest, which trapped Merry and Pippin until Tom Bombadil intervened.",
+   "summary": "The great willow on the bank of the Withywindle that trapped Merry and Pippin until Tom Bombadil freed them.",
    "sources": [
     {
      "work": "FR",
@@ -600,7 +679,8 @@
      "ref": "I.7 In the House of Tom Bombadil"
     }
    ],
-   "position_note": "Placed on the Withywindle partway along the base river. The text puts the Willow beside the river."
+   "position_note": "Placed on the Withywindle partway along the base river. The text puts the Willow beside the river.",
+   "details": "Pippin was swallowed completely into a crack and Merry to the waist; Frodo was thrown into the river and rescued by Sam. Tom calls it Old Man Willow and sings it to sleep."
   },
   {
    "id": "eriador-bombadil-house",
@@ -612,7 +692,7 @@
     0.16138
    ],
    "positioning": "inferred",
-   "summary": "The house of Tom Bombadil and Goldberry on the edge of the Old Forest, where the hobbits rested for two nights.",
+   "summary": "The house of Tom Bombadil and Goldberry on a hill-slope beyond the Forest's eaves, where the hobbits rested for two nights.",
    "sources": [
     {
      "work": "FR",
@@ -621,9 +701,14 @@
     {
      "work": "FR",
      "ref": "I.7 In the House of Tom Bombadil"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "Placed on the upper Withywindle, the Willow-run, at the far end of the Forest path. The hobbits walk from the house to the Downs in a day, so it is taken to lie on the Forest's eastern side."
+   "position_note": "Placed on the upper Withywindle. The text puts the house upstream, east of the Willow, at the Forest's eaves where the river is small and swift; the coordinate lies west and south of the Willow, which is a conflict.",
+   "details": "After the Willow the hobbits followed the Withywindle to the Forest's eaves, where the stream is small and swift and leaps down from the hills; the house stands beyond them, and a stream runs down the hill on the left. The hobbits stayed on the nights of 26 and 27 September."
   },
   {
    "id": "eriador-standing-stones",
@@ -635,14 +720,15 @@
     0.18993
    ],
    "positioning": "inferred",
-   "summary": "The single standing stone in whose shadow the hobbits rested and fell asleep before the Barrow-wight took them.",
+   "summary": "The single standing stone in a hollow circle on a hilltop, against whose east side the hobbits rested at noon before the Barrow-wight took them.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.8 Fog on the Barrow-downs"
     }
    ],
-   "position_note": "Placed in the northern Downs. The text says the hobbits climbed a ridge and found a standing stone before the fog."
+   "position_note": "Placed in the northern Downs. The text says the hobbits climbed a ridge and found a standing stone before the fog.",
+   "details": "The stone cast no shadow at noon and was cool to the touch; the hobbits woke in a growing fog."
   },
   {
    "id": "eriador-trap-barrow",
@@ -654,7 +740,7 @@
     0.18642
    ],
    "positioning": "inferred",
-   "summary": "The mound in which the Barrow-wight held Frodo, Sam, Merry and Pippin, until Tom Bombadil freed them.",
+   "summary": "The mound in which the Barrow-wight held Frodo, Sam, Merry and Pippin until Tom Bombadil freed them.",
    "sources": [
     {
      "work": "FR",
@@ -662,7 +748,7 @@
     }
    ],
    "position_note": "Placed in the Downs a little east of the stone. The text names no barrow; Tolkien calls it only the barrow where the hobbits were taken.",
-   "details": "Tom took the weapons from the barrow's treasure for the hobbits, the ancient blades of Men of Westernesse."
+   "details": "Tom chose for each hobbit a long, leaf-shaped dagger from the barrow's treasure, made by Men of Westernesse, and a brooch for himself."
   },
   {
    "id": "eriador-bree-land",
@@ -674,18 +760,15 @@
     0.40601
    ],
    "positioning": "inferred",
-   "summary": "The small inhabited country around Bree-hill, with four villages and Men and hobbits living side by side.",
+   "summary": "A small inhabited country of fields and tamed woodland only a few miles broad, with four villages: Bree, Staddle, Combe and Archet.",
    "sources": [
-    {
-     "work": "FR",
-     "ref": "Prologue 3 Of the Ordering of the Shire"
-    },
     {
      "work": "FR",
      "ref": "I.9 At the Sign of the Prancing Pony"
     }
    ],
-   "position_note": "Region marker at Bree itself; the text names Bree, Staddle, Combe and Archet as the villages of Bree-land, with the Chetwood beyond."
+   "position_note": "Region marker at Bree itself; the text names Bree, Staddle, Combe and Archet as the villages of Bree-land, with the Chetwood beyond.",
+   "details": "Men and hobbits live side by side. Bree is the chief village, Staddle lies on the other side of the hill, Combe in a deep valley further east, and Archet on the edge of the Chetwood."
   },
   {
    "id": "eriador-prancing-pony",
@@ -697,8 +780,12 @@
     0.40601
    ],
    "positioning": "inferred",
-   "summary": "The inn kept by Barliman Butterbur, where Frodo, Sam, Merry and Pippin met Strider and where Frodo slipped on the Ring in the common room.",
+   "summary": "The large inn at Bree kept by Barliman Butterbur, down on the Road where it sweeps right round the foot of the hill.",
    "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    },
     {
      "work": "FR",
      "ref": "I.9 At the Sign of the Prancing Pony"
@@ -706,15 +793,24 @@
     {
      "work": "FR",
      "ref": "I.10 Strider"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "Placed at the Bree marker. The text gives the inn's street but no distance from the gates, so the spot is schematic.",
+   "position_note": "Placed at the Bree marker. The text puts the inn down on the Road where it sweeps to the right to go round the foot of the hill; the spot is schematic.",
    "events": [
     {
      "date": "TA 3018 Sep 29",
-     "text": "The hobbits reach Bree and stay at the Prancing Pony (Appendix B)."
+     "text": "Frodo reaches Bree at night and stays at the Prancing Pony (Appendix B)."
+    },
+    {
+     "date": "TA 3018 Sep 30",
+     "text": "The Inn at Bree is raided in the early hours (Appendix B)."
     }
-   ]
+   ],
+   "details": "Here the hobbits met Strider, and Frodo slipped on the Ring in the common room."
   },
   {
    "id": "eriador-bree-west-gate",
@@ -726,14 +822,19 @@
     0.40601
    ],
    "positioning": "inferred",
-   "summary": "The gate in the hedge through which the Road entered Bree from the west; the gatekeeper questioned the hobbits before opening it.",
+   "summary": "The great gate where the Road pierced the hedge on Bree's western side, with a gatekeeper's lodge just inside; Harry the gatekeeper questioned the hobbits at night.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
     }
    ],
-   "position_note": "Placed on the western side of the hedge. The text says the hobbits entered Bree through the West-gate, where they talked with the gatekeeper."
+   "position_note": "Placed on the western side of the hedge. The text says the hobbits entered Bree through the West-gate, where they talked with the gatekeeper.",
+   "details": "The gates were closed at nightfall. The Greenway crossing lies just outside the dike at the western end of the village."
   },
   {
    "id": "eriador-bree-south-gate",
@@ -745,11 +846,15 @@
     0.40251
    ],
    "positioning": "inferred",
-   "summary": "The gate in the south hedge of Bree, where the Greenway left the village to the south.",
+   "summary": "The gate in the southern corner of Bree, where the East Road ran out of the village.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
     },
     {
      "work": "FR",
@@ -768,18 +873,23 @@
     0.40732
    ],
    "positioning": "inferred",
-   "summary": "The hill above Bree; the village lay on its western slope and the Road ran beside it.",
+   "summary": "The hill round which Bree and the Bree-land villages lie; Bree's houses face west on its slopes and the Road rounds its foot.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 3 Of the Ordering of the Shire"
+     "ref": "Prologue 2 Concerning Pipe-weed"
     },
     {
      "work": "FR",
      "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
     }
    ],
-   "position_note": "Placed immediately east of Bree. The text says Bree lay on the western slope of Bree-hill."
+   "position_note": "Placed immediately east of Bree. The text says Bree lay on the western slope of Bree-hill.",
+   "details": "Bree's hobbits live on its higher slopes above the Men's houses, and Staddle on its gentler south-eastern slopes. Pipe-weed grows well on the south slopes."
   },
   {
    "id": "eriador-bill-ferny",
@@ -791,18 +901,19 @@
     0.40163
    ],
    "positioning": "inferred",
-   "summary": "The house of Bill Ferny, a man of Bree of ill repute, from whom Strider bought the pony that Sam named Bill.",
+   "summary": "The house of Bill Ferny, the last house in Bree, a dark ill-kept place behind a thick hedge near the southern gate.",
    "sources": [
     {
      "work": "FR",
-     "ref": "I.9 At the Sign of the Prancing Pony"
+     "ref": "I.10 Strider"
     },
     {
      "work": "FR",
      "ref": "I.11 A Knife in the Dark"
     }
    ],
-   "position_note": "Low confidence. Placed near the South-gate on the road leading out. The text has Bill Ferny living in Bree and sneering at the departing party."
+   "position_note": "Low confidence. Placed near the South-gate on the road leading out. The text puts Bill Ferny's house as the last in the village, behind a thick hedge, near the further gate.",
+   "details": "Bill Ferny sold a bony, underfed pony at twelve silver pennies, about three times its worth, and Butterbur paid for it himself. On the hobbits' departure Ferny sneered and spat at the party."
   },
   {
    "id": "eriador-weathertop-dell",
@@ -814,20 +925,25 @@
     0.44087
    ],
    "positioning": "inferred",
-   "summary": "The sheltered hollow where Strider camped the hobbits before the Black Riders attacked.",
+   "summary": "A bowl-shaped dell with grassy sides in a sheltered hollow on the western flank of Weathertop, where Strider camped the hobbits.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.11 A Knife in the Dark"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "Low confidence. The text says the hobbits camped in a dell below the top; the direction is not in the text, so this is schematic.",
+   "position_note": "Low confidence. The text puts the dell on the western flank of Weathertop; Weathertop itself is not in this file, so the placement is schematic.",
    "events": [
     {
      "date": "TA 3018 Oct 6",
-     "text": "Frodo is stabbed by the Witch-king at Weathertop (Appendix B)."
+     "text": "The camp under Weathertop is attacked at night and Frodo is wounded (Appendix B)."
     }
-   ]
+   ],
+   "details": "A spring of clear water was found nearby, and the party lit a fire in the lowest, most sheltered corner of the dell."
   },
   {
    "id": "eriador-last-bridge",
@@ -839,17 +955,22 @@
     0.4262
    ],
    "positioning": "canon-map",
-   "summary": "The bridge over the Hoarwell (Mitheithel) on the Great East Road, which Strider and the hobbits crossed on the way to the Ford.",
+   "summary": "The bridge of three great arches over the Hoarwell (Mitheithel) on the Road, where Strider found a beryl in the mud.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.12 Flight to the Ford"
     },
     {
+     "work": "App",
+     "ref": "App B"
+    },
+    {
      "work": "Maps",
      "ref": "The Fellowship of the Ring map"
     }
-   ]
+   ],
+   "details": "A mile beyond it a ravine leads north, where the party left the Road for days."
   },
   {
    "id": "eriador-stone-trolls",
@@ -861,7 +982,7 @@
     0.43058
    ],
    "positioning": "inferred",
-   "summary": "Three huge figures of stone, a trio of trolls turned to rock by sunrise as told in The Hobbit.",
+   "summary": "Three huge stone trolls in a glade in the hills north of the Road, turned to stone by sunrise as told in The Hobbit.",
    "sources": [
     {
      "work": "FR",
@@ -872,7 +993,8 @@
      "ref": "II Roast Mutton"
     }
    ],
-   "position_note": "Placed between Last Bridge and the Ford. The text puts the three turned-to-stone trolls (Bert, Bill and Tom) off the Road in that stretch; the exact spot is not given."
+   "position_note": "Placed between the Last Bridge and the Ford. The text puts the trolls north of the Road in a glade in the hills, days beyond the ravine a mile past the Last Bridge.",
+   "details": "One stoops and the other two stare; a bird's nest sits behind one ear. The party rested there at midday, in the shadow of the trolls' legs."
   },
   {
    "id": "eriador-trolls-cave",
@@ -884,14 +1006,19 @@
     0.43146
    ],
    "positioning": "inferred",
-   "summary": "The hiding place where Thorin's company found treasure and the swords Glamdring, Orcrist and Sting.",
+   "summary": "The cave behind a stone door up the hill from the trolls' fire, where Thorin's company found plunder and swords.",
    "sources": [
     {
      "work": "H",
      "ref": "II Roast Mutton"
+    },
+    {
+     "work": "H",
+     "ref": "III A Short Rest"
     }
    ],
-   "position_note": "Placed beside the stone trolls' clearing. The text says Bilbo and the dwarves found the cave not far from the trolls' fire."
+   "position_note": "Placed beside the stone trolls' clearing. The text puts the cave up the hill from the trolls' fire (H II).",
+   "details": "The door was opened with a key Bilbo found at the fight. Inside were bones, food, pots of gold and swords; Gandalf and Thorin each took one of two fine blades, Glamdring and Orcrist, named later at Rivendell, and Bilbo took a knife that served him as a short sword."
   },
   {
    "id": "eriador-ford-of-bruinen",
@@ -903,18 +1030,22 @@
     0.39762
    ],
    "positioning": "inferred",
-   "summary": "The ford where Frodo, carried by Glorfindel's horse, escaped the Nazgul and the Bruinen rose to sweep the Riders away.",
+   "summary": "The ford of the Bruinen, where Frodo, carried by Glorfindel's horse, escaped the Nazgul and the river rose to sweep the Riders away.",
    "sources": [
     {
      "work": "FR",
      "ref": "I.12 Flight to the Ford"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
    "position_note": "Anchored at the base-map crossing of the Great East Road with the Bruinen; the ford is named in the story but not placed on the map used here.",
    "events": [
     {
      "date": "TA 3018 Oct 20",
-     "text": "Flood of Bruinen at the Ford; the Riders are swept away (Appendix B)."
+     "text": "Frodo escapes across the Ford of Bruinen (Appendix B); the flood sweeps the Riders away."
     }
    ]
   },
@@ -928,7 +1059,7 @@
     0.48974
    ],
    "positioning": "inferred",
-   "summary": "Elrond's house in Rivendell, where Frodo woke to find Gandalf at his bedside and where the Council of Elrond was held.",
+   "summary": "The Last Homely House east of the Sea in Rivendell, where Frodo woke to find Gandalf at his bedside and where the Council of Elrond met.",
    "sources": [
     {
      "work": "H",
@@ -941,19 +1072,24 @@
     {
      "work": "FR",
      "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "Placed at the base-map Rivendell marker. The text calls it the Last Homely House east of the Sea; it stood on the north bank of a stream in the valley.",
+   "position_note": "Placed at the base-map Rivendell marker. The text calls it the Last Homely House east of the Sea, in a valley with a river below a steep bank.",
    "events": [
     {
      "date": "TA 3018 Oct 24",
-     "text": "Frodo wakes in Rivendell (Appendix B)."
+     "text": "Frodo recovers and wakes; Boromir arrives (Appendix B)."
     },
     {
      "date": "TA 3018 Oct 25",
      "text": "The Council of Elrond meets (Appendix B)."
     }
-   ]
+   ],
+   "details": "A porch on the side of the house looking east, above the steep bank of the river, is where the friends gathered and the Council sat."
   },
   {
    "id": "eriador-hall-of-fire",
@@ -965,14 +1101,19 @@
     0.48974
    ],
    "positioning": "inferred",
-   "summary": "The hall within the house where songs and tales were told by the fire.",
+   "summary": "A hall in Elrond's house with a great hearth between carven pillars, reached from the feast hall across a wide passage.",
    "sources": [
     {
      "work": "FR",
      "ref": "II.1 Many Meetings"
+    },
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
     }
    ],
-   "position_note": "Placed beside the house; the text says it stood in the house at the east end."
+   "position_note": "Placed beside the house. The text puts it beyond the feast hall, across a wide passage; no direction is given.",
+   "details": "It usually stands empty and quiet except on high days, and people come there who wish for peace and thought; there is always a fire but little other light."
   },
   {
    "id": "eriador-lone-lands",
@@ -984,14 +1125,19 @@
     0.41039
    ],
    "positioning": "inferred",
-   "summary": "The empty and weary land east of Bree, over which the hobbits and Strider travelled to the Weather Hills.",
+   "summary": "The empty country east of Bree through which the Road runs towards Weathertop.",
    "sources": [
+    {
+     "work": "H",
+     "ref": "II Roast Mutton"
+    },
     {
      "work": "FR",
      "ref": "I.11 A Knife in the Dark"
     }
    ],
-   "position_note": "Placed east of the Midgewater Marshes, roughly midway between Bree and Weathertop. The text says the country east of Bree was the empty Lone-lands."
+   "position_note": "Placed east of the Midgewater Marshes, midway between Bree and Weathertop. The Lone-lands are named in The Hobbit only; no bounds are given.",
+   "details": "The name occurs in The Hobbit; The Lord of the Rings has the same wild lands without it."
   },
   {
    "id": "eriador-moria-west-gate",
@@ -1003,14 +1149,15 @@
     -0.81368
    ],
    "positioning": "inferred",
-   "summary": "The Doors of Durin, hidden until the right word was spoken, at the end of the road from Hollin.",
+   "summary": "The West-door of Moria, the Doors of Durin, on the cliff at the end of the Elvenway from Hollin.",
    "sources": [
     {
      "work": "FR",
      "ref": "II.4 A Journey in the Dark"
     }
    ],
-   "position_note": "Anchored at the east end of the base-map Sirannon, below the Misty Mountains cliffs; the text puts the Doors of Durin at the stream's head."
+   "position_note": "Anchored at the east end of the base-map Sirannon, below the Misty Mountains cliffs. The text puts the Doors on the cliff on the far shore of the drowned valley, where the Elvenway from Hollin ended.",
+   "details": "Designs in ithildin, an anvil and hammer under a crown, two trees with crescent moons and the Star of the House of Feanor, show on the rock in moonlight beside the inscription 'Speak, friend, and enter'; the doors open to the word 'Mellon'. Two great holly trees stand by it."
   },
   {
    "id": "eriador-moria-lake",
@@ -1022,14 +1169,19 @@
     -0.81368
    ],
    "positioning": "inferred",
-   "summary": "The dark pool before the Doors in which a creature dwelt that seized Frodo.",
+   "summary": "The dark still lake filling the valley before the Walls of Moria after the Sirannon was dammed, in which the Watcher in the Water dwelt.",
    "sources": [
     {
      "work": "FR",
      "ref": "II.4 A Journey in the Dark"
+    },
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
     }
    ],
-   "position_note": "Placed a little west of the gate. The text says the stream was dammed by the roots of the mountains and a dark water lay before the Doors."
+   "position_note": "Placed a little west of the gate. The text says the Sirannon was dammed and filled the valley before the Doors, with a mile of shore southwards to the holly trees.",
+   "details": "A many-armed creature seized Frodo by the ankle as the Company reached the Doors; its tentacles then slammed the doors shut behind the Company. The name Watcher in the Water appears in Balin's book."
   },
   {
    "id": "eriador-battle-of-bywater",
@@ -1041,20 +1193,29 @@
     0.39748
    ],
    "positioning": "inferred",
-   "summary": "The last battle in the Shire, where Merry and Pippin led the hobbits against Sharkey's ruffians.",
+   "summary": "The last battle fought in the Shire, in which Merry and Pippin led the hobbits against Sharkey's ruffians on the Bywater Road.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
     }
    ],
-   "position_note": "Placed at Bywater village. The text has the hobbits gathering at Bywater and the fight taking place there.",
+   "position_note": "Placed at Bywater village. The text puts the fight on the Bywater Road about a furlong from the East Road, so the village is not the site.",
    "events": [
     {
+     "date": "TA 3019 Nov 2",
+     "text": "The hobbits come to Bywater and rouse the Shire-folk (Appendix B)."
+    },
+    {
      "date": "TA 3019 Nov 3",
-     "text": "Battle of Bywater: the hobbits overcome the ruffians (Appendix B)."
+     "text": "Battle of Bywater, and Passing of Saruman (Appendix B)."
     }
-   ]
+   ],
+   "details": "The ruffians were trapped in the road a furlong from the East Road behind a barrier of upturned carts. Nearly seventy of them died and nineteen hobbits; the Men were buried in the Battle Pit, an old sand-pit nearby, and the hobbits in a hill-side grave."
   },
   {
    "id": "eriador-buckland",
@@ -1066,7 +1227,7 @@
     0.29018
    ],
    "positioning": "inferred",
-   "summary": "The hobbit country east of the Brandywine, ruled from Brandy Hall by the Master of Buckland and defended by the High Hay.",
+   "summary": "The thickly inhabited strip between the Brandywine and the Old Forest, settled from the Shire by Gorhendad Oldbuck and ruled from Brandy Hall by the Master of the Hall.",
    "sources": [
     {
      "work": "FR",
@@ -1075,9 +1236,14 @@
     {
      "work": "FR",
      "ref": "Prologue 3 Of the Ordering of the Shire"
+    },
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed at Bucklebury. The Prologue puts Buckland on the east bank of the Brandywine, beyond the river, and says it was settled by Gorhendad Oldbuck."
+   "position_note": "Placed at Bucklebury. The text puts Buckland as a strip between the river and the Old Forest, east of the Brandywine.",
+   "details": "The High Hay protects its eastern side. The Shire-folk regard Bucklanders as peculiar, and they are fond of boats."
   },
   {
    "id": "eriador-tookland",
@@ -1089,18 +1255,23 @@
     0.26936
    ],
    "positioning": "inferred",
-   "summary": "The country of the Took family around the Great Smials in the Green Hill Country.",
+   "summary": "The folkland of the Took family, south of the East Road near Hobbiton; nearly all Tooks still lived in it.",
    "sources": [
     {
      "work": "FR",
-     "ref": "Prologue 1 Concerning Hobbits"
+     "ref": "Prologue 3 Of the Ordering of the Shire"
     },
     {
      "work": "FR",
-     "ref": "Prologue 3 Of the Ordering of the Shire"
+     "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "position_note": "Placed at Tuckborough. The text puts Tookland in the Green Hill Country around Tuckborough, where the Thain's family lived."
+   "position_note": "Placed at Tuckborough. The text gives no bounds; the hobbits enter the Tookland after crossing the East Road south of Hobbiton.",
+   "details": "Frodo and his friends crossed into it south of Hobbiton and bent south-eastwards towards the Green Hill Country. In the Scouring the Tooks closely guarded it."
   }
  ],
  "features": {
@@ -1336,7 +1507,7 @@
      "name": "The Causeway",
      "kind": "causeway",
      "positioning": "inferred",
-     "note": "Short raised road from Maggot's farm to the ferry, schematic; the texts name the Causeway but give no bearings.",
+     "note": "Short raised road from the Ferry lane towards the Marish, schematic. The text puts the Causeway as a high-banked road striking from the Bridge above Stock round the north end of the Marish; Maggot's lane meets it after a mile or two.",
      "sources": [
       {
        "work": "FR",
@@ -1370,12 +1541,8 @@
      "name": "The High Hay",
      "kind": "hedge",
      "positioning": "inferred",
-     "note": "Schematic: a hedge from Haysend north to the river, bounding Buckland against the Old Forest; the real course is not given.",
+     "note": "Schematic. The text says the Hedge ran from Brandywine Bridge, in a big loop curving away from the river, to Haysend, well over twenty miles from end to end; the real course is not given.",
      "sources": [
-      {
-       "work": "FR",
-       "ref": "Prologue 1 Concerning Hobbits"
-      },
       {
        "work": "FR",
        "ref": "I.5 A Conspiracy Unmasked"
@@ -1419,14 +1586,13 @@
      "name": null,
      "kind": "path",
      "positioning": "inferred",
-     "note": "Path leading from Hay Gate into the Old Forest toward the Withywindle valley, schematic; the text says the Forest paths shifted and closed.",
+     "note": "Path leading from the tunnel under the Hedge to the Bonfire Glade and on, east and a little north, toward the Withywindle; schematic, since the text says the Forest paths shift.",
      "sources": [
       {
        "work": "FR",
        "ref": "I.6 The Old Forest"
       }
-     ],
-     "place_id": "eriador-hay-gate"
+     ]
     },
     "geometry": {
      "type": "LineString",
@@ -1461,7 +1627,7 @@
      "name": null,
      "kind": "valley",
      "positioning": "inferred",
-     "note": "Valley following the base Withywindle; the valley floor is the base river line.",
+     "note": "Valley following the base Withywindle; the valley floor is the base river line. The text has the river flow south-west through the midst of the Forest to join the Brandywine below Haysend.",
      "sources": [
       {
        "work": "FR",
@@ -1770,7 +1936,7 @@
      "name": null,
      "kind": "earthwork",
      "positioning": "inferred",
-     "note": "Schematic: the earthen wall and the gap at the northern end of the Barrow-downs where the party came out onto the road; the text mentions a gap and a dike but gives no coordinates.",
+     "note": "Schematic. The text gives two features: the north-gate gap in the hills between two huge standing stones like the pillars of a headless door, and, nearer the Road, a deep dike with a steep wall on the far side, crossed through a gap in the wall; it had once been the boundary of a kingdom.",
      "sources": [
       {
        "work": "FR",
@@ -1803,7 +1969,7 @@
      "name": "The Hedge of Bree",
      "kind": "hedge",
      "positioning": "inferred",
-     "note": "Schematic oval ring around Bree-hill; the text says a hedge and a ditch circled the village with gates on the Road, no dimensions.",
+     "note": "Schematic ring round Bree-hill. The text has a thick hedge on the inner side of the dike, running in more than half a circle from the hill and back to it on the west; the Road is barred by a great gate where it pierces the hedge, with another gate in the southern corner.",
      "sources": [
       {
        "work": "FR",
@@ -1949,7 +2115,7 @@
      "name": "The Dike of Bree",
      "kind": "dike",
      "positioning": "inferred",
-     "note": "Schematic oval outside the hedge; the text mentions a deep dike with the hedge, with no dimensions.",
+     "note": "Schematic. The text has a deep dike running in more than half a circle from the hill and back to it on the west; the Road crosses it by a causeway.",
      "sources": [
       {
        "work": "FR",
@@ -2095,7 +2261,7 @@
      "name": null,
      "kind": "ruin",
      "positioning": "inferred",
-     "note": "Schematic circle at the summit; the text says a ring of ancient broken stonework crowned the hill, no dimensions.",
+     "note": "Schematic circle at the summit. The text says the watch-tower Amon Sul was burned and broken, and only a tumbled ring remains, like a rough crown on the old hill's head.",
      "sources": [
       {
        "work": "FR",

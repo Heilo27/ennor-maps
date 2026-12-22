@@ -16,26 +16,27 @@ def fc(name):
 
 
 def places():
-    out = {f["properties"]["name"]: f["geometry"]["coordinates"] for f in fc("places")}
+    out = [(f["properties"]["name"], f["geometry"]["coordinates"], "base") for f in fc("places") if f["properties"].get("name")]
     gz = DATA / "gazetteer"
     if gz.exists():
-        for p in gz.glob("*.json"):
+        for p in sorted(gz.glob("*.json")):
             for pl in json.load(open(p)).get("places", []):
-                out.setdefault(pl["name"], pl["coords"])
+                if pl.get("name"):
+                    out.append((pl["name"], pl["coords"], pl["id"]))
     return out
 
 
 def cmd_place(q):
     q = q.lower()
-    for n, c in sorted(places().items()):
+    for n, c, src in sorted(places(), key=lambda r: (r[0], r[2])):
         if q in n.lower():
-            print(f"{n}: [{c[0]:.5f}, {c[1]:.5f}]")
+            print(f"{n}: [{c[0]:.5f}, {c[1]:.5f}]  {src}")
 
 
 def cmd_near(lon, lat, radius=25):
     p = Point(lon, lat)
     rows = []
-    for n, c in places().items():
+    for n, c, _ in places():
         d = miles(c, (lon, lat))
         if d <= radius:
             rows.append((d, "place", n, c))

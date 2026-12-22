@@ -11,7 +11,7 @@
     -3.42369
    ],
    "positioning": "canon-map",
-   "summary": "Capital of Gondor, a city of seven walled circles cut into the eastern spur of Mindolluin, crowned by the Citadel and the White Tower.",
+   "summary": "Capital of Gondor, the Guarded City, built on seven levels each delved into the hill, upon the out-thrust knee of Mindolluin, crowned by the Citadel and the White Tower.",
    "sources": [
     {
      "work": "RK",
@@ -24,21 +24,29 @@
     {
      "work": "App",
      "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "details": "Seven circles rise about one hundred feet apiece, each with its own wall and a gate. The gates are not aligned: the Great Gate in the outer wall faces east, the next faces half south, the next half north, and so on alternately, so the road zigzags upward. A rock spur like the keel of a ship divides every circle but the first. Founded as Minas Anor, the Tower of the Sun, and renamed after Minas Ithil fell. Rohirric name Mundburg.",
+   "details": "Each of the seven levels has its own wall and a gate. The gates are not in a line: the Great Gate in the City Wall is at the east point of the circuit, the next faces half south, the third half north, and so to and fro upwards, so the paved way turns this way and that across the face of the hill. Each time the way passes the line of the Great Gate it goes through an arched tunnel piercing a vast pier of rock that divides every circle but the first; the pier's edge is sharp as a ship-keel facing east, and it rises to the level of the topmost circle, where a battlement crowns it, seven hundred feet above the Gate. The White Tower is fifty fathoms from base to pinnacle, with the Steward's banner a thousand feet above the plain. Founded as Minas Anor, the Tower of the Sun, one of the two cities (with Minas Ithil) between which Isildur and Anárion founded Osgiliath; it was renamed Minas Tirith in the days of King Eärnur, who was crowned in TA 2043. Mundburg is the name used by the Rohirrim.",
    "events": [
     {
      "date": "TA 3019 Mar 9",
      "text": "Gandalf reaches the City."
     },
     {
+     "date": "TA 3019 Mar 13",
+     "text": "The Pelennor is overrun."
+    },
+    {
      "date": "TA 3019 Mar 14",
-     "text": "The Siege of Gondor begins as the Pelennor is overrun."
+     "text": "Minas Tirith is besieged."
     },
     {
      "date": "TA 3019 Mar 15",
-     "text": "The Witch-king breaks the Gate, Denethor dies, and the Battle of the Pelennor Fields is fought."
+     "text": "In the early hours the Witch-king breaks the Gates of the City, Denethor burns himself, and the Battle of the Pelennor Fields is fought."
     },
     {
      "date": "TA 3019 Mar 18",
@@ -73,14 +81,22 @@
     {
      "work": "RK",
      "ref": "V.6 The Battle of the Pelennor Fields"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "App",
+     "ref": "A.III Durin's Folk"
     }
    ],
    "position_note": "Placed on the east rim of the outermost circle, 0.55 mile from the Citadel centre; the circle radius is schematic, not measured from the texts.",
-   "details": "The text describes it as a tall gate of iron and steel, defended by towers. It was shattered on the morning of 15 March, TA 3019, by the ram Grond and the Witch-king.",
+   "details": "The gate has doors of iron and posts of steel; Gandalf and Pippin passed it at sunrise when its iron doors rolled back. In the early hours of 15 March, TA 3019, it was broken by the great ram Grond and the Lord of the Nazgûl rode in under the archway. Gates of mithril and steel were later made to replace it.",
    "events": [
     {
      "date": "TA 3019 Mar 15",
-     "text": "The Witch-king breaks the Gate."
+     "text": "The Witch-king breaks the Gate in the early hours."
     }
    ]
   },
@@ -106,7 +122,7 @@
     }
    ],
    "position_note": "Seventh and highest circle; centre of the schematic city on the base Minas Tirith point.",
-   "details": "A wall of the Citadel rises to a battlement on the prow facing east, from which the whole Pelennor can be seen. The Tower of Ecthelion stands within."
+   "details": "A towering bastion of rock rises from the rear of the court behind the Great Gate to the level of the topmost circle and is crowned by a battlement, from which the Citadel looks sheer down upon the Gate. The Citadel's own entrance looks eastward and is delved in the heart of the rock; a long lamp-lit slope runs up from it to the seventh gate, and so to the High Court and the Place of the Fountain before the White Tower."
   },
   {
    "id": "gondor-tower-of-ecthelion",
@@ -118,7 +134,7 @@
     -3.4236
    ],
    "positioning": "inferred",
-   "summary": "The White Tower, tall and slender, built by Ecthelion II; its pinnacle is the highest point in Minas Tirith.",
+   "summary": "The White Tower, tall and shapely, standing high within the topmost wall of Minas Tirith; its pinnacle is the highest point in the City.",
    "sources": [
     {
      "work": "RK",
@@ -127,10 +143,14 @@
     {
      "work": "RK",
      "ref": "V.4 The Siege of Gondor"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
    "position_note": "Inside the Citadel, a short way behind the Court of the Fountain from the east; offset is schematic.",
-   "details": "Reckoned at fifty fathoms from base to pinnacle in the texts, with a silver-capped pinnacle that shines. Also called the White Tower; its guard wears silver and sable.",
+   "details": "Seen from afar it glimmers like a spike of pearl and silver, and its pinnacle glitters as if wrought of crystals. It is fifty fathoms from base to pinnacle, with the banner of the Stewards a thousand feet above the plain. Calimehtar built the White Tower in Minas Anor in TA 1900, and Ecthelion I rebuilt it in 2698.",
    "alt_names": [
     "White Tower"
    ]
@@ -145,7 +165,7 @@
     -3.42369
    ],
    "positioning": "inferred",
-   "summary": "The paved court before the White Tower, with a fountain and the dead White Tree.",
+   "summary": "The white-paved court before the White Tower, with a fountain, a sward of bright green and the dead White Tree.",
    "sources": [
     {
      "work": "RK",
@@ -153,7 +173,7 @@
     }
    ],
    "position_note": "Within the Citadel, between the gate and the Tower; offset is schematic.",
-   "details": "Pippin sees it on his first day, with the Guards of the Citadel at the gate."
+   "details": "Gandalf and Pippin crossed it on arriving in the City, admitted past the guards of the Citadel gate. The fountain played in the morning sun, and the dead tree drooped over the pool in the midst of the sward."
   },
   {
    "id": "gondor-white-tree",
@@ -165,7 +185,7 @@
     -3.42365
    ],
    "positioning": "inferred",
-   "summary": "The dead White Tree of the Kings stood in the Court until Aragorn found a sapling on Mindolluin; later replanted.",
+   "summary": "The dead White Tree of the Kings stood in the Court of the Fountain until Aragorn found a sapling on Mindolluin; the new tree was planted in its place.",
    "sources": [
     {
      "work": "RK",
@@ -174,10 +194,24 @@
     {
      "work": "RK",
      "ref": "VI.5 The Steward and the King"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
    "position_note": "In the Court of the Fountain; offset schematic.",
-   "details": "The dead tree was removed with honour; the new sapling was planted in the Court after the crowning."
+   "details": "The tree died in TA 2872 and, no seedling being found, the dead tree was left standing. Aragorn found a sapling near the snow-line on Mindolluin; the withered tree was uprooted with reverence and laid to rest in the silence of Rath Dínen, and the new tree was planted in the court by the fountain.",
+   "events": [
+    {
+     "date": "TA 2872",
+     "text": "The White Tree dies and no seedling can be found; the Dead Tree is left standing."
+    },
+    {
+     "date": "TA 3019 Jun 25",
+     "text": "King Elessar finds the sapling of the White Tree."
+    }
+   ]
   },
   {
    "id": "gondor-tower-hall",
@@ -189,7 +223,7 @@
     -3.42369
    ],
    "positioning": "inferred",
-   "summary": "The great hall at the foot of the White Tower where the Steward's Seat stood.",
+   "summary": "The great hall beneath the White Tower, with the empty throne of the Kings and the Steward's chair at the foot of the dais.",
    "sources": [
     {
      "work": "RK",
@@ -200,8 +234,8 @@
      "ref": "V.4 The Siege of Gondor"
     }
    ],
-   "position_note": "At the foot of the Tower of Ecthelion; offset schematic.",
-   "details": "Denethor received Pippin and Gandalf here; the Steward sat on a black chair below the empty throne."
+   "position_note": "Beneath the White Tower, entered from the Court of the Fountain; offset schematic.",
+   "details": "Also called the Hall of the Tower and the Hall of the Kings. Reached by a long paved passage and a tall door of polished metal; black marble pillars bear a vaulted roof gleaming with dull gold, and statues of kings stand between them. At the far end a high throne under a marble canopy shaped like a crowned helm stands empty on a dais; a plain black stone chair for the Steward is at the foot of the dais. Denethor received Gandalf and Pippin here."
   },
   {
    "id": "gondor-houses-of-healing",
@@ -213,7 +247,7 @@
     -3.42465
    ],
    "positioning": "inferred",
-   "summary": "Group of buildings in the sixth circle where the wounded and sick were tended by the women of the City.",
+   "summary": "Fair houses in the sixth circle set apart for the sick, made ready for men hurt in the siege; the few women allowed to remain in the City, skilled in healing, tended them.",
    "sources": [
     {
      "work": "RK",
@@ -224,12 +258,12 @@
      "ref": "V.6 The Battle of the Pelennor Fields"
     }
    ],
-   "position_note": "In the sixth circle, south side, near the Citadel; offset schematic.",
-   "details": "Close to the Citadel, with gardens; Faramir, Éowyn and Merry were healed here after the battle. Aragorn healed the wounded with athelas.",
+   "position_note": "In the sixth circle near its southward wall, not far from the Citadel-gate (RK V.8); offset schematic.",
+   "details": "They stand not far from the Citadel-gate, in the sixth circle, near its southward wall, with a garden and greensward with trees, the only such place in the City. Faramir was carried there; after the battle Éowyn and Merry were brought there too, and Aragorn healed them and others with athelas.",
    "events": [
     {
      "date": "TA 3019 Mar 15",
-     "text": "The wounded are brought in after the battle."
+     "text": "Faramir is carried to the Houses of Healing in the morning; Éowyn and Merry are brought there after the battle."
     }
    ]
   },
@@ -243,19 +277,19 @@
     -3.42395
    ],
    "positioning": "inferred",
-   "summary": "The Silent Street, a winding road under the shadow of Mindolluin leading to the Hallows.",
+   "summary": "The Silent Street, a winding road down from the rear of the sixth circle to the narrow land under Mindolluin's precipice where the tombs of the Kings and Stewards stand.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.7 The Pyre of Denethor"
     },
     {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
     }
    ],
-   "position_note": "Behind the Citadel along the west flank; the text puts it beneath Mindolluin, not mapped.",
-   "details": "Denethor's house of the Stewards lies at its end. The Fen Hollen door gives access.",
+   "position_note": "Below the sixth circle on the Mindolluin side, in the narrow land under Mindolluin's precipice; offset schematic.",
+   "details": "It runs between pale domes, empty halls and images of men long dead, and ends at the House of the Stewards. Denethor took Faramir there and burned himself there.",
    "alt_names": [
     "Silent Street"
    ]
@@ -270,15 +304,15 @@
     -3.42369
    ],
    "positioning": "inferred",
-   "summary": "The Closed Door in the rear wall of the Citadel, opened only for funerals of the Kings and Stewards.",
+   "summary": "The Closed Door in the rearward wall of the sixth circle, kept shut save at times of funeral.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.7 The Pyre of Denethor"
     }
    ],
-   "position_note": "On the rear of the sixth circle, on the Mindolluin side; offset schematic.",
-   "details": "Gandalf and Pippin pass through it with Beregond and Denethor's men.",
+   "position_note": "In the rearward wall of the sixth circle, on the west side toward Mindolluin; offset schematic.",
+   "details": "Only the Lord of the City, or those bearing the token of the tombs, might use it. Beyond it a winding road descends to the narrow land under Mindolluin where the mansions of the dead Kings and Stewards stand; a porter kept a little house beside the way. Denethor, Pippin and the bearers of Faramir went through it first. Later Gandalf and Pippin found it standing open with the porter slain.",
    "alt_names": [
     "Closed Door"
    ]
@@ -293,19 +327,19 @@
     -3.42369
    ],
    "positioning": "inferred",
-   "summary": "The tombs of the Kings and Stewards, reached through Rath Dínen.",
+   "summary": "The place of the tombs of the Kings and Stewards, in the narrow land under Mindolluin, reached through Rath Dínen.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.7 The Pyre of Denethor"
     },
     {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
     }
    ],
    "position_note": "At the end of Rath Dínen in the shadow of Mindolluin; offset schematic.",
-   "details": "Denethor burned himself here on the Pyre.",
+   "details": "The House of the Stewards, under a great dome, is among them. Denethor burned himself there on a pyre with the wood and oil he had called for.",
    "events": [
     {
      "date": "TA 3019 Mar 15",
@@ -323,7 +357,7 @@
     -3.40836
    ],
    "positioning": "inferred",
-   "summary": "Great mountain at the eastern end of the White Mountains behind the City; the Tree grew on its slopes.",
+   "summary": "Great mountain where the White Mountains come to their end, behind the City; the City stands on its out-thrust knee.",
    "sources": [
     {
      "work": "RK",
@@ -331,11 +365,11 @@
     },
     {
      "work": "RK",
-     "ref": "VI.4 The Field of Cormallen"
+     "ref": "VI.5 The Steward and the King"
     }
    ],
-   "position_note": "Texts place it west of the City; offset is an estimate, the mountain being a massif of the Ered Nimrais.",
-   "details": "Snow on the summit is seen from the Pelennor. Aragorn finds the sapling of the White Tree on its high slopes."
+   "position_note": "The text puts the City on its out-thrust knee, so the mountain rises west of the City; offset is an estimate, the mountain being a massif of the Ered Nimrais.",
+   "details": "A narrow shoulder joins the Hill of Guard to the mountain mass, rising to the height of the fifth wall and hedged with ramparts to the precipice overhanging its western end; houses and domed tombs of former kings stand on it. Seen from the road at dawn it is a dark mass with deep purple shadows in its high glens and a tall face that whitens in the morning. A path from the southern feet of Mindolluin leads up to a high hallow below the snows, where Aragorn found the sapling of the White Tree."
   },
   {
    "id": "gondor-harlond",
@@ -346,8 +380,8 @@
     1.09149,
     -3.46562
    ],
-   "positioning": "text-derived",
-   "summary": "Quays on the Anduin south of the Pelennor where river-ships of Lebennin and Belfalas unload.",
+   "positioning": "inferred",
+   "summary": "Quays and landings on the Anduin below the south-east end of the Rammas Echor, for craft that came upstream from the southern fiefs.",
    "sources": [
     {
      "work": "RK",
@@ -355,15 +389,15 @@
     },
     {
      "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
+     "ref": "V.6 The Battle of the Pelennor Fields"
     },
     {
      "work": "RK",
-     "ref": "V.6 The Battle of the Pelennor Fields"
+     "ref": "V.9 The Last Debate"
     }
    ],
-   "position_note": "On the Anduin bank due south of the City at the river's nearest point to it, about 5 miles away.",
-   "details": "The southern end of the Rammas Echor reaches the river here. Aragorn's fleet came up from Pelargir and its ships landed at the Harlond.",
+   "position_note": "The text puts the Harlond at the nearest point of the Rammas Echor, little more than one league (about 3 miles) south-eastward of the City, at the river bend. The placed point is about 5 miles due south and does not satisfy that.",
+   "details": "The out-wall rises on the river brink where the Anduin bends sharply west, and the quays lie beneath it. The Harlond is forty-two leagues from Pelargir. The ships of Aragorn's fleet landed there.",
    "events": [
     {
      "date": "TA 3019 Mar 15",
@@ -381,7 +415,7 @@
     -3.38689
    ],
    "positioning": "inferred",
-   "summary": "Outer wall around the Pelennor fields, about ten leagues round.",
+   "summary": "Outer wall around the Pelennor fields, ten leagues or more round, built with great labour after Ithilien fell under the Enemy's shadow.",
    "sources": [
     {
      "work": "RK",
@@ -393,7 +427,7 @@
     }
    ],
    "position_note": "Label point on the northern wall; the ring itself is a schematic polygon in features.",
-   "details": "Furthest from the City Gate about four leagues, nearest about one league, per the texts; the wall was built after Ithilien was lost."
+   "details": "The wall ran from the mountains' feet and back again. At its furthest from the City Gate, about four leagues north-east, it has a guarded gate between embattled towers; at its nearest, about one league south-east, it rises on the Anduin's brink above the Harlond."
   },
   {
    "id": "gondor-causeway-forts",
@@ -405,8 +439,12 @@
     -3.36003
    ],
    "positioning": "inferred",
-   "summary": "Strongholds where the road to Osgiliath pierces the Rammas Echor; Faramir fell back here.",
+   "summary": "Fortified gate and towers where the road to Osgiliath pierces the Rammas Echor; Faramir fell back here.",
    "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
     {
      "work": "RK",
      "ref": "V.4 The Siege of Gondor"
@@ -416,8 +454,8 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the road to Osgiliath, about four leagues from the City where the Rammas Echor is furthest.",
-   "details": "Faramir's rearguard was overwhelmed after retreating from Osgiliath on 12 March.",
+   "position_note": "At the Rammas Echor's furthest point from the City, about four leagues north-east of the Great Gate on the road to Osgiliath (RK V.1).",
+   "details": "Wains of wounded men saved from the wreck of the Causeway Forts were brought to the City in the middle morning, with Gandalf riding as escort.",
    "events": [
     {
      "date": "TA 3019 Mar 12",
@@ -435,7 +473,7 @@
     -3.40617
    ],
    "positioning": "inferred",
-   "summary": "Wide fields between the City and the Rammas, with farmsteads and townlands.",
+   "summary": "Fenced fields between the City and the Rammas Echor, with farmsteads and townlands.",
    "sources": [
     {
      "work": "RK",
@@ -447,7 +485,7 @@
     }
    ],
    "position_note": "East of the City inside the Rammas Echor; the label point is approximate.",
-   "details": "The townlands of the City lie on the slope below it. Site of the Battle of the Pelennor Fields on 15 March.",
+   "details": "The townlands lie on long slopes and terraces falling to the deep levels of the Anduin. The Battle of the Pelennor Fields was fought here on 15 March.",
    "events": [
     {
      "date": "TA 3019 Mar 15",
@@ -465,8 +503,12 @@
     -3.32864
    ],
    "positioning": "text-derived",
-   "summary": "Ruined former capital of Gondor, its east and west halves divided by the Anduin and linked by a ruined bridge.",
+   "summary": "Ruined former chief city of Gondor, on either side of the Anduin, of which Gondor held only the near half in March 3019.",
    "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
     {
      "work": "RK",
      "ref": "V.4 The Siege of Gondor"
@@ -480,8 +522,8 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the Anduin; the base point is about 4 miles east of the lower river line, so snapped to it.",
-   "details": "Half-ruined, held by Faramir's men; The ruins stand on both banks of the Anduin.",
+   "position_note": "Text: in the middle of the great curve of the Anduin, east of the City (RK V.1). The base point is about 4 miles east of the lower river line, so snapped to it.",
+   "details": "The ruin lies on both banks of the Anduin. Gondor won it back in the youth of Denethor as an outpost, intending to rebuild the bridge. The Fell Riders won back the crossings less than a year before the war; Boromir drove the enemy back from the western shore, and Gondor held still the near half.",
    "events": [
     {
      "date": "TA 3019 Mar 11",
@@ -495,7 +537,7 @@
   },
   {
    "id": "gondor-osgiliath-bridge",
-   "name": "Bridge of Osgiliath",
+   "name": null,
    "kind": "bridge",
    "rank": 3,
    "coords": [
@@ -503,19 +545,27 @@
     -3.32601
    ],
    "positioning": "text-derived",
-   "summary": "Great bridge linking the east and west halves of Osgiliath, broken during the war.",
+   "summary": "The great stone bridge that once joined the two halves of Osgiliath, broken in TA 2475.",
    "sources": [
     {
      "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
+     "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "RK",
+     "ref": "V.9 The Last Debate"
     },
     {
      "work": "App",
      "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "At the middle of Osgiliath where the two halves face each other across the Anduin.",
-   "details": "The ruined bridge was fought over in March, with the east bank taken by the enemy."
+   "position_note": "At the middle of Osgiliath where the two halves face each other across the Anduin. The name is descriptive, not Tolkien's.",
+   "details": "The Gondorians intended to rebuild it when they recovered the ruin. In March 3019 the crossings were boats and ferries of the enemy."
   },
   {
    "id": "gondor-emyn-arnen",
@@ -527,15 +577,19 @@
     -3.57261
    ],
    "positioning": "canon-map",
-   "summary": "Hills of southern Ithilien south of Osgiliath, east of the Harlond.",
+   "summary": "Hills of South Ithilien about which the Anduin makes a wide knee below the Rammas Echor; Aragorn bade Faramir dwell there within sight of the City.",
    "sources": [
     {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
     },
     {
      "work": "RK",
      "ref": "VI.5 The Steward and the King"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
     }
    ]
   },
@@ -549,7 +603,7 @@
     -3.22487
    ],
    "positioning": "canon-map",
-   "summary": "First of the beacon-hills, seen from the City; last to answer.",
+   "summary": "First of the beacon-hills in Gandalf's list of those lit as he and Pippin rode to the City.",
    "sources": [
     {
      "work": "RK",
@@ -557,15 +611,14 @@
     },
     {
      "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
+     "ref": "V.5 The Ride of the Rohirrim"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
     }
    ],
-   "events": [
-    {
-     "date": "TA 3019 Mar 8",
-     "text": "The beacons are lit; the chain is kindled to Halifirien."
-    }
-   ]
+   "details": "Gandalf's list, running west from Amon Dîn, is Eilenach, Nardol, Erelas, Min-Rimmon, Calenhad and Halifirien. The Grey Wood lies under Amon Dîn; an enemy host was camped three miles west of Amon Dîn on the night of 13 March."
   },
   {
    "id": "gondor-eilenach",
@@ -577,7 +630,7 @@
     -3.19165
    ],
    "positioning": "canon-map",
-   "summary": "Beacon-hill in the Drúadan Forest.",
+   "summary": "Beacon-hill, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien.",
    "sources": [
     {
      "work": "RK",
@@ -585,7 +638,7 @@
     },
     {
      "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
+     "ref": "V.5 The Ride of the Rohirrim"
     }
    ]
   },
@@ -599,7 +652,7 @@
     -3.10716
    ],
    "positioning": "canon-map",
-   "summary": "The Fire-hill, third of the beacon-hills.",
+   "summary": "Third of the beacon-hills in Gandalf's list from Amon Dîn; the line of hills ran east and west from Nardol to Dîn.",
    "sources": [
     {
      "work": "RK",
@@ -608,6 +661,10 @@
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "RK",
+     "ref": "V.5 The Ride of the Rohirrim"
     }
    ]
   },
@@ -621,7 +678,7 @@
     -3.04737
    ],
    "positioning": "canon-map",
-   "summary": "Beacon-hill in Anórien.",
+   "summary": "Beacon-hill between Nardol and Min-Rimmon in the chain.",
    "sources": [
     {
      "work": "RK",
@@ -643,7 +700,7 @@
     -2.99589
    ],
    "positioning": "canon-map",
-   "summary": "Beacon-hill beneath which Théoden camped.",
+   "summary": "Beacon-hill under which Théoden's host camped on 12 March.",
    "sources": [
     {
      "work": "RK",
@@ -652,6 +709,10 @@
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
    "events": [
@@ -671,7 +732,7 @@
     -2.90507
    ],
    "positioning": "canon-map",
-   "summary": "Beacon-hill in the Firienwood region; the sixth.",
+   "summary": "Beacon-hill, the sixth in Gandalf's list from Amon Dîn and the first the Rohirrim passed after Halifirien.",
    "sources": [
     {
      "work": "RK",
@@ -693,7 +754,7 @@
     -2.88265
    ],
    "positioning": "canon-map",
-   "summary": "The last beacon-hill, on the borders of Rohan; a hallowed hill with the grave of Elendil.",
+   "summary": "The last beacon-hill, dark Halifirien on the borders of Rohan, with great oakwoods on the skirts of the hills beneath it.",
    "sources": [
     {
      "work": "RK",
@@ -715,7 +776,7 @@
     -2.87693
    ],
    "positioning": "canon-map",
-   "summary": "Northern province of Gondor along the south of the Wold, bordering Rohan.",
+   "summary": "Northern province of Gondor (Sunlending), through which the great road ran from the City to Rohan.",
    "sources": [
     {
      "work": "RK",
@@ -723,14 +784,22 @@
     },
     {
      "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
+     "ref": "V.4 The Siege of Gondor"
+    },
+    {
+     "work": "RK",
+     "ref": "V.5 The Ride of the Rohirrim"
     },
     {
      "work": "App",
      "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "details": "The beacon-hills run along its southern border; the Anórien road runs below the Ered Nimrais to Minas Tirith."
+   "details": "The road ran from the City through the townlands and out by the northward road. East Anórien holds the Drúadan Forest beside the great road. The isle of Cair Andros was fortified to defend Anórien, and an army from the Morannon passed into Anórien after taking it on 10 March."
   },
   {
    "id": "gondor-druadan-forest",
@@ -742,7 +811,7 @@
     -3.16
    ],
    "positioning": "text-derived",
-   "summary": "Ancient forest on the Eilenach side where the Drúedain, the Wild Men, still live.",
+   "summary": "Forest of long wooded ridges beside the great road in East Anórien, where a few of the ancient Wild Men (Woses, Púkel-men) still lurked.",
    "sources": [
     {
      "work": "RK",
@@ -750,11 +819,19 @@
     },
     {
      "work": "RK",
-     "ref": "V.3 The Muster of Rohan"
+     "ref": "VI.6 Many Partings"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "App",
+     "ref": "F The Languages and Peoples of the Third Age"
     }
    ],
-   "position_note": "In Anórien north-west of the City, by the Stonewain valley, passed by the Rohirrim.",
-   "details": "Théoden was met here by Ghân-buri-Ghân on 13 March.",
+   "position_note": "In East Anórien beside the great road, around Eilenach Beacon (RK V.5); the Stonewain Valley lies south of the camp there.",
+   "details": "Théoden's host bivouacked in the pine-woods about Eilenach Beacon on 13 March, and Ghân-buri-Ghân, headman of the Wild Men, met him there. After the war Aragorn gave the forest to Ghân-buri-Ghân and his folk for their own.",
    "events": [
     {
      "date": "TA 3019 Mar 13",
@@ -772,15 +849,15 @@
     -3.28
    ],
    "positioning": "inferred",
-   "summary": "Hidden valley by which the Wild Men guided the Rohirrim to the Pelennor.",
+   "summary": "Hidden valley by which the Wild Men guided the Rohirrim from the Eilenach camp toward the Grey Wood and the road to the City.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.5 The Ride of the Rohirrim"
     }
    ],
-   "position_note": "Valley between the Drúadan Forest and the Grey Wood leading to the City from the north-west.",
-   "details": "Ghân-buri-Ghân led them along an old forgotten path through it."
+   "position_note": "South of the Eilenach camp (RK V.5); it ends at the Grey Wood east of Amon Dîn. Not mapped; offset schematic.",
+   "details": "Ghân-buri-Ghân called it wide enough for four horses, narrow at its beginning and its end, and said a Wild Man could walk from the camp to Amon Dîn between sunrise and noon."
   },
   {
    "id": "gondor-grey-wood",
@@ -792,19 +869,27 @@
     -3.295
    ],
    "positioning": "inferred",
-   "summary": "Wood near the road east of the Stonewain Valley, where the Rohirrim assembled before the charge.",
+   "summary": "Wide grey thickets stretching east of Amon Dîn, masking a great gap in the line of hills where the forgotten wain-road runs down to the horse-way from the City.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.5 The Ride of the Rohirrim"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the north-west edge of the Pelennor near the road; base forest at the City.",
-   "details": "Reached on the night of 14 March.",
+   "position_note": "Text: east of Amon Dîn in the gap in the line of hills from Nardol to Dîn, about seven leagues from the wall of the townlands along the road (RK V.5). The placed point is near the City and does not satisfy that.",
+   "details": "The Rohirrim reached it late in the afternoon of 14 March, after the passage of the Stonewain Valley. Aragorn's company later came to the Grey Wood under Amon Dîn.",
    "events": [
     {
      "date": "TA 3019 Mar 14",
-     "text": "The Rohirrim reach the Grey Wood."
+     "text": "The Rohirrim led by the Wild Men come to the Grey Wood."
     }
    ]
   },
@@ -818,18 +903,14 @@
     -2.85
    ],
    "positioning": "inferred",
-   "summary": "Forest around Halifirien.",
+   "summary": "The Firienwood, through which the Rohirrim rode after Folde and the Fenmarch; great oakwoods climb the skirts of the hills under dark Halifirien.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
-    },
-    {
-     "work": "UT",
-     "ref": "Cirion and Eorl"
     }
    ],
-   "position_note": "Wood surrounding the foot of Halifirien on the Rohan border."
+   "position_note": "Under Halifirien on the Rohan–Gondor border; the text lists it on Théoden's road after the Fenmarch."
   },
   {
    "id": "gondor-lossarnach",
@@ -841,7 +922,7 @@
     -3.44998
    ],
    "positioning": "inferred",
-   "summary": "Fertile province of Gondor ruled by Forlong, a land of vales and flowers.",
+   "summary": "Province of the high vales of the mountain-borders, ruled by Forlong the Fat; its woods and fields are full of flowers in spring.",
    "sources": [
     {
      "work": "RK",
@@ -849,15 +930,11 @@
     },
     {
      "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
-    },
-    {
-     "work": "RK",
      "ref": "V.6 The Battle of the Pelennor Fields"
     }
    ],
    "position_note": "South-west of the City toward the Ered Nimrais, within a few leagues; the exact centre is not given.",
-   "details": "Its men came to the City's defence led by Forlong the Fat."
+   "details": "The road from the City leads to the vales of Tumladen and Lossarnach. Forlong, Lord of Lossarnach, came to the muster with two hundreds of axe-bearing men."
   },
   {
    "id": "gondor-lebennin",
@@ -869,7 +946,7 @@
     -3.95
    ],
    "positioning": "text-derived",
-   "summary": "Southern province of Gondor in the lower Anduin watershed, the land of the five rivers.",
+   "summary": "Southern province of Gondor between the mountains and the sea, fair, with five swift streams, whose folk are of mingled blood.",
    "sources": [
     {
      "work": "RK",
@@ -877,15 +954,11 @@
     },
     {
      "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
-    },
-    {
-     "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     }
    ],
-   "position_note": "Between the Sirith and the Gilrain, the land of the Five Rivers in Lebennin; centre inferred.",
-   "details": "Its rivers are the Erui, Sirith, Celos, Serni and Gilrain."
+   "position_note": "South of Lossarnach toward the sea; the text gives no more. Centre inferred.",
+   "details": "The rivers named in the texts are the Erui, the Celos and the Gilrain (at Linhir). Men of Lebennin and the Ethir gathered at Pelargir once the fleet was taken."
   },
   {
    "id": "gondor-ringlo-vale",
@@ -897,28 +970,29 @@
     -3.4739
    ],
    "positioning": "text-derived",
-   "summary": "Valley of the river Ringló in Lamedon, which Aragorn's company crossed.",
+   "summary": "Vale of the river Ringló, whose men came to the muster under Dervorin, son of their lord; Aragorn's company crossed the Ringló on 10 March.",
    "sources": [
     {
      "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
+     "ref": "V.1 Minas Tirith"
     },
     {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     },
     {
      "work": "App",
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "Valley of the river Ringló on the way to Lamedon; snapped to the river.",
+   "position_note": "On the river Ringló, which Aragorn crossed after the Ciril on the way to Linhir (RK V.9); snapped to the river.",
    "events": [
     {
      "date": "TA 3019 Mar 10",
      "text": "Aragorn crosses the Ringló."
     }
-   ]
+   ],
+   "details": "Three hundreds of men of Ringló Vale marched to the City."
   },
   {
    "id": "gondor-tarlangs-neck",
@@ -930,19 +1004,15 @@
     -3.1
    ],
    "positioning": "inferred",
-   "summary": "Narrow pass in the mountains, an old road between the Ered Nimrais and the south.",
+   "summary": "Pass the Company rode through into Lamedon after leaving Erech.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
-    },
-    {
-     "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
     }
    ],
-   "position_note": "Pass north of Calembel through the White Mountains; approximate.",
-   "details": "Aragorn's company took it after leaving the Stone of Erech."
+   "position_note": "On the Company's ride from Erech into Lamedon (RK V.2); no position is stated, approximate.",
+   "details": "The Company passed Tarlang's Neck and came into Lamedon."
   },
   {
    "id": "gondor-pelargir",
@@ -954,7 +1024,7 @@
     -4.26836
    ],
    "positioning": "canon-map",
-   "summary": "Great harbour town of Gondor on the Anduin, ancient and white.",
+   "summary": "Ancient haven of Gondor on the Anduin, the Númenórean haven above the delta, where the main fleet of the Corsairs of Umbar lay in March 3019.",
    "sources": [
     {
      "work": "RK",
@@ -962,14 +1032,18 @@
     },
     {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     },
     {
-     "work": "RK",
-     "ref": "V.6 The Battle of the Pelennor Fields"
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "Silm",
+     "ref": "Index of Names"
     }
    ],
-   "details": "Its quays held the Corsairs' ships until Aragorn captured the fleet on 13 March.",
+   "details": "Aragorn captured the fleet on 13 March and sailed the next morning for the Harlond, forty-two leagues up the river.",
    "events": [
     {
      "date": "TA 3019 Mar 13",
@@ -987,15 +1061,11 @@
     -4.19295
    ],
    "positioning": "canon-map",
-   "summary": "Town on the Gilrain, the crossing from Lebennin to Belfalas.",
+   "summary": "Town on the Gilrain, above the river's mouth; men of Lamedon contested the fords there with the folk of Umbar and Harad.",
    "sources": [
     {
      "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
-    },
-    {
-     "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     },
     {
      "work": "App",
@@ -1019,15 +1089,15 @@
     -4.62917
    ],
    "positioning": "inferred",
-   "summary": "The delta of the Anduin on the Bay of Belfalas.",
+   "summary": "The mighty delta of the Anduin.",
    "sources": [
     {
-     "work": "RK",
-     "ref": "V.2 The Passing of the Grey Company"
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
     },
     {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
     }
    ],
    "position_note": "The base point for the delta lies in the sea; label moved to the nearest land, about 4.8 miles away. The delta lies where the Anduin meets the Bay of Belfalas."
@@ -1042,18 +1112,22 @@
     -3.20069
    ],
    "positioning": "canon-map",
-   "summary": "Province of Gondor in the high vale on the Ciril and Ringló.",
+   "summary": "Province of Gondor in the White Mountains on the Ciril and Ringló; its lord was Angbor.",
    "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
     {
      "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
     },
     {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     }
    ],
-   "details": "Angbor of Lamedon rode to Minas Tirith's defence."
+   "details": "At the muster Lamedon sent only a few grim hillmen without a captain. Angbor, Lord of Lamedon, came up to Pelargir with all the horsemen he could muster and later rode before the southern host through Lossarnach."
   },
   {
    "id": "gondor-calembel",
@@ -1093,7 +1167,7 @@
     -2.86302
    ],
    "positioning": "canon-map",
-   "summary": "Hill in the vale of Morthond where the Stone of Erech stands.",
+   "summary": "Hill in the vale of the Morthond, on whose top stands the Stone of Erech.",
    "sources": [
     {
      "work": "RK",
@@ -1121,17 +1195,14 @@
     -2.8635
    ],
    "positioning": "canon-map",
-   "summary": "The black stone, brought from Númenor, on Erech hill where Isildur received the oaths of the Mountain-men.",
+   "summary": "Black stone on the top of the Hill of Erech, round as a great globe and the height of a man, half buried.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
-    },
-    {
-     "work": "UT",
-     "ref": "Cirion and Eorl"
     }
-   ]
+   ],
+   "details": "Lore says it was brought out of the ruin of Númenor and set there by Isildur at his landing; the King of the Mountains swore allegiance to Isildur upon it, and the Shadow-men gathered round it in times of fear."
   },
   {
    "id": "gondor-morthond-vale",
@@ -1143,14 +1214,19 @@
     -3.20623
    ],
    "positioning": "text-derived",
-   "summary": "Valley of the Morthond (Blackroot) running south from Erech.",
+   "summary": "Vale at the uprising of the Morthond, which made a great bay against the sheer southern faces of the mountains; the Company descended into it from the Paths of the Dead.",
    "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
     {
      "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "The Blackroot Vale, on the Morthond below Erech; snapped to the river."
+   "position_note": "At the uprising of the Morthond, where the Company came down from the mountains (RK V.2); snapped to the river.",
+   "details": "The Morthond is the long chill river that flows at last to the sea washing the walls of Dol Amroth. Duinhir led five hundred bowmen of the upland Blackroot Vale to the muster."
   },
   {
    "id": "gondor-dol-amroth",
@@ -1162,7 +1238,7 @@
     -4.18706
    ],
    "positioning": "canon-map",
-   "summary": "Seat of the Prince of Dol Amroth on the sea.",
+   "summary": "Castle of Prince Imrahil by the sea in the great fief of Belfalas.",
    "sources": [
     {
      "work": "RK",
@@ -1177,43 +1253,7 @@
      "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
     }
    ],
-   "details": "Prince Imrahil led its knights to the City."
-  },
-  {
-   "id": "gondor-edhellond",
-   "name": "Edhellond",
-   "kind": "harbour",
-   "rank": 3,
-   "coords": [
-    -1.24925,
-    -4.0459
-   ],
-   "positioning": "canon-map",
-   "summary": "Elven haven of Belfalas, the port of Nimrodel's departure.",
-   "sources": [
-    {
-     "work": "UT",
-     "ref": "Part Two IV The History of Galadriel and Celeborn"
-    }
-   ]
-  },
-  {
-   "id": "gondor-tolfalas",
-   "name": "Tolfalas",
-   "kind": "island",
-   "rank": 4,
-   "coords": [
-    -0.58575,
-    -4.96911
-   ],
-   "positioning": "canon-map",
-   "summary": "Island in the Bay of Belfalas near the Ethir.",
-   "sources": [
-    {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
-    }
-   ]
+   "details": "Imrahil came to the City with a company of knights and seven hundreds of men at arms, under a banner of the Ship and the Silver Swan."
   },
   {
    "id": "gondor-belfalas",
@@ -1225,15 +1265,15 @@
     -4.72941
    ],
    "positioning": "canon-map",
-   "summary": "Southern province of Gondor on the Bay of Belfalas.",
+   "summary": "Great fief of Gondor in the south, on the sea, with Prince Imrahil's castle of Dol Amroth.",
    "sources": [
-    {
-     "work": "App",
-     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
-    },
     {
      "work": "RK",
      "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
     }
    ]
   },
@@ -1247,21 +1287,22 @@
     -4.15
    ],
    "positioning": "inferred",
-   "summary": "Long-shore province of western Gondor.",
+   "summary": "Western coastal fief of Gondor, the Langstrand far away, whose lord was Golasgil.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.1 Minas Tirith"
     },
     {
-     "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
     }
    ],
-   "position_note": "West of Belfalas along the coast; texts name Langstrand but give no position.",
+   "position_note": "West of the City along the coast; the text names the Langstrand 'far away' but gives no position.",
    "alt_names": [
     "Langstrand"
-   ]
+   ],
+   "details": "Its men were hunters, herdsmen and men of little villages, scantily equipped except Golasgil's household. The Corsairs of Umbar raided its coasts as far as the Anfalas."
   },
   {
    "id": "gondor-pinnath-gelin",
@@ -1273,7 +1314,7 @@
     -3.1
    ],
    "positioning": "inferred",
-   "summary": "The Green Hills of Gondor, fief of Golasgil.",
+   "summary": "The Green Hills of Gondor, from which Hirluin the Fair brought three hundreds of green-clad men.",
    "sources": [
     {
      "work": "RK",
@@ -1281,10 +1322,17 @@
     },
     {
      "work": "RK",
-     "ref": "V.4 The Siege of Gondor"
+     "ref": "V.2 The Passing of the Grey Company"
+    },
+    {
+     "work": "RK",
+     "ref": "V.6 The Battle of the Pelennor Fields"
     }
    ],
-   "position_note": "Green hills west of Lamedon on the way to Anfalas."
+   "position_note": "West of Calembel: the sun went down behind Pinnath Gelin away in the west as the Company stood at Calembel (RK V.2).",
+   "alt_names": [
+    "Green Hills"
+   ]
   },
   {
    "id": "gondor-ithilien",
@@ -1296,7 +1344,7 @@
     -3.0
    ],
    "positioning": "inferred",
-   "summary": "Garden of Gondor east of the Anduin, overgrown since its abandonment.",
+   "summary": "Ithilien, the garden of Gondor, now desolate but still keeping a dishevelled dryad loveliness; its people fled west over the Anduin.",
    "sources": [
     {
      "work": "TT",
@@ -1316,7 +1364,7 @@
     }
    ],
    "position_note": "Land between the Anduin and the Ephel Dúath; the label point is only approximate.",
-   "details": "Herbs, cypress and fir; Sam cooked the rabbits in a hidden glade."
+   "details": "Small woods of fir, cedar and cypress with wide glades, and a wealth of sweet-smelling herbs and shrubs; falling streams halt in pools on their way down to the Anduin. Rangers of Gondor, descended from its former folk, still watch it."
   },
   {
    "id": "gondor-henneth-annun",
@@ -1328,7 +1376,7 @@
     -2.88428
    ],
    "positioning": "canon-map",
-   "summary": "Hidden cave behind a waterfall where Faramir's rangers shelter; the Window of the Sunset looks west.",
+   "summary": "Hidden refuge of Faramir's Rangers behind a thin veil of falling water, entered by a blindfolded path; its Window of the Sunset looks west.",
    "sources": [
     {
      "work": "TT",
@@ -1337,10 +1385,22 @@
     {
      "work": "TT",
      "ref": "IV.6 The Forbidden Pool"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "details": "The Window of the Sunset gives onto a waterfall plunging to a pool.",
+   "details": "It lies somewhat less than ten miles from the place where Faramir met the hobbits after the ambush. Workmen of old turned the stream's course and sent it down in a fall of doubled height, and all the ways into the cave were sealed save two: the passage by which the hobbits came, and the Window-curtain. The refuge was among those built by Túrin II, and was the longest guarded.",
    "events": [
+    {
+     "date": "TA 2901",
+     "text": "The secret refuge of Henneth Annûn is built."
+    },
     {
      "date": "TA 3019 Mar 7",
      "text": "Faramir takes Frodo to Henneth Annûn."
@@ -1361,14 +1421,14 @@
     -2.88428
    ],
    "positioning": "inferred",
-   "summary": "Rock window of Henneth Annûn behind the falls, looking out over the lands toward the Anduin.",
+   "summary": "The curtain of falling water at the mouth of Henneth Annûn, facing west; the setting sun breaks in its colours, and below it lies a deep bowl of rock.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.5 The Window on the West"
     }
    ],
-   "position_note": "At Henneth Annûn, looking west over the falls."
+   "position_note": "At the mouth of Henneth Annûn, which faces west; the lowlands and the Anduin lie that way."
   },
   {
    "id": "gondor-henneth-annun-pool",
@@ -1380,7 +1440,7 @@
     -2.88516
    ],
    "positioning": "inferred",
-   "summary": "Pool at the foot of the falls where Gollum fished.",
+   "summary": "Pool before the window of Henneth Annûn, with a stony wall at its end, where Gollum fished by night.",
    "sources": [
     {
      "work": "TT",
@@ -1403,14 +1463,19 @@
     -2.83
    ],
    "positioning": "inferred",
-   "summary": "Herb-rich bank in the Ithilien wood where Sam stewed the rabbits.",
+   "summary": "Sheltered place with a fern-brake below a bank, among cedar and cypress woods in the north of Ithilien, where Sam stewed Gollum's two rabbits with bay, thyme and sage.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "Texts place it in northern Ithilien in the herb-rich forest edge a day before Henneth Annûn; the position is a guess within the forest masses."
+   "position_note": "In the north marches of Ithilien, on the morning of 6 March by App B dates (Frodo left the Morannon at dusk on 5 March), the day before Faramir took them to Henneth Annûn on 7 March; position within the forest is a guess.",
+   "details": "Sam made a small fire in a hole cut in the turf at the foot of the bank, with fuel from a fallen cedar branch, and let the rabbits simmer close on an hour."
   },
   {
    "id": "gondor-cross-roads",
@@ -1422,19 +1487,23 @@
     -3.25705
    ],
    "positioning": "inferred",
-   "summary": "Great crossing of four roads where the king's statue stood.",
+   "summary": "Great meeting of four ways in a roofless ring of trees, with the statue of an old king.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.7 Journey to the Cross-roads"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "In Ithilien on the way from Osgiliath to the Morgul Road, a few leagues before the Morgul Vale; on the base road line.",
-   "details": "Frodo passes it on 10 March.",
+   "position_note": "Where the Morannon road, the Southward Road and the road from old Osgiliath meet, west of the Morgul road (TT IV.7); on the base road line.",
+   "details": "Behind Frodo and Sam lay the road to the Morannon, before them the road ran on south, the road from old Osgiliath came up from the west and crossed to run east, and the east road leads to Minas Morgul. Frodo reached it at sunset on 9 March and passed it on 10 March.",
    "events": [
     {
      "date": "TA 3019 Mar 10",
-     "text": "Frodo passes the Cross-roads."
+     "text": "Frodo passes the Cross-roads and sees the Morgul-host set forth."
     }
    ]
   },
@@ -1448,18 +1517,19 @@
     -3.25617
    ],
    "positioning": "inferred",
-   "summary": "Statue of an ancient king at the Cross-roads; its head was struck off and replaced by a crude stone.",
+   "summary": "Huge seated statue of an ancient king at the Cross-roads, its head struck off and replaced by a rough stone painted with a grinning face and one red eye.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.7 Journey to the Cross-roads"
     }
    ],
-   "position_note": "At the Cross-roads; offset schematic."
+   "position_note": "At the Cross-roads; offset schematic.",
+   "details": "Frodo found the old king's head rolled away by the roadside, bound about the brows with a trailing plant with white star-like flowers and with yellow stone-crop in its hair."
   },
   {
    "id": "gondor-morgul-vale-bridge",
-   "name": "Bridge over the Morgulduin",
+   "name": null,
    "kind": "bridge",
    "rank": 4,
    "coords": [
@@ -1467,18 +1537,25 @@
     -3.2683
    ],
    "positioning": "inferred",
-   "summary": "Bridge on the road at the entrance of the Morgul Vale.",
+   "summary": "The white bridge on the road in the midst of the Morgul Vale, over the Morgulduin, with flats of pale flowers on either bank.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.8 The Stairs of Cirith Ungol"
     },
     {
-     "work": "RK",
-     "ref": "VI.4 The Field of Cormallen"
+     "work": "App",
+     "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the Morgulduin where the road to Minas Morgul crosses at the vale's entrance; snapped to the river."
+   "position_note": "Where the road crosses the Morgulduin in the midst of the vale below Minas Morgul (TT IV.8); snapped to the river. The name is descriptive, not Tolkien's.",
+   "details": "The Morgul-host crossed it on 10 March.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 10",
+     "text": "The Morgul-host sets forth over the bridge."
+    }
+   ]
   },
   {
    "id": "gondor-cair-andros",
@@ -1490,11 +1567,19 @@
     -3.05621
    ],
    "positioning": "canon-map",
-   "summary": "Island fortress in the Anduin north of Osgiliath.",
+   "summary": "The long isle in the Anduin northward of the City, shaped like a great ship with a high prow pointing north; fortified by Gondor to defend Anórien.",
    "sources": [
     {
      "work": "RK",
+     "ref": "V.4 The Siege of Gondor"
+    },
+    {
+     "work": "RK",
      "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
     },
     {
      "work": "App",
@@ -1506,7 +1591,8 @@
      "date": "TA 3019 Mar 10",
      "text": "Cair Andros is taken by the enemy."
     }
-   ]
+   ],
+   "details": "The name means Ship of Long-foam. Túrin II fortified it again. Faramir lay there the night before he rode to the City, and horses were kept on its western bank. An army from the Morannon took it on 10 March."
   },
   {
    "id": "gondor-field-of-cormallen",
@@ -1518,51 +1604,57 @@
     -2.99
    ],
    "positioning": "inferred",
-   "summary": "Field in Ithilien where the Host held the feast and honoured the Ring-bearers.",
+   "summary": "Field in Ithilien near Henneth Annûn where the host encamped and the Ring-bearers were honoured.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.4 The Field of Cormallen"
     },
     {
-     "work": "App",
-     "ref": "B The Tale of Years"
-    }
-   ],
-   "position_note": "In Ithilien near the Anduin north of Henneth Annûn; the position within Ithilien is a loose estimate.",
-   "events": [
-    {
-     "date": "TA 3019 Apr 8",
-     "text": "The Ring-bearers are honoured on the Field of Cormallen."
-    }
-   ]
-  },
-  {
-   "id": "gondor-crossings-of-poros",
-   "name": "Crossings of Poros",
-   "kind": "ford",
-   "rank": 4,
-   "coords": [
-    1.1991,
-    -4.64831
-   ],
-   "positioning": "text-derived",
-   "summary": "Fords of the river Poros on the southern way into Gondor.",
-   "sources": [
-    {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "VI.5 The Steward and the King"
     },
     {
      "work": "App",
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the Harad Road where it crosses the Poros; snapped to the river."
+   "position_note": "Near Henneth Annûn (RK VI.4), beyond Cair Andros as seen from the City (RK VI.5); the point within Ithilien is a loose estimate.",
+   "events": [
+    {
+     "date": "TA 3019 Apr 8",
+     "text": "The Ring-bearers are honoured on the Field of Cormallen."
+    }
+   ],
+   "details": "The stream from the falls of Henneth Annûn could be heard in the night from the camp. Cormallen is beyond Cair Andros from the City."
+  },
+  {
+   "id": "gondor-crossings-of-poros",
+   "name": null,
+   "kind": "ford",
+   "rank": 4,
+   "coords": [
+    1.1991,
+    -4.64831
+   ],
+   "positioning": "inferred",
+   "summary": "The crossings of the river Poros, where the Haradrim have crossed into Gondor.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ],
+   "position_note": "Placed on the base-map river Poros; the texts name the river but give no position for a crossing. The name is descriptive, not Tolkien's.",
+   "details": "Eärnil destroyed the army of Harad that had crossed the Poros in TA 1944; the Haradrim crossed it again in 2885, and in Túrin II's days there was much fighting along the Poros."
   },
   {
    "id": "gondor-harad-road-place",
-   "name": "Harad Road",
+   "name": "South Road",
    "kind": "landmark",
    "rank": 4,
    "coords": [
@@ -1570,18 +1662,14 @@
     -3.489
    ],
    "positioning": "inferred",
-   "summary": "The Harad Road from the Poros fords runs north to Minas Tirith.",
+   "summary": "The road by which the Captains of the Outlands come up to the Great Gate of Minas Tirith across the paved space where all ways to the City meet.",
    "sources": [
     {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
-    },
-    {
-     "work": "TT",
-     "ref": "IV.7 Journey to the Cross-roads"
+     "ref": "V.1 Minas Tirith"
     }
    ],
-   "position_note": "Southern road passing near the City; the label sits on the base road line."
+   "position_note": "Text: people at the Great Gate watched it southward, and Forlong came up it (RK V.1). The placed point lies south-west of the City and does not fit that."
   },
   {
    "id": "gondor-emyn-muil",
@@ -1593,7 +1681,7 @@
     -1.91058
    ],
    "positioning": "canon-map",
-   "summary": "Tangled hills east of the Anduin; Frodo and Sam descended their eastern face.",
+   "summary": "Bleak tumbled highlands on the far side of the Great River; Frodo and Sam toiled eastward through them and came down by a great cliff above the Dead Marshes.",
    "sources": [
     {
      "work": "TT",
@@ -1602,6 +1690,10 @@
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
+    },
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
     }
    ],
    "events": [
@@ -1613,7 +1705,8 @@
      "date": "TA 3019 Feb 29",
      "text": "Frodo descends from the Emyn Muil and meets Gollum."
     }
-   ]
+   ],
+   "details": "From the east edge the hills look out over the Dead Marshes and the Noman-lands to Cirith Gorgor and the Black Gate. The hills on the west of the Anduin ended in the East Wall of Rohan."
   },
   {
    "id": "gondor-emyn-muil-cliff",
@@ -1625,14 +1718,15 @@
     -2.07
    ],
    "positioning": "inferred",
-   "summary": "Cliff Frodo and Sam climbed down with Sam's rope and the gully below.",
+   "summary": "Great grey cliff, cut sheer as if by a knife stroke, that Frodo and Sam descended with Sam's rope of thirty ells (about eighteen fathoms), no more than Frodo's guess at its height.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.1 The Taming of Sméagol"
     }
    ],
-   "position_note": "East edge of the Emyn Muil above the Dead Marshes; read from the texts, not a map."
+   "position_note": "At the east edge of the Emyn Muil above the marshes (TT IV.1); not mapped.",
+   "details": "They worked down a gully along a rock-fault to the cliff, and the silken-grey Lórien rope in Sam's pack got them down."
   },
   {
    "id": "gondor-dead-marshes",
@@ -1644,14 +1738,18 @@
     -2.16351
    ],
    "positioning": "canon-map",
-   "summary": "Great fen east of the Emyn Muil where the dead faces lie beneath the pools.",
+   "summary": "Great fen east of the Emyn Muil where the faces of the dead lie beneath the pools.",
    "sources": [
     {
      "work": "TT",
      "ref": "IV.2 The Passage of the Marshes"
+    },
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
     }
    ],
-   "details": "Frodo crosses 1 to 2 March, with Gollum as guide.",
+   "details": "A battle was fought there long ago. Frodo crosses the marshes on 1 and 2 March with Gollum as guide.",
    "events": [
     {
      "date": "TA 3019 Mar 1",
@@ -1665,7 +1763,7 @@
   },
   {
    "id": "gondor-fords-of-gilrain",
-   "name": "Fords of Gilrain",
+   "name": null,
    "kind": "ford",
    "rank": 4,
    "coords": [
@@ -1673,37 +1771,18 @@
     -4.10625
    ],
    "positioning": "text-derived",
-   "summary": "Fords of the river Gilrain at Linhir, crossed on the road from Belfalas into Lebennin.",
+   "summary": "The fords of the Gilrain at Linhir, contested by the men of Lamedon against the folk of Umbar and Harad; Aragorn crossed into Lebennin on 11 March.",
    "sources": [
     {
      "work": "RK",
-     "ref": "V.5 The Ride of the Rohirrim"
+     "ref": "V.9 The Last Debate"
     },
     {
      "work": "App",
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "On the Gilrain near Linhir, snapped to the river line."
-  },
-  {
-   "id": "gondor-elendil-grave-halifirien",
-   "name": null,
-   "kind": "tomb",
-   "rank": 5,
-   "coords": [
-    0.02434,
-    -2.88
-   ],
-   "positioning": "inferred",
-   "summary": "Grave of Elendil on Halifirien (Amon Anwar), hallowed ground of Gondor and Rohan.",
-   "sources": [
-    {
-     "work": "UT",
-     "ref": "Cirion and Eorl"
-    }
-   ],
-   "position_note": "On the summit of Halifirien, per the texts; the offset from the beacon is schematic."
+   "position_note": "On the Gilrain at Linhir, above its mouth; snapped to the river line. The name is descriptive, not Tolkien's."
   },
   {
    "id": "gondor-nindalf",
@@ -1715,8 +1794,12 @@
     -2.50122
    ],
    "positioning": "canon-map",
-   "summary": "The Wetwang, a great fen north of the Dead Marshes by the Anduin.",
+   "summary": "The Wetwang, a wide region of sluggish fen below the Falls of Rauros where the Anduin becomes tortuous and divided and the Entwash flows in by many mouths.",
    "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    },
     {
      "work": "Maps",
      "ref": "Christopher Tolkien, map of Middle-earth in LOTR"
@@ -1733,14 +1816,19 @@
     -3.42369
    ],
    "positioning": "inferred",
-   "summary": "Gate into the Citadel guarded by the Guards in silver and sable.",
+   "summary": "Gate into the Citadel, guarded by tall men robed in black with high mithril helms winged with sea-birds, in the livery of the heirs of Elendil.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
     }
    ],
-   "position_note": "In the seventh wall; the texts describe its guard of the Citadel but give no bearing."
+   "position_note": "In the seventh wall, the gate before the Court of the Fountain; the texts give no bearing.",
+   "details": "The livery was a blossoming white tree under a silver crown and stars on a black surcoat. The Guards of Minas Tirith wore silver and sable on later state occasions."
   },
   {
    "id": "gondor-prow-battlement",
@@ -1752,7 +1840,7 @@
     -3.42356
    ],
    "positioning": "inferred",
-   "summary": "Battlement on the prow of the rock from which the Pelennor and the Anduin can be seen.",
+   "summary": "The great out-thrust battlement at the prow of the rock, from which the Citadel looks down upon the Gate and across the Pelennor to the Anduin.",
    "sources": [
     {
      "work": "RK",
@@ -1763,7 +1851,8 @@
      "ref": "V.4 The Siege of Gondor"
     }
    ],
-   "position_note": "On the east prow of the Citadel rock, where the keel ends; offset schematic."
+   "position_note": "At the top of the rock pier, at the level of the topmost circle, east of the Citadel; offset schematic.",
+   "details": "Beregond brought Pippin to an embrasure with a stone seat at its east end, from which they could see the great curve of Anduin, the river lying five leagues or so away."
   },
   {
    "id": "gondor-pelennor-townlands",
@@ -1775,14 +1864,14 @@
     -3.43771
    ],
    "positioning": "inferred",
-   "summary": "Fields and farmsteads of the Pelennor townlands.",
+   "summary": "Fair, fertile townlands of the Pelennor, with wide tilth, orchards and homesteads with oast, garner, fold and byre, and many rills running down to the Anduin.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.1 Minas Tirith"
     }
    ],
-   "position_note": "Texts say the townlands lie below the City on the Pelennor; the exact location is not given."
+   "position_note": "On the long slopes and terraces below the City falling to the Anduin (RK V.1); exact location not given."
   }
  ],
  "features": {
@@ -1795,7 +1884,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 1 of 7, radius 0.55 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 1 of 7, radius 0.55 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -2596,7 +2685,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 2 of 7, radius 0.47 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 2 of 7, radius 0.47 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -3391,7 +3480,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 3 of 7, radius 0.39 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 3 of 7, radius 0.39 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -4178,7 +4267,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 4 of 7, radius 0.31 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 4 of 7, radius 0.31 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -4965,7 +5054,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 5 of 7, radius 0.23 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 5 of 7, radius 0.23 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -5736,7 +5825,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 6 of 7, radius 0.15 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 6 of 7, radius 0.15 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -6491,7 +6580,7 @@
      "name": null,
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic circle 7 of 7, radius 0.07 mile about the base city point; Tolkien gives no radii, only about one hundred feet of rise per level.",
+     "note": "Schematic circle 7 of 7, radius 0.07 mile about the base city point; Tolkien gives no radii, only that the City has seven levels each with its wall and a gate.",
      "sources": [
       {
        "work": "RK",
@@ -7166,7 +7255,7 @@
      "name": null,
      "kind": "ridge",
      "positioning": "inferred",
-     "note": "Schematic: the rock spur like a ship's keel, running east from the Citadel to the outermost circle.",
+     "note": "Schematic: the pier of rock whose edge is sharp as a ship-keel facing east, rising from behind the court of the Great Gate to the level of the topmost circle and dividing every circle but the first.",
      "sources": [
       {
        "work": "RK",
@@ -7206,7 +7295,7 @@
      "name": null,
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Schematic: road passing through the keel at the gate of circle 2.",
+     "note": "Schematic: where the road crosses the line of the Great Gate within circle 2, it passes through an arched tunnel piercing the rock pier.",
      "sources": [
       {
        "work": "RK",
@@ -7235,7 +7324,7 @@
      "name": null,
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Schematic: road passing through the keel at the gate of circle 3.",
+     "note": "Schematic: where the road crosses the line of the Great Gate within circle 3, it passes through an arched tunnel piercing the rock pier.",
      "sources": [
       {
        "work": "RK",
@@ -7264,7 +7353,7 @@
      "name": null,
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Schematic: road passing through the keel at the gate of circle 4.",
+     "note": "Schematic: where the road crosses the line of the Great Gate within circle 4, it passes through an arched tunnel piercing the rock pier.",
      "sources": [
       {
        "work": "RK",
@@ -7293,7 +7382,7 @@
      "name": null,
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Schematic: road passing through the keel at the gate of circle 5.",
+     "note": "Schematic: where the road crosses the line of the Great Gate within circle 5, it passes through an arched tunnel piercing the rock pier.",
      "sources": [
       {
        "work": "RK",
@@ -7322,7 +7411,7 @@
      "name": null,
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Schematic: road passing through the keel at the gate of circle 6.",
+     "note": "Schematic: where the road crosses the line of the Great Gate within circle 6, it passes through an arched tunnel piercing the rock pier.",
      "sources": [
       {
        "work": "RK",
@@ -7351,7 +7440,7 @@
      "name": "Rammas Echor",
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Schematic closed line about ten leagues round, furthest from the Great Gate about four leagues at the Osgiliath road, nearest about one league; the texts give about ten leagues round, which cannot be reconciled with these two distances, so the drawn ring is longer than that.",
+     "note": "Schematic closed line. The text gives a circuit of ten leagues or more, furthest from the City about four leagues north-east at the Osgiliath road and nearest about one league south-east at the Anduin; the drawn ring does not satisfy all three figures.",
      "sources": [
       {
        "work": "RK",
@@ -7425,7 +7514,7 @@
      "name": null,
      "kind": "causeway",
      "positioning": "text-derived",
-     "note": "Straight line from the Great Gate to Osgiliath via the Causeway Forts; the base road geometry is taken as the course.",
+     "note": "Straight line from the Great Gate to Osgiliath via the Causeway Forts; the text puts the Osgiliath road gate at the furthest point of the Rammas Echor, about four leagues north-east.",
      "sources": [
       {
        "work": "RK",
@@ -7459,10 +7548,10 @@
     "type": "Feature",
     "properties": {
      "id": "gondor-anorien-road",
-     "name": "Anórien road",
+     "name": null,
      "kind": "road",
      "positioning": "inferred",
-     "note": "Course follows the base road; texts name only the beacon-hills along the route and the Stonewain Valley.",
+     "note": "Course follows the base road; the texts call it the great road in East Anórien, the main horse-way from the City through Anórien, and the West Road, and name the beacon-hills along it and the Stonewain Valley.",
      "sources": [
       {
        "work": "RK",
@@ -7515,7 +7604,7 @@
      "name": null,
      "kind": "path",
      "positioning": "inferred",
-     "note": "Schematic: the line from the Emyn Muil foot to the slag-mounds before the Morannon; the texts give only the direction and the two days' march.",
+     "note": "Schematic: the line from the Emyn Muil foot to the slag-mounds before the Morannon; the texts give the crossing of the marshes on 1 to 2 March and the arrival at the slag-mounds on 4 March.",
      "sources": [
       {
        "work": "TT",
@@ -7524,6 +7613,10 @@
       {
        "work": "TT",
        "ref": "IV.3 The Black Gate is Closed"
+      },
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
       }
      ]
     },
@@ -7564,7 +7657,7 @@
      "name": null,
      "kind": "stream",
      "positioning": "inferred",
-     "note": "Stream from the falls at Henneth Annûn down to the Anduin; length and course are read from the base map line.",
+     "note": "Stream from the falls at Henneth Annûn down to the Anduin; length and course are read from the base map line. The text says its course was changed above the cave and sent down in a fall of doubled height.",
      "sources": [
       {
        "work": "TT",
@@ -7599,15 +7692,11 @@
     "type": "Feature",
     "properties": {
      "id": "gondor-harad-road",
-     "name": "Harad Road",
+     "name": null,
      "kind": "road",
      "positioning": "inferred",
-     "note": "Course follows the base road from Pelargir to Minas Tirith.",
+     "note": "Course follows the base road from Pelargir to Minas Tirith; the texts give no such road. They name only the South Road by which the Captains of the Outlands come to the Great Gate (RK V.1), and Aragorn came up by river.",
      "sources": [
-      {
-       "work": "RK",
-       "ref": "V.5 The Ride of the Rohirrim"
-      },
       {
        "work": "RK",
        "ref": "V.1 Minas Tirith"
