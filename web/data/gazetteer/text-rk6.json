@@ -8,8 +8,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.6767,
-    -3.2303
+    1.80421,
+    -3.21265
    ],
    "positioning": "inferred",
    "summary": "The narrow court inside the gate, on the lowest tier of the Tower. It was walled and battlemented. Sam found it strewn with dead orcs, and Frodo and Sam crossed it to escape through the gate.",
@@ -30,8 +30,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.67605,
-    -3.23008
+    1.8036,
+    -3.21241
    ],
    "positioning": "inferred",
    "summary": "The outer wall rose thirty feet from the path without a crack or ledge, topped by overhanging courses like inverted steps. Sam saw there was no hope of climbing it and that the gate was the only way.",
@@ -51,8 +51,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.67495,
-    -3.2296
+    1.80259,
+    -3.21191
    ],
    "positioning": "inferred",
    "summary": "The great door at the foot of the Tower, across the court from the gate. It stood half open with a dead orc on the threshold, and led to a wide echoing passage running back toward the mountain-side.",
@@ -71,8 +71,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.6751,
-    -3.2291
+    1.80288,
+    -3.21145
    ],
    "positioning": "inferred",
    "summary": "A dark opening in the right-hand wall of the great passage. It gave on an echoing winding stair that climbed to the roof of the third tier.",
@@ -91,8 +91,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    1.67536,
-    -3.22892
+    1.8032,
+    -3.2113
    ],
    "positioning": "inferred",
    "summary": "The echoing winding stair from the passage up to the flat roof of the third tier. Sam tried to count the steps but lost his reckoning after two hundred.",
@@ -112,8 +112,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.67595,
-    -3.22862
+    1.80389,
+    -3.21105
    ],
    "positioning": "inferred",
    "summary": "The flat roof of the third and highest tier. It was an open space about twenty yards across with a low parapet. From the east side Sam saw the plain of Mordor and the burning mountain; westward the view was blocked by the base of the turret.",
@@ -134,8 +134,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    1.67595,
-    -3.22862
+    1.80389,
+    -3.21105
    ],
    "positioning": "inferred",
    "summary": "A small domed chamber stood in the middle of the roof and covered the head of the stair. It had low doors facing east and west.",
@@ -155,8 +155,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.67584,
-    -3.22862
+    1.80378,
+    -3.21104
    ],
    "positioning": "inferred",
    "summary": "The turret door, open but dark, stood less than ten yards from the stair-chamber. The voices of Shagrat's and Snaga's orcs came from just within.",
@@ -176,8 +176,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22871
+    1.80345,
+    -3.21111
    ],
    "positioning": "inferred",
    "summary": "A narrow stairway wound up inside the round outer wall of the turret, dimly lit on the right hand. It stopped at the second storey.",
@@ -196,8 +196,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22866
+    1.80347,
+    -3.21107
    ],
    "positioning": "inferred",
    "summary": "A guttering torch stood above a door on the left. The door faced a window-slit that looked out westward, one of the red eyes seen from the tunnel's mouth below.",
@@ -217,8 +217,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22862
+    1.80348,
+    -3.21103
    ],
    "positioning": "inferred",
    "summary": "A window on this storey looked east. A torch burned above the door to a passage through the middle of the turret, and the stair stopped here. The passage had a low door on either side, both closed and locked.",
@@ -238,8 +238,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22858
+    1.80349,
+    -3.21099
    ],
    "positioning": "inferred",
    "summary": "The topmost chamber was reached only by a ladder and a trap-door in the roof of the passage. Sam climbed it. The orc Snaga fell back through it.",
@@ -258,8 +258,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22853
+    1.8035,
+    -3.21095
    ],
    "positioning": "inferred",
    "summary": "The topmost chamber was a large round room in the turret. A red lamp hung from the roof, and the westward window-slit was high and dark. Frodo lay on rags under the window.",
@@ -279,8 +279,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.67708,
-    -3.23077
+    1.80447,
+    -3.2131
    ],
    "positioning": "inferred",
    "summary": "A bastion of the cliff, fifty paces down the road from the gate. A swift bend round it took Frodo and Sam out of sight of the Tower.",
@@ -300,8 +300,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.67696,
-    -3.23156
+    1.80413,
+    -3.21383
    ],
    "positioning": "inferred",
    "summary": "A sharp eastward bend where the road came back into view of the Tower. The hobbits flitted across, and saw the Nazgûl on the battlement.",
@@ -321,8 +321,8 @@
    "kind": "pass",
    "rank": 8,
    "coords": [
-    1.67608,
-    -3.23741
+    1.80162,
+    -3.21923
    ],
    "positioning": "inferred",
    "summary": "A steep cutting between high rock-walls where the Tower road fell to join the Morgul-road at the way-meeting.",
@@ -342,8 +342,8 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    1.67906,
-    -3.24465
+    1.80271,
+    -3.22612
    ],
    "positioning": "inferred",
    "summary": "The bridge had a low parapet. Near the far end the slopes of the Morgai had risen almost to the level of the road, and the hobbits dropped over it from a height of no more than a dozen feet.",
@@ -363,8 +363,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.67958,
-    -3.24483
+    1.8032,
+    -3.22631
    ],
    "positioning": "inferred",
    "summary": "A tangle of long-thorned bushes on the Morgai slope below the bridge-end, where Frodo and Sam landed. It took them a struggle to break free.",
@@ -385,8 +385,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    1.67625,
-    -3.24285
+    1.80031,
+    -3.2243
    ],
    "positioning": "inferred",
    "summary": "A long stair cut in the rock led from the western bridge-end down to the valley's bottom. Patrols and messengers used it to reach the lesser posts and strongholds north between Cirith Ungol and Isenmouthe. The hobbits did not know of it.",
@@ -406,8 +406,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.678,
-    -3.239
+    1.80317,
+    -3.22081
    ],
    "positioning": "inferred",
    "summary": "In the great ravine's boulders Frodo took off the orc-mail and flung it away, and put on the elven-cloak over the orc-rag.",
@@ -427,8 +427,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.6778,
-    -3.234
+    1.80433,
+    -3.21614
    ],
    "positioning": "inferred",
    "summary": "The hobbits hid under a great boulder from a Black Rider, then stood and saw the peaks and ridges of the Ephel Dúath emerge against the grey sky as the wind from the living world drove back the clouds.",
@@ -454,8 +454,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.677,
-    -3.22275
+    1.80659,
+    -3.20564
    ],
    "positioning": "inferred",
    "summary": "A little falling streamlet that came out of the axe-cloven gully, crossed the path, and turned south to be lost in the dead stones. Its water was cool, bitter and oily.",
@@ -475,8 +475,8 @@
    "kind": "pool",
    "rank": 8,
    "coords": [
-    1.6775,
-    -3.194
+    1.81405,
+    -3.17902
    ],
    "positioning": "inferred",
    "summary": "Dark pools in the dry bed, fed by threads of water from higher up the valley. The only life in the western valley.",
@@ -496,8 +496,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.6776,
-    -3.21
+    1.81071,
+    -3.1938
    ],
    "positioning": "inferred",
    "summary": "Briars, scrubby trees, grey tussock-grass and withered moss clung in the glens of the Morgai and along the water-course. Flies marked with red eye-blotches and midges swarmed above them.",
@@ -517,8 +517,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.6788,
-    -3.1975
+    1.81499,
+    -3.18227
    ],
    "positioning": "inferred",
    "summary": "A curtain of brambles hanging over a low rock-face, where Frodo and Sam rested and Sam saw a white star over a tor of the Ephel Dúath.",
@@ -544,8 +544,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    1.6794,
-    -3.1962
+    1.81577,
+    -3.1811
    ],
    "positioning": "inferred",
    "summary": "The narrow shelving ravine in the Morgai that the hobbits climbed, ending in a sharp slope of screes and sliding stones. Above it the last living things gave up the struggle.",
@@ -565,8 +565,8 @@
    "kind": "pass",
    "rank": 7,
    "coords": [
-    1.68028,
-    -3.19646
+    1.81665,
+    -3.18138
    ],
    "positioning": "inferred",
    "summary": "A cleft between two dark crags on the crest of the Morgai. It looks out on the very edge of the last fence of Mordor, with a drop of some fifteen hundred feet to the inner plain.",
@@ -587,8 +587,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.68159,
-    -3.19646
+    1.81802,
+    -3.18143
    ],
    "positioning": "inferred",
    "summary": "A fall of some fifteen hundred feet from the Morgai cleft to the inner plain of Gorgoroth. Smokes trailed on the ground there and fumes leaked from fissures.",
@@ -608,8 +608,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.5875,
-    -2.75428
+    1.73384,
+    -2.78427
    ],
    "positioning": "inferred",
    "summary": "The broken steps of rock where the water-course ended, once the fall of a spring. Below them the trough had dwindled to a shelf in the faces of the Ephel Dúath.",
@@ -629,8 +629,8 @@
    "kind": "spring",
    "rank": 8,
    "coords": [
-    1.5876,
-    -2.75341
+    1.73384,
+    -2.78343
    ],
    "positioning": "inferred",
    "summary": "A tiny stream of dark water out of the hill-side that filled a little bare pool and then vanished under the barren stones. Sam filled the bottle here.",
@@ -656,8 +656,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.5877,
-    -2.75954
+    1.73465,
+    -2.78922
    ],
    "positioning": "inferred",
    "summary": "The hollow under an overhanging stone where the hobbits hid at dawn, from which they saw the dead end of the trough and the Isenmouthe beyond.",
@@ -677,8 +677,8 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    1.59383,
-    -2.74684
+    1.73949,
+    -2.77629
    ],
    "positioning": "inferred",
    "summary": "A high barren spur thrust eastward from the Ephel Dúath like a wall. Forts and towers stood on the out-thrust spurs and the road ran along a shelf cut in its side.",
@@ -698,8 +698,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.60522,
-    -2.7464
+    1.75097,
+    -2.77428
    ],
    "positioning": "inferred",
    "summary": "A narrow road with no wall or parapet; as it ran east the sheer drop from its brink grew deeper.",
@@ -719,8 +719,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.68758,
-    -2.7464
+    1.83264,
+    -2.7635
    ],
    "positioning": "inferred",
    "summary": "The cutting where the road-builders of old cut the rock sheer for many fathoms above the road, with a dark pit of gloom over the brink on the other side.",
@@ -740,8 +740,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.761,
-    -2.73828
+    1.90413,
+    -2.74593
    ],
    "positioning": "inferred",
    "summary": "The road before the gate of Udûn had a high kerb to guide troop-leaders in black night or fog, and was banked up some feet above the open land.",
@@ -761,8 +761,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.11,
-    -2.89
+    2.26088,
+    -2.95069
    ],
    "positioning": "inferred",
    "summary": "The point on the road to the Dark Tower where Orodruin lay almost due south on their right hand. Before it stretched a wide region of fuming, barren, ash-ridden land.",
@@ -788,8 +788,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.11263,
-    -2.89876
+    2.26366,
+    -2.96024
    ],
    "positioning": "inferred",
    "summary": "One of the many gaping fissures in the plain into which Sam threw the swords, shield, helmet and his cooking-pans.",
@@ -809,8 +809,8 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    2.11,
-    -2.91629
+    2.26161,
+    -2.97769
    ],
    "positioning": "inferred",
    "summary": "The plain was pocked with great holes, as if it had been smitten with bolts and huge slingstones while a soft mud; creeping from hiding to hiding was possible there.",
@@ -830,8 +830,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.105,
-    -3.0185
+    2.25617,
+    -3.08078
    ],
    "positioning": "inferred",
    "summary": "The Mountain's foot on the northern side, a little to the westward, where the long grey slopes were broken, not sheer; the place where Sam took up Frodo.",
@@ -851,8 +851,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.1048,
-    -3.0212
+    2.25555,
+    -3.0834
    ],
    "positioning": "inferred",
    "summary": "More than half way up the base of the Mountain, above the reeks, Sam laid Frodo down and first saw the road. The Mountain was less lofty than the passes of the Ephel Dúath.",
@@ -873,8 +873,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.1062,
-    -3.0245
+    2.25637,
+    -3.08697
    ],
    "positioning": "inferred",
    "summary": "A broad path paved with broken rubble and beaten ash, where Frodo turned east and for a moment saw the topmost tower of Barad-dûr.",
@@ -900,8 +900,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    2.27032,
-    -2.95523
+    2.41608,
+    -3.03943
    ],
    "positioning": "inferred",
    "summary": "A vast bridge of iron over a deep abyss, west of the huge western gate of the Dark Tower, from which Sauron's Road entered the plain.",
@@ -921,8 +921,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.1496,
-    -3.01327
+    2.29995,
+    -3.08555
    ],
    "positioning": "inferred",
    "summary": "For a league the road ran between two smoking chasms, then reached a long sloping causeway up the Mountain's eastern side.",
@@ -942,8 +942,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.14247,
-    -3.01664
+    2.29253,
+    -3.08729
    ],
    "positioning": "inferred",
    "summary": "A long sloping causeway that led up on to the Mountain's eastern side, from where the road turned and circled the cone from south to north.",
@@ -963,8 +963,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.13376,
-    -3.02076
+    2.28347,
+    -3.08942
    ],
    "positioning": "inferred",
    "summary": "Where the road after climbing eastward turned back on itself and went west, cut deep through a crag of old weathered stone. Many places on the road had crumbled or were crossed by gaping rents.",
@@ -984,8 +984,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.11836,
-    -3.02825
+    2.26745,
+    -3.09338
    ],
    "positioning": "inferred",
    "summary": "The dark threshold of the Sammath Naur, high on the cone, from which Sam saw Barad-dûr fall, the plain heave and the Nazgûl perish.",
@@ -1011,8 +1011,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    1.1985,
-    -2.88748
+    1.32872,
+    -2.88127
    ],
    "positioning": "inferred",
    "summary": "A beech-grove in Ithilien, scented with its fragrance, where Frodo and Sam slept and Gandalf told them the date, 8 April by the Shire-reckoning.",
@@ -1038,8 +1038,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    1.19763,
-    -2.89273
+    1.32785,
+    -2.88597
    ],
    "positioning": "inferred",
    "summary": "A long green lawn glowing in sunshine, bordered by stately dark-leaved trees laden with scarlet blossom, with a flowering-banked stream running down its length.",
@@ -1059,8 +1059,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.19675,
-    -2.89887
+    1.32697,
+    -2.89149
    ],
    "positioning": "inferred",
    "summary": "The greenwood at the foot of the lawn, entered by an opening where knights and guards stood, and an aisle of trees beside the singing stream leading out to the wide green land.",
@@ -1080,8 +1080,8 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    1.19237,
-    -2.90675
+    1.32244,
+    -2.8981
    ],
    "positioning": "inferred",
    "summary": "The wide green land where the host stood in glittering ranks and cried 'Long live the Halflings!'; the river and the isle lay beyond it to the west.",
@@ -1101,8 +1101,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.19412,
-    -2.90588
+    1.32427,
+    -2.89756
    ],
    "positioning": "inferred",
    "summary": "Three high-seats built of green turves; behind the right floated the white horse of Rohan, behind the left the silver swan-ship of Dol Amroth, and behind the highest in the midst the white tree under a crown and seven stars.",
@@ -1128,8 +1128,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    1.19588,
-    -2.9085
+    1.32614,
+    -2.90022
    ],
    "positioning": "inferred",
    "summary": "Pavilions made ready by the field for the feast; Frodo and Sam were dressed in a tent and sat at the King's table with Gandalf, Éomer and Imrahil.",
@@ -1149,8 +1149,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.19938,
-    -2.90062
+    1.32975,
+    -2.89348
    ],
    "positioning": "inferred",
    "summary": "Under these trees the Ring-bearers talked with Merry, Pippin, Gandalf, Gimli and Legolas of all that had befallen the Company since Parth Galen.",
@@ -1170,8 +1170,8 @@
    "kind": "harbour",
    "rank": 7,
    "coords": [
-    1.15825,
-    -2.94
+    1.28711,
+    -2.92378
    ],
    "positioning": "inferred",
    "summary": "The Captains of the West embarked here with all their men for Osgiliath.",
@@ -1191,8 +1191,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.21436,
-    -3.32864
+    1.303,
+    -3.30079
    ],
    "positioning": "text-derived",
    "summary": "The host stayed one day at Osgiliath before going on to the Pelennor.",
@@ -1212,8 +1212,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    1.10695,
-    -3.42369
+    1.18531,
+    -3.3835
    ],
    "positioning": "inferred",
    "summary": "The camp in the midst of the Pelennor fields on the Eve of May, within sight of the white towers under tall Mindolluin.",
@@ -1239,8 +1239,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.08557,
-    -3.42465
+    1.16441,
+    -3.38218
    ],
    "positioning": "inferred",
    "summary": "The garden where Faramir walked alone, warmed by the sun, and where he and Éowyn later walked and waited, looking east.",
@@ -1260,8 +1260,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.08487,
-    -3.42465
+    1.16373,
+    -3.3821
    ],
    "positioning": "inferred",
    "summary": "The Warden's window, which opens to the East; Éowyn gazes out of it. Her own window does not look eastward, and Faramir undertakes to have that amended.",
@@ -1281,8 +1281,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.0861,
-    -3.42465
+    1.16492,
+    -3.38223
    ],
    "positioning": "inferred",
    "summary": "The eastward walls of the garden, over which Faramir looks east, where all hopes have gone.",
@@ -1302,8 +1302,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.0854,
-    -3.42509
+    1.16415,
+    -3.38258
    ],
    "positioning": "inferred",
    "summary": "Grass and a green tree where Faramir and Éowyn sat together, now in silence, now in speech, on each day that followed.",
@@ -1323,8 +1323,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.0861,
-    -3.42447
+    1.16496,
+    -3.38206
    ],
    "positioning": "inferred",
    "summary": "A stretch of the City wall where Éowyn stood in white, where she and Faramir waited in the north wind on the fifth day, and where Faramir kissed her brow as the Shadow departed and the Sun was unveiled.",
@@ -1350,8 +1350,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.0861,
-    -3.42491
+    1.16486,
+    -3.38248
    ],
    "positioning": "inferred",
    "summary": "The height of the wall where Faramir kissed Éowyn in the sight of many, before they came down hand in hand to the Houses of Healing.",
@@ -1371,8 +1371,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.09053,
-    -3.42369
+    1.16942,
+    -3.38177
    ],
    "positioning": "inferred",
    "summary": "The place where the Captains of the West halted their host, line upon line, a furlong from the walls of Minas Tirith, on the morning of the crowning.",
@@ -1398,8 +1398,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.08917,
-    -3.42369
+    1.1681,
+    -3.38162
    ],
    "positioning": "inferred",
    "summary": "A barrier laid across the entrance in the place of the gates, guarded by men at arms in silver and black with long swords drawn; Faramir, Húrin Warden of the Keys, Éowyn and Elfhelm stood before it. Húrin thrust it back when the King came.",
@@ -1419,8 +1419,8 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    1.08996,
-    -3.42369
+    1.16887,
+    -3.38171
    ],
    "positioning": "inferred",
    "summary": "The open ground where the Dúnedain stepped out, Faramir surrendered the white rod and Aragorn was crowned by Gandalf, with crowds on either side of the Gate.",
@@ -1440,8 +1440,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.08391,
-    -3.4236
+    1.16303,
+    -3.38098
    ],
    "positioning": "inferred",
    "summary": "Where the withered White Tree was laid to rest, unburnt, with reverence.",
@@ -1461,8 +1461,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    1.08724,
-    -3.42457
+    1.16604,
+    -3.38227
    ],
    "positioning": "inferred",
    "summary": "A fair house in the City where the Companions of the Ring dwelt together with Gandalf and went to and fro as they wished.",
@@ -1482,8 +1482,8 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    1.06971,
-    -3.41493
+    1.15118,
+    -3.3711
    ],
    "positioning": "inferred",
    "summary": "The high hallow where only the kings had been wont to go, a high field below the snows. From it Aragorn and Gandalf saw the towers of the City far below, Emyn Muil and the glint of Rauros, and the River down to Pelargir.",
@@ -1503,8 +1503,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.06796,
-    -3.41274
+    1.14996,
+    -3.36881
    ],
    "positioning": "inferred",
    "summary": "The stony slope in the waste where a sapling of the line of Nimloth, three foot high, grew out of the very edge of the snow; Aragorn took it to the Citadel.",
@@ -1524,8 +1524,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.0,
-    -1.4
+    -2.02401,
+    -1.40889
    ],
    "positioning": "inferred",
    "summary": "The wood at the feet of the Misty Mountains out of which the company came at sundown on the sixth day since leaving the King, and where they overtook Saruman and Wormtongue.",
@@ -1545,8 +1545,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.08501,
-    -3.42369
+    1.16408,
+    -3.38119
    ],
    "positioning": "inferred",
    "summary": "Where Aragorn sat with Queen Arwen by the fountain, she singing a song of Valinor while the Tree grew and blossomed, when Frodo came to ask leave to go home.",
@@ -1566,8 +1566,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    1.08426,
-    -3.42351
+    1.16339,
+    -3.38093
    ],
    "positioning": "inferred",
    "summary": "The Great Hall of Feasts of Minas Tirith, where Éomer sat at table with the ladies of the City and afterwards sent for Gimli.",
@@ -1587,8 +1587,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.07409,
-    -3.18106
+    1.18141,
+    -3.13933
    ],
    "positioning": "inferred",
    "summary": "Where the funeral company of King Théoden heard drums in the hills though nothing could be seen, and Aragorn had the trumpets blown and his heralds proclaim the gift of the Forest of Drúadan to Ghân-buri-Ghân and his folk, to be their own for ever and closed to men without their leave.",
@@ -1608,8 +1608,8 @@
    "kind": "tomb",
    "rank": 6,
    "coords": [
-    -0.92433,
-    -2.4693
+    -0.96677,
+    -2.56343
    ],
    "positioning": "inferred",
    "summary": "The great mound raised over Théoden after the feast of his funeral, covered with green turves of grass and of white evermind. He lay in a house of stone with his arms and many other fair things. It was the eighth mound on the east-side of the Barrowfield; nine stood on the west-side, ending with Helm, and the east-side began with Fréaláf and ended with Théoden the latest.",
@@ -1630,8 +1630,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.92433,
-    -2.46955
+    -0.96676,
+    -2.56368
    ],
    "positioning": "inferred",
    "summary": "Where Merry stood and wept, and cried farewell to Théoden King when the Riders' song ended.",
@@ -1651,8 +1651,8 @@
    "kind": "hall",
    "rank": 7,
    "coords": [
-    -0.92521,
-    -2.47035
+    -0.96758,
+    -2.56467
    ],
    "positioning": "inferred",
    "summary": "The highest feast the Golden Hall had known since the days of its building: the funeral feast of Théoden, where Éowyn bore the cup to Éomer, the loremaster named the Lords of the Mark, Éomer was hailed King of the Mark, and Faramir and Éowyn were betrothed before all the guests.",
@@ -1672,8 +1672,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.93397,
-    -2.48799
+    -0.97552,
+    -2.5843
    ],
    "positioning": "inferred",
    "summary": "The hills near Edoras where Elrond and Arwen Evenstar spoke long together, unseen, at their last meeting, a parting that should endure beyond the ends of the world.",
@@ -1693,8 +1693,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.74423,
-    -2.09096
+    -1.76431,
+    -2.11954
    ],
    "positioning": "inferred",
    "summary": "The place where Aragorn's company rested two days after leaving Edoras. Legolas then redeemed his promise and went with Gimli to the Glittering Caves.",
@@ -1714,8 +1714,8 @@
    "kind": "landmark",
    "rank": 5,
    "coords": [
-    -1.74292,
-    -1.68437
+    -1.85724,
+    -1.72482
    ],
    "positioning": "text-derived",
    "summary": "The name Treebeard gives the Ent-made garden of Isengard: the stone-circle thrown down and removed, the land within made a garden filled with orchards and trees, a stream running through it, and a lake of clear water in the midst from which the Tower of Orthanc rises.",
@@ -1735,8 +1735,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.74511,
-    -1.68306
+    -1.85947,
+    -1.72375
    ],
    "positioning": "inferred",
    "summary": "A stream that ran through the new garden within the former ring of Isengard.",
@@ -1756,8 +1756,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.74073,
-    -1.68568
+    -1.85502,
+    -1.72588
    ],
    "positioning": "inferred",
    "summary": "Orchards and trees planted by the Ents over the land within the stone-circle.",
@@ -1777,8 +1777,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.74292,
-    -1.68875
+    -1.8568,
+    -1.72919
    ],
    "positioning": "inferred",
    "summary": "Where the travellers sat to look in wonder on the Ents' work, where once the old gates of Isengard had stood, with no living thing to be seen far or near until they heard Treebeard calling hoom-hom.",
@@ -1798,8 +1798,8 @@
    "kind": "tree",
    "rank": 7,
    "coords": [
-    -1.74292,
-    -1.68849
+    -1.85682,
+    -1.72893
    ],
    "positioning": "inferred",
    "summary": "Two tall trees like sentinels at the place of the old gates, marking the start of the green-bordered path to Orthanc.",
@@ -1819,8 +1819,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.74292,
-    -1.65808
+    -1.85993,
+    -1.6986
    ],
    "positioning": "inferred",
    "summary": "Where Treebeard was at work when his guests arrived; there was much still to be done.",
@@ -1840,8 +1840,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.7427,
-    -1.68437
+    -1.85703,
+    -1.72479
    ],
    "positioning": "inferred",
    "summary": "The tower, locked, whose two great black keys of intricate shape, joined by a ring of steel, passed through Quickbeam to Aragorn. Aragorn gave the whole valley to the Ents, to watch Orthanc and let none enter it without his leave.",
@@ -1861,8 +1861,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.75168,
-    -1.78513
+    -1.85525,
+    -1.82675
    ],
    "positioning": "inferred",
    "summary": "Where Aragorn parted from the hobbits, Celeborn and Galadriel, and the Lady bade him use well the days; as they looked back at sunset the falling Sun made his white mantle a flame and a green fire came from the Elfstone he held up.",
@@ -1882,8 +1882,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.0,
-    -1.4
+    -2.02401,
+    -1.40889
    ],
    "positioning": "inferred",
    "summary": "Where Gandalf's company met Saruman in rags with Wormtongue, whom he struck with his staff; Merry gave him a pouch of weed, and Saruman cursed that the Southfarthing might be short of leaf. He turned and went away towards the wood.",
@@ -1903,8 +1903,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -2.0,
-    -1.40438
+    -2.02544,
+    -1.41377
    ],
    "positioning": "inferred",
    "summary": "The wood climbing down from the hills at the feet of the Misty Mountains, which Saruman and Wormtongue entered after the meeting.",
@@ -1924,8 +1924,8 @@
    "kind": "ford",
    "rank": 7,
    "coords": [
-    -1.85098,
-    -1.13184
+    -1.8074,
+    -1.12563
    ],
    "positioning": "inferred",
    "summary": "The old ford where the travellers crossed the Swanfleet river in early September, east of the falls where it goes down suddenly into the lowlands.",
@@ -1945,8 +1945,8 @@
    "kind": "falls",
    "rank": 7,
    "coords": [
-    -1.87727,
-    -1.13184
+    -1.82899,
+    -1.12322
    ],
    "positioning": "inferred",
    "summary": "The falls where the Swanfleet goes down suddenly into the lowlands, west of the old ford.",
@@ -1966,8 +1966,8 @@
    "kind": "marsh",
    "rank": 7,
    "coords": [
-    -2.4,
-    -0.957
+    -2.24812,
+    -0.91304
    ],
    "positioning": "inferred",
    "summary": "The meres and eyots in the lowlands where the Swanfleet winds to the Greyflood, a land of reeds that countless swans made their home.",
@@ -1987,8 +1987,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    -1.45,
-    -0.71
+    -1.449,
+    -0.70464
    ],
    "positioning": "inferred",
    "summary": "Where the travellers tarried seven days; at morning they saw the Sun catch Caradhras, Celebdil and Fanuidhol through floating clouds. Here Celeborn and Galadriel and their folk turned east by the Redhorn Gate and the Dimrill Stair; a flash on the mist, when Galadriel held up her ring, was the last sight of them.",
@@ -2008,8 +2008,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.07943,
-    0.47704
+    -1.09408,
+    0.48564
    ],
    "positioning": "inferred",
    "summary": "The high moors from which the travellers came suddenly to the brink of the deep valley and saw far below the lamps shining in Elrond's house.",
@@ -2029,8 +2029,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -1.06708,
-    0.48983
+    -1.08032,
+    0.49874
    ],
    "positioning": "inferred",
    "summary": "A small room littered with papers, pens and pencils, with a small bright fire before which Bilbo sat, looking very old, peaceful and sleepy; here he gave Frodo his mithril-coat and Sting again, three books of lore, and the verse of the Road.",
@@ -2050,8 +2050,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.06717,
-    0.48965
+    -1.08044,
+    0.49855
    ],
    "positioning": "inferred",
    "summary": "Where Elrond wished Frodo a fair journey and said, for his ears alone, to look for Bilbo in the woods of the Shire about the time when the leaves are gold before they fall.",
@@ -2071,8 +2071,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.18996,
-    0.39762
+    -1.20632,
+    0.41032
    ],
    "positioning": "text-derived",
    "summary": "Where Frodo halted and would not at first ride into the stream, ill at ease on the sixth of October, the anniversary of the wound on Weathertop.",
@@ -2098,8 +2098,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.93074,
-    0.4045
+    -2.9328,
+    0.42863
    ],
    "positioning": "inferred",
    "summary": "The stretch of the Road where the long evening shadow of Weathertop lay dark; Frodo begged the others to hasten, would not look towards the hill, and rode through the shadow with head bowed and cloak drawn close.",
@@ -2119,8 +2119,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -3.58858,
-    0.4029
+    -3.57512,
+    0.29893
    ],
    "positioning": "inferred",
    "summary": "The Chetwood after the western wind and rain: the boughs almost bare, the yellow leaves whirling like birds, and a great curtain of rain hiding Bree-hill.",
@@ -2146,8 +2146,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.60474,
-    0.39966
+    -3.59078,
+    0.29357
    ],
    "positioning": "text-derived",
    "summary": "Locked fast against the evening; the Gate-keeper came out only after many calls, carrying a great cudgel, looked at them with fear and suspicion, and unlocked it when he saw Gandalf. Harry, the former Gate-keeper, was gone.",
@@ -2173,8 +2173,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60562,
-    0.40097
+    -3.59181,
+    0.29506
    ],
    "positioning": "inferred",
    "summary": "A long low hut newly built behind the roadside hedge, from which a number of men came out to stare at the travellers over the fence.",
@@ -2194,8 +2194,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60562,
-    0.40036
+    -3.59175,
+    0.2944
    ],
    "positioning": "text-derived",
    "summary": "The house of Bill Ferny, now empty: the hedge tattered and unkempt and every window boarded up, after Ferny and Harry Goatleaf joined the strangers and went off to live as robbers.",
@@ -2215,8 +2215,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.4
+    -3.59214,
+    0.29406
    ],
    "positioning": "text-derived",
    "summary": "The door of the Pony, outwardly unchanged, with lights behind red curtains in the lower windows, a bell to ring and a lamp over the step; Nob peeped through a crack, and Butterbur came out with a club.",
@@ -2236,8 +2236,8 @@
    "kind": "farm",
    "rank": 8,
    "coords": [
-    -3.60568,
-    0.4002
+    -3.5918,
+    0.29423
    ],
    "positioning": "inferred",
    "summary": "The stables where Gandalf's Shadowfax and the hobbits' ponies were put, and where Sam found his pony Bill, shaggy and lean but alive, come back of itself.",
@@ -2257,8 +2257,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.40004
+    -3.59214,
+    0.2941
    ],
    "positioning": "text-derived",
    "summary": "The parlour with its wood-fire, where Gandalf and the hobbits sat with Butterbur by candlelight after supper and learned the news of Bree.",
@@ -2278,8 +2278,8 @@
    "kind": "battlefield",
    "rank": 7,
    "coords": [
-    -3.60837,
-    0.40601
+    -3.59512,
+    0.30081
    ],
    "positioning": "inferred",
    "summary": "The fight in which strangers and outlaws attacked the town in the night, killed Mat Heathertoes, Rowlie Appledore, little Tom Pickthorn, Willie Banks and one of the Underhills from Staddle, and then retreated; Harry Goatleaf of the West-gate and Bill Ferny were believed to have let them in.",
@@ -2305,8 +2305,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -3.5696,
-    0.44267
+    -3.56092,
+    0.3458
    ],
    "positioning": "inferred",
    "summary": "The woods beyond Archet where the outlaws, among them Harry Goatleaf and Bill Ferny, hid after the fight, so that the road was unsafe and Bree kept watchers round the fence and men at the gates at night.",
@@ -2326,8 +2326,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.60837,
-    0.40601
+    -3.59512,
+    0.30081
    ],
    "positioning": "inferred",
    "summary": "The hedge and dike round Bree, watched night and day against the outlaws, with many men on the gates after dark and folk locking up early.",
@@ -2347,8 +2347,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.61564,
-    0.40271
+    -3.60229,
+    0.29804
    ],
    "positioning": "text-derived",
    "summary": "Where the Bree folk, in merrier mood, saw off Gandalf and the four hobbits on the rainy morning, Butterbur wishing them luck and hinting that all was not well in the Shire.",
@@ -2368,8 +2368,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.6508,
-    0.41138
+    -3.63913,
+    0.3112
    ],
    "positioning": "inferred",
    "summary": "Where Gandalf and the hobbits halted, half expecting Bombadil to greet them. There was a grey mist on the Barrow-downs southwards and a deep veil over the Old Forest far away; Frodo looked south wistfully.",
@@ -2389,8 +2389,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.6508,
-    0.41094
+    -3.63909,
+    0.31073
    ],
    "positioning": "inferred",
    "summary": "The green dike that runs beside the Road at the parting; Gandalf turned Shadowfax off the Road, leapt the dike and raced towards the Barrow-downs like a wind from the North to talk with Bombadil.",
@@ -2416,8 +2416,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.94728,
-    0.39085
+    -3.94491,
+    0.35621
    ],
    "positioning": "inferred",
    "summary": "One of the two great spiked gates that now closed the Bridge, with a notice forbidding admittance between sundown and sunrise.",
@@ -2443,8 +2443,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.94904,
-    0.39085
+    -3.94674,
+    0.3568
    ],
    "positioning": "inferred",
    "summary": "The Shire-side gate of the Bridge, with the guard-house behind it, through which the hobbits had to argue their way.",
@@ -2464,8 +2464,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.94904,
-    0.39103
+    -3.94674,
+    0.35698
    ],
    "positioning": "inferred",
    "summary": "A notice board forbidding passage of the Bridge after dark.",
@@ -2485,8 +2485,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -3.95079,
-    0.39085
+    -3.94856,
+    0.35739
    ],
    "positioning": "inferred",
    "summary": "A group of new houses, two storeys high with narrow straight-sided windows, bare, dimly lit and thoroughly un-Shirelike, built beside the Bridge.",
@@ -2506,8 +2506,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.95079,
-    0.39138
+    -3.94857,
+    0.35791
    ],
    "positioning": "inferred",
    "summary": "The larger of the new houses, from which Bill Ferny came to the door, flung the key at the travellers and was kicked in the rear by his own pony Bill. He was never heard of again. Merry says the Bridge Inn has been pulled down in its place.",
@@ -2533,8 +2533,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -3.94991,
-    0.39067
+    -3.94764,
+    0.35692
    ],
    "positioning": "text-derived",
    "summary": "A bare and ugly guard-house with a mean grate, upper rooms with rows of hard beds, and notices and Rules posted on every wall; Pippin broke Rule 4 by lighting a fire and was shown how the Shirriffs live.",
@@ -2554,8 +2554,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.09906,
-    -0.0098
+    -4.0764,
+    -0.01409
    ],
    "positioning": "text-derived",
    "summary": "The route by which the ruffians' lorry-loads of Shire goods were carried away out of the Southfarthing.",
@@ -2575,8 +2575,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.13741,
-    0.39059
+    -4.13786,
+    0.38823
    ],
    "positioning": "inferred",
    "summary": "A barrier across the Road at the village, with a large board saying NO ROAD and a gang of Shirriffs behind it, who arrest the travellers.",
@@ -2602,8 +2602,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -4.14355,
-    0.39059
+    -4.14403,
+    0.38888
    ],
    "positioning": "inferred",
    "summary": "A one-storeyed house of ugly pale bricks, badly laid, with narrow windows, where the travellers are held and a long bare table stands; they set out from it at ten the next morning bound for Bywater.",
@@ -2629,8 +2629,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.2627,
-    0.38281
+    -4.26307,
+    0.38498
    ],
    "positioning": "text-derived",
    "summary": "The place where the escort, tired and grumbling, gave up the march at three o'clock and left the hobbits to go on alone.",
@@ -2656,8 +2656,8 @@
    "kind": "hamlet",
    "rank": 7,
    "coords": [
-    -4.29536,
-    0.4088
+    -4.29576,
+    0.40993
    ],
    "positioning": "inferred",
    "summary": "A pleasant row of old hobbit-holes dug in the bank, deserted, their little gardens that once ran down to the water's edge rank with weeds.",
@@ -2683,8 +2683,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.29711,
-    0.40722
+    -4.29757,
+    0.40829
    ],
    "positioning": "inferred",
    "summary": "The avenue of trees that once lined the Hobbiton Road beside the Pool, now all felled.",
@@ -2704,8 +2704,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.33209,
-    0.4071
+    -4.33247,
+    0.40701
    ],
    "positioning": "inferred",
    "summary": "A tall chimney of brick pouring black smoke into the evening air, visible from Bywater far up the road to Bag End; it belongs to the new mill.",
@@ -2725,8 +2725,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -4.2974,
-    0.39792
+    -4.29806,
+    0.39896
    ],
    "positioning": "text-derived",
    "summary": "The inn with broken windows, lifeless, with half a dozen large ill-favoured, squint-eyed Men lounging against its wall; the ruffians fled up the Hobbiton Road blowing horns when the travellers charged.",
@@ -2752,8 +2752,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.2981,
-    0.39748
+    -4.29874,
+    0.3985
    ],
    "positioning": "inferred",
    "summary": "Where Merry stood and raised the Horn-cry of Buckland, shaking the air and rousing the hobbits to revolt.",
@@ -2779,8 +2779,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.2981,
-    0.3966
+    -4.29872,
+    0.39762
    ],
    "positioning": "inferred",
    "summary": "The fire lit in defiance of the Chief's rules and barriers across the road at each end of the village; most Shirriffs who met the lower barrier took off their feathers and joined the revolt.",
@@ -2806,8 +2806,8 @@
    "kind": "farm",
    "rank": 7,
    "coords": [
-    -4.29679,
-    0.39135
+    -4.29728,
+    0.39241
    ],
    "positioning": "inferred",
    "summary": "Farm reached by a lane running south from Bywater, with a wide yard and steps up to a large round door, where Mrs. Cotton, Rosie and Nibs stood with a hay-fork; Sam met Farmer Cotton and his sons Young Tom, Jolly and Nick at the lane's end.",
@@ -2833,8 +2833,8 @@
    "kind": "cave",
    "rank": 7,
    "coords": [
-    -4.67646,
-    0.26712
+    -4.67249,
+    0.25945
    ],
    "positioning": "inferred",
    "summary": "Old storage-tunnels turned into prisons for those who stood up to the ruffians; Will Whitfoot, Lobelia and Fredegar Bolger were held there.",
@@ -2860,8 +2860,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.4173,
-    0.3354
+    -4.41605,
+    0.33291
    ],
    "positioning": "text-derived",
    "summary": "Sheds built by the ruffians, one of several places around the Shire where they lodged; others lurked in Longbottom, by Sarn Ford and in the Woody End.",
@@ -2881,8 +2881,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.36274,
-    0.01237
+    -4.34257,
+    0.01182
    ],
    "positioning": "text-derived",
    "summary": "A body of ruffians lodged in the south of the Shire, in Longbottom and by Sarn Ford.",
@@ -2902,8 +2902,8 @@
    "kind": "village",
    "rank": 7,
    "coords": [
-    -4.2849,
-    0.26936
+    -4.28231,
+    0.27069
    ],
    "positioning": "text-derived",
    "summary": "Tuckborough and the Great Smials, from which the Tooks kept the ruffians out; Pippin rode there to raise them.",
@@ -2923,8 +2923,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.2981,
-    0.3888
+    -4.29852,
+    0.38981
    ],
    "positioning": "text-derived",
    "summary": "A stout barrier of upturned old farm-carts across the sunken lane, with hobbits lining the hedges above; waggons pushed out behind closed the way back.",
@@ -2950,8 +2950,8 @@
    "kind": "tomb",
    "rank": 7,
    "coords": [
-    -4.29722,
-    0.39011
+    -4.29768,
+    0.39115
    ],
    "positioning": "inferred",
    "summary": "A common grave on the hill-side for the nineteen hobbits killed; later marked with a great stone set up amid a garden.",
@@ -2971,8 +2971,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.30073,
-    0.39011
+    -4.30118,
+    0.39104
    ],
    "positioning": "text-derived",
    "summary": "Old sand-pit near the field where nearly seventy ruffians were buried; afterwards called the Battle Pit.",
@@ -2992,8 +2992,8 @@
    "kind": "mill",
    "rank": 7,
    "coords": [
-    -4.33209,
-    0.40728
+    -4.33246,
+    0.40719
    ],
    "positioning": "text-derived",
    "summary": "A great frowning brick building straddling the stream, fouling it with a steaming and stinking outflow, with a low wall at the mill-yard where Ted Sandyman lounged.",
@@ -3013,8 +3013,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.33152,
-    0.4136
+    -4.33169,
+    0.41355
    ],
    "positioning": "text-derived",
    "summary": "The Old Grange knocked down and replaced by rows of tarred sheds; the chestnuts gone, banks and hedgerows broken, and waggons standing in a field beaten bare of grass.",
@@ -3034,8 +3034,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.33108,
-    0.41728
+    -4.33113,
+    0.41726
    ],
    "positioning": "text-derived",
    "summary": "Bagshot Row, home of the Gaffer, destroyed and dug out as a sand and gravel quarry.",
@@ -3055,7 +3055,7 @@
    "kind": "tree",
    "rank": 7,
    "coords": [
-    -4.3302,
+    -4.3303,
     0.41571
    ],
    "positioning": "text-derived",
@@ -3103,7 +3103,7 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.33064,
+    -4.33065,
     0.4186
    ],
    "positioning": "inferred",
@@ -3130,8 +3130,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -4.0752,
-    0.49634
+    -4.07074,
+    0.48602
    ],
    "positioning": "inferred",
    "summary": "Hiding places in the hills of Scary where Fredegar Bolger led a band of rebels until the ruffians smoked them out.",
@@ -3151,8 +3151,8 @@
    "kind": "mine",
    "rank": 8,
    "coords": [
-    -4.06995,
-    0.49722
+    -4.06539,
+    0.48629
    ],
    "positioning": "inferred",
    "summary": "Old quarries where the ruffians hid great stores of goods, food and beer, found before Yule.",
@@ -3172,8 +3172,8 @@
    "kind": "village",
    "rank": 8,
    "coords": [
-    -4.58262,
-    0.05236
+    -4.566,
+    0.04533
    ],
    "positioning": "text-derived",
    "summary": "Lobelia retired here after her release and died the next spring, leaving her money for hobbits made homeless.",
@@ -3195,8 +3195,8 @@
    "kind": "hamlet",
    "rank": 7,
    "coords": [
-    -4.33108,
-    0.41702
+    -4.33114,
+    0.417
    ],
    "positioning": "inferred",
    "summary": "The restored row of brick-lined holes dug back into the Hill's southward face, where the Gaffer was restored to Number Three; also called Sharkey's End as a Bywater joke.",
@@ -3216,8 +3216,8 @@
    "kind": "stone",
    "rank": 7,
    "coords": [
-    -4.2627,
-    0.38281
+    -4.26307,
+    0.38498
    ],
    "positioning": "text-derived",
    "summary": "Where the remaining dust from Galadriel's box was cast in the air with a blessing, as near the centre of the Shire as no matter.",
@@ -3237,7 +3237,7 @@
    "kind": "tree",
    "rank": 6,
    "coords": [
-    -4.3302,
+    -4.33029,
     0.41597
    ],
    "positioning": "text-derived",
@@ -3264,8 +3264,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.32771,
-    0.4059
+    -4.32814,
+    0.40595
    ],
    "positioning": "inferred",
    "summary": "Young trees planted across the Shire, each with a grain of the dust in the soil.",
@@ -3285,8 +3285,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    -4.1,
-    0.33
+    -4.09895,
+    0.32452
    ],
    "positioning": "inferred",
    "summary": "The night camp of Frodo and Sam on the way to the Woody End.",
@@ -3312,8 +3312,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.1868,
-    0.29795
+    -4.18514,
+    0.30063
    ],
    "positioning": "inferred",
    "summary": "A ruined oak passed in the evening under the stars, after which the road turned down the hill between hazel-thickets.",
@@ -3333,8 +3333,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.18855,
-    0.29708
+    -4.18686,
+    0.29991
    ],
    "positioning": "inferred",
    "summary": "The tree at the beginning of the Woody End that Frodo hid behind when the first Black Rider came; to Sam now it seemed like a dream.",
@@ -3360,8 +3360,8 @@
    "kind": "glade",
    "rank": 6,
    "coords": [
-    -4.18987,
-    0.29664
+    -4.18817,
+    0.29959
    ],
    "positioning": "text-derived",
    "summary": "Gildor and many Elves, Elrond with Vilya, Galadriel on a white palfrey with Nenya, and Bilbo riding slowly behind on a small grey pony.",
@@ -3387,8 +3387,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -5.67679,
-    0.37819
+    -5.66478,
+    0.36631
    ],
    "positioning": "inferred",
    "summary": "The gates where Círdan the Shipwright, very tall, grey and old with eyes keen as stars, greeted the travellers with the words that all was now ready.",
@@ -3414,8 +3414,8 @@
    "kind": "harbour",
    "rank": 6,
    "coords": [
-    -5.67985,
-    0.37775
+    -5.66781,
+    0.36585
    ],
    "positioning": "text-derived",
    "summary": "A quay at the Grey Havens where Gandalf, wearing Narya openly, waited beside a great grey horse; Frodo kissed Merry, Pippin and Sam and went aboard, and the ship slipped away down the long grey firth.",
@@ -3435,8 +3435,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -5.68029,
-    0.37775
+    -5.66825,
+    0.36585
    ],
    "positioning": "inferred",
    "summary": "The shore where Sam watched the grey sea until the shadow on the waters was lost in the West, hearing the sigh and murmur of the waves.",
@@ -3483,8 +3483,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.2975,
-    0.4055
+    -4.29802,
+    0.40655
    ],
    "positioning": "inferred",
    "summary": "One of the ugly new houses the Chief's Men built, where the Gaffer lived after Bagshot Row was dug up, a short way up the road from Bywater.",
@@ -3522,24 +3522,24 @@
      "coordinates": [
       [
        [
-        1.67631,
-        -3.23065
+        1.80371,
+        -3.21295
        ],
        [
-        1.67709,
-        -3.23065
+        1.80452,
+        -3.21299
        ],
        [
-        1.67709,
-        -3.22995
+        1.80471,
+        -3.21234
        ],
        [
-        1.67631,
-        -3.22995
+        1.8039,
+        -3.2123
        ],
        [
-        1.67631,
-        -3.23065
+        1.80371,
+        -3.21295
        ]
       ]
      ]
@@ -3565,16 +3565,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.67495,
-       -3.2296
+       1.80259,
+       -3.21191
       ],
       [
-       1.6751,
-       -3.2291
+       1.80288,
+       -3.21145
       ],
       [
-       1.67418,
-       -3.22827
+       1.80216,
+       -3.21064
       ]
      ]
     }
@@ -3598,16 +3598,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.6751,
-       -3.2291
+       1.80288,
+       -3.21145
       ],
       [
-       1.67536,
-       -3.22892
+       1.8032,
+       -3.2113
       ],
       [
-       1.67595,
-       -3.22862
+       1.80389,
+       -3.21105
       ]
      ]
     }
@@ -3633,24 +3633,24 @@
      "coordinates": [
       [
        [
-        1.6759,
-        -3.22867
+        1.80383,
+        -3.21109
        ],
        [
-        1.676,
-        -3.22867
+        1.80393,
+        -3.2111
        ],
        [
-        1.676,
-        -3.22857
+        1.80396,
+        -3.21101
        ],
        [
-        1.6759,
-        -3.22857
+        1.80385,
+        -3.211
        ],
        [
-        1.6759,
-        -3.22867
+        1.80383,
+        -3.21109
        ]
       ]
      ]
@@ -3676,28 +3676,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.679,
-       -3.244
+       1.80283,
+       -3.22551
       ],
       [
-       1.6778,
-       -3.23
+       1.80543,
+       -3.21242
       ],
       [
-       1.6772,
-       -3.223
+       1.80673,
+       -3.20588
       ],
       [
-       1.6776,
-       -3.21
+       1.81071,
+       -3.1938
       ],
       [
-       1.6772,
-       -3.196
+       1.8135,
+       -3.18083
       ],
       [
-       1.6765,
-       -3.188
+       1.81371,
+       -3.1735
       ]
      ]
     }
@@ -3722,12 +3722,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.6773,
-       -3.2447
+       1.80088,
+       -3.22608
       ],
       [
-       1.6752,
-       -3.241
+       1.79973,
+       -3.22253
       ]
      ]
     }
@@ -3752,16 +3752,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.68904,
-       -3.19646
+       1.82577,
+       -3.18175
       ],
       [
-       1.69955,
-       -3.20697
+       1.83435,
+       -3.19196
       ],
       [
-       1.71357,
-       -3.22099
+       1.84496,
+       -3.20571
       ]
      ]
     }
@@ -3786,20 +3786,48 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.76227,
-       -2.73828
+       1.90539,
+       -2.74576
       ],
       [
-       1.94,
-       -2.79
+       1.95159,
+       -2.75464
       ],
       [
-       2.11,
-       -2.89
+       1.99793,
+       -2.77479
       ],
       [
-       2.2,
-       -2.93
+       2.04432,
+       -2.79523
+      ],
+      [
+       2.09078,
+       -2.81596
+      ],
+      [
+       2.1353,
+       -2.84874
+      ],
+      [
+       2.17749,
+       -2.88219
+      ],
+      [
+       2.21919,
+       -2.9163
+      ],
+      [
+       2.26088,
+       -2.95069
+      ],
+      [
+       2.30484,
+       -2.98073
+      ],
+      [
+       2.34881,
+       -3.011
       ]
      ]
     }
@@ -3824,16 +3852,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.112,
-       -3.027
+       2.26154,
+       -3.09073
       ],
       [
-       2.1135,
-       -3.0268
+       2.26301,
+       -3.09087
       ],
       [
-       2.11792,
-       -3.02825
+       2.26703,
+       -3.09328
       ]
      ]
     }
@@ -3858,12 +3886,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.11792,
-       -3.02825
+       2.26703,
+       -3.09328
       ],
       [
-       2.114835,
-       -3.030125
+       2.26376,
+       -3.09445
       ]
      ]
     }
@@ -3888,16 +3916,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.08198,
-       -3.42281
+       1.16133,
+       -3.38001
       ],
       [
-       1.07672,
-       -3.41931
+       1.15701,
+       -3.37607
       ],
       [
-       1.06971,
-       -3.41493
+       1.15118,
+       -3.3711
       ]
      ]
     }
@@ -3922,16 +3950,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.08943,
-       -3.42369
+       1.16835,
+       -3.38165
       ],
       [
-       1.08943,
-       -3.41055
+       1.17122,
+       -3.3689
       ],
       [
-       1.0955,
-       -3.378
+       1.18172,
+       -3.33735
       ]
      ]
     }
@@ -3957,88 +3985,88 @@
      "coordinates": [
       [
        [
-        -1.74292,
-        -1.67999
+        -1.85769,
+        -1.72045
        ],
        [
-        -1.74157,
-        -1.6802
+        -1.85638,
+        -1.72052
        ],
        [
-        -1.74034,
-        -1.68083
+        -1.85515,
+        -1.72101
        ],
        [
-        -1.73938,
-        -1.68179
+        -1.85413,
+        -1.72187
        ],
        [
-        -1.73875,
-        -1.68302
+        -1.8534,
+        -1.72302
        ],
        [
-        -1.73854,
-        -1.68437
+        -1.85307,
+        -1.72434
        ],
        [
-        -1.73875,
-        -1.68572
+        -1.85313,
+        -1.72571
        ],
        [
-        -1.73938,
-        -1.68695
+        -1.8536,
+        -1.727
        ],
        [
-        -1.74034,
-        -1.68791
+        -1.85442,
+        -1.72806
        ],
        [
-        -1.74157,
-        -1.68854
+        -1.85553,
+        -1.72883
        ],
        [
-        -1.74292,
-        -1.68875
+        -1.8568,
+        -1.72919
        ],
        [
-        -1.74427,
-        -1.68854
+        -1.8581,
+        -1.72913
        ],
        [
-        -1.7455,
-        -1.68791
+        -1.85934,
+        -1.72863
        ],
        [
-        -1.74646,
-        -1.68695
+        -1.86036,
+        -1.72778
        ],
        [
-        -1.74709,
-        -1.68572
+        -1.86108,
+        -1.72662
        ],
        [
-        -1.7473,
-        -1.68437
+        -1.86142,
+        -1.72529
        ],
        [
-        -1.74709,
-        -1.68302
+        -1.86136,
+        -1.72392
        ],
        [
-        -1.74646,
-        -1.68179
+        -1.86088,
+        -1.72262
        ],
        [
-        -1.7455,
-        -1.68083
+        -1.86007,
+        -1.72156
        ],
        [
-        -1.74427,
-        -1.6802
+        -1.85896,
+        -1.7208
        ],
        [
-        -1.74292,
-        -1.67999
+        -1.85769,
+        -1.72045
        ]
       ]
      ]
@@ -4065,64 +4093,64 @@
      "coordinates": [
       [
        [
-        -1.74292,
-        -1.68332
+        -1.85735,
+        -1.72377
        ],
        [
-        -1.74246,
-        -1.68342
+        -1.8569,
+        -1.72382
        ],
        [
-        -1.7421,
-        -1.68371
+        -1.85653,
+        -1.72407
        ],
        [
-        -1.74189,
-        -1.68414
+        -1.85629,
+        -1.72448
        ],
        [
-        -1.74189,
-        -1.6846
+        -1.85624,
+        -1.72494
        ],
        [
-        -1.7421,
-        -1.68503
+        -1.85639,
+        -1.72539
        ],
        [
-        -1.74246,
-        -1.68532
+        -1.85671,
+        -1.72571
        ],
        [
-        -1.74292,
-        -1.68542
+        -1.85714,
+        -1.72586
        ],
        [
-        -1.74338,
-        -1.68532
+        -1.85759,
+        -1.72582
        ],
        [
-        -1.74374,
-        -1.68503
+        -1.85796,
+        -1.72557
        ],
        [
-        -1.74395,
-        -1.6846
+        -1.8582,
+        -1.72516
        ],
        [
-        -1.74395,
-        -1.68414
+        -1.85825,
+        -1.7247
        ],
        [
-        -1.74374,
-        -1.68371
+        -1.85809,
+        -1.72425
        ],
        [
-        -1.74338,
-        -1.68342
+        -1.85778,
+        -1.72392
        ],
        [
-        -1.74292,
-        -1.68332
+        -1.85735,
+        -1.72377
        ]
       ]
      ]
@@ -4148,20 +4176,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.74292,
-       -1.68875
+       -1.8568,
+       -1.72919
       ],
       [
-       -1.74292,
-       -1.68744
+       -1.85693,
+       -1.72788
       ],
       [
-       -1.74292,
-       -1.68612
+       -1.85706,
+       -1.72656
       ],
       [
-       -1.74231,
-       -1.68437
+       -1.85666,
+       -1.72475
       ]
      ]
     }
@@ -4187,24 +4215,24 @@
      "coordinates": [
       [
        [
-        -4.29843,
-        0.40687
+        -4.2989,
+        0.40789
        ],
        [
-        -4.29229,
-        0.40687
+        -4.29277,
+        0.4081
        ],
        [
-        -4.29229,
-        0.40757
+        -4.29274,
+        0.4088
        ],
        [
-        -4.29843,
-        0.40757
+        -4.29887,
+        0.40859
        ],
        [
-        -4.29843,
-        0.40687
+        -4.2989,
+        0.40789
        ]
       ]
      ]
@@ -4230,16 +4258,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.2981,
-       0.39704
+       -4.29873,
+       0.39806
       ],
       [
-       -4.2974,
-       0.39441
+       -4.29797,
+       0.39545
       ],
       [
-       -4.29679,
-       0.39135
+       -4.29728,
+       0.39241
       ]
      ]
     }
@@ -4264,16 +4292,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.2981,
-       0.38757
+       -4.29849,
+       0.38858
       ],
       [
-       -4.2981,
-       0.3888
+       -4.29852,
+       0.38981
       ],
       [
-       -4.2981,
-       0.39055
+       -4.29857,
+       0.39157
       ]
      ]
     }
@@ -4298,16 +4326,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.29711,
-       0.40722
+       -4.29757,
+       0.40829
       ],
       [
-       -4.32508,
-       0.40634
+       -4.3255,
+       0.40648
       ],
       [
-       -4.32771,
-       0.40634
+       -4.32812,
+       0.40639
       ]
      ]
     }
@@ -4333,24 +4361,24 @@
      "coordinates": [
       [
        [
-        -4.33213,
-        0.41649
+        -4.3322,
+        0.41643
        ],
        [
-        -4.33003,
-        0.41649
+        -4.33011,
+        0.4165
        ],
        [
-        -4.33003,
-        0.41719
+        -4.33009,
+        0.4172
        ],
        [
-        -4.33213,
-        0.41719
+        -4.33218,
+        0.41714
        ],
        [
-        -4.33213,
-        0.41649
+        -4.3322,
+        0.41643
        ]
       ]
      ]
@@ -4380,16 +4408,32 @@
        0.41886
       ],
       [
-       -4.27,
-       0.36
+       -4.30075,
+       0.39037
       ],
       [
-       -4.10175,
-       0.33
+       -4.26977,
+       0.3619
       ],
       [
-       -4.1,
-       0.33
+       -4.22763,
+       0.35571
+      ],
+      [
+       -4.1854,
+       0.34768
+      ],
+      [
+       -4.14304,
+       0.33612
+      ],
+      [
+       -4.10071,
+       0.32468
+      ],
+      [
+       -4.09895,
+       0.32452
       ]
      ]
     }
@@ -4414,28 +4458,144 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.18943,
-       0.29664
+       -4.18773,
+       0.29955
       ],
       [
-       -4.4,
-       0.24
+       -4.22949,
+       0.2882
       ],
       [
-       -4.67558,
-       0.26028
+       -4.27121,
+       0.27564
       ],
       [
-       -5.00277,
-       0.26518
+       -4.31294,
+       0.26312
       ],
       [
-       -5.2006,
-       0.47288
+       -4.35468,
+       0.25064
       ],
       [
-       -5.6781,
-       0.37819
+       -4.39642,
+       0.23819
+      ],
+      [
+       -4.44235,
+       0.2404
+      ],
+      [
+       -4.48828,
+       0.24263
+      ],
+      [
+       -4.5342,
+       0.24488
+      ],
+      [
+       -4.58013,
+       0.24715
+      ],
+      [
+       -4.62585,
+       0.24975
+      ],
+      [
+       -4.67147,
+       0.25255
+      ],
+      [
+       -4.71782,
+       0.25262
+      ],
+      [
+       -4.76417,
+       0.2527
+      ],
+      [
+       -4.81048,
+       0.25288
+      ],
+      [
+       -4.85669,
+       0.25324
+      ],
+      [
+       -4.9029,
+       0.25361
+      ],
+      [
+       -4.9491,
+       0.25397
+      ],
+      [
+       -4.99531,
+       0.25434
+      ],
+      [
+       -5.02861,
+       0.2894
+      ],
+      [
+       -5.06188,
+       0.32444
+      ],
+      [
+       -5.09513,
+       0.35949
+      ],
+      [
+       -5.12824,
+       0.39452
+      ],
+      [
+       -5.1604,
+       0.42954
+      ],
+      [
+       -5.19261,
+       0.46455
+      ],
+      [
+       -5.23999,
+       0.45468
+      ],
+      [
+       -5.28736,
+       0.44481
+      ],
+      [
+       -5.3347,
+       0.43494
+      ],
+      [
+       -5.38204,
+       0.42509
+      ],
+      [
+       -5.42943,
+       0.41526
+      ],
+      [
+       -5.47682,
+       0.40544
+      ],
+      [
+       -5.5242,
+       0.39563
+      ],
+      [
+       -5.57151,
+       0.38583
+      ],
+      [
+       -5.61877,
+       0.37606
+      ],
+      [
+       -5.66608,
+       0.3663
       ]
      ]
     }
@@ -4460,28 +4620,136 @@
      "type": "LineString",
      "coordinates": [
       [
-       -5.6781,
-       0.37819
+       -5.66608,
+       0.3663
       ],
       [
-       -5.2006,
-       0.47288
+       -5.61877,
+       0.37606
       ],
       [
-       -4.5,
-       0.4
+       -5.57151,
+       0.38583
       ],
       [
-       -4.2981,
-       0.39617
+       -5.5242,
+       0.39563
       ],
       [
-       -4.2981,
-       0.39748
+       -5.47682,
+       0.40544
       ],
       [
-       -4.32771,
-       0.40634
+       -5.42943,
+       0.41526
+      ],
+      [
+       -5.38204,
+       0.42509
+      ],
+      [
+       -5.3347,
+       0.43494
+      ],
+      [
+       -5.28736,
+       0.44481
+      ],
+      [
+       -5.23999,
+       0.45468
+      ],
+      [
+       -5.19261,
+       0.46455
+      ],
+      [
+       -5.14647,
+       0.45988
+      ],
+      [
+       -5.10034,
+       0.45521
+      ],
+      [
+       -5.05422,
+       0.45054
+      ],
+      [
+       -5.00811,
+       0.44586
+      ],
+      [
+       -4.96201,
+       0.44119
+      ],
+      [
+       -4.91593,
+       0.43651
+      ],
+      [
+       -4.86986,
+       0.43184
+      ],
+      [
+       -4.8238,
+       0.42717
+      ],
+      [
+       -4.77769,
+       0.42255
+      ],
+      [
+       -4.73151,
+       0.41801
+      ],
+      [
+       -4.68534,
+       0.41348
+      ],
+      [
+       -4.63918,
+       0.40897
+      ],
+      [
+       -4.59299,
+       0.4045
+      ],
+      [
+       -4.54654,
+       0.40029
+      ],
+      [
+       -4.5001,
+       0.39609
+      ],
+      [
+       -4.45983,
+       0.39594
+      ],
+      [
+       -4.41955,
+       0.39579
+      ],
+      [
+       -4.37927,
+       0.39603
+      ],
+      [
+       -4.33899,
+       0.39661
+      ],
+      [
+       -4.29871,
+       0.39719
+      ],
+      [
+       -4.29874,
+       0.3985
+      ],
+      [
+       -4.32812,
+       0.40639
       ],
       [
        -4.33064,

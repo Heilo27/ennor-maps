@@ -16,6 +16,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 - Map coordinates are pseudo lon/lat: `lon = (x - 1,000,000 m) / 111,319.49` on the ME-GIS grid. They are not Earth coordinates.
 - One Tolkien mile is `1609.344 / 1.65` ME-GIS metres. The factor 1.65 calibrates the ME-GIS frame to the distances Tolkien states (Shire 40 leagues, Pelargir–Harlond 42 leagues by river, Edoras–Minas Tirith). `scripts/geo.py` holds the one copy of this rule; `scripts/lookup.py` applies it.
 - A league is 3 miles.
+- The map is the ME-GIS frame after a smooth displacement (the text-distance warp, at most 0.32 degrees) that fits the distances the books state between places, so positions are not on the raw ME-GIS grid. `scripts/warp.py` holds the field and `scripts/apply_warp.py` applies it; `build/scale/applied.json` records which field is in the data.
 
 ## Place
 

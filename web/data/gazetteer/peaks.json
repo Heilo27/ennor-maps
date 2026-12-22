@@ -12,8 +12,8 @@
       "kind": "peak",
       "rank": 3,
       "coords": [
-        -1.146,
-        -0.546
+        -1.23709,
+        -0.72527
       ],
       "positioning": "canon-map",
       "summary": "The Redhorn, northernmost of the three Mountains of Moria, with the Redhorn Gate beneath its far side. The Fellowship was driven back from its snows.",
@@ -37,8 +37,8 @@
       "kind": "peak",
       "rank": 3,
       "coords": [
-        -1.161,
-        -0.66
+        -1.23713,
+        -0.85672
       ],
       "positioning": "canon-map",
       "summary": "Silvertine, the white mountain above Moria, with the Doors of Durin in its western flank; on its summit Gandalf fought the Balrog.",
@@ -70,8 +70,8 @@
       "kind": "peak",
       "rank": 3,
       "coords": [
-        -1.1535,
-        -0.603
+        -1.23674,
+        -0.79189
       ],
       "positioning": "inferred",
       "position_note": "FR II.6 Lothlorien: standing high on the west side of the Dimrill Dale and looking north, Gandalf's company sees three white peaks in the order Celebdil, Fanuidhol, Caradhras, with Caradhras the furthest. The viewer faces north, so the order is nearest to furthest, south to north, which puts Fanuidhol between the other two. Placed at their midpoint. The base map label stands east of Caradhras, which cannot give this order from the dale's west side, so the text overrides it.",
@@ -99,8 +99,8 @@
       "kind": "peak",
       "rank": 4,
       "coords": [
-        -1.709,
-        -1.542
+        -1.81745,
+        -1.57923
       ],
       "positioning": "canon-map",
       "summary": "The last peak of the Misty Mountains, at the southern end of the range above the green roots where Nan Curunir opens towards Isengard.",
@@ -127,8 +127,8 @@
       "kind": "peak",
       "rank": 4,
       "coords": [
-        -0.54458,
-        2.28784
+        -0.52978,
+        2.29067
       ],
       "positioning": "canon-map",
       "summary": "The great mountain of the North where the goblins had their capital; the Hobbit's goblin hosts gathered beneath it before the Battle of Five Armies.",
@@ -154,8 +154,8 @@
       "kind": "peak",
       "rank": 6,
       "coords": [
-        -1.4,
-        2.25
+        -1.38996,
+        2.26917
       ],
       "positioning": "inferred",
       "position_note": "The Hobbit names the goblins of Mount Gram only, as Bullroarer's foes at the Battle of Green Fields in the Northfarthing. The text gives no location. Placed in the northern Misty Mountains near the base map's Angmar label because the goblins that came down on the Shire must have come from the northern range; this is a guess and the Angmar link rests on no passage in the five books on this machine.",
@@ -186,8 +186,8 @@
       "kind": "rock",
       "rank": 5,
       "coords": [
-        0.39628,
-        0.78626
+        0.32133,
+        0.69304
       ],
       "positioning": "inferred",
       "summary": "The great rock standing in the Anduin where Beorn's steps climb from the river, on which Gandalf and the company were set down by the eagles.",
@@ -211,8 +211,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        -2.93575,
-        0.44131
+        -2.94391,
+        0.46456
       ],
       "positioning": "canon-map",
       "summary": "Amon Sul, the old watch-hill of the Dunedain, crowned with the tumbled ring of its burned tower; the hobbits were attacked by the Ringwraiths on its western flank.",
@@ -234,8 +234,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        -5.2006,
-        0.46762
+        -5.19266,
+        0.4592
       ],
       "positioning": "canon-map",
       "position_note": "FR Prologue: the Tower Hills lie beyond the western marches of the Shire. Base map position kept, offset 0.6 mi south of the tower marker so the summit and the tower stay distinct.",
@@ -259,8 +259,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        -3.66598,
-        0.18642
+        -3.63837,
+        0.08844
       ],
       "positioning": "inferred",
       "position_note": "FR I.8 Fog on the Barrow-downs: Frodo passes between the two stones at the north gate, then goes east and steeply uphill to a round hill-top, which he climbed from the north, and facing south he sees the great barrow to his right, on the west. The hill-top is therefore just east of the barrow, which is already placed; this hill lies 0.2 mi east of it.",
@@ -282,8 +282,8 @@
       "kind": "peak",
       "rank": 4,
       "coords": [
-        0.704,
-        -2.277
+        0.72771,
+        -2.27661
       ],
       "positioning": "canon-map",
       "summary": "The Tindrock, a tall island of rock in the Anduin above the falls of Rauros, never trodden by man or beast.",
@@ -307,8 +307,8 @@
       "kind": "hill",
       "rank": 6,
       "coords": [
-        -0.37078,
-        -0.58014
+        -0.57077,
+        -0.58536
       ],
       "positioning": "canon-map",
       "summary": "The green hill in Lothlorien crowned with mallorn trees and the white elanor, where Aragorn plighted troth with Arwen.",
@@ -330,8 +330,8 @@
       "kind": "peak",
       "rank": 3,
       "coords": [
-        2.32974,
-        1.66052
+        2.26331,
+        1.57468
       ],
       "positioning": "canon-map",
       "summary": "The Lonely Mountain, whose southern spur ends in Ravenhill and whose great spurs reach south and east either side of the Front Gate.",
@@ -359,8 +359,8 @@
       "kind": "rock",
       "rank": 7,
       "coords": [
-        1.67536,
-        -3.22742
+        1.80361,
+        -3.2099
       ],
       "positioning": "inferred",
       "position_note": "RK VI.1 The Tower of Cirith Ungol: from the pass top, facing east, Sam sees the topmost horn of the Tower on the left hand of the Cleft, so the north side. TT IV.9: the Cleft has horns of rock on either side. Placed 0.35 mi north-north-east of the pass; the distance is a judgment.",
@@ -384,8 +384,8 @@
       "kind": "rock",
       "rank": 7,
       "coords": [
-        1.67363,
-        -3.23284
+        1.80034,
+        -3.21486
       ],
       "positioning": "inferred",
       "position_note": "TT IV.9: the Cleft has horns of rock darkling in the sky on either side. The north horn bears the tower (RK VI.1, left of the Cleft facing east), so the other horn is on the south side. Placed 0.3 mi south-south-west of the pass; the distance is a judgment.",
@@ -407,8 +407,8 @@
       "kind": "peak",
       "rank": 5,
       "coords": [
-        1.63975,
-        -3.30216
+        1.74687,
+        -3.27729
       ],
       "positioning": "inferred",
       "position_note": "RK VI.2 The Land of Shadow: in the trough between the Ephel Duath and the Morgai, the hobbits look west when the cloud lifts, and away to their left, southward, the peaks and high ridges of the great range appear. Facing west, left is south, so the peaks lie south-south-west along the range; placed 10 mi from the gully on bearing 205 as the first crest above the trough. Distance is a judgment.",
@@ -428,8 +428,8 @@
       "kind": "peak",
       "rank": 6,
       "coords": [
-        1.64375,
-        -3.1975
+        1.77852,
+        -3.18078
       ],
       "positioning": "inferred",
       "position_note": "RK VI.2 The Land of Shadow: after the second sleep Sam crawls from the bramble hiding place and sees, \"Far above the Ephel Dúath in the West\", a white star peeping among the cloud-wrack above a dark tor high up in the mountains. The viewer faces due west, so the tor lies due west of the hiding place [1.6788,-3.1975], 4 mi out, high in the range behind the pass ridge. The text gives no distance and no name; the 4 mi is a judgment.",
@@ -449,8 +449,8 @@
       "kind": "rock",
       "rank": 8,
       "coords": [
-        1.68028,
-        -3.19515
+        1.81681,
+        -3.18018
       ],
       "positioning": "inferred",
       "position_note": "RK VI.2: the hobbits climb to the Morgai crest and come to a cleft between two dark crags on the very edge of the last fence of Mordor, a camp lying barely a mile out into the plain below. The camp is already placed, so the cleft is taken as 1 mi west of it; the two crags stand north and south of the cleft, 0.15 mi each side.",
@@ -471,8 +471,8 @@
       "kind": "rock",
       "rank": 8,
       "coords": [
-        1.68028,
-        -3.19777
+        1.8165,
+        -3.18258
       ],
       "positioning": "inferred",
       "position_note": "Companion to the north crag. RK VI.2: a cleft between two dark crags, so the second crag lies on the far side of the cleft, here 0.15 mi south of it.",
@@ -492,8 +492,8 @@
       "kind": "hill",
       "rank": 6,
       "coords": [
-        1.66,
-        -2.737
+        1.80401,
+        -2.75807
       ],
       "positioning": "inferred",
       "position_note": "RK VI.2: at the head of the trough the water-course ends in broken steps, and out from the main range there sprang a high barren spur, thrusting eastward like a wall. Durthang stands high in the angle where the spur branches from the range, a few miles north, and the road turns east along a shelf in the spur, one or two miles from the hobbits. Crest placed on the line of the Isenmouthe, east of the road turn; the summit position along it is a judgment.",
@@ -513,8 +513,8 @@
       "kind": "hill",
       "rank": 6,
       "coords": [
-        1.79325,
-        -2.70879
+        1.93105,
+        -2.71251
       ],
       "positioning": "inferred",
       "position_note": "RK VI.3 Mount Doom: from a hollow near the Isenmouthe, whose wall is a furlong north, Sam looks north-east and sees a few miles away the foothills of the Ashen Mountains, behind them the misty northern heights, and south-east far off the Mountain. The sweep runs north, north-east, south-east, with the foothills at a few miles; placed 5 mi on bearing 45.",
@@ -536,8 +536,8 @@
       "kind": "peak",
       "rank": 5,
       "coords": [
-        1.87283,
-        -2.58187
+        1.98716,
+        -2.59448
       ],
       "positioning": "inferred",
       "position_note": "RK VI.3 Mount Doom: behind the foothills, farther north-east, the misty northern heights rise like a line of distant cloud. No distance is given; placed 22 mi on bearing 35 from the Isenmouthe, on the base map's Ered Lithui line, so the peaks stand well beyond the foothills.",
@@ -561,8 +561,8 @@
       "kind": "hill",
       "rank": 6,
       "coords": [
-        2.27514,
-        -2.91011
+        2.41879,
+        -2.99232
       ],
       "positioning": "inferred",
       "position_note": "RK VI.2: Barad-dur was reared far away upon a long spur of the Ashen Mountains thrust down from the North. The spur ends under the tower, so its summit is placed 5 mi north of it. The length is a judgment.",
@@ -582,8 +582,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        1.62815,
-        -2.47986
+        1.73286,
+        -2.51103
       ],
       "positioning": "inferred",
       "position_note": "TT IV.3: two sheer hills, black-boned and bare, are thrust forward from the mouth of Cirith Gorgor, and upon them stand the Teeth of Mordor. The north tower is placed already; the hill underlies it, 0.3 mi west.",
@@ -603,8 +603,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        1.62815,
-        -2.49388
+        1.73545,
+        -2.52508
       ],
       "positioning": "inferred",
       "position_note": "TT IV.3: the second of the two hills at the mouth of Cirith Gorgor, bearing the south tower. Placed 0.3 mi west of the tower marker.",
@@ -624,8 +624,8 @@
       "kind": "rock",
       "rank": 8,
       "coords": [
-        2.13376,
-        -3.02076
+        2.28347,
+        -3.08942
       ],
       "positioning": "inferred",
       "position_note": "RK VI.3: the road climbs eastward, bends back on itself at a sharp angle and goes west; 'There at the bend it was cut deep through a crag', where Gollum drops on Sam. The crag is the bend, so it shares the point of rk6-md-mountain-road-bend. The earlier note put it on a base-road vertex, but the nearest base road line is 2.2 mi away, so that claim was wrong. The bend's position along the Mountain is a judgment.",
@@ -645,8 +645,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        -3.12,
-        0.6
+        -3.15316,
+        0.59473
       ],
       "positioning": "inferred",
       "position_note": "The name occurs only in Appendix A, as the southern edge of the land north of the Great Road and as a bound of Rhudaur. Weathertop is one of these hills, so the summit sits on the range just north-west of Weathertop, inside the base-map label to its north-west.",
@@ -671,8 +671,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        -3.505,
-        1.14
+        -3.50706,
+        1.1565
       ],
       "positioning": "text-derived",
       "position_note": "The Silmarillion says Fornost stood upon the North Downs and the Appendices say Arvedui held out there after Fornost fell, so the summit is placed 2 mi north of Fornost rather than at the base-map label, which lies about 0.3 degrees to the north. Text wins over the label.",
@@ -699,8 +699,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        -4.25,
-        1.4
+        -4.21108,
+        1.40536
       ],
       "positioning": "inferred",
       "position_note": "The Appendices place the Hills of Evendim as the land from which the Host of the West came down upon the plain between Nenuial and the North Downs; the index gives the Elvish name Emyn Uial. No direction is stated, so the summit sits near the base-map label.",
@@ -723,8 +723,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        -4.3306,
-        0.4225
+        -4.33048,
+        0.42251
       ],
       "positioning": "inferred",
       "position_note": "Bag End is dug into the Hill above Hobbiton, with Bagshot Row just below. The summit is put 0.4 mi north of Bag End.",
@@ -747,8 +747,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        -4.1,
-        0.33
+        -4.09895,
+        0.32452
       ],
       "positioning": "inferred",
       "position_note": "FR I.3 says the road wound over the skirts of the Green Hills towards Woody End; the index calls the whole country the Green Hill Country. No bearing from Hobbiton is given, so the summit sits east of Hobbiton on the way to Woody End. Low confidence.",
@@ -771,8 +771,8 @@
       "kind": "peak",
       "rank": 4,
       "coords": [
-        -5.6,
-        1.4
+        -5.57565,
+        1.39072
       ],
       "positioning": "inferred",
       "position_note": "The Silmarillion puts Belegost north of Mount Dolmed, a great height in the eastern side of Ered Luin, which implies a summit inside the range. Its Third Age position is not given; the point sits on the range line at this latitude, north of the Gulf of Lune. Low confidence.",
@@ -793,8 +793,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        3.35,
-        1.72
+        3.28274,
+        1.65217
       ],
       "positioning": "inferred",
       "position_note": "The Iron Hills lie east of Erebor beyond the Running River, and Dáin was nearest of the Dwarf kin. No peak is named; this summit stands on the base-map range 80 mi east of the Mountain.",
@@ -819,8 +819,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.638,
-        -0.628
+        0.44641,
+        -0.69334
       ],
       "positioning": "text-derived",
       "position_note": "The Silmarillion says Sauron made his dwelling in a dark hill in the south of Mirkwood; the index glosses Dol Guldur as the Hill of Sorcery. The name Amon Lanc is not in any text read here. Placed at the base-map point of Dol Guldur.",
@@ -845,8 +845,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.58,
-        -1.4
+        0.44489,
+        -1.44111
       ],
       "positioning": "inferred",
       "position_note": "FR II.9 describes long formless brown slopes on the east bank, then bleak wolds before the Emyn Muil. The summit sits on the east bank about 12 mi from the river, between the base-map Brown Lands and Emyn Muil.",
@@ -867,8 +867,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.6,
-        -2.14
+        0.59247,
+        -2.1472
       ],
       "positioning": "inferred",
       "position_note": "In TT III.2 the Emyn Muil run north to south in two ridges, steep on the west side. Aragorn climbed to the crest of the first and tallest, coming from the Anduin, so it lies on the east side of the East Wall.",
@@ -889,8 +889,8 @@
       "kind": "peak",
       "rank": 5,
       "coords": [
-        0.19,
-        0.89
+        0.13698,
+        0.81318
       ],
       "positioning": "inferred",
       "position_note": "H VI puts the Lord of the Eagles on a lonely pinnacle at the eastern edge of the mountains. Placed beside wild-eagles-eyrie, which marks the shelf the Company was set on; this marks the pinnacle itself.",
@@ -911,8 +911,8 @@
       "kind": "pass",
       "rank": 5,
       "coords": [
-        -0.07657,
-        0.86796
+        -0.11644,
+        0.81458
       ],
       "positioning": "inferred",
       "position_note": "H IV gives no distance but places the pass directly above the goblin cave: the company sheltered 'high up in a narrow place' in the storm, then slept in a cave nearby and were taken down into the goblin tunnels. Placed at the base-map High Pass point, 1.0 mi from the cave (the High Pass cave); text-derived from the narrative sequence, no coordinates in the text. Previous point (-0.709, 0.556) was the Rivendell road crossing and has no basis in H IV.",
@@ -950,16 +950,24 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.67889,
-              -3.17793
+              1.81738,
+              -3.1644
             ],
             [
-              1.67431,
-              -3.2303
+              1.81128,
+              -3.18828
             ],
             [
-              1.66973,
-              -3.28267
+              1.80174,
+              -3.21253
+            ],
+            [
+              1.79222,
+              -3.23676
+            ],
+            [
+              1.78273,
+              -3.26098
             ]
           ]
         }
@@ -988,16 +996,24 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.68028,
-              -3.14389
+              1.82283,
+              -3.13333
             ],
             [
-              1.68028,
-              -3.19646
+              1.81974,
+              -3.15736
             ],
             [
-              1.68028,
-              -3.24903
+              1.81665,
+              -3.18138
+            ],
+            [
+              1.80999,
+              -3.20579
+            ],
+            [
+              1.80276,
+              -3.23026
             ]
           ]
         }
@@ -1022,16 +1038,24 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.57,
-              -2.737
+              1.71392,
+              -2.77051
             ],
             [
-              1.66,
-              -2.737
+              1.7595,
+              -2.76404
             ],
             [
-              1.7565,
-              -2.7395
+              1.80401,
+              -2.75807
+            ],
+            [
+              1.85193,
+              -2.75288
+            ],
+            [
+              1.89988,
+              -2.74772
             ]
           ]
         }
@@ -1056,16 +1080,28 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.8,
-              -2.51
+              1.90135,
+              -2.51369
             ],
             [
-              1.78,
-              -2.64
+              1.90354,
+              -2.5582
             ],
             [
-              1.768,
-              -2.7315
+              1.90568,
+              -2.6027
+            ],
+            [
+              1.90662,
+              -2.64654
+            ],
+            [
+              1.90836,
+              -2.69249
+            ],
+            [
+              1.90996,
+              -2.73833
             ]
           ]
         }
@@ -1090,16 +1126,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.27514,
-              -2.84878
+              2.41627,
+              -2.92807
             ],
             [
-              2.27514,
-              -2.91011
+              2.41753,
+              -2.9602
             ],
             [
-              2.27514,
-              -2.95392
+              2.41879,
+              -2.99232
+            ],
+            [
+              2.42059,
+              -3.03822
             ]
           ]
         }
@@ -1124,16 +1164,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.04018,
-              -1.83491
+              0.99705,
+              -1.88317
             ],
             [
-              1.04018,
-              -1.87
+              1.0051,
+              -1.91705
             ],
             [
-              1.04018,
-              -1.90509
+              1.01314,
+              -1.95092
             ]
           ]
         }
@@ -1162,16 +1202,308 @@
           "type": "LineString",
           "coordinates": [
             [
-              -0.326,
-              2.381
+              -0.31162,
+              2.37254
             ],
             [
-              1.399,
-              2.466
+              -0.26266,
+              2.37245
             ],
             [
-              3.351,
-              2.655
+              -0.21369,
+              2.37237
+            ],
+            [
+              -0.16487,
+              2.37229
+            ],
+            [
+              -0.11623,
+              2.37219
+            ],
+            [
+              -0.06758,
+              2.3721
+            ],
+            [
+              -0.01894,
+              2.37202
+            ],
+            [
+              0.0296,
+              2.372
+            ],
+            [
+              0.07796,
+              2.37206
+            ],
+            [
+              0.12632,
+              2.37213
+            ],
+            [
+              0.17468,
+              2.3722
+            ],
+            [
+              0.22297,
+              2.37235
+            ],
+            [
+              0.27111,
+              2.37266
+            ],
+            [
+              0.31926,
+              2.37297
+            ],
+            [
+              0.36741,
+              2.37329
+            ],
+            [
+              0.41552,
+              2.37369
+            ],
+            [
+              0.46352,
+              2.37431
+            ],
+            [
+              0.51153,
+              2.37493
+            ],
+            [
+              0.55954,
+              2.37555
+            ],
+            [
+              0.60753,
+              2.37625
+            ],
+            [
+              0.65546,
+              2.37719
+            ],
+            [
+              0.7034,
+              2.37814
+            ],
+            [
+              0.75133,
+              2.3791
+            ],
+            [
+              0.79927,
+              2.3801
+            ],
+            [
+              0.84719,
+              2.38138
+            ],
+            [
+              0.89511,
+              2.38266
+            ],
+            [
+              0.94304,
+              2.38395
+            ],
+            [
+              0.99097,
+              2.38526
+            ],
+            [
+              1.03894,
+              2.38686
+            ],
+            [
+              1.0869,
+              2.38845
+            ],
+            [
+              1.13487,
+              2.39005
+            ],
+            [
+              1.18285,
+              2.39166
+            ],
+            [
+              1.2309,
+              2.39354
+            ],
+            [
+              1.27896,
+              2.39542
+            ],
+            [
+              1.32701,
+              2.39729
+            ],
+            [
+              1.37507,
+              2.39917
+            ],
+            [
+              1.42284,
+              2.40366
+            ],
+            [
+              1.47062,
+              2.40815
+            ],
+            [
+              1.5184,
+              2.41264
+            ],
+            [
+              1.56619,
+              2.41713
+            ],
+            [
+              1.61411,
+              2.42176
+            ],
+            [
+              1.66206,
+              2.4264
+            ],
+            [
+              1.71001,
+              2.43104
+            ],
+            [
+              1.75796,
+              2.43567
+            ],
+            [
+              1.80604,
+              2.44033
+            ],
+            [
+              1.85415,
+              2.44499
+            ],
+            [
+              1.90226,
+              2.44965
+            ],
+            [
+              1.95038,
+              2.45431
+            ],
+            [
+              1.99857,
+              2.45884
+            ],
+            [
+              2.04679,
+              2.46332
+            ],
+            [
+              2.09502,
+              2.46779
+            ],
+            [
+              2.14324,
+              2.47226
+            ],
+            [
+              2.19146,
+              2.47649
+            ],
+            [
+              2.23969,
+              2.48056
+            ],
+            [
+              2.28792,
+              2.48462
+            ],
+            [
+              2.33614,
+              2.48869
+            ],
+            [
+              2.38438,
+              2.49308
+            ],
+            [
+              2.43263,
+              2.49778
+            ],
+            [
+              2.48088,
+              2.50249
+            ],
+            [
+              2.52913,
+              2.50719
+            ],
+            [
+              2.57742,
+              2.51205
+            ],
+            [
+              2.62578,
+              2.51715
+            ],
+            [
+              2.67414,
+              2.52225
+            ],
+            [
+              2.72249,
+              2.52734
+            ],
+            [
+              2.77087,
+              2.53249
+            ],
+            [
+              2.81935,
+              2.53778
+            ],
+            [
+              2.86783,
+              2.54307
+            ],
+            [
+              2.91631,
+              2.54835
+            ],
+            [
+              2.96482,
+              2.55365
+            ],
+            [
+              3.01344,
+              2.55904
+            ],
+            [
+              3.06205,
+              2.56443
+            ],
+            [
+              3.11067,
+              2.56981
+            ],
+            [
+              3.15929,
+              2.5752
+            ],
+            [
+              3.20803,
+              2.58065
+            ],
+            [
+              3.25677,
+              2.5861
+            ],
+            [
+              3.30551,
+              2.59154
             ]
           ]
         }
@@ -1196,12 +1528,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.083,
-              -2.575
+              -1.11271,
+              -2.68452
             ],
             [
-              -1.083,
-              -2.612
+              -1.11063,
+              -2.72256
             ]
           ]
         }
@@ -1226,12 +1558,28 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.21,
-              -2.8
+              -1.20859,
+              -2.91715
             ],
             [
-              -1.0,
-              -2.78
+              -1.16981,
+              -2.9143
+            ],
+            [
+              -1.13105,
+              -2.90934
+            ],
+            [
+              -1.0923,
+              -2.90444
+            ],
+            [
+              -1.05357,
+              -2.89959
+            ],
+            [
+              -1.01485,
+              -2.89478
             ]
           ]
         }

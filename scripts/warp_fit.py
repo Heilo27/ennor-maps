@@ -69,7 +69,7 @@ STATEMENT = {
     "mordor-isenmouthe-orodruin": ("guess", "looks"),
 }
 
-VIA_COORDS = {"Fords of Isen": [-1.7657, -1.95625], "Tharbad": [-3.08706, -0.88872]}
+VIA_COORDS = {"Fords of Isen": [-1.82162, -1.99538], "Tharbad": [-2.93401, -0.86848]}
 
 LOCAL_TOLERANCE = 0.03
 PIN_POINT = (-4.33064, 0.41886)

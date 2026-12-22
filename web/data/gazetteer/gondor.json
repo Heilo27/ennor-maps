@@ -7,8 +7,8 @@
       "kind": "city",
       "rank": 1,
       "coords": [
-        1.08461,
-        -3.42369
+        1.16369,
+        -3.38114
       ],
       "positioning": "canon-map",
       "summary": "Capital of Gondor, the Guarded City, built on seven levels each delved into the hill, upon the out-thrust knee of Mindolluin, crowned by the Citadel and the White Tower.",
@@ -64,8 +64,8 @@
       "kind": "gate",
       "rank": 2,
       "coords": [
-        1.08943,
-        -3.42369
+        1.16835,
+        -3.38165
       ],
       "positioning": "inferred",
       "summary": "Gate in the outermost wall of Minas Tirith, facing east toward the Pelennor; broken by the Witch-king.",
@@ -106,8 +106,8 @@
       "kind": "fortress",
       "rank": 2,
       "coords": [
-        1.08461,
-        -3.42369
+        1.16369,
+        -3.38114
       ],
       "positioning": "inferred",
       "summary": "Highest level of the city, on the prow of the rock; seat of the Stewards, with the Court of the Fountain and the White Tower.",
@@ -130,8 +130,8 @@
       "kind": "tower",
       "rank": 2,
       "coords": [
-        1.08435,
-        -3.4236
+        1.16346,
+        -3.38103
       ],
       "positioning": "inferred",
       "summary": "The White Tower, tall and shapely, standing high within the topmost wall of Minas Tirith; its pinnacle is the highest point in the City.",
@@ -161,8 +161,8 @@
       "kind": "field",
       "rank": 4,
       "coords": [
-        1.08483,
-        -3.42369
+        1.1639,
+        -3.38117
       ],
       "positioning": "inferred",
       "summary": "The white-paved court before the White Tower, with a fountain, a sward of bright green and the dead White Tree.",
@@ -186,8 +186,8 @@
       "kind": "tree",
       "rank": 3,
       "coords": [
-        1.08487,
-        -3.42365
+        1.16395,
+        -3.38113
       ],
       "positioning": "inferred",
       "summary": "The dead White Tree of the Kings stood in the Court of the Fountain until Aragorn found a sapling on Mindolluin; the new tree was planted in its place.",
@@ -224,8 +224,8 @@
       "kind": "hall",
       "rank": 4,
       "coords": [
-        1.08422,
-        -3.42376
+        1.1633,
+        -3.38117
       ],
       "positioning": "inferred",
       "summary": "The great hall beneath the White Tower, with the empty throne of the Kings and the Steward's chair at the foot of the dais.",
@@ -256,8 +256,8 @@
       "kind": "house",
       "rank": 3,
       "coords": [
-        1.08487,
-        -3.42465
+        1.16373,
+        -3.3821
       ],
       "positioning": "inferred",
       "summary": "Fair houses in the sixth circle set apart for the sick, made ready for men hurt in the siege; the few women allowed to remain in the City, skilled in healing, tended them.",
@@ -286,8 +286,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        1.08111,
-        -3.42369
+        1.1603,
+        -3.38077
       ],
       "positioning": "inferred",
       "summary": "The Silent Street, a winding road down from the rear of the sixth circle to the narrow land under Mindolluin's precipice where the tombs of the Kings and Stewards stand.",
@@ -313,8 +313,8 @@
       "kind": "gate",
       "rank": 4,
       "coords": [
-        1.0833,
-        -3.42369
+        1.16242,
+        -3.381
       ],
       "positioning": "inferred",
       "summary": "The Closed Door in the rearward wall of the sixth circle, kept shut save at times of funeral.",
@@ -336,8 +336,8 @@
       "kind": "tomb",
       "rank": 4,
       "coords": [
-        1.07918,
-        -3.42369
+        1.15843,
+        -3.38057
       ],
       "positioning": "inferred",
       "summary": "The place of the tombs of the Kings and Stewards, in the narrow land under Mindolluin, reached through Rath Dínen.",
@@ -367,8 +367,8 @@
       "kind": "peak",
       "rank": 2,
       "coords": [
-        1.05805,
-        -3.40836
+        1.14133,
+        -3.36356
       ],
       "positioning": "inferred",
       "summary": "Great mountain where the White Mountains come to their end, behind the City; the City stands on its out-thrust knee.",
@@ -392,8 +392,8 @@
       "kind": "harbour",
       "rank": 3,
       "coords": [
-        1.10506,
-        -3.44414
+        1.17903,
+        -3.4032
       ],
       "positioning": "text-derived",
       "summary": "Quays and landings on the Anduin below the south-east end of the Rammas Echor, for craft that came upstream from the southern fiefs.",
@@ -426,8 +426,8 @@
       "kind": "landmark",
       "rank": 3,
       "coords": [
-        1.08943,
-        -3.38163
+        1.17545,
+        -3.34034
       ],
       "positioning": "text-derived",
       "summary": "Outer wall around the Pelennor fields, ten leagues or more round, built with great labour after Ithilien fell under the Enemy's shadow.",
@@ -450,8 +450,8 @@
       "kind": "fortress",
       "rank": 3,
       "coords": [
-        1.16378,
-        -3.34934
+        1.2512,
+        -3.31599
       ],
       "positioning": "text-derived",
       "summary": "Fortified gate and towers where the road to Osgiliath pierces the Rammas Echor; Faramir fell back here.",
@@ -484,8 +484,8 @@
       "kind": "field",
       "rank": 3,
       "coords": [
-        1.1328,
-        -3.40617
+        1.21414,
+        -3.36909
       ],
       "positioning": "inferred",
       "summary": "Fenced fields between the City and the Rammas Echor, with farmsteads and townlands.",
@@ -514,8 +514,8 @@
       "kind": "ruin",
       "rank": 2,
       "coords": [
-        1.21436,
-        -3.32864
+        1.303,
+        -3.30079
       ],
       "positioning": "text-derived",
       "summary": "Ruined former chief city of Gondor, on either side of the Anduin, of which Gondor held only the near half in March 3019.",
@@ -556,8 +556,8 @@
       "kind": "bridge",
       "rank": 3,
       "coords": [
-        1.21436,
-        -3.32601
+        1.30332,
+        -3.29821
       ],
       "positioning": "text-derived",
       "summary": "The great stone bridge that once joined the two halves of Osgiliath, broken in TA 2475.",
@@ -588,8 +588,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        1.24952,
-        -3.57261
+        1.29151,
+        -3.54351
       ],
       "positioning": "canon-map",
       "summary": "Hills of South Ithilien about which the Anduin makes a wide knee below the Rammas Echor; Aragorn bade Faramir dwell there within sight of the City.",
@@ -615,8 +615,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        1.0478,
-        -3.18106
+        1.15529,
+        -3.13615
       ],
       "positioning": "text-derived",
       "summary": "First of the beacon-hills in Gandalf's list of those lit as he and Pippin rode to the City.",
@@ -643,8 +643,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.90165,
-        -3.19165
+        1.00822,
+        -3.12274
       ],
       "positioning": "canon-map",
       "summary": "Beacon-hill, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien.",
@@ -665,8 +665,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.70858,
-        -3.10716
+        0.81055,
+        -3.01381
       ],
       "positioning": "canon-map",
       "summary": "Third of the beacon-hills in Gandalf's list from Amon Dîn; the line of hills ran east and west from Nardol to Dîn.",
@@ -691,8 +691,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.54417,
-        -3.04737
+        0.63008,
+        -2.94109
       ],
       "positioning": "canon-map",
       "summary": "Beacon-hill between Nardol and Min-Rimmon in the chain.",
@@ -713,8 +713,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.38473,
-        -2.99589
+        0.44803,
+        -2.88391
       ],
       "positioning": "canon-map",
       "summary": "Beacon-hill under which Théoden's host camped on 12 March.",
@@ -745,8 +745,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.17547,
-        -2.90507
+        0.19867,
+        -2.80602
       ],
       "positioning": "canon-map",
       "summary": "Beacon-hill, the sixth in Gandalf's list from Amon Dîn and the first the Rohirrim passed after Halifirien.",
@@ -767,8 +767,8 @@
       "kind": "beacon",
       "rank": 3,
       "coords": [
-        0.02434,
-        -2.88265
+        0.02523,
+        -2.7998
       ],
       "positioning": "canon-map",
       "summary": "The last beacon-hill, dark Halifirien on the borders of Rohan and Gondor, with great oakwoods on the skirts of the hills beneath it.",
@@ -804,8 +804,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        0.62796,
-        -2.87693
+        0.71218,
+        -2.79855
       ],
       "positioning": "canon-map",
       "summary": "Northern province of Gondor (Sunlending), through which the great road ran from the City to Rohan.",
@@ -839,8 +839,8 @@
       "kind": "wood",
       "rank": 3,
       "coords": [
-        0.85,
-        -3.16
+        0.958,
+        -3.08386
       ],
       "positioning": "text-derived",
       "summary": "Forest of long wooded ridges beside the great road in East Anórien, where a few of the ancient Wild Men (Woses, Púkel-men) still lurked.",
@@ -882,8 +882,8 @@
       "kind": "valley",
       "rank": 3,
       "coords": [
-        0.98787,
-        -3.18636
+        1.09512,
+        -3.13327
       ],
       "positioning": "inferred",
       "summary": "Hidden valley by which the Wild Men guided the Rohirrim from the Eilenach camp toward the Grey Wood and the road to the City.",
@@ -907,8 +907,8 @@
       "kind": "wood",
       "rank": 4,
       "coords": [
-        1.07409,
-        -3.18106
+        1.18141,
+        -3.13933
       ],
       "positioning": "text-derived",
       "summary": "Wide grey thickets stretching east of Amon Dîn, masking a great gap in the line of hills where the forgotten wain-road runs down to the horse-way from the City.",
@@ -941,8 +941,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        0.88,
-        -3.45
+        0.95852,
+        -3.36717
       ],
       "positioning": "inferred",
       "summary": "Province of the high vales of the mountain-borders, ruled by Forlong the Fat; its woods and fields are full of flowers in spring.",
@@ -965,8 +965,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        0.5,
-        -3.85
+        0.4996,
+        -3.66911
       ],
       "positioning": "inferred",
       "summary": "Southern province of Gondor between the mountains and the sea, fair, with five swift streams, whose folk are of mingled blood.",
@@ -994,8 +994,8 @@
       "kind": "valley",
       "rank": 4,
       "coords": [
-        -0.46242,
-        -3.4739
+        -0.4869,
+        -3.45867
       ],
       "positioning": "text-derived",
       "summary": "Vale of the river Ringló, whose men came to the muster under Dervorin, son of their lord; Aragorn's company crossed the Ringló on 10 March.",
@@ -1028,8 +1028,8 @@
       "kind": "pass",
       "rank": 4,
       "coords": [
-        -0.88,
-        -3.03
+        -0.88985,
+        -3.11728
       ],
       "positioning": "inferred",
       "summary": "Pass the Company rode through into Lamedon after leaving Erech.",
@@ -1049,8 +1049,8 @@
       "kind": "city",
       "rank": 2,
       "coords": [
-        0.69728,
-        -4.26836
+        0.64593,
+        -4.13302
       ],
       "positioning": "canon-map",
       "summary": "Ancient haven of Gondor on the Anduin, the Númenórean haven above the delta, where the main fleet of the Corsairs of Umbar lay in March 3019.",
@@ -1086,8 +1086,8 @@
       "kind": "town",
       "rank": 3,
       "coords": [
-        -0.1397,
-        -4.19295
+        -0.10603,
+        -4.00767
       ],
       "positioning": "canon-map",
       "summary": "Town on the Gilrain, above the river's mouth; men of Lamedon contested the fords there with the folk of Umbar and Harad.",
@@ -1114,8 +1114,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        -0.004,
-        -4.62917
+        0.01825,
+        -4.45541
       ],
       "positioning": "inferred",
       "summary": "The mighty delta of the Anduin.",
@@ -1137,8 +1137,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        -0.75858,
-        -3.20069
+        -0.77254,
+        -3.25872
       ],
       "positioning": "canon-map",
       "summary": "Province of Gondor in the White Mountains on the Ciril and Ringló; its lord was Angbor.",
@@ -1164,8 +1164,8 @@
       "kind": "town",
       "rank": 4,
       "coords": [
-        -0.60468,
-        -3.20664
+        -0.62269,
+        -3.23425
       ],
       "positioning": "canon-map",
       "summary": "Town on the Ciril in Lamedon; Aragorn reached it on 9 March.",
@@ -1192,8 +1192,8 @@
       "kind": "hill",
       "rank": 3,
       "coords": [
-        -1.112,
-        -2.86302
+        -1.11559,
+        -2.98088
       ],
       "positioning": "canon-map",
       "summary": "Hill in the vale of the Morthond, on whose top stands the Stone of Erech.",
@@ -1222,8 +1222,8 @@
       "kind": "stone",
       "rank": 4,
       "coords": [
-        -1.1115,
-        -2.8635
+        -1.11511,
+        -2.98136
       ],
       "positioning": "canon-map",
       "summary": "Black stone on the top of the Hill of Erech, round as a great globe and the height of a man, half buried.",
@@ -1241,8 +1241,8 @@
       "kind": "valley",
       "rank": 4,
       "coords": [
-        -1.19357,
-        -2.92957
+        -1.19176,
+        -3.04989
       ],
       "positioning": "text-derived",
       "summary": "Vale at the uprising of the Morthond, which made a great bay against the sheer southern faces of the mountains; the Company descended into it from the Paths of the Dead.",
@@ -1265,8 +1265,8 @@
       "kind": "city",
       "rank": 2,
       "coords": [
-        -1.31843,
-        -4.18706
+        -1.31717,
+        -4.25545
       ],
       "positioning": "canon-map",
       "summary": "Castle of Prince Imrahil by the sea in the great fief of Belfalas.",
@@ -1292,8 +1292,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        -0.90386,
-        -4.72941
+        -0.85373,
+        -4.72283
       ],
       "positioning": "canon-map",
       "summary": "Great fief of Gondor in the south, on the sea, with Prince Imrahil's castle of Dol Amroth.",
@@ -1314,8 +1314,8 @@
       "kind": "region",
       "rank": 4,
       "coords": [
-        -2.5,
-        -4.15
+        -2.5015,
+        -4.16547
       ],
       "positioning": "inferred",
       "summary": "Western coastal fief of Gondor, the Langstrand far away, whose lord was Golasgil.",
@@ -1341,8 +1341,8 @@
       "kind": "hill",
       "rank": 4,
       "coords": [
-        -1.6,
-        -3.1
+        -1.58247,
+        -3.15645
       ],
       "positioning": "inferred",
       "summary": "The Green Hills of Gondor, from which Hirluin the Fair brought three hundreds of green-clad men.",
@@ -1373,8 +1373,8 @@
       "kind": "region",
       "rank": 2,
       "coords": [
-        1.3,
-        -3.0
+        1.43464,
+        -3.00638
       ],
       "positioning": "inferred",
       "summary": "Ithilien, the garden of Gondor, now desolate but still keeping a dishevelled dryad loveliness; its people fled west over the Anduin.",
@@ -1405,8 +1405,8 @@
       "kind": "cave",
       "rank": 3,
       "coords": [
-        1.26055,
-        -2.88428
+        1.3939,
+        -2.89316
       ],
       "positioning": "canon-map",
       "summary": "Hidden refuge of Faramir's Rangers, the Window of the Sunset: a cave behind a thin veil of falling water facing west, entered by a blindfolded path; the setting sun breaks in the curtain's colours, and below lies a deep bowl of rock.",
@@ -1454,8 +1454,8 @@
       "kind": "pool",
       "rank": 5,
       "coords": [
-        1.25792,
-        -2.88516
+        1.39114,
+        -2.89333
       ],
       "positioning": "inferred",
       "summary": "Pool before the window of Henneth Annûn, with a stony wall at its end, where Gollum fished by night.",
@@ -1477,8 +1477,8 @@
       "kind": "glade",
       "rank": 5,
       "coords": [
-        1.32928,
-        -2.83732
+        1.4666,
+        -2.868
       ],
       "positioning": "text-derived",
       "summary": "Sheltered place with a fern-brake below a bank, among cedar and cypress woods in the north of Ithilien, where Sam stewed Gollum's two rabbits with bay, thyme and sage.",
@@ -1501,8 +1501,8 @@
       "kind": "landmark",
       "rank": 3,
       "coords": [
-        1.46781,
-        -3.25705
+        1.57257,
+        -3.24677
       ],
       "positioning": "inferred",
       "summary": "Great meeting of four ways in a roofless ring of trees, with the statue of an old king.",
@@ -1531,8 +1531,8 @@
       "kind": "stone",
       "rank": 5,
       "coords": [
-        1.46781,
-        -3.25617
+        1.57275,
+        -3.24597
       ],
       "positioning": "inferred",
       "summary": "Huge seated statue of an ancient king at the Cross-roads, its head struck off and replaced by a rough stone painted with a grinning face and one red eye.",
@@ -1551,8 +1551,8 @@
       "kind": "bridge",
       "rank": 4,
       "coords": [
-        1.458,
-        -3.2683
+        1.55955,
+        -3.25808
       ],
       "positioning": "inferred",
       "summary": "The white bridge on the road in the midst of the Morgul Vale, over the Morgulduin, with flats of pale flowers on either bank.",
@@ -1581,8 +1581,8 @@
       "kind": "island",
       "rank": 3,
       "coords": [
-        1.16,
-        -2.94
+        1.28894,
+        -2.92403
       ],
       "positioning": "inferred",
       "summary": "The long isle in the Anduin northward of the City, shaped like a great ship with a high prow pointing north; fortified by Gondor to defend Anórien.",
@@ -1624,8 +1624,8 @@
       "kind": "field",
       "rank": 4,
       "coords": [
-        1.195,
-        -2.905
+        1.32518,
+        -2.89687
       ],
       "positioning": "inferred",
       "summary": "Field in Ithilien near Henneth Annûn where the host encamped and the Ring-bearers were honoured.",
@@ -1658,8 +1658,8 @@
       "kind": "ford",
       "rank": 4,
       "coords": [
-        1.1991,
-        -4.64831
+        1.13087,
+        -4.57704
       ],
       "positioning": "inferred",
       "summary": "The crossings of the river Poros, where the Haradrim have crossed into Gondor.",
@@ -1682,8 +1682,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        1.07311,
-        -3.44451
+        1.14801,
+        -3.40006
       ],
       "positioning": "inferred",
       "summary": "The road by which the Captains of the Outlands come up to the Great Gate of Minas Tirith across the paved space where all ways to the City meet; the chief highway out of the City turns south, then bends swiftly to skirt the hills.",
@@ -1701,8 +1701,8 @@
       "kind": "hill",
       "rank": 3,
       "coords": [
-        1.02976,
-        -1.91058
+        1.00365,
+        -1.95563
       ],
       "positioning": "canon-map",
       "summary": "Bleak tumbled highlands on the far side of the Great River; Frodo and Sam toiled eastward through them and came down by a great cliff above the Dead Marshes.",
@@ -1738,8 +1738,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        1.04,
-        -1.87
+        1.00491,
+        -1.91704
       ],
       "positioning": "inferred",
       "summary": "Great grey cliff, cut sheer as if by a knife stroke, that Frodo and Sam descended with Sam's rope of thirty ells (about eighteen fathoms), no more than Frodo's guess at its height.",
@@ -1758,8 +1758,8 @@
       "kind": "marsh",
       "rank": 3,
       "coords": [
-        1.24677,
-        -2.16351
+        1.28959,
+        -2.21724
       ],
       "positioning": "canon-map",
       "summary": "Great fen east of the Emyn Muil where the faces of the dead lie beneath the pools.",
@@ -1791,8 +1791,8 @@
       "kind": "ford",
       "rank": 4,
       "coords": [
-        -0.12331,
-        -4.10625
+        -0.09832,
+        -3.92072
       ],
       "positioning": "text-derived",
       "summary": "The fords of the Gilrain at Linhir, contested by the men of Lamedon against the folk of Umbar and Harad; Aragorn crossed into Lebennin on 11 March.",
@@ -1814,8 +1814,8 @@
       "kind": "marsh",
       "rank": 4,
       "coords": [
-        0.87543,
-        -2.50122
+        0.95115,
+        -2.48971
       ],
       "positioning": "canon-map",
       "summary": "The Wetwang, a wide region of sluggish fen below the Falls of Rauros where the Anduin becomes tortuous and divided and the Entwash flows in by many mouths.",
@@ -1836,8 +1836,8 @@
       "kind": "gate",
       "rank": 4,
       "coords": [
-        1.08511,
-        -3.42404
+        1.1641,
+        -3.38154
       ],
       "positioning": "inferred",
       "summary": "Gate into the Citadel, guarded by tall men robed in black with high mithril helms winged with sea-birds, in the livery of the heirs of Elendil.",
@@ -1863,8 +1863,8 @@
       "kind": "landmark",
       "rank": 5,
       "coords": [
-        1.08514,
-        -3.42356
+        1.16423,
+        -3.38107
       ],
       "positioning": "inferred",
       "summary": "The great out-thrust battlement at the prow of the rock, from which the Citadel looks down upon the Gate and across the Pelennor to the Anduin.",
@@ -1887,8 +1887,8 @@
       "kind": "field",
       "rank": 5,
       "coords": [
-        1.07848,
-        -3.43771
+        1.1547,
+        -3.39407
       ],
       "positioning": "inferred",
       "summary": "Fair, fertile townlands of the Pelennor, with wide tilth, orchards and homesteads with oast, garner, fold and byre, and many rills running down to the Anduin.",
@@ -1906,8 +1906,8 @@
       "kind": "landmark",
       "rank": 5,
       "coords": [
-        1.37274,
-        -2.83046
+        1.51265,
+        -2.87294
       ],
       "positioning": "inferred",
       "position_note": "\"They had not come very far from the road\" (TT IV.4 Of Herbs and Stewed Rabbit). The hobbits rested near the Southward Road in the north of Ithilien; the point is the nearest point of the base road to the rabbit glade, about 5.0 miles away. The road's course is the base road.",
@@ -1934,8 +1934,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        1.08893,
-        -3.42253
+        1.16812,
+        -3.38047
       ],
       "positioning": "inferred",
       "position_note": "\"the lowest and widest circle, and there he was directed to the Lampwrights’ Street, a broad way running towards the Great Gate\" (RK V.1 Minas Tirith). Placed in the first circle north of the Great Gate; exact line schematic.",
@@ -1957,8 +1957,8 @@
       "kind": "house",
       "rank": 7,
       "coords": [
-        1.08887,
-        -3.42197
+        1.16819,
+        -3.37992
       ],
       "positioning": "inferred",
       "position_note": "\"go down to the lowest circle and ask for the Old Guesthouse in the Rath Celerdain, the Lampwrights’ Street\" (RK V.1 Minas Tirith). Placed in the first circle on that street; exact spot schematic.",
@@ -1982,8 +1982,8 @@
       "kind": "tomb",
       "rank": 7,
       "coords": [
-        1.08023,
-        -3.42408
+        1.15936,
+        -3.38106
       ],
       "positioning": "inferred",
       "position_note": "\"they entered into the House of the Stewards\" (RK V.4 The Siege of Gondor), at the end of Rath Dínen. Placed beside Rath Dínen on the Mindolluin side; offset schematic. The text puts the tombs on the shoulder at the height of the fifth wall (RK V.1, line 247) and Rath Dinen on the narrow land under the precipice (RK V.4, lines 1612 to 1614); both are modelled on one strip west of the Fen Hollen door.",
@@ -2012,8 +2012,8 @@
       "kind": "ford",
       "rank": 5,
       "coords": [
-        0.90217,
-        -3.67549
+        0.9256,
+        -3.58328
       ],
       "positioning": "inferred",
       "position_note": "\"There was a great battle in Lebennin at the Crossings of Erui\" (App A.I(iv)). Placed where the base road from Pelargir to the City crosses the base Erui; the text gives no further position.",
@@ -2041,8 +2041,8 @@
       "kind": "tomb",
       "rank": 5,
       "coords": [
-        0.02434,
-        -2.88
+        0.02499,
+        -2.79752
       ],
       "positioning": "inferred",
       "summary": "The tomb of Elendil on Halifirien (Amon Anwar), a hallowed place of both Gondor and Rohan.",
@@ -2065,8 +2065,8 @@
       "kind": "harbour",
       "rank": 4,
       "coords": [
-        -1.19436,
-        -3.99565
+        -1.20531,
+        -4.07901
       ],
       "positioning": "inferred",
       "summary": "The Elven haven on the Morthond, below its meeting with the Ringló and near the sea, from which Amroth's ship sailed.",
@@ -2096,8 +2096,8 @@
       "kind": "valley",
       "rank": 4,
       "coords": [
-        0.95,
-        -3.47
+        1.02275,
+        -3.40367
       ],
       "positioning": "inferred",
       "position_note": "The text names no position. RK V.1 has Beregond point to the road from the Gate that leads to the vales of Tumladen and Lossarnach and then on to Lebennin, so Tumladen lies in the mountain-borders along that road; set between the City and Lossarnach, approximate.",
@@ -2138,16 +2138,28 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.08943,
-              -3.42369
+              1.16835,
+              -3.38165
             ],
             [
-              1.16378,
-              -3.34934
+              1.19762,
+              -3.36009
             ],
             [
-              1.21436,
-              -3.32864
+              1.22434,
+              -3.33798
+            ],
+            [
+              1.2512,
+              -3.31599
+            ],
+            [
+              1.27701,
+              -3.30842
+            ],
+            [
+              1.303,
+              -3.30079
             ]
           ]
         }
@@ -2179,28 +2191,96 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.094,
-              -3.415
+              1.17467,
+              -3.3737
             ],
             [
-              1.105,
-              -3.23
+              1.18391,
+              -3.32826
             ],
             [
-              1.052,
-              -3.163
+              1.19149,
+              -3.28245
             ],
             [
-              0.933,
-              -3.079
+              1.1991,
+              -3.23666
             ],
             [
-              0.687,
-              -3.048
+              1.20674,
+              -3.1909
             ],
             [
-              0.315,
-              -2.911
+              1.1841,
+              -3.15454
+            ],
+            [
+              1.16133,
+              -3.11943
+            ],
+            [
+              1.12442,
+              -3.08772
+            ],
+            [
+              1.08657,
+              -3.05475
+            ],
+            [
+              1.04788,
+              -3.02162
+            ],
+            [
+              0.99733,
+              -3.00787
+            ],
+            [
+              0.9466,
+              -2.99422
+            ],
+            [
+              0.89499,
+              -2.98113
+            ],
+            [
+              0.84158,
+              -2.96922
+            ],
+            [
+              0.78805,
+              -2.95742
+            ],
+            [
+              0.73742,
+              -2.9363
+            ],
+            [
+              0.68627,
+              -2.91568
+            ],
+            [
+              0.63312,
+              -2.89675
+            ],
+            [
+              0.57863,
+              -2.87809
+            ],
+            [
+              0.5241,
+              -2.85961
+            ],
+            [
+              0.46954,
+              -2.84128
+            ],
+            [
+              0.41443,
+              -2.8255
+            ],
+            [
+              0.35925,
+              -2.81028
             ]
           ]
         }
@@ -2232,28 +2312,64 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.2,
-              -2.06
+              1.21579,
+              -2.11129
             ],
             [
-              1.24,
-              -2.16
+              1.23772,
+              -2.145
             ],
             [
-              1.32,
-              -2.26
+              1.25971,
+              -2.17891
             ],
             [
-              1.42,
-              -2.34
+              1.28178,
+              -2.21302
             ],
             [
-              1.52,
-              -2.42
+              1.31756,
+              -2.24893
             ],
             [
-              1.6,
-              -2.46
+              1.35284,
+              -2.28488
+            ],
+            [
+              1.38816,
+              -2.32126
+            ],
+            [
+              1.42896,
+              -2.35254
+            ],
+            [
+              1.46996,
+              -2.38436
+            ],
+            [
+              1.50899,
+              -2.40965
+            ],
+            [
+              1.54663,
+              -2.43023
+            ],
+            [
+              1.5843,
+              -2.4507
+            ],
+            [
+              1.62041,
+              -2.47086
+            ],
+            [
+              1.66136,
+              -2.48318
+            ],
+            [
+              1.7026,
+              -2.49564
             ]
           ]
         }
@@ -2287,24 +2403,24 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.26055,
-              -2.88428
+              1.3939,
+              -2.89316
             ],
             [
-              1.2255,
-              -2.8945
+              1.35711,
+              -2.89404
             ],
             [
-              1.195,
-              -2.9035
+              1.32517,
+              -2.8955
             ],
             [
-              1.17,
-              -2.909
+              1.29898,
+              -2.89693
             ],
             [
-              1.15,
-              -2.9135
+              1.27806,
+              -2.89817
             ]
           ]
         }
@@ -2328,28 +2444,92 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.72,
-              -4.22
+              0.6654,
+              -4.08408
             ],
             [
-              0.801,
-              -4.093
+              0.68397,
+              -4.05283
             ],
             [
-              0.797,
-              -4.052
+              0.70426,
+              -4.02215
             ],
             [
-              0.88,
-              -3.703
+              0.72457,
+              -3.99181
             ],
             [
-              1.012,
-              -3.489
+              0.74496,
+              -3.96185
             ],
             [
-              1.08,
-              -3.428
+              0.7437,
+              -3.91944
+            ],
+            [
+              0.75603,
+              -3.87695
+            ],
+            [
+              0.77371,
+              -3.8364
+            ],
+            [
+              0.79263,
+              -3.79638
+            ],
+            [
+              0.81156,
+              -3.75655
+            ],
+            [
+              0.83049,
+              -3.7169
+            ],
+            [
+              0.85029,
+              -3.67783
+            ],
+            [
+              0.87313,
+              -3.64026
+            ],
+            [
+              0.89605,
+              -3.60274
+            ],
+            [
+              0.92788,
+              -3.57572
+            ],
+            [
+              0.95987,
+              -3.54879
+            ],
+            [
+              0.99165,
+              -3.52185
+            ],
+            [
+              1.02074,
+              -3.49396
+            ],
+            [
+              1.04992,
+              -3.46586
+            ],
+            [
+              1.0791,
+              -3.43588
+            ],
+            [
+              1.11871,
+              -3.41055
+            ],
+            [
+              1.15829,
+              -3.38483
             ]
           ]
         }

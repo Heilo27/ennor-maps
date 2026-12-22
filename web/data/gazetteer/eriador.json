@@ -59,8 +59,8 @@
    "kind": "hamlet",
    "rank": 7,
    "coords": [
-    -4.33108,
-    0.41728
+    -4.33113,
+    0.41726
    ],
    "positioning": "inferred",
    "summary": "The row of hobbit-holes below Bag End, where the Gaffer, Hamfast Gamgee, and his son Sam live at number 3.",
@@ -87,7 +87,7 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    -4.3302,
+    -4.33029,
     0.41597
    ],
    "positioning": "inferred",
@@ -111,7 +111,7 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.3302,
+    -4.3303,
     0.41571
    ],
    "positioning": "inferred",
@@ -139,8 +139,8 @@
    "kind": "mill",
    "rank": 6,
    "coords": [
-    -4.33209,
-    0.4071
+    -4.33247,
+    0.40701
    ],
    "positioning": "inferred",
    "summary": "The watermill of Hobbiton on the Water, kept by the Sandymans; Sandyman was the Hobbiton miller and Ted Sandyman his son.",
@@ -174,8 +174,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -4.33152,
-    0.4136
+    -4.33169,
+    0.41355
    ],
    "positioning": "inferred",
    "summary": "A building on the west side of the Hill road above the bridge in Hobbiton, which the ruffians knocked down and replaced with tarred sheds.",
@@ -194,8 +194,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -4.31643,
-    0.40438
+    -4.31694,
+    0.4048
    ],
    "positioning": "inferred",
    "summary": "A small inn on the Bywater road, where the Gaffer held forth to an audience about Bilbo and Frodo.",
@@ -217,8 +217,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -4.2974,
-    0.39792
+    -4.29806,
+    0.39896
    ],
    "positioning": "inferred",
    "summary": "The inn at Bywater, where Sam and Ted Sandyman talked of Ents and Elves in the spring of Frodo's fiftieth year.",
@@ -249,8 +249,8 @@
    "kind": "pool",
    "rank": 6,
    "coords": [
-    -4.29536,
-    0.40827
+    -4.29578,
+    0.4094
    ],
    "positioning": "canon-map",
    "summary": "The grey pool beside Bywater, in which Sam and the Cotton children paddled as youngsters.",
@@ -273,8 +273,8 @@
    "kind": "town",
    "rank": 6,
    "coords": [
-    -4.67558,
-    0.26712
+    -4.67162,
+    0.25947
    ],
    "positioning": "canon-map",
    "summary": "The chief township of the Shire, on the White Downs, seat of the Mayor of the Shire, with the Mathom-house and the Lockholes.",
@@ -301,8 +301,8 @@
    "kind": "hall",
    "rank": 7,
    "coords": [
-    -4.67523,
-    0.26686
+    -4.67127,
+    0.25921
    ],
    "positioning": "inferred",
    "summary": "The Shire's museum at Michel Delving, where weapons and other things hobbits had no use for were gathered.",
@@ -329,8 +329,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    -4.28385,
-    0.2698
+    -4.28127,
+    0.27116
    ],
    "positioning": "inferred",
    "summary": "The ancestral, many-tunnelled mansion of the Tooks in the Green Hills near Tuckborough.",
@@ -357,8 +357,8 @@
    "kind": "stone",
    "rank": 7,
    "coords": [
-    -4.2627,
-    0.38281
+    -4.26307,
+    0.38498
    ],
    "positioning": "text-derived",
    "summary": "The boundary stone of the Shire's Farthings, as near the centre of the Shire as no matter.",
@@ -382,8 +382,8 @@
    "kind": "bridge",
    "rank": 6,
    "coords": [
-    -3.94816,
-    0.39085
+    -3.94582,
+    0.35651
    ],
    "positioning": "canon-map",
    "summary": "The Great Bridge, the Bridge of Stonebows, built in the days of the North Kingdom, where the East Road crosses the Brandywine into the Shire.",
@@ -408,8 +408,8 @@
    "kind": "hill",
    "rank": 5,
    "coords": [
-    -5.00277,
-    0.26518
+    -4.99531,
+    0.25434
    ],
    "positioning": "text-derived",
    "summary": "The Far Downs at the Shire's western edge, forty leagues from the Brandywine Bridge.",
@@ -432,8 +432,8 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -4.67558,
-    0.26817
+    -4.67164,
+    0.26053
    ],
    "positioning": "inferred",
    "summary": "The hills of the western Shire on which Michel Delving, the chief township, stands.",
@@ -455,8 +455,8 @@
    "kind": "tower",
    "rank": 5,
    "coords": [
-    -5.2006,
-    0.47288
+    -5.19261,
+    0.46455
    ],
    "positioning": "inferred",
    "summary": "The tallest of the three Elf-towers of Emyn Beraid, the Tower Hills, in which the Seeing Stone was set.",
@@ -488,8 +488,8 @@
    "kind": "harbour",
    "rank": 5,
    "coords": [
-    -5.67985,
-    0.37775
+    -5.66781,
+    0.36585
    ],
    "positioning": "inferred",
    "summary": "The Grey Havens, Mithlond, in the long firth of Lune, where the Ringbearers left Middle-earth.",
@@ -534,8 +534,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -4.00469,
-    0.3338
+    -4.00349,
+    0.31917
    ],
    "positioning": "inferred",
    "summary": "The inn at Stock, whose ale Pippin was counting on, calling it the best beer in the Eastfarthing.",
@@ -553,8 +553,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -4.18943,
-    0.29664
+    -4.18773,
+    0.29955
    ],
    "positioning": "inferred",
    "summary": "A lane in Woody End where Frodo, Sam and Pippin met Gildor Inglorion's company of Elves, who then led them some miles to a woodland hall.",
@@ -573,8 +573,8 @@
    "kind": "farm",
    "rank": 6,
    "coords": [
-    -4.05352,
-    0.26265
+    -4.05104,
+    0.25426
    ],
    "positioning": "text-derived",
    "summary": "Farmer Maggot's farm, where the hobbits were given mushrooms and then driven in a waggon towards the Ferry.",
@@ -601,8 +601,8 @@
    "kind": "ferry",
    "rank": 6,
    "coords": [
-    -4.00894,
-    0.29051
+    -4.00699,
+    0.2776
    ],
    "positioning": "inferred",
    "summary": "The ferry over the Brandywine to Buckland, reached from the Marish by the Causeway; the hobbits crossed at night in fog while a Black Rider was abroad.",
@@ -625,8 +625,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    -4.0035,
-    0.2925
+    -4.00158,
+    0.27905
    ],
    "positioning": "inferred",
    "summary": "The huge smial of the Brandybucks on a low hill in Buckland, with three large front-doors and about a hundred windows.",
@@ -649,8 +649,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -3.98495,
-    0.30974
+    -3.98254,
+    0.29033
    ],
    "positioning": "text-derived",
    "summary": "The small house in Buckland that Frodo bought, with Merry's help, as the cover for his leaving the Shire.",
@@ -674,8 +674,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.94685,
-    0.39085
+    -3.94446,
+    0.35607
    ],
    "positioning": "text-derived",
    "summary": "The gate where the High Hay runs down to the Brandywine at the Bridge end, guarding Buckland's north entrance; Hob Hayward once served there.",
@@ -703,8 +703,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -3.95166,
-    0.28843
+    -3.94702,
+    0.25839
    ],
    "positioning": "inferred",
    "summary": "A clearing in the Old Forest named by Merry, reached from the tunnel under the Hedge by a path leading east and a little north.",
@@ -723,8 +723,8 @@
    "kind": "tree",
    "rank": 7,
    "coords": [
-    -3.89049,
-    0.20937
+    -3.87996,
+    0.16084
    ],
    "positioning": "inferred",
    "summary": "The great willow on the bank of the Withywindle that trapped Merry and Pippin until Tom Bombadil freed them.",
@@ -747,8 +747,8 @@
    "kind": "house",
    "rank": 6,
    "coords": [
-    -3.82148,
-    0.23713
+    -3.80758,
+    0.16427
    ],
    "positioning": "inferred",
    "summary": "The house of Tom Bombadil and Goldberry on a hill-slope beyond the Forest's eaves, where the hobbits rested for two nights.",
@@ -776,8 +776,8 @@
    "kind": "stone",
    "rank": 8,
    "coords": [
-    -3.67211,
-    0.18993
+    -3.64529,
+    0.09265
    ],
    "positioning": "inferred",
    "summary": "The single standing stone in a hollow circle on a hilltop, against whose east side the hobbits rested at noon before the Barrow-wight took them.",
@@ -796,8 +796,8 @@
    "kind": "tomb",
    "rank": 7,
    "coords": [
-    -3.66773,
-    0.18642
+    -3.64024,
+    0.08869
    ],
    "positioning": "inferred",
    "summary": "The mound in which the Barrow-wight held Frodo, Sam, Merry and Pippin until Tom Bombadil freed them.",
@@ -816,8 +816,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    -3.60837,
-    0.40601
+    -3.59512,
+    0.30081
    ],
    "positioning": "inferred",
    "summary": "A small inhabited country of fields and tamed woodland only a few miles broad, with four villages: Bree, Staddle, Combe and Archet.",
@@ -836,8 +836,8 @@
    "kind": "inn",
    "rank": 6,
    "coords": [
-    -3.60603,
-    0.40002
+    -3.59214,
+    0.29408
    ],
    "positioning": "inferred",
    "summary": "The large inn at Bree kept by Barliman Butterbur, down on the Road where it sweeps right round the foot of the hill.",
@@ -891,8 +891,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.61564,
-    0.40271
+    -3.60229,
+    0.29804
    ],
    "positioning": "inferred",
    "summary": "The great gate where the Road pierced the hedge on Bree's western side, with a gatekeeper's lodge just inside; Harry the gatekeeper questioned the hobbits at night.",
@@ -915,8 +915,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.60474,
-    0.39966
+    -3.59078,
+    0.29357
    ],
    "positioning": "inferred",
    "summary": "The gate in the southern corner of Bree, where the East Road ran out of the village.",
@@ -942,8 +942,8 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -3.60399,
-    0.40732
+    -3.59074,
+    0.30175
    ],
    "positioning": "inferred",
    "summary": "The hill round which Bree and the Bree-land villages lie; Bree's houses face west on its slopes and the Road rounds its foot.",
@@ -970,8 +970,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60562,
-    0.40036
+    -3.59175,
+    0.2944
    ],
    "positioning": "inferred",
    "summary": "The house of Bill Ferny, the last house in Bree, a dark ill-kept place behind a thick hedge near the southern gate.",
@@ -994,8 +994,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.94101,
-    0.44131
+    -2.9491,
+    0.46393
    ],
    "positioning": "inferred",
    "summary": "A bowl-shaped dell with grassy sides in a sheltered hollow on the western flank of Weathertop, where Strider camped the hobbits.",
@@ -1025,8 +1025,8 @@
    "kind": "bridge",
    "rank": 6,
    "coords": [
-    -2.0557,
-    0.4262
+    -2.06788,
+    0.53311
    ],
    "positioning": "canon-map",
    "summary": "The bridge of three great arches over the Hoarwell (Mitheithel) on the Road, where Strider found a beryl in the mud.",
@@ -1052,8 +1052,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.75038,
-    0.39143
+    -1.75453,
+    0.51767
    ],
    "positioning": "inferred",
    "summary": "Three huge stone trolls in a glade in the hills north of the Road, turned to stone by sunrise as told in The Hobbit.",
@@ -1076,8 +1076,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.7522,
-    0.3935
+    -1.75626,
+    0.51966
    ],
    "positioning": "inferred",
    "summary": "The cave behind a stone door up the hill from the trolls' fire, where Thorin's company found plunder and swords.",
@@ -1100,8 +1100,8 @@
    "kind": "ford",
    "rank": 6,
    "coords": [
-    -1.18996,
-    0.39762
+    -1.20632,
+    0.41032
    ],
    "positioning": "inferred",
    "summary": "The ford of the Bruinen, where Frodo, carried by Glorfindel's horse, escaped the Nazgul and the river rose to sweep the Riders away.",
@@ -1129,8 +1129,8 @@
    "kind": "house",
    "rank": 6,
    "coords": [
-    -1.06717,
-    0.48974
+    -1.08042,
+    0.49864
    ],
    "positioning": "inferred",
    "summary": "The Last Homely House east of the Sea in Rivendell, where Frodo woke to find Gandalf at his bedside and where the Council of Elrond met.",
@@ -1171,8 +1171,8 @@
    "kind": "hall",
    "rank": 7,
    "coords": [
-    -1.067,
-    0.48974
+    -1.08027,
+    0.49863
    ],
    "positioning": "inferred",
    "summary": "A hall in Elrond's house with a great hearth between carven pillars, reached from the feast hall across a wide passage.",
@@ -1195,8 +1195,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    -3.21409,
-    0.41039
+    -3.21217,
+    0.3863
    ],
    "positioning": "inferred",
    "summary": "The empty country east of Bree through which the Road runs towards Weathertop.",
@@ -1219,8 +1219,8 @@
    "kind": "battlefield",
    "rank": 6,
    "coords": [
-    -4.2981,
-    0.3888
+    -4.29852,
+    0.38981
    ],
    "positioning": "text-derived",
    "summary": "The last battle fought in the Shire, in which Merry and Pippin led the hobbits against Sharkey's ruffians on the Bywater Road.",
@@ -1254,8 +1254,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    -3.99371,
-    0.29018
+    -3.9914,
+    0.27436
    ],
    "positioning": "inferred",
    "summary": "The thickly inhabited strip between the Brandywine and the Old Forest, settled from the Shire by Gorhendad Oldbuck and ruled from Brandy Hall by the Master of the Hall.",
@@ -1282,8 +1282,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    -4.2849,
-    0.26936
+    -4.28231,
+    0.27069
    ],
    "positioning": "inferred",
    "summary": "The folkland of the Took family, south of the East Road near Hobbiton; nearly all Tooks still lived in it.",
@@ -1310,8 +1310,8 @@
    "kind": "village",
    "rank": 6,
    "coords": [
-    -4.15789,
-    0.29051
+    -4.15602,
+    0.29064
    ],
    "positioning": "text-derived",
    "summary": "A village of the Shire that lies west of Bucklebury Ferry, with woods on the hills above it where Gildor's company took the hobbits for the night.",
@@ -1335,8 +1335,8 @@
    "kind": "village",
    "rank": 5,
    "coords": [
-    -4.14048,
-    0.39059
+    -4.14094,
+    0.38855
    ],
    "positioning": "text-derived",
    "summary": "A village right on the East Road in the Shire, where the Shirriffs arrested Frodo and his friends on their return.",
@@ -1362,8 +1362,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -4.14136,
-    0.39059
+    -4.14183,
+    0.38865
    ],
    "positioning": "inferred",
    "summary": "The good inn at Frogmorton where the travellers had meant to stay the night on their way home.",
@@ -1382,8 +1382,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.30073,
-    0.39011
+    -4.30118,
+    0.39104
    ],
    "positioning": "inferred",
    "summary": "The old sand-pit near Bywater where the ruffians killed in the Battle of Bywater were buried.",
@@ -1403,8 +1403,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    -4.33121,
-    0.4071
+    -4.33159,
+    0.40704
    ],
    "positioning": "inferred",
    "summary": "The bridge over the Water at the foot of the Hill, from which the travellers first saw the ruin of Hobbiton in the Scouring.",
@@ -1423,8 +1423,8 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -3.94991,
-    0.39085
+    -3.94764,
+    0.3571
    ],
    "positioning": "inferred",
    "summary": "The guard-house of the Shirriffs at Brandywine Bridge in the Scouring, a bare ugly building with narrow windows and a mean little grate.",
@@ -1444,8 +1444,8 @@
    "kind": "inn",
    "rank": 7,
    "coords": [
-    -3.40766,
-    0.3999
+    -3.39895,
+    0.33387
    ],
    "positioning": "text-derived",
    "summary": "An inn on the East Road a day's journey east of Bree, beyond which, as Strider says, the Road has perhaps never been measured in miles.",
@@ -1464,8 +1464,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.6616,
-    0.20132
+    -3.63514,
+    0.10197
    ],
    "positioning": "inferred",
    "summary": "The gap in the hills at the north end of the Barrow-downs, marked by two huge standing stones leaning towards each other like the pillars of a headless door.",
@@ -1485,8 +1485,8 @@
    "kind": "ruin",
    "rank": 4,
    "coords": [
-    -3.08706,
-    -0.88872
+    -2.93401,
+    -0.86848
    ],
    "positioning": "canon-map",
    "summary": "The old town on the Greyflood in the south of Eriador, ruined and deserted after the great floods of TA 2912.",
@@ -1519,8 +1519,8 @@
    "kind": "ford",
    "rank": 5,
    "coords": [
-    -4.09906,
-    -0.0098
+    -4.0764,
+    -0.01409
    ],
    "positioning": "inferred",
    "position_note": "Placed on the Brandywine at the southern end of the Shire, just south of Longbottom. The texts put Sarn Ford on the Brandywine at the Shire's southern border, guarded by Rangers, with the Southfarthing's pipe-weed wagons passing over it; they give no distance, so the position is inferred. Unfinished Tales (not checked against the book) calls the same crossing the place where the Riders entered the Shire.",
@@ -1558,8 +1558,8 @@
    "kind": "harbour",
    "rank": 5,
    "coords": [
-    -4.13681,
-    -1.6956
+    -4.06304,
+    -1.67073
    ],
    "positioning": "canon-map",
    "alt_names": [
@@ -1582,8 +1582,8 @@
    "kind": "inn",
    "rank": 8,
    "coords": [
-    -3.95041,
-    0.39085
+    -3.94816,
+    0.35727
    ],
    "positioning": "inferred",
    "summary": "The inn at the Brandywine Bridge, pulled down by the Chief's Men and replaced by the Bridge-house, a dismal Shirriff post.",
@@ -1603,8 +1603,8 @@
    "kind": "wood",
    "rank": 4,
    "coords": [
-    -4.1,
-    0.3
+    -4.0983,
+    0.29493
    ],
    "positioning": "inferred",
    "summary": "The wooded country of the south-east Shire between Woodhall and the Brandywine, with Gildor's lane in it; in the Scouring ruffians lurked there.",
@@ -1633,8 +1633,8 @@
    "kind": "city",
    "rank": 3,
    "coords": [
-    -3.51907,
-    1.12463
+    -3.52046,
+    1.13758
    ],
    "positioning": "canon-map",
    "summary": "The north-city of Arnor, haunted ruins called by Bree-folk Deadmen's Dike; Gandalf gives its right name as Fornost Erain, Norbury of the Kings, and says the King will come there.",
@@ -1677,36 +1677,36 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.32771,
-       0.40798
+       -4.32807,
+       0.40804
       ],
       [
-       -4.32541,
-       0.40798
+       -4.32578,
+       0.40811
       ],
       [
-       -4.32362,
-       0.40618
+       -4.32405,
+       0.40637
       ],
       [
-       -4.31823,
-       0.40618
+       -4.31867,
+       0.40655
       ],
       [
-       -4.31643,
-       0.40438
+       -4.31694,
+       0.4048
       ],
       [
-       -4.30925,
-       0.40438
+       -4.30978,
+       0.40504
       ],
       [
-       -4.30745,
-       0.40618
+       -4.30792,
+       0.4069
       ],
       [
-       -4.30497,
-       0.40796
+       -4.30538,
+       0.40877
       ]
      ]
     }
@@ -1731,24 +1731,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.33046,
+       -4.33047,
        0.41868
       ],
       [
-       -4.33064,
-       0.41746
+       -4.33069,
+       0.41745
       ],
       [
-       -4.33108,
-       0.41623
+       -4.33116,
+       0.41621
       ],
       [
-       -4.33121,
-       0.40815
+       -4.33156,
+       0.40809
       ],
       [
-       -4.32771,
-       0.40798
+       -4.32807,
+       0.40804
       ]
      ]
     }
@@ -1774,104 +1774,104 @@
      "coordinates": [
       [
        [
-        -4.32799,
-        0.41588
+        -4.32809,
+        0.41596
        ],
        [
-        -4.32807,
-        0.41625
+        -4.32816,
+        0.41632
        ],
        [
-        -4.32829,
-        0.41659
+        -4.32837,
+        0.41666
        ],
        [
-        -4.32864,
-        0.41688
+        -4.32871,
+        0.41694
        ],
        [
-        -4.3291,
-        0.41711
+        -4.32916,
+        0.41715
        ],
        [
-        -4.32963,
-        0.41725
+        -4.32968,
+        0.41728
        ],
        [
-        -4.3302,
-        0.4173
+        -4.33025,
+        0.41731
        ],
        [
-        -4.33077,
-        0.41725
+        -4.33082,
+        0.41724
        ],
        [
-        -4.3313,
-        0.41711
+        -4.33136,
+        0.41708
        ],
        [
-        -4.33176,
-        0.41688
+        -4.33182,
+        0.41684
        ],
        [
-        -4.33211,
-        0.41659
-       ],
-       [
-        -4.33233,
-        0.41625
+        -4.33218,
+        0.41653
        ],
        [
         -4.33241,
-        0.41588
+        0.41619
        ],
        [
-        -4.33233,
-        0.41551
+        -4.3325,
+        0.41581
        ],
        [
-        -4.33211,
-        0.41517
+        -4.33244,
+        0.41544
        ],
        [
-        -4.33176,
-        0.41488
+        -4.33223,
+        0.41511
        ],
        [
-        -4.3313,
-        0.41465
+        -4.33189,
+        0.41483
        ],
        [
-        -4.33077,
-        0.41451
+        -4.33144,
+        0.41461
        ],
        [
-        -4.3302,
+        -4.33091,
+        0.41449
+       ],
+       [
+        -4.33034,
         0.41446
        ],
        [
-        -4.32963,
-        0.41451
+        -4.32977,
+        0.41453
        ],
        [
-        -4.3291,
-        0.41465
+        -4.32924,
+        0.41469
        ],
        [
-        -4.32864,
-        0.41488
+        -4.32877,
+        0.41493
        ],
        [
-        -4.32829,
-        0.41517
+        -4.32841,
+        0.41523
        ],
        [
-        -4.32807,
-        0.41551
+        -4.32818,
+        0.41558
        ],
        [
-        -4.32799,
-        0.41588
+        -4.32809,
+        0.41596
        ]
       ]
      ]
@@ -1897,12 +1897,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.042,
-       0.27
+       -4.03967,
+       0.26048
       ],
       [
-       -4.00894,
-       0.29051
+       -4.00699,
+       0.2776
       ]
      ]
     }
@@ -1926,40 +1926,48 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.04337,
-       0.1914
+       -4.0389,
+       0.18367
       ],
       [
-       -4.02935,
-       0.1949
+       -4.02525,
+       0.18618
       ],
       [
-       -3.96392,
-       0.2858
+       -4.00443,
+       0.21416
       ],
       [
-       -3.96129,
-       0.29456
+       -3.98232,
+       0.23807
       ],
       [
-       -3.9683,
-       0.30508
+       -3.95989,
+       0.26001
       ],
       [
-       -3.9662,
-       0.336
+       -3.95731,
+       0.2676
       ],
       [
-       -3.9618,
-       0.364
+       -3.96493,
+       0.28018
       ],
       [
-       -3.954,
-       0.383
+       -3.9634,
+       0.30943
       ],
       [
-       -3.94685,
-       0.39085
+       -3.95941,
+       0.33508
+      ],
+      [
+       -3.95172,
+       0.35086
+      ],
+      [
+       -3.94446,
+       0.35607
       ]
      ]
     }
@@ -1983,24 +1991,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.96217,
-       0.29106
+       -3.95816,
+       0.26451
       ],
       [
-       -3.95691,
-       0.28931
+       -3.95258,
+       0.26103
       ],
       [
-       -3.95166,
-       0.28843
+       -3.94702,
+       0.25839
       ],
       [
-       -3.9429,
-       0.28493
+       -3.93769,
+       0.25202
       ],
       [
-       -3.93501,
-       0.28405
+       -3.92934,
+       0.24849
       ]
      ]
     }
@@ -2024,292 +2032,292 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.73618,
-       0.25967
+       -3.71825,
+       0.17027
       ],
       [
-       -3.73798,
-       0.25967
+       -3.72015,
+       0.17051
       ],
       [
-       -3.73977,
-       0.25787
+       -3.72194,
+       0.16898
       ],
       [
-       -3.74336,
-       0.25787
+       -3.72574,
+       0.16947
       ],
       [
-       -3.74516,
-       0.25607
+       -3.72755,
+       0.16794
       ],
       [
-       -3.76133,
-       0.25607
+       -3.74467,
+       0.17014
       ],
       [
-       -3.76313,
-       0.25428
+       -3.74649,
+       0.16863
       ],
       [
-       -3.76492,
-       0.25428
+       -3.74838,
+       0.16887
       ],
       [
-       -3.76851,
-       0.25068
+       -3.752,
+       0.16584
       ],
       [
-       -3.77211,
-       0.25068
+       -3.75582,
+       0.16633
       ],
       [
-       -3.7739,
-       0.24889
+       -3.75763,
+       0.16482
       ],
       [
-       -3.78109,
-       0.24889
+       -3.76525,
+       0.16581
       ],
       [
-       -3.78289,
-       0.24709
+       -3.76707,
+       0.16429
       ],
       [
-       -3.79007,
-       0.24709
+       -3.77469,
+       0.16528
       ],
       [
-       -3.79187,
-       0.2453
+       -3.77652,
+       0.16378
       ],
       [
-       -3.79546,
-       0.24529
+       -3.78033,
+       0.16427
       ],
       [
-       -3.79905,
-       0.2417
+       -3.78397,
+       0.16126
       ],
       [
-       -3.80085,
-       0.2417
+       -3.78588,
+       0.16168
       ],
       [
-       -3.80265,
-       0.23991
+       -3.78772,
+       0.16055
       ],
       [
-       -3.80444,
-       0.23991
+       -3.78962,
+       0.16117
       ],
       [
-       -3.80624,
-       0.23811
+       -3.79145,
+       0.16003
       ],
       [
-       -3.80804,
-       0.23811
+       -3.79336,
+       0.16064
       ],
       [
-       -3.81163,
-       0.23452
+       -3.79702,
+       0.15837
       ],
       [
-       -3.82061,
-       0.23452
+       -3.80655,
+       0.16143
       ],
       [
-       -3.826,
-       0.22913
+       -3.81206,
+       0.15802
       ],
       [
-       -3.8278,
-       0.22913
+       -3.81397,
+       0.15864
       ],
       [
-       -3.82959,
-       0.22733
+       -3.8158,
+       0.1575
       ],
       [
-       -3.83498,
-       0.22733
+       -3.82153,
+       0.15934
       ],
       [
-       -3.83678,
-       0.22553
+       -3.82337,
+       0.1582
       ],
       [
-       -3.84217,
-       0.22553
+       -3.8291,
+       0.16004
       ],
       [
-       -3.84397,
-       0.22374
+       -3.83095,
+       0.15891
       ],
       [
-       -3.85474,
-       0.22374
+       -3.8424,
+       0.16259
       ],
       [
-       -3.85654,
-       0.22194
+       -3.84425,
+       0.16146
       ],
       [
-       -3.85834,
-       0.22194
+       -3.84616,
+       0.16207
       ],
       [
-       -3.86013,
-       0.22014
+       -3.848,
+       0.16093
       ],
       [
-       -3.86373,
-       0.22014
+       -3.85183,
+       0.16216
       ],
       [
-       -3.86552,
-       0.21835
+       -3.85367,
+       0.16103
       ],
       [
-       -3.87091,
-       0.21835
+       -3.85941,
+       0.16287
       ],
       [
-       -3.87271,
-       0.21655
+       -3.86126,
+       0.16174
       ],
       [
-       -3.8781,
-       0.21655
+       -3.867,
+       0.16358
       ],
       [
-       -3.88169,
-       0.21296
+       -3.8707,
+       0.16132
       ],
       [
-       -3.88349,
-       0.21296
+       -3.87262,
+       0.16193
       ],
       [
-       -3.88708,
-       0.20937
+       -3.87632,
+       0.15967
       ],
       [
-       -3.89067,
-       0.20937
+       -3.88015,
+       0.1609
       ],
       [
-       -3.89247,
-       0.20757
+       -3.88201,
+       0.15977
       ],
       [
-       -3.89427,
-       0.20757
+       -3.88393,
+       0.16038
       ],
       [
-       -3.89606,
-       0.20577
+       -3.88578,
+       0.15925
       ],
       [
-       -3.90504,
-       0.20577
+       -3.89535,
+       0.16232
       ],
       [
-       -3.90684,
-       0.20398
+       -3.89722,
+       0.16119
       ],
       [
-       -3.91043,
-       0.20398
+       -3.90104,
+       0.16242
       ],
       [
-       -3.91582,
-       0.19859
+       -3.90655,
+       0.15902
       ],
       [
-       -3.92121,
-       0.19859
+       -3.9123,
+       0.16086
       ],
       [
-       -3.92301,
-       0.19679
+       -3.91405,
+       0.15971
       ],
       [
-       -3.9284,
-       0.19679
+       -3.9198,
+       0.16155
       ],
       [
-       -3.93558,
-       0.18961
+       -3.9268,
+       0.15693
       ],
       [
-       -3.94277,
-       0.18961
+       -3.93447,
+       0.15937
       ],
       [
-       -3.94457,
-       0.18781
+       -3.93622,
+       0.15821
       ],
       [
-       -3.94816,
-       0.18781
+       -3.94005,
+       0.15943
       ],
       [
-       -3.94996,
-       0.18601
+       -3.9418,
+       0.15826
       ],
       [
-       -3.95175,
-       0.18601
+       -3.94371,
+       0.15887
       ],
       [
-       -3.95535,
-       0.18242
+       -3.94722,
+       0.15653
       ],
       [
-       -3.95714,
-       0.18242
+       -3.94912,
+       0.15714
       ],
       [
-       -3.96073,
-       0.17883
+       -3.95262,
+       0.15479
       ],
       [
-       -3.96253,
-       0.17883
+       -3.95454,
+       0.1554
       ],
       [
-       -3.96972,
-       0.17164
+       -3.96153,
+       0.15068
       ],
       [
-       -3.97151,
-       0.17164
+       -3.96344,
+       0.15128
       ],
       [
-       -3.97331,
-       0.16984
+       -3.96519,
+       0.1501
       ],
       [
-       -3.98589,
-       0.16984
+       -3.9786,
+       0.15431
       ],
       [
-       -3.98948,
-       0.16625
+       -3.98209,
+       0.15193
       ],
       [
-       -3.99127,
-       0.16625
+       -3.98399,
+       0.15253
       ],
       [
-       -4.00744,
-       0.15008
+       -3.99921,
+       0.13979
       ],
       [
-       -4.00924,
-       0.15008
+       -4.00101,
+       0.13991
       ]
      ]
     }
@@ -2333,16 +2341,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6651,
-       0.2022
+       -3.63895,
+       0.10336
       ],
       [
-       -3.6616,
-       0.20132
+       -3.63514,
+       0.10197
       ],
       [
-       -3.6581,
-       0.20044
+       -3.63133,
+       0.10058
       ]
      ]
     }
@@ -2367,168 +2375,168 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6031,
-       0.41123
+       -3.59021,
+       0.30588
       ],
       [
-       -3.60368,
-       0.41185
+       -3.59086,
+       0.30661
       ],
       [
-       -3.60433,
-       0.4124
+       -3.59158,
+       0.30728
       ],
       [
-       -3.60504,
-       0.41287
+       -3.59236,
+       0.30786
       ],
       [
-       -3.60579,
-       0.41325
+       -3.59316,
+       0.30836
       ],
       [
-       -3.60658,
-       0.41355
+       -3.594,
+       0.30876
       ],
       [
-       -3.60741,
-       0.41376
+       -3.59487,
+       0.30908
       ],
       [
-       -3.60825,
-       0.41387
+       -3.59574,
+       0.30929
       ],
       [
-       -3.60909,
-       0.41389
+       -3.5966,
+       0.3094
       ],
       [
-       -3.60994,
-       0.41381
+       -3.59746,
+       0.30941
       ],
       [
-       -3.61077,
-       0.41363
+       -3.5983,
+       0.3093
       ],
       [
-       -3.61157,
-       0.41336
+       -3.59909,
+       0.3091
       ],
       [
-       -3.61234,
-       0.413
+       -3.59985,
+       0.30879
       ],
       [
-       -3.61306,
-       0.41256
+       -3.60054,
+       0.30839
       ],
       [
-       -3.61373,
-       0.41204
+       -3.60118,
+       0.3079
       ],
       [
-       -3.61433,
-       0.41144
+       -3.60174,
+       0.30732
       ],
       [
-       -3.61486,
-       0.41078
+       -3.60223,
+       0.30667
       ],
       [
-       -3.61532,
-       0.41007
+       -3.60263,
+       0.30595
       ],
       [
-       -3.61569,
-       0.4093
+       -3.60294,
+       0.30516
       ],
       [
-       -3.61597,
-       0.4085
+       -3.60316,
+       0.30433
       ],
       [
-       -3.61615,
-       0.40768
+       -3.60327,
+       0.30346
       ],
       [
-       -3.61625,
-       0.40683
+       -3.60329,
+       0.30256
       ],
       [
-       -3.61624,
-       0.40599
+       -3.6032,
+       0.30165
       ],
       [
-       -3.61614,
-       0.40515
+       -3.60302,
+       0.30073
       ],
       [
-       -3.61595,
-       0.40432
+       -3.60275,
+       0.29982
       ],
       [
-       -3.61566,
-       0.40352
+       -3.60238,
+       0.29892
       ],
       [
-       -3.61528,
-       0.40276
+       -3.60192,
+       0.29806
       ],
       [
-       -3.61482,
-       0.40205
+       -3.60138,
+       0.29724
       ],
       [
-       -3.61429,
-       0.4014
+       -3.60078,
+       0.29648
       ],
       [
-       -3.61368,
-       0.40081
+       -3.6001,
+       0.29578
       ],
       [
-       -3.61301,
-       0.40029
+       -3.59936,
+       0.29514
       ],
       [
-       -3.61228,
-       0.39985
+       -3.59857,
+       0.2946
       ],
       [
-       -3.61151,
-       0.3995
+       -3.59774,
+       0.29416
       ],
       [
-       -3.6107,
-       0.39924
+       -3.59689,
+       0.29381
       ],
       [
-       -3.60987,
-       0.39907
+       -3.59602,
+       0.29354
       ],
       [
-       -3.60903,
-       0.399
+       -3.59515,
+       0.29338
       ],
       [
-       -3.60818,
-       0.39902
+       -3.59427,
+       0.29331
       ],
       [
-       -3.60734,
-       0.39914
+       -3.59342,
+       0.29333
       ],
       [
-       -3.60652,
-       0.39936
+       -3.59259,
+       0.29346
       ],
       [
-       -3.60573,
-       0.39966
+       -3.5918,
+       0.29368
       ],
       [
-       -3.60498,
-       0.40006
+       -3.59106,
+       0.294
       ]
      ]
     }
@@ -2553,168 +2561,168 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.60277,
-       0.41151
+       -3.5899,
+       0.30615
       ],
       [
-       -3.60338,
-       0.41217
+       -3.59059,
+       0.30693
       ],
       [
-       -3.60407,
-       0.41275
+       -3.59135,
+       0.30763
       ],
       [
-       -3.60482,
-       0.41324
+       -3.59217,
+       0.30824
       ],
       [
-       -3.60561,
-       0.41365
+       -3.59302,
+       0.30877
       ],
       [
-       -3.60645,
-       0.41397
+       -3.59391,
+       0.3092
       ],
       [
-       -3.60732,
-       0.41419
+       -3.59482,
+       0.30954
       ],
       [
-       -3.60821,
-       0.41431
+       -3.59574,
+       0.30976
       ],
       [
-       -3.60911,
-       0.41432
+       -3.59666,
+       0.30987
       ],
       [
-       -3.61,
-       0.41424
+       -3.59757,
+       0.30988
       ],
       [
-       -3.61088,
-       0.41405
+       -3.59845,
+       0.30977
       ],
       [
-       -3.61173,
-       0.41377
+       -3.59929,
+       0.30956
       ],
       [
-       -3.61255,
-       0.41339
+       -3.6001,
+       0.30923
       ],
       [
-       -3.61331,
-       0.41292
+       -3.60083,
+       0.30881
       ],
       [
-       -3.61402,
-       0.41237
+       -3.60151,
+       0.30829
       ],
       [
-       -3.61466,
-       0.41174
+       -3.60211,
+       0.30768
       ],
       [
-       -3.61522,
-       0.41104
+       -3.60262,
+       0.30699
       ],
       [
-       -3.6157,
-       0.41028
+       -3.60304,
+       0.30622
       ],
       [
-       -3.61609,
-       0.40947
+       -3.60337,
+       0.30539
       ],
       [
-       -3.61639,
-       0.40862
+       -3.6036,
+       0.3045
       ],
       [
-       -3.61659,
-       0.40775
+       -3.60372,
+       0.30359
       ],
       [
-       -3.61668,
-       0.40686
+       -3.60374,
+       0.30263
       ],
       [
-       -3.61668,
-       0.40596
+       -3.60365,
+       0.30166
       ],
       [
-       -3.61657,
-       0.40507
+       -3.60346,
+       0.30069
       ],
       [
-       -3.61637,
-       0.4042
+       -3.60317,
+       0.29973
       ],
       [
-       -3.61606,
-       0.40335
+       -3.60278,
+       0.29878
       ],
       [
-       -3.61566,
-       0.40255
+       -3.60229,
+       0.29787
       ],
       [
-       -3.61518,
-       0.40179
+       -3.60173,
+       0.297
       ],
       [
-       -3.61461,
-       0.4011
+       -3.60108,
+       0.29619
       ],
       [
-       -3.61396,
-       0.40048
+       -3.60035,
+       0.29545
       ],
       [
-       -3.61325,
-       0.39993
+       -3.59957,
+       0.29478
       ],
       [
-       -3.61248,
-       0.39947
+       -3.59874,
+       0.29424
       ],
       [
-       -3.61167,
-       0.39909
+       -3.59788,
+       0.29376
       ],
       [
-       -3.61081,
-       0.39882
+       -3.59697,
+       0.2934
       ],
       [
-       -3.60993,
-       0.39864
+       -3.59605,
+       0.29312
       ],
       [
-       -3.60904,
-       0.39856
+       -3.59512,
+       0.29294
       ],
       [
-       -3.60814,
-       0.39859
+       -3.5942,
+       0.29287
       ],
       [
-       -3.60725,
-       0.39871
+       -3.59329,
+       0.29289
       ],
       [
-       -3.60639,
-       0.39894
+       -3.59242,
+       0.29303
       ],
       [
-       -3.60555,
-       0.39926
+       -3.59158,
+       0.29326
       ],
       [
-       -3.60475,
-       0.39968
+       -3.59079,
+       0.29359
       ]
      ]
     }
@@ -2738,88 +2746,88 @@
      "type": "LineString",
      "coordinates": [
       [
-       -2.9354,
-       0.44131
+       -2.94356,
+       0.4646
       ],
       [
-       -2.93542,
-       0.44142
+       -2.9436,
+       0.46471
       ],
       [
-       -2.93547,
-       0.44152
+       -2.94367,
+       0.4648
       ],
       [
-       -2.93554,
-       0.44159
+       -2.94375,
+       0.46486
       ],
       [
-       -2.93564,
-       0.44164
+       -2.94385,
+       0.4649
       ],
       [
-       -2.93575,
-       0.44166
+       -2.94397,
+       0.46491
       ],
       [
-       -2.93586,
-       0.44164
+       -2.94407,
+       0.46487
       ],
       [
-       -2.93596,
-       0.44159
+       -2.94416,
+       0.46481
       ],
       [
-       -2.93603,
-       0.44152
+       -2.94422,
+       0.46473
       ],
       [
-       -2.93608,
-       0.44142
+       -2.94425,
+       0.46463
       ],
       [
-       -2.9361,
-       0.44131
+       -2.94425,
+       0.46452
       ],
       [
-       -2.93608,
-       0.4412
+       -2.94422,
+       0.46441
       ],
       [
-       -2.93603,
-       0.4411
+       -2.94415,
+       0.46432
       ],
       [
-       -2.93596,
-       0.44103
+       -2.94407,
+       0.46426
       ],
       [
-       -2.93586,
-       0.44098
+       -2.94396,
+       0.46422
       ],
       [
-       -2.93575,
-       0.44096
+       -2.94385,
+       0.46421
       ],
       [
-       -2.93564,
-       0.44098
+       -2.94374,
+       0.46424
       ],
       [
-       -2.93554,
-       0.44103
+       -2.94365,
+       0.46431
       ],
       [
-       -2.93547,
-       0.4411
+       -2.9436,
+       0.46438
       ],
       [
-       -2.93542,
-       0.4412
+       -2.94356,
+       0.46449
       ],
       [
-       -2.9354,
-       0.44131
+       -2.94356,
+       0.4646
       ]
      ]
     }

@@ -154,7 +154,7 @@ def canon_name(raw):
     return raw
 
 POSITION_FIX = {
-    "Mount Doom (Orodruin)": (2.110, -3.032),
-    "Fords of Isen": (-1.8235, -2.0725),
-    "Osgiliath": (1.211, -3.3286),
+    "Mount Doom (Orodruin)": (2.259, -3.095),
+    "Fords of Isen": (-1.8422, -2.1163),
+    "Osgiliath": (1.2997, -3.3004),
 }

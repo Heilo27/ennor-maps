@@ -8,7 +8,7 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.33055,
+    -4.33056,
     0.41862
    ],
    "positioning": "inferred",
@@ -52,7 +52,7 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.33073,
+    -4.33074,
     0.41853
    ],
    "positioning": "inferred",
@@ -73,7 +73,7 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.33051,
+    -4.33052,
     0.41853
    ],
    "positioning": "inferred",
@@ -95,7 +95,7 @@
    "rank": 8,
    "coords": [
     -4.33094,
-    0.41897
+    0.41896
    ],
    "positioning": "inferred",
    "position_note": "Text: the best rooms were all on the left going in, the only ones with windows. Going in means facing north up the hall, so the left is the west side, which agrees with the west window and the garden on the west and south-west.",
@@ -118,7 +118,7 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33072,
+    -4.33071,
     0.41915
    ],
    "positioning": "inferred",
@@ -140,8 +140,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33038,
-    0.41932
+    -4.33037,
+    0.41933
    ],
    "positioning": "inferred",
    "position_note": "Text: the kitchen lies off the passage with the pantries and cellar; the dwarves came to its door. Placed on the east side, away from the windowed rooms, as a plain room.",
@@ -161,8 +161,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.3302,
-    0.41915
+    -4.33019,
+    0.41917
    ],
    "positioning": "inferred",
    "position_note": "Text: lots of pantries off the passage, a beer cellar, and Bilbo fetched seed-cakes from one. Placed on the windowless east side of the hall.",
@@ -182,8 +182,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33094,
-    0.41915
+    -4.33093,
+    0.41914
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo sits in the dining-room 'by the open window' on the morning after; a window means a left-hand (west) room.",
@@ -204,8 +204,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.3309,
-    0.41932
+    -4.33088,
+    0.41931
    ],
    "positioning": "inferred",
    "position_note": "Text: Thorin sleeps in the best bedroom, next to Bilbo's own bed; the best rooms are on the west side. Placed at the far end of the left-hand row.",
@@ -225,8 +225,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.33222,
-    0.41781
+    -4.33225,
+    0.41775
    ],
    "positioning": "inferred",
    "position_note": "Text: the windows look over the garden and meadows beyond sloping down to the river (the Water). The garden and the slope run south-west from the hill.",
@@ -246,8 +246,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -4.34763,
-    0.40261
+    -4.34811,
+    0.40199
    ],
    "positioning": "inferred",
    "position_note": "Text: from the window Bilbo sees a flame leap up 'in the wood beyond The Water'. The Water runs south of the Hill, so the wood lies south of it.",
@@ -267,8 +267,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.31962,
-    0.40373
+    -4.32014,
+    0.40404
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo ran 'a mile or more' beyond the Water, and the dwarves then came round the corner of the road from the village. Placed 1.3 miles along the road to Bywater from the bridge.",
@@ -288,8 +288,8 @@
    "kind": "region",
    "rank": 7,
    "coords": [
-    -4.29772,
-    0.40198
+    -4.29836,
+    0.40302
    ],
    "positioning": "inferred",
    "position_note": "Text: they first passed through hobbit-lands with good roads and an inn or two, then to lands whose people spoke strangely. The Road east of Bywater is taken as this stretch.",
@@ -309,8 +309,8 @@
    "kind": "region",
    "rank": 6,
    "coords": [
-    -2.55,
-    0.45
+    -2.5641,
+    0.51143
    ],
    "positioning": "inferred",
    "position_note": "Text: far into the Lone-lands the roads grew worse and ahead were dreary hills dark with trees, some with old evil-looking castles. Placed on the hills east of Weathertop; the Weather Hills are the nearest hills on the map.",
@@ -330,8 +330,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    -3.0,
-    0.43
+    -3.00536,
+    0.44569
    ],
    "positioning": "inferred",
    "position_note": "Text: in the Lone-lands they had to camp where they could, but at least it was dry. No place named; placed on the Road before the hills.",
@@ -351,8 +351,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -2.0557,
-    0.4262
+    -2.06788,
+    0.53311
    ],
    "positioning": "inferred",
    "position_note": "Text: they went down into a deep valley with a river at the bottom, willows sighing on the banks, the road crossing by an ancient stone bridge, the river swollen from hills and mountains in the north. This matches the Hoarwell at the Last Bridge, the only large river from the north on this stretch.",
@@ -372,8 +372,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    -2.05482,
-    0.4262
+    -2.06699,
+    0.53319
    ],
    "positioning": "inferred",
    "position_note": "Text: the road went over an ancient stone bridge, and it was nearly night when they had crossed. Taken as the Last Bridge over the Hoarwell, which the Hobbit never names. Unsettled: the Hobbit has the trolls' fire the same night, while this map puts the trolls' cave about 35 mi east of the Bridge and the Fellowship text has the Rangers searching hills north of the Road for it; the coordinates are left on the Bridge.",
@@ -393,8 +393,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    -1.75388,
-    0.38267
+    -1.75884,
+    0.50943
    ],
    "positioning": "inferred",
    "position_note": "Text: after crossing, the party camped at a clump of trees; a pony bolted into the river and Balin saw the light on a hill some way off. Placed south of the troll glade, toward the Road.",
@@ -414,8 +414,8 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -1.75038,
-    0.39274
+    -1.75443,
+    0.51891
    ],
    "positioning": "inferred",
    "position_note": "Text: a hill some way off with trees pretty thick in parts, a red light in the dark mass of trees; no proper path up, only trees. Placed on the existing troll glade's hill.",
@@ -435,8 +435,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.75038,
-    0.39143
+    -1.75453,
+    0.51767
    ],
    "positioning": "inferred",
    "position_note": "Text: three trolls sat round a very large fire of beech-logs toasting mutton; Bilbo crept behind a tree. Placed at the existing troll clearing.",
@@ -456,8 +456,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.75012,
-    0.39117
+    -1.75428,
+    0.51742
    ],
    "positioning": "inferred",
    "position_note": "Text: Tom kicked Bilbo up into the top of some bushes near the fire; Gandalf helped him down out of a thorn-bush.",
@@ -477,8 +477,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.75038,
-    0.39231
+    -1.75446,
+    0.5185
    ],
    "positioning": "inferred",
    "position_note": "Text: marks of the trolls' stony boots went away through the trees and up the hill, to bushes and a big stone door.",
@@ -498,8 +498,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -1.7522,
-    0.3935
+    -1.75626,
+    0.51966
    ],
    "positioning": "inferred",
    "position_note": "Text: hidden by bushes, a big door of stone leading to a cave, opened by William's key. Placed at the cave mouth, about 0.3 mi up the hill north-west of the troll fire, in line with the FR I.12 path.",
@@ -519,8 +519,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.75184,
-    0.39368
+    -1.75588,
+    0.51982
    ],
    "positioning": "inferred",
    "position_note": "Text: inside were bones, a bad smell, food on shelves and on the ground, pots of gold in a corner, clothes on the walls and swords, among them Glamdring and Orcrist.",
@@ -540,8 +540,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.7511,
-    0.3668
+    -1.75716,
+    0.49436
    ],
    "positioning": "inferred",
    "position_note": "Text: the pots of gold were buried 'not far from the track by the river' with many spells. Nearest road to the cave is the Great East Road about 3.5 miles south, so the hoard is placed beside it.",
@@ -561,8 +561,8 @@
    "kind": "ford",
    "rank": 7,
    "coords": [
-    -1.18996,
-    0.39762
+    -1.20632,
+    0.41032
    ],
    "positioning": "inferred",
    "position_note": "Text: one morning they forded a river at a wide shallow place with the far bank steep, and from its top the great mountains seemed only a day's easy journey off. Taken as the Ford of Bruinen, the only ford fitting that description west of the Misty Mountains.",
@@ -582,8 +582,8 @@
    "kind": "region",
    "rank": 7,
    "coords": [
-    -1.14615,
-    0.40638
+    -1.16717,
+    0.41517
    ],
    "positioning": "inferred",
    "position_note": "Text: between the ford and the mountains there were no trees, valleys or hills, only one vast slope going up to the mountains' feet; yet it was a wider land than they had guessed. Placed on the line from the ford to Rivendell.",
@@ -603,8 +603,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.12863,
-    0.41514
+    -1.15033,
+    0.42281
    ],
    "positioning": "inferred",
    "position_note": "Text: the only path was marked with white stones, some small and others half covered with moss or heather, and Gandalf followed it. Drawn from the ford to the rim above Rivendell.",
@@ -624,8 +624,8 @@
    "kind": "region",
    "rank": 7,
    "coords": [
-    -1.10222,
-    0.49324
+    -1.11043,
+    0.50493
    ],
    "positioning": "inferred",
    "position_note": "Text: before they found the house they came on unexpected narrow valleys, gullies with waterfalls, dark ravines and bogs. Placed on the moor short of the rim above the valley.",
@@ -645,8 +645,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.08469,
-    0.495
+    -1.09462,
+    0.50563
    ],
    "positioning": "inferred",
    "position_note": "Text: Gandalf found the place at last; they looked over the edge and saw a valley far below, heard hurrying water in a rocky bed, and saw a light on the valley-side across the water. Rivendell lies within the Bruinen gorge east of the moor, so the edge is placed on its west rim.",
@@ -666,8 +666,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -1.08119,
-    0.48624
+    -1.09353,
+    0.49582
    ],
    "positioning": "inferred",
    "position_note": "Text: they came at length to an open glade not far above the banks of the stream, where an elf was singing among the trees. The house lies across the water east of it, so the glade is on the west bank.",
@@ -688,8 +688,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    -1.07067,
-    0.4858
+    -1.0844,
+    0.49457
    ],
    "positioning": "inferred",
    "position_note": "Text: a good path led to the very brink of the river, and over it ran only a narrow bridge of stone without a parapet, no wider than a pony could walk. Taken as the same crossing as the existing Rivendell bridge east of the glade.",
@@ -709,8 +709,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.07067,
-    0.48317
+    -1.08501,
+    0.49169
    ],
    "positioning": "inferred",
    "position_note": "Text: the river flowed fast and noisily, as mountain-streams do of a summer evening when the sun has been on the snow far above. Placed on the Bruinen below the bridge.",
@@ -730,8 +730,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -1.06717,
-    0.48974
+    -1.08042,
+    0.49864
    ],
    "positioning": "inferred",
    "position_note": "Text: they came over the bridge at last to the Last Homely House and found its doors flung wide; house on the far bank of the stream from the glade. Placed at the existing house.",
@@ -752,8 +752,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.06673,
-    0.49018
+    -1.07993,
+    0.4991
    ],
    "positioning": "inferred",
    "position_note": "Text: Elrond held the map up to the broad silver crescent of the moon and the white light shone through; placed out of doors by the house, since he used the moonlight.",
@@ -773,8 +773,8 @@
    "kind": "pass",
    "rank": 7,
    "coords": [
-    -0.21281,
-    0.82419
+    -0.24866,
+    0.78369
    ],
    "positioning": "inferred",
    "position_note": "Text: the right road to the right pass climbed for long days out of the valley, a hard, crooked and lonely path, with the lands to the west laid out far below. Placed on the line from Rivendell to the High Pass cave.",
@@ -794,8 +794,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -0.0989,
-    0.86537
+    -0.13763,
+    0.81424
    ],
    "positioning": "inferred",
    "position_note": "Text: during the thunder-battle they were high up in a narrow place with a dreadful fall into a dim valley at one side, sheltering for the night under a hanging rock. The cave is 'not far round the next corner', so the ledge is a short way before it on the approach.",
@@ -815,8 +815,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -0.0989,
-    0.85836
+    -0.13842,
+    0.80698
    ],
    "positioning": "inferred",
    "position_note": "Text: across the valley the stone-giants were out hurling rocks at one another and tossing them into the darkness among trees far below. The valley is at the side of the narrow place with the fall; taken as south of the path.",
@@ -836,8 +836,8 @@
    "kind": "rock",
    "rank": 7,
    "coords": [
-    -0.08926,
-    0.868
+    -0.12831,
+    0.81595
    ],
    "positioning": "inferred",
    "position_note": "Text: not far from the shelter, before long, they came to a big rock standing out into the path; behind it was the low arch of the cave. Placed at the existing cave mouth.",
@@ -857,8 +857,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -0.09014,
-    0.868
+    -0.12913,
+    0.81604
    ],
    "positioning": "inferred",
    "position_note": "Text: if you stepped behind the rock you found a low arch in the mountain's side, just wide enough to squeeze the ponies through once unpacked. Placed at the existing cave.",
@@ -878,8 +878,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -0.08883,
-    0.86888
+    -0.12781,
+    0.81682
    ],
    "positioning": "inferred",
    "position_note": "Text: the cave was a fair size, not too large, with a dry floor, comfortable nooks, and room for the ponies at one end; it was later found to have a crack in its back wall. Placed just inside the arch.",
@@ -899,8 +899,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.08751,
-    0.86931
+    -0.12653,
+    0.81712
    ],
    "positioning": "inferred",
    "position_note": "Text: in the night a crack at the back of the cave opened into a wide passage and the ponies vanished into it; it closed behind the goblins with a snap. Placed at the back of the cave.",
@@ -920,8 +920,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.12726,
-    0.8981
+    -0.16048,
+    0.85114
    ],
    "positioning": "inferred",
    "position_note": "Text: 'the passages there were crossed and tangled in all directions' and the way 'went down and down'; placed midway between the cave and the hall.",
@@ -941,8 +941,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.167,
-    0.92688
+    -0.19449,
+    0.88517
    ],
    "positioning": "inferred",
    "position_note": "Text: the big cavern was lit by a great red fire in the middle and torches along the walls, full of goblins, with the baggage and ponies in a corner. Placed at the existing hall.",
@@ -962,8 +962,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16744,
-    0.92688
+    -0.1949,
+    0.88521
    ],
    "positioning": "inferred",
    "position_note": "Text: the prisoners were dragged to the far end of the cavern, where the Great Goblin had his seat, from which he jumped to rush at Thorin; the far end is on the side opposite the entrance. Placed west of the hall point.",
@@ -983,8 +983,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16525,
-    0.92381
+    -0.19319,
+    0.8818
    ],
    "positioning": "inferred",
    "position_note": "Text: they ran until they 'must have been right down in the very mountain's heart'; Bilbo fell and struck his head there, close to the lake path. Placed between the hall and Gollum's lake.",
@@ -1004,8 +1004,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16525,
-    0.92381
+    -0.19319,
+    0.8818
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo woke in total dark with the stone floor under him and the tunnel wall; he was unsure of the direction, and crawled on until he found the ring. Placed at the end of the escape run.",
@@ -1025,8 +1025,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16481,
-    0.92311
+    -0.19285,
+    0.88103
    ],
    "positioning": "inferred",
    "position_note": "Text: crawling along a good way from where he fell, his hand met a tiny ring of cold metal on the floor of the tunnel. Placed a short way down the tunnel toward the lake.",
@@ -1046,8 +1046,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16438,
-    0.92179
+    -0.1926,
+    0.87961
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo trotted splash into icy water at the end of the tunnel; later he sat on the brink, unsure whether it was pool, underground stream or lake. Placed where the tunnel meets the lake.",
@@ -1067,8 +1067,8 @@
    "kind": "island",
    "rank": 8,
    "coords": [
-    -0.16306,
-    0.9203
+    -0.19153,
+    0.87793
    ],
    "positioning": "inferred",
    "position_note": "Text: Gollum lived on a slimy island of rock in the middle of the lake, not far away across the water from where Bilbo sat, with a hole in the rock where he hid the ring. Placed at the centre of the lake.",
@@ -1088,8 +1088,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16306,
-    0.92039
+    -0.19152,
+    0.87802
    ],
    "positioning": "inferred",
    "position_note": "Text: usually Gollum hid the ring in a hole in the rock on his island and was always going back to look at it. Placed on the island.",
@@ -1109,8 +1109,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.16412,
-    0.92179
+    -0.19236,
+    0.87959
    ],
    "positioning": "inferred",
    "position_note": "Text: Gollum paddled his little boat over to the shore by Bilbo and stepped out onto the bank; placed on the shore at the brink.",
@@ -1130,8 +1130,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.15474,
-    0.92267
+    -0.18347,
+    0.87951
    ],
    "positioning": "inferred",
    "position_note": "Text: Gollum counted the side-passages as he went up from the water, 'Seven right, yes. Six left, yes', stopping by a low opening on their left. Placed some way up from the water.",
@@ -1151,8 +1151,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.15211,
-    0.9231
+    -0.18096,
+    0.87968
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo leapt over Gollum's head, seven feet forward and three in the air, nearly cracking his skull on the low arch of the passage. Placed at the low opening Gollum stopped by.",
@@ -1172,8 +1172,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.06827,
-    0.875
+    -0.10787,
+    0.821
    ],
    "positioning": "inferred",
    "position_note": "Text: the passage was low and roughly made, jagged stones in the floor, a bit low for the big goblins; it sloped down, then climbed steeply, turned a corner and dipped to a short incline with a glimpse of pale light. Placed between the arch and the door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1193,8 +1193,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.05355,
-    0.875
+    -0.0941,
+    0.81945
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo turned the last corner into an open space lit by a leak of sunshine through a doorway where a stone door stood open; goblins in armour sat just inside, watching the door and the passage leading to it. Placed just inside the existing door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1214,8 +1214,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -0.0525,
-    0.875
+    -0.09312,
+    0.81934
    ],
    "positioning": "inferred",
    "position_note": "Text: the great stone door was left standing open, then pushed nearly shut by a goblin; Bilbo's buttons stuck between its edge and the door-post. Placed at the existing back door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1235,8 +1235,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -0.05197,
-    0.87474
+    -0.09265,
+    0.81901
    ],
    "positioning": "inferred",
    "position_note": "Text: outside the door a few steps ran down into a narrow valley between tall mountains, with trees below; bewildered goblins picked up Bilbo's buttons on the doorstep. Placed on the east side of the door, outside. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1256,8 +1256,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -0.04987,
-    0.87412
+    -0.09075,
+    0.81815
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the steps lay a narrow valley between tall mountains, with trees in which goblins hunted Bilbo and a sun-lit slope the goblins hated. Placed just below the door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1277,8 +1277,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.047,
-    0.8745
+    -0.08803,
+    0.81824
    ],
    "positioning": "inferred",
    "position_note": "Text: soon after leaving the back door Bilbo came down a little high valley and over its edge, onto a stony path winding downwards with a rocky wall on the left and bushy dells below. Placed a short way east of the back door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1298,8 +1298,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -0.047,
-    0.874
+    -0.08808,
+    0.81772
    ],
    "positioning": "inferred",
    "position_note": "Text: the dwarves and Gandalf were in one of the dells under the bushes below the path, where Bilbo, invisible, joined them. Placed just below the path. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1319,8 +1319,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.04,
-    0.869
+    -0.0821,
+    0.81181
    ],
    "positioning": "inferred",
    "position_note": "Text: as they went on, Bilbo drank from a small mountain-stream that crossed the path and ate three wild strawberries on its bank. Placed on the way south-east from the dell. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1340,8 +1340,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.026,
-    0.866
+    -0.06935,
+    0.80723
    ],
    "positioning": "inferred",
    "position_note": "Text: after the bushes and rockroses vanished the party stood at the top of a wide steep slope of fallen stones, the remains of a landslide; the goblins' pursuit came as the stones started. The glade is south-west and downhill, so the slope is placed north of the glade. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1361,8 +1361,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -0.018,
-    0.858
+    -0.06278,
+    0.79811
    ],
    "positioning": "inferred",
    "position_note": "Text: the trees at the bottom saved them: they slid into the edge of a climbing wood of pines that stood right up the mountain slope from the deeper darker forests below. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1382,8 +1382,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    0.01,
-    0.835
+    -0.03916,
+    0.77157
    ],
    "positioning": "inferred",
    "position_note": "Text: an opening where no trees grew, the moon shining into the clearing, a ring of trees round it; the Wargs' meeting-place where they sat in a great circle round their grey leader. Placed on the existing glade point. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1403,8 +1403,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    0.0102,
-    0.8351999999999999
+    -0.03895,
+    0.77176
    ],
    "positioning": "inferred",
    "position_note": "Text: the dwarves, Gandalf and Bilbo climbed trees at the edge of the glade with low branches; Dori and Bilbo shared one tree, Gandalf another with pine-cones. Placed on the glade edge. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
@@ -1424,8 +1424,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.19912,
-    0.87956
+    0.1444,
+    0.80162
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo fell onto the rough platform of an eagle's eyrie, a narrow place with deep shadows on either side, where an eagle sat close by. He was carried a short way after to the Great Shelf.",
@@ -1445,8 +1445,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.2,
-    0.88
+    0.14528,
+    0.802
    ],
    "positioning": "inferred",
    "position_note": "Text: a wide shelf of rock on the mountain-side, reached only by flying, with a precipice off it; the dwarves sat with backs to the mountain wall and a fire was lit on it. Placed on the existing eyrie point.",
@@ -1466,8 +1466,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.39628,
-    0.78626
+    0.32133,
+    0.69304
    ],
    "positioning": "inferred",
    "position_note": "Text: the eagles set the party down on top of the great rock, which has a flat space and a well-worn path with many steps down to the river. Placed on the rock in the Great River.",
@@ -1487,8 +1487,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.40259,
-    0.78688
+    0.32745,
+    0.69332
    ],
    "positioning": "inferred",
    "position_note": "Text: from the eagles' descent Bilbo saw oaks and elms, wide grass lands and a river running through, with the great rock in the path of the stream which looped itself about it. Placed on the east bank. Shifted 5.3 mi east with the Carrock onto the Great River.",
@@ -1508,8 +1508,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.3997,
-    0.78631
+    0.3246,
+    0.69287
    ],
    "positioning": "inferred",
    "position_note": "Text: the party stripped and bathed in the river, shallow, clear and stony at the ford, and dried in the sun. Placed at the middle of the ford. Shifted 5.3 mi east with the Carrock onto the Great River.",
@@ -1529,8 +1529,8 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    0.45797,
-    0.81404
+    0.38404,
+    0.7187
    ],
    "positioning": "inferred",
    "position_note": "Text: from the middle of the afternoon great patches of flowers, all the same kind together as if planted, with clover cockscomb, purple and short white; bees buzzed everywhere. Placed on the western edge of the existing pastures. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1550,8 +1550,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.49039,
-    0.81229
+    0.41501,
+    0.71549
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the gate a wide track led down to the house; the courtyard had three walls formed by the wooden house and its two long wings, with a great oak-trunk and lopped branches in the middle. Placed in front of the house on the gate side. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1571,8 +1571,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.48907,
-    0.8101
+    0.41351,
+    0.71329
    ],
    "positioning": "inferred",
    "position_note": "Text: inside the gate Bilbo saw gardens and a cluster of low wooden buildings, some thatched and of unshaped logs: barns, stables, sheds and a long low wooden house. Placed beside the track, south-west of the house. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1592,8 +1592,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.5009,
-    0.81974
+    0.42589,
+    0.72269
    ],
    "positioning": "inferred",
    "position_note": "Text: inside, on the southward side of the great hedge, were rows and rows of hives with bell-shaped tops of straw, with giant bees flying in and out. Placed just south of the hedge's north side. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1613,8 +1613,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    0.49126,
-    0.81229
+    0.41584,
+    0.71545
    ],
    "positioning": "inferred",
    "position_note": "Text: Beorn led them through a dark door that opened out of the courtyard into the house; later at night the great door creaked and slammed when he left, and an animal scuffled at it. Placed on the courtyard side of the existing hall. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1634,8 +1634,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.49214,
-    0.81229
+    0.41669,
+    0.71541
    ],
    "positioning": "text-derived",
    "position_note": "Text: the wide hall has a fire-place in the middle, burning even in summer, its smoke rising to blackened rafters and out through an opening in the roof; torches were set in low brackets on the pillars about it. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1655,8 +1655,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.49188,
-    0.81247
+    0.41646,
+    0.71561
    ],
    "positioning": "inferred",
    "position_note": "Text: tall pillars stand round the central hearth, dark at the top like trees of the forest; beds were laid on a raised platform between the pillars and the outer wall. Placed beside the hearth. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1676,8 +1676,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.49284,
-    0.81273
+    0.41741,
+    0.71583
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo found that beds had been laid at the side of the hall, on a sort of raised platform between the pillars and the outer wall. The side is not stated. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1697,8 +1697,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.49214,
-    0.81124
+    0.41658,
+    0.71433
    ],
    "positioning": "inferred",
    "position_note": "Text: through a smaller door beyond the hall they came to a sort of veranda propped on wooden posts made of single tree-trunks; it faced south and was warm with the light of the westering sun. Placed south of the hall. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1718,8 +1718,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.49083,
-    0.81317
+    0.41552,
+    0.71637
    ],
    "positioning": "inferred",
    "position_note": "Text: Gandalf found tracks of bears of every size dancing outside from dark to nearly dawn, coming from every direction except west over the river, from which only one set of tracks came. Placed in the courtyard where Bilbo dreamed the dance. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1739,8 +1739,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.48741,
-    0.81255
+    0.41217,
+    0.71589
    ],
    "positioning": "inferred",
    "position_note": "Text: Beorn showed them a goblin's head stuck outside the gate and a warg-skin nailed to a tree just beyond. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1760,8 +1760,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    0.48601,
-    0.81273
+    0.41084,
+    0.71613
    ],
    "positioning": "inferred",
    "position_note": "Text: a warg-skin was nailed to a tree just beyond the gate. Placed just outside it. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1781,8 +1781,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.3995,
-    1.57186
+    0.38437,
+    1.50523
    ],
    "positioning": "inferred",
    "position_note": "Text: as soon as it was light they could see the forest coming as it were to meet them, like a black and frowning wall; the land began to slope up and up and a silence drew in upon them. Placed on the approach south of the forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
@@ -1802,8 +1802,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.39863,
-    1.58325
+    0.38402,
+    1.51707
    ],
    "positioning": "inferred",
    "position_note": "Text: by afternoon they had reached the eaves of Mirkwood and rested almost beneath the great overhanging boughs; the next morning the ponies were sent back and the water-skins filled at a clear spring close to the forest-gate. Placed just outside the forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
@@ -1823,8 +1823,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.36554,
-    0.66938
+    0.27529,
+    0.57609
    ],
    "positioning": "inferred",
    "position_note": "Text: had they followed the pass, their path would have led down a stream from the mountains that joined the great river miles south of the Carrock, at a deep ford, then a track to the forest skirts. Placed near the existing Old Ford, south of the Carrock.",
@@ -1844,8 +1844,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    0.39705,
-    1.585
+    0.38258,
+    1.51899
    ],
    "positioning": "inferred",
    "position_note": "Text: the entrance to the path is an arch leading into a gloomy tunnel made by two great trees leaning together, old and strangled with ivy; the light at the gate is soon a little bright hole far behind. Placed just inside the existing forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
@@ -1865,8 +1865,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    0.42229,
-    1.585
+    0.40675,
+    1.51769
    ],
    "positioning": "inferred",
    "position_note": "Text: soon after the gate the party saw only a darkened green glimmer, slender beams of sun that soon ceased, and black squirrels whisking off the path. Placed a few miles inside the gate; exact distance not given. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
@@ -1886,8 +1886,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    0.52645,
-    1.64656
+    0.50858,
+    1.5762
    ],
    "positioning": "inferred",
    "position_note": "Text: under the forest-roof no air moves; nights are pitch-black with eyes watching; watch-fires brought eyes and moths so they gave up lighting them; no spring or stream is seen for many days before the black stream. Placed early on the long stretch between the gate and the stream.",
@@ -1907,8 +1907,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.41844,
-    1.48492
+    1.36255,
+    1.39086
    ],
    "positioning": "inferred",
    "position_note": "Text: in all the time they had seen neither spring nor stream; water-skins were low; only then did the path meet the black stream. Placed late on the road before the stream.",
@@ -1928,8 +1928,8 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    1.87981,
-    1.40131
+    1.81221,
+    1.31112
    ],
    "positioning": "text-derived",
    "position_note": "Text: the path is blocked by running water, fast and strong but not wide, right across the way, black or looking so in the gloom; Beorn had warned against drinking. Existing enchanted-river-crossing is the same place; this note adds the physical description.",
@@ -1949,8 +1949,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.88016,
-    1.40131
+    1.81256,
+    1.31112
    ],
    "positioning": "inferred",
    "position_note": "Text: a boat lies against the far bank where the bank is low and the path goes down into the water, apparently drawn up and not tied; Bilbo saw it first from the near side, which is west for travellers going east.",
@@ -1970,8 +1970,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.87963,
-    1.40131
+    1.81203,
+    1.31111
    ],
    "positioning": "text-derived",
    "position_note": "Text: Dwalin judged it twelve yards across, too wide to jump and too dangerous to wade or swim. Placed on the near bank.",
@@ -1991,8 +1991,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.88042,
-    1.4014
+    1.81282,
+    1.31122
    ],
    "positioning": "inferred",
    "position_note": "Text: with no oars, Fili cast a second hook into the darkness beyond, where it stuck in the branches, so the boat could be hauled back across for each load; boatloads were four, four, four and two.",
@@ -2012,8 +2012,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.88051,
-    1.40131
+    1.8129,
+    1.31113
    ],
    "positioning": "inferred",
    "position_note": "Text: as the last of the dwarves crossed, a flying deer came out of the gloom along the path ahead, charged into them and leapt; Bombur fell back into the dark water at the landing. Placed just beyond the far bank.",
@@ -2033,8 +2033,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.88025,
-    1.40131
+    1.81265,
+    1.31112
    ],
    "positioning": "inferred",
    "position_note": "Text: Bombur had only one foot on the land when the hart sprang over him; he stumbled, pushed the boat from the bank and toppled back into the dark water; the boat was lost and he slept for days. Placed at the far-bank landing.",
@@ -2054,8 +2054,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.88419,
-    1.41007
+    1.81682,
+    1.32009
    ],
    "positioning": "inferred",
    "position_note": "Text: soon after the crossing they heard horns and dogs and the noise of a great hunt going by to the north of the path; then white deer appeared on the path ahead and three dwarves shot at them, whereupon the white deer vanished with the dark. Placed north of the crossing.",
@@ -2075,8 +2075,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    1.92422,
-    1.39326
+    1.85565,
+    1.3036
    ],
    "positioning": "inferred",
    "position_note": "Text: about four days beyond the stream the path enters a part where most trees are beeches, with no undergrowth, a greenish light, and endless lines of straight grey trunks. Four days of weary march is far longer than the 14 miles between the existing crossing and feast glade; the distance is compressed here.",
@@ -2096,8 +2096,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.95308,
-    1.38803
+    1.88387,
+    1.29873
    ],
    "positioning": "inferred",
    "position_note": "Text: amid the beeches they heard disquieting laughter of fair voices and distant beautiful singing, eerie and strange, and hurried on. Placed beyond the beech wood.",
@@ -2117,8 +2117,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    1.97878,
-    1.38337
+    1.90901,
+    1.29439
    ],
    "positioning": "inferred",
    "position_note": "Text: two days after the beeches the path goes downwards into a valley filled almost entirely with a mighty growth of oaks; Thorin asked someone to climb the tallest tree overhanging the path. Compressed distance as for the beeches.",
@@ -2138,8 +2138,8 @@
    "kind": "tree",
    "rank": 7,
    "coords": [
-    1.97878,
-    1.38337
+    1.90901,
+    1.29439
    ],
    "positioning": "inferred",
    "position_note": "Text: an enormous oak that grew right out into the path; Bilbo went up to the topmost leaves, saw the sun, butterflies and spiders of ordinary size, a sea of leaves, and no end to the forest.",
@@ -2159,8 +2159,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.97878,
-    1.38337
+    1.90901,
+    1.29439
    ],
    "positioning": "text-derived",
    "position_note": "Text: from the top he saw only trees and leaves in all directions, ruffled by breeze, with black emperor butterflies; the tree stood near the bottom of a wide valley, so the forest edge was hidden by the rising trees all round like a great bowl.",
@@ -2180,8 +2180,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.00056,
-    1.37989
+    1.93033,
+    1.29118
    ],
    "positioning": "inferred",
    "position_note": "Text: Balin saw a red twinkle; then torches and fires burned under the trees in front and to the left of the path, a good way off the track. Left is north for travellers going east; placed north-west of the existing feast glade.",
@@ -2201,8 +2201,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    2.00319,
-    1.37962
+    1.93292,
+    1.29092
    ],
    "positioning": "inferred",
    "position_note": "Text: the spies saw a clearing where trees had been felled and the ground levelled, with elvish folk in green and brown seated on sawn rings of felled trunks in a great circle, a fire in the midst and torches fixed to trees; when the first dwarf stepped in, all lights went out.",
@@ -2222,8 +2222,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.00319,
-    1.37962
+    1.93292,
+    1.29092
    ],
    "positioning": "text-derived",
    "position_note": "Text: elf-folk sat on sawn rings of the felled trees in a great circle; a fire burned in their midst with torches fastened to trees round about. Fire kicked into rockets of sparks when the dwarves burst in.",
@@ -2243,8 +2243,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    2.00932,
-    1.37743
+    1.93888,
+    1.28875
    ],
    "positioning": "inferred",
    "position_note": "Text: lights appeared again nearby and more than before; Bilbo was pushed into the full blaze of fire and torches and all went dark; later in the night a blaze began again not far away and the feast was greater, with a woodland king crowned with leaves at the head of a long line of feasters. Placed beside the first ring; positions not separated in the text.",
@@ -2264,8 +2264,8 @@
    "kind": "glade",
    "rank": 8,
    "coords": [
-    2.01107,
-    1.37612
+    1.94055,
+    1.28743
    ],
    "positioning": "inferred",
    "position_note": "Text: after waiting through the night they went near once more and found the feast greater than before; again the dead silence in the middle of a word, the lights out and cinders in their eyes. Placed beside the others.",
@@ -2285,8 +2285,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.00231,
-    1.37831
+    1.93199,
+    1.28959
    ],
    "positioning": "inferred",
    "position_note": "Text: after the second dark, Dori stumbled across the hobbit curled up fast asleep like a log; placed near the first ring.",
@@ -2306,8 +2306,8 @@
    "kind": "tree",
    "rank": 7,
    "coords": [
-    2.02474,
-    1.37477
+    1.954,
+    1.28616
    ],
    "positioning": "inferred",
    "position_note": "Text: lost in the dark after the third feast, Bilbo sat against a tree and dozed; a great spider tied him with thread, he killed it with his sword and woke in grey forest-day. He then explored in the direction from which cries had come at night. Placed west of the spiders' place.",
@@ -2327,8 +2327,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.02737,
-    1.37451
+    1.95659,
+    1.28591
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo crept in the direction he guessed and saw a place of dense black shadow, black even for that forest, made of webs one behind and over another; huge spiders sat in the branches above.",
@@ -2348,8 +2348,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.02868,
-    1.37433
+    1.95788,
+    1.28574
    ],
    "positioning": "text-derived",
    "position_note": "Text: from a high branch hung a dozen bundles in a row, dwarvish feet and noses sticking out; Bombur kicked a spider from the branch. The existing spiders-place is this glade.",
@@ -2369,8 +2369,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.02868,
-    1.37363
+    1.95784,
+    1.28503
    ],
    "positioning": "inferred",
    "position_note": "Text: in this place stones lay in a now dry little watercourse, from which Bilbo picked smooth egg-shaped stones to throw at the spiders.",
@@ -2390,8 +2390,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.02973,
-    1.37433
+    1.95891,
+    1.28575
    ],
    "positioning": "inferred",
    "position_note": "Text: the spiders ran to different points in the glade where they lived and spun webs across all the spaces between the tree-stems; Bilbo slashed through a hastily made double rope strand.",
@@ -2411,8 +2411,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.02518,
-    1.37564
+    1.95448,
+    1.28704
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo told the dwarves to keep together and make to the left, more or less the way towards the place where they last saw the elf-fires, while he drew the spiders off; at the end of the chapter spiders pursue them. Placed north-west of the glade.",
@@ -2432,8 +2432,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    2.02386,
-    1.37591
+    1.95319,
+    1.28731
    ],
    "positioning": "inferred",
    "position_note": "Text: fleeing left, the dwarves came to the edge of a ring where elf-fires had been, perhaps one seen the night before; good magic lingered, the light was greener and the boughs less thick, so they rested there and lost Thorin that night. Placed west-north-west of the spiders' glade.",
@@ -2453,8 +2453,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    2.04944,
-    1.371
+    1.97825,
+    1.28251
    ],
    "positioning": "text-derived",
    "position_note": "Text: some miles within the edge of Mirkwood on its eastern side, a great cave with countless smaller ones opening out on every side, winding far underground with many passages and wide halls, lighter and more wholesome than any goblin-dwelling; also the king's dungeon. Existing elvenking-bridge-gate marks its doors; the river flows before them.",
@@ -2474,8 +2474,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.04944,
-    1.371
+    1.97825,
+    1.28251
    ],
    "positioning": "text-derived",
    "position_note": "Text: before the king's huge doors of stone a river ran out of the heights of the forest and flowed on and out into the marshes at the feet of the high wooded lands. Co-located with the existing bridge-gate.",
@@ -2495,8 +2495,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    2.04918,
-    1.37082
+    1.97798,
+    1.28232
    ],
    "positioning": "inferred",
    "position_note": "Text: the elves put thongs on Thorin and shut him in one of the inmost caves with strong wooden doors, giving him food and drink. Placed inside the hill beyond the stone doors; depth not stated.",
@@ -2516,8 +2516,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    2.04931,
-    1.37096
+    1.97812,
+    1.28247
    ],
    "positioning": "inferred",
    "position_note": "Text: Thorin was brought before the king, who asked why the dwarves had three times attacked the merrymaking; a hall is not described here, and the larger hall appears in the next chapter. Placed inside the doors.",
@@ -2537,8 +2537,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.02167,
-    1.37871
+    1.95115,
+    1.29013
    ],
    "positioning": "inferred",
    "position_note": "Text: the day after the spider battle the party staggered on in a guessed direction until at nightfall many torches sprang out round them like red stars and the elves bound them; the capture is not placed, but they were then led through the forest, blindfolded, and came to the bridge. Placed some miles west of the Elvenking's bridge, near the old elf-ring.",
@@ -2558,8 +2558,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    2.04918,
-    1.371
+    1.97799,
+    1.28251
    ],
    "positioning": "text-derived",
    "position_note": "Text: the elves thrust the prisoners across the bridge; Bilbo hesitated in the rear, disliking the look of the cavern-mouth, and scuttled over at the heels of the last elves before the great gates of the king closed behind them with a clang. Placed on the near side of the existing bridge-gate.",
@@ -2579,8 +2579,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.04944,
-    1.371
+    1.97825,
+    1.28251
    ],
    "positioning": "text-derived",
    "position_note": "Text: the great gates of the king close behind with a clang; the king says there is no escape from his magic doors for those once brought inside; Bilbo could sometimes get out if he was quick, and gates closed by magic held the dwarves in. Existing bridge-gate is the same site.",
@@ -2600,8 +2600,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.04909,
-    1.37082
+    1.97789,
+    1.28232
    ],
    "positioning": "inferred",
    "position_note": "Text: inside, the passages were lit with red torch-light and the guards sang as they marched along twisting, crossing and echoing paths, smaller, less deep underground and with cleaner air than the goblin-cities. Placed just inside the gates.",
@@ -2621,8 +2621,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    2.04891,
-    1.37074
+    1.97771,
+    1.28224
    ],
    "positioning": "inferred",
    "position_note": "Text: in a great hall with pillars hewn out of the living stone sat the Elvenking on a chair of carven wood, crowned with berries and red leaves in autumn. Placed inside the hill beyond the passages, west of the gates; not separated from the cellars on the same level in the text.",
@@ -2642,8 +2642,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.04874,
-    1.37056
+    1.97754,
+    1.28206
    ],
    "positioning": "inferred",
    "position_note": "Text: the king ordered each dwarf into a separate cell with food and drink and not to pass the doors; Bilbo found all twelve cells in different parts of the palace; Balin was in a wearisome little stone room. Placed inside the hill; the cells are spread through the palace, not in one place.",
@@ -2663,8 +2663,8 @@
    "kind": "cave",
    "rank": 7,
    "coords": [
-    2.04803,
-    1.37052
+    1.97683,
+    1.28201
    ],
    "positioning": "inferred",
    "position_note": "Text: Thorin was in a specially deep dark place, far down and fortunately not far from the cellars; Bilbo spoke to him at his keyhole. Placed just beside the existing cellars.",
@@ -2684,8 +2684,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.04825,
-    1.37056
+    1.97705,
+    1.28205
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo followed the king's butler and the chief guard into a small cellar with a table and two large flagons; they drank the heady Dorwinion wine, fell asleep and snored while Bilbo took the keys. Later the dwarves passed their door to reach the lowest cellars.",
@@ -2705,8 +2705,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.04812,
-    1.37056
+    1.97692,
+    1.28205
    ],
    "positioning": "text-derived",
    "position_note": "Text: the dwarves crept down into the lowest cellars, passed the door where the guard and butler snored, and went into the adjoining cellar with the trapdoors, where barrels stood in rows in the middle of the floor. Existing elvenking-cellars is the same place.",
@@ -2726,8 +2726,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.04838,
-    1.37056
+    1.97718,
+    1.28206
    ],
    "positioning": "inferred",
    "position_note": "Text: barrels stand in rows in the middle of the floor waiting to be pushed through the trapdoors; thirteen were found with room for a dwarf; elves came down to help the butler shove them into the stream.",
@@ -2747,8 +2747,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.08079,
-    1.36893
+    2.00916,
+    1.28063
    ],
    "positioning": "inferred",
    "position_note": "Text: the barrels were rolled to an opening in the floor and pushed over into the cold water some feet below; the trapdoors fell shut behind with a boom. Existing elvenking-trapdoor is on the stream's course beyond.",
@@ -2768,8 +2768,8 @@
    "kind": "gate",
    "rank": 6,
    "coords": [
-    2.08307,
-    1.36893
+    2.01141,
+    1.28064
    ],
    "positioning": "inferred",
    "position_note": "Text: where the underground watercourse came out of the hillside, the rocky roof came down close to the surface and a portcullis could be dropped right across; elves hauled ropes to raise it to let the barrels out; the arch is stony. Beyond the steep slope of the main mouth, further east.",
@@ -2789,8 +2789,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.10193,
-    1.36971
+    2.0301,
+    1.28156
    ],
    "positioning": "inferred",
    "position_note": "Text: out they went under the overhanging branches of the trees on either bank; the barrels stuck against a hidden root where an eddy carried them ashore; Bilbo then scrambled up. Placed between the water-gate and the junction.",
@@ -2810,8 +2810,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.1208,
-    1.37049
+    2.0488,
+    1.28248
    ],
    "positioning": "inferred",
    "position_note": "Text: where the trees on either hand grew thinner, the dark river opened suddenly wide and was joined to the main water of the Forest River flowing down in haste from the king's great doors; a dim sheet of water no longer overshadowed. Placed between the water-gate and the landing.",
@@ -2831,8 +2831,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.16647,
-    1.37258
+    2.09407,
+    1.28491
    ],
    "positioning": "inferred",
    "position_note": "Text: there were people on the look-out on the banks who poled the barrels into the shallows, counted them and roped them together; Bilbo waded ashore and sneaked along to huts near the water's edge; at grey morning the raft-elves made a raft of barrels. Placed beside the existing landing.",
@@ -2852,8 +2852,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.16735,
-    1.37222
+    2.09492,
+    1.28456
    ],
    "positioning": "inferred",
    "position_note": "Text: the raft of barrels was shoved off with poles, slowly at first until it passed the point of rock where other elves stood to fend it off with poles, then quicker to the main stream and down towards the Lake. Placed just below the landing.",
@@ -2873,8 +2873,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.215,
-    1.39
+    2.14289,
+    1.30256
    ],
    "positioning": "inferred",
    "position_note": "Text: after the barrels floated on, the river rounded a steep shoulder of land that came down upon their left (north); under its rocky feet like an inland cliff the deepest stream flowed; then the cliff fell away, the shores sank and the trees ended. Placed just below the landing, where the existing river bends north-east.",
@@ -2894,8 +2894,8 @@
    "kind": "marsh",
    "rank": 7,
    "coords": [
-    2.29,
-    1.35
+    2.21556,
+    1.2612
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the shoulder the lands opened wide, filled with the waters of the river which broke up into a hundred winding courses or halted in marshes and pools dotted with isles, though a strong water flowed on steadily through the midst; the Mountain loomed far away across them. Placed where the existing river turns south-east toward the Long Lake.",
@@ -2915,8 +2915,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.265,
-    1.37
+    2.19162,
+    1.28169
    ],
    "positioning": "inferred",
    "position_note": "Text: from the barrels Bilbo first saw the Mountain, its dark head in a torn cloud, far away across the marshes to the forest, all alone, its nearest neighbours to the North-East and the tumbled land that joined it to them hidden. A view description: the sight line runs north-north-east to Erebor.",
@@ -2936,8 +2936,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.36,
-    1.26
+    2.28131,
+    1.16977
    ],
    "positioning": "inferred",
    "position_note": "Text: after the river took a more southerly course and the Mountain receded, late in the day the shores grew rocky and the river gathered all its wandering waters into a deep and rapid flood; they swept on at great speed. Placed on the existing river's south-east reach before the lake.",
@@ -2957,8 +2957,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.435,
-    1.165
+    2.3521,
+    1.07457
    ],
    "positioning": "inferred",
    "position_note": "Text: at sunset the forest-river turned with another sweep toward the East and rushed into the Long Lake by a wide mouth with stony clifflike gates at either side, whose feet were piled with shingles. Placed at the existing river end, before Lake-town's promontory.",
@@ -2978,8 +2978,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.428,
-    1.168
+    2.34522,
+    1.07747
    ],
    "positioning": "inferred",
    "position_note": "Text: the raftsmen's boats towed the raft out of the current of the Forest River and round the high shoulder of rock into the little bay of Lake-town, where it was moored not far from the shoreward head of the great bridge. Placed just before the existing town promontory.",
@@ -2999,8 +2999,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.4385,
-    1.158
+    2.35529,
+    1.06762
    ],
    "positioning": "inferred",
    "position_note": "Text: that night Bilbo cut one barrel loose, pushed it to the shore and opened it, then with Thorin found the right barrels in the cold water in darkness, and unpacked the dwarves, who lay on the shore; then they went along the shore to the great bridge. Placed on the shore just west of the bridge head.",
@@ -3020,8 +3020,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.4515,
-    1.1615
+    2.36849,
+    1.07131
    ],
    "positioning": "inferred",
    "position_note": "Text: the three large boats left from the great steps of the town-hall that went down to the lake; the horses and ponies had been sent round by circuitous paths to the landing place. Placed at the existing town-hall steps.",
@@ -3041,8 +3041,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.437,
-    1.44
+    2.36462,
+    1.35092
    ],
    "positioning": "inferred",
    "position_note": "Text: at the end of the third day, some miles up the River Running, they drew in to the left or western bank; the horses and ponies met them there; what they could not carry was made into a store under a tent, and the men of the town would not stay the night so near the Mountain. Distance fixed at about five miles up the existing river.",
@@ -3062,8 +3062,8 @@
    "kind": "region",
    "rank": 7,
    "coords": [
-    2.35,
-    1.52
+    2.28023,
+    1.43208
    ],
    "positioning": "text-derived",
    "position_note": "Text: the land grew bleak and barren, once green and fair; little grass, then neither bush nor tree, only broken and blackened stumps; this was the Desolation of the Dragon. Placed on the route from the landing to the spur.",
@@ -3083,8 +3083,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.278,
-    1.598
+    2.2111,
+    1.51224
    ],
    "positioning": "text-derived",
    "position_note": "Text: they made their first camp on the western side of the great southern spur, which ended in a height called Ravenhill; they dared not climb Ravenhill yet because it was too exposed. Placed at the foot of the existing spur-south line west of Ravenhill.",
@@ -3104,8 +3104,8 @@
    "kind": "ruin",
    "rank": 7,
    "coords": [
-    2.2915,
-    1.5885
+    2.22418,
+    1.50238
    ],
    "positioning": "text-derived",
    "position_note": "Text: on the height of Ravenhill there had been an old watch-post, which they dared not climb at first because the place was too exposed. Existing wild-ravenhill is the hill; this is the post on its crown.",
@@ -3125,8 +3125,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.305,
-    1.58
+    2.23729,
+    1.49353
    ],
    "positioning": "inferred",
    "position_note": "Text: at the feet of Ravenhill the river, after winding a wide loop over the valley of Dale, turned from the Mountain on its road to the Lake, flowing swift and noisily; its bank was bare and rocky, tall and steep above the stream, foaming and splashing among many boulders. Placed by the existing river west of Dale.",
@@ -3146,8 +3146,8 @@
    "kind": "valley",
    "rank": 6,
    "coords": [
-    2.34,
-    1.6
+    2.27237,
+    1.51312
    ],
    "positioning": "text-derived",
    "position_note": "Text: from the bank they could see, in the wide valley shadowed by the Mountain's arms, the grey ruins of ancient houses, towers, and walls; Balin says the mountain's sides were green with woods and all the sheltered valley rich and pleasant when the bells rang. Valley between the east and south spurs.",
@@ -3167,8 +3167,8 @@
    "kind": "rock",
    "rank": 7,
    "coords": [
-    2.3,
-    1.577
+    2.23228,
+    1.49059
    ],
    "positioning": "inferred",
    "position_note": "Text: they did not dare follow the river further towards the Gate, but went on beyond the end of the southern spur until, lying hidden behind a rock, they could see the dark cavernous opening in a great cliff-wall between the arms of the Mountain. Placed just beyond the spur's end.",
@@ -3188,8 +3188,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.327,
-    1.627
+    2.26001,
+    1.54074
    ],
    "positioning": "text-derived",
    "position_note": "Text: the Front Gate is a dark cavernous opening in a great cliff-wall between the arms of the Mountain; out of it the Running River sprang, with steam and dark smoke, and black crows; the only sound was the stony water and the croak of birds. Placed at the existing Front Gate.",
@@ -3209,8 +3209,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.3252,
-    1.6195
+    2.2581,
+    1.53317
    ],
    "positioning": "text-derived",
    "position_note": "Text: from the Gate came a steam and a dark smoke; Balin argues that all the halls within must be filled with the dragon's foul reek, so smoke is no proof of his being there; the waters rose in fierce whistling steam when Smaug issued. Placed at the Gate.",
@@ -3230,8 +3230,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.252,
-    1.667
+    2.18668,
+    1.58272
    ],
    "positioning": "inferred",
    "position_note": "Text: they moved their camp to a long valley, narrower than the great dale in the South where the Gates of the river stood, and walled with lower spurs; two of the Mountain's spurs thrust forward west in long steep-sided ridges that fell downwards towards the plain; fewer signs of the dragon's feet, and some grass for the ponies. Placed between the existing west spur and a second ridge to the north, just below the bay.",
@@ -3251,8 +3251,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.268,
-    1.652
+    2.20221,
+    1.5672
    ],
    "positioning": "inferred",
    "position_note": "Text: Fili, Kili and Bilbo went back down the valley and scrambled among the tumbled rocks at its southern corner; the narrow track led up on to the top of the southern ridge, and from there to a narrower ledge turning north across the face of the Mountain. Placed on the existing west spur.",
@@ -3272,8 +3272,8 @@
    "kind": "stone",
    "rank": 7,
    "coords": [
-    2.263,
-    1.648
+    2.1972,
+    1.56324
    ],
    "positioning": "inferred",
    "position_note": "Text: about midday, creeping behind a great stone that stood alone like a pillar, Bilbo came on what looked like rough steps going upwards. Placed at the valley's southern corner.",
@@ -3293,8 +3293,8 @@
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.266,
-    1.653
+    2.20025,
+    1.56826
    ],
    "positioning": "inferred",
    "position_note": "Text: behind the pillar-stone rough steps went upwards, to a narrow track often lost and often rediscovered that wandered on to the top of the southern ridge; then a still narrower ledge turned north across the face of the Mountain, with a fall of a hundred and fifty feet beside it on to sharp rocks. Placed at the valley's southern corner.",
@@ -3314,8 +3314,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.271,
-    1.661
+    2.20533,
+    1.57628
    ],
    "positioning": "inferred",
    "position_note": "Text: along the ledge they could carry no bundles, so narrow and breathless was it, with a fall of a hundred and fifty feet beside them on to sharp rocks below. Placed mid-ledge.",
@@ -3335,8 +3335,8 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    2.2733,
-    1.6665
+    2.2077,
+    1.58181
    ],
    "positioning": "text-derived",
    "position_note": "Text: the ledge ended at a little grassy bay shut in by walls of cool rock, with a smooth rock-face in which the door was hidden; the grassy space between the wall and the opening was called the doorstep; the third camp was made there, supplies hauled up with ropes. Existing wild-erebor-bay is the same place.",
@@ -3356,8 +3356,8 @@
    "kind": "stone",
    "rank": 8,
    "coords": [
-    2.2731,
-    1.6664
+    2.2075,
+    1.58172
    ],
    "positioning": "text-derived",
    "position_note": "Text: a large grey stone lay in the centre of the grass; the thrush knocked snails on it, and the setting sun's last ray fell on the rock-face; Bilbo stood by it as the light came through the opening. Placed in the bay's centre.",
@@ -3377,8 +3377,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.2725,
-    1.6665
+    2.20691,
+    1.58183
    ],
    "positioning": "inferred",
    "position_note": "Text: the bay opened westward over the cliff, so that sitting with his back to the rock-face Bilbo stared west through the opening, over the wide lands to the black wall of Mirkwood and to the distance where the Misty Mountains were small and far; the last red ray came through it straight to the rock. View bearing about 270 degrees.",
@@ -3398,8 +3398,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.2745,
-    1.668
+    2.20891,
+    1.58331
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the opening some explored the ledge and found a path that led higher and higher on to the mountain; they did not dare far that way, and up there a silence reigned broken only by the wind in the crannies of the stone. Placed north of the bay.",
@@ -3419,8 +3419,8 @@
    "kind": "gate",
    "rank": 6,
    "coords": [
-    2.2774,
-    1.6698
+    2.2118,
+    1.58508
    ],
    "positioning": "text-derived",
    "position_note": "Text: the door, five feet high and three broad, was outlined by long straight cracks in the smooth wall of rock, swung inwards slowly without a sound, and darkness flowed out like a vapour; it had a keyhole which appeared only in the last ray and no trace of keyhole remained on the inside. Existing hidden-door is the same site.",
@@ -3440,8 +3440,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.2733,
-    1.6665
+    2.2077,
+    1.58181
    ],
    "positioning": "inferred",
    "position_note": "Text: from the doorstep the glimpse of the distant forest was seen at sunset, with a gleam of yellow upon its far roof as the sun turned west; the sun sank towards the level of Bilbo's eyes and a thin new moon stood above the rim of Earth. A view description: a west sweep.",
@@ -3461,8 +3461,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.2776,
-    1.6695
+    2.21199,
+    1.58477
    ],
    "positioning": "text-derived",
    "position_note": "Text: the passage behind the door was made by dwarves at the height of their wealth and skill, straight as a ruler, smooth-floored and smooth-sided, with a gentle never-varying slope direct to a distant end in the blackness below; the door could be wedged with a stone and closed with a snap and a clang. Existing wild-hidden-door.",
@@ -3482,8 +3482,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.28,
-    1.668
+    2.21434,
+    1.58321
    ],
    "positioning": "inferred",
    "position_note": "Text: Balin bade Bilbo good luck and stopped where he could still see the faint outline of the door and, by a trick of the echoes of the tunnel, hear the whispering voices of the others just outside. Placed just inside the door.",
@@ -3503,8 +3503,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.303,
-    1.635
+    2.23646,
+    1.5493
    ],
    "positioning": "inferred",
    "position_note": "Text: far down, a red light grew redder and the tunnel grew hot, wisps of vapour floated up, and a sound of bubbling like a large pot galloping on the fire mixed with a rumble as of a gigantic tom-cat purring. Placed in the lower part of the tunnel.",
@@ -3524,8 +3524,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.3105,
-    1.618
+    2.24356,
+    1.53192
    ],
    "positioning": "text-derived",
    "position_note": "Text: the end of the tunnel is an opening of much the same size and shape as the door above, through which Bilbo peeped his head onto the great bottom-most cellar of the ancient Dwarves; the doorway's shadow lay between the tunnel and the nearest mounds of treasure. Placed just above Smaug's lair.",
@@ -3545,8 +3545,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    2.312,
-    1.616
+    2.24501,
+    1.52986
    ],
    "positioning": "text-derived",
    "position_note": "Text: before him lies the great bottom-most cellar or dungeon-hall of the ancient Dwarves, vast and dark; there lay Smaug, a vast red-golden dragon fast asleep, on piles of gold, jewels and silver stretching away across unseen floors; his thrumming and smoke; the floors were red-stained in the ruddy light. Existing wild-smaugs-lair.",
@@ -3566,8 +3566,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.31375,
-    1.61688
+    2.24675,
+    1.53072
    ],
    "positioning": "inferred",
    "position_note": "Text: coiling his length together and roaring like thunder underground, Smaug sped from his deep lair through its great door into the huge winding passages of the mountain-palace and so to the Gate, issuing out and soaring into the air; the waters rose in fierce whistling steam. Placed on the line from the lair to the Front Gate.",
@@ -3587,8 +3587,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.329,
-    1.658
+    2.26253,
+    1.57214
    ],
    "positioning": "inferred",
    "position_note": "Text: after issuing from the Gate Smaug soared up blazing and settled on the mountain-top in a spout of green and scarlet flame, then came hurtling from the North licking the mountain-sides with flame while the dwarves hid. Placed at the existing Erebor peak; not a named peak in the text.",
@@ -3608,8 +3608,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.26,
-    1.655
+    2.19436,
+    1.5704
    ],
    "positioning": "inferred",
    "position_note": "Text: Smaug broke rocks to pieces in his fury on the mountain's western side, smashing the walls and splitting the ledge, but the door withstood his searching eye and the high-walled bay kept out his fiercest flames; the rock boomed, the walls cracked and stones fell from the tunnel's roof. Placed on the western face below the bay.",
@@ -3629,8 +3629,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    2.31158,
-    1.61649
+    2.2446,
+    1.53037
    ],
    "positioning": "inferred",
    "position_note": "Text: the upper end of the tunnel was shattered and blocked with broken rock; the dwarves went down and Bilbo rolled headlong into the hall. Placed at the existing lair point, on the tunnel line.",
@@ -3650,8 +3650,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.31202,
-    1.61605
+    2.24503,
+    1.52991
    ],
    "positioning": "inferred",
    "position_note": "Text: the hall held a great mound of treasure; Bilbo climbed it with a torch and saw the Arkenstone gleam on its top. Placed at the existing lair point.",
@@ -3671,8 +3671,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    2.31333,
-    1.61649
+    2.24633,
+    1.53034
    ],
    "positioning": "inferred",
    "position_note": "Text: great doors lie at the further side of the hall, leading to great passages and the dim beginnings of wide stairs going up into the gloom. Placed a short way north-east of the hall along the way to the Gate.",
@@ -3692,8 +3692,8 @@
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.31552,
-    1.61693
+    2.2485,
+    1.53074
    ],
    "positioning": "inferred",
    "position_note": "Text: Thorin led them up through smooth stairs cut from living rock, along wide echoing ways, until the roof sprang high to a white glimmer from an opening far above. Placed between the hall and the great chamber.",
@@ -3713,8 +3713,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.31728,
-    1.61736
+    2.25024,
+    1.53115
    ],
    "positioning": "inferred",
    "position_note": "Text: in the roof a white glimmer shone from an opening far above, lighting the way of the climb. Placed above the long stairs.",
@@ -3734,8 +3734,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    2.31903,
-    1.61693
+    2.25196,
+    1.53068
    ],
    "positioning": "inferred",
    "position_note": "Text: the great chamber of Thror, the hall of feasting and of council, with its doors twisted on their hinges and half burnt, lies not far from the Front Gate. Placed between the hall and the Gate.",
@@ -3755,8 +3755,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    2.31815,
-    1.61693
+    2.2511,
+    1.53069
    ],
    "positioning": "inferred",
    "position_note": "Text: the great doors of the chamber hung twisted on their hinges and half burnt. Placed at the near end of the chamber.",
@@ -3776,8 +3776,8 @@
    "kind": "spring",
    "rank": 6,
    "coords": [
-    2.32166,
-    1.61736
+    2.25457,
+    1.53106
    ],
    "positioning": "inferred",
    "position_note": "Text: through further doors at the far end of the chamber they heard water: the birth of the Running River, boiling out of a dark opening in a rock wall into a narrow channel made straight and deep by ancient hands. Placed just inside the Gate.",
@@ -3797,8 +3797,8 @@
    "kind": "gate",
    "rank": 6,
    "coords": [
-    2.32472,
-    1.6185
+    2.25761,
+    1.53216
    ],
    "positioning": "text-derived",
    "position_note": "Text: beyond the turn they came to a tall arch still showing the fragments of old carven work; beyond it the water fell noisily outward and foamed down toward the valley. Placed at the existing Front Gate.",
@@ -3818,8 +3818,8 @@
    "kind": "falls",
    "rank": 7,
    "coords": [
-    2.32604,
-    1.61842
+    2.25891,
+    1.53206
    ],
    "positioning": "inferred",
    "position_note": "Text: out of the arch the water fell noisily and foamed down toward the valley; the stones were slimed by the dragon. Placed just outside the Gate.",
@@ -3839,8 +3839,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.3256,
-    1.61824
+    2.25847,
+    1.53188
    ],
    "positioning": "inferred",
    "position_note": "Text: at the Gate Bilbo and the dwarves looked out upon Dale; Balin pointed out the south-west look-out post and the broken road along the stream. Placed at the Gate.",
@@ -3860,8 +3860,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    2.338,
-    1.574
+    2.26974,
+    1.48687
    ],
    "positioning": "inferred",
    "position_note": "Text: the river loops suddenly east across Dale in front of the ruined town; at that point there was a bridge leading to steep stairs on the right bank; the bridge had fallen and its stones lay as boulders in the shallow noisy stream, which they forded. Placed on the existing river east of the dell.",
@@ -3881,8 +3881,8 @@
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.331,
-    1.571
+    2.26274,
+    1.48396
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the ford they found the ancient steps and climbed the high bank to strike the old road leading toward Ravenhill. Placed on the south bank near the old bridge.",
@@ -3902,8 +3902,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    2.318,
-    1.564
+    2.24972,
+    1.47711
    ],
    "positioning": "inferred",
    "position_note": "Text: after the ford they climbed the steps, struck the old road, and soon came to a deep dell sheltered among the rocks where they rested and breakfasted on cram. Placed south-west of the old bridge along the road toward Ravenhill.",
@@ -3923,8 +3923,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.2945,
-    1.586
+    2.22708,
+    1.49979
    ],
    "positioning": "inferred",
    "position_note": "Text: the hill path left the old road and scrambled steeply up toward the old look-out post. Placed on the east foot of Ravenhill.",
@@ -3944,8 +3944,8 @@
    "kind": "cave",
    "rank": 7,
    "coords": [
-    2.2915,
-    1.58876
+    2.22419,
+    1.50264
    ],
    "positioning": "text-derived",
    "position_note": "Text: at the top a flat place open on three sides but backed to the North by a rocky face with an opening like a door, behind which a rock-hewn guardroom holds a hundred, with a small inner chamber; there were several such places around the Mountain.",
@@ -3965,8 +3965,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.2915,
-    1.58841
+    2.22418,
+    1.50229
    ],
    "positioning": "text-derived",
    "position_note": "Text: the flat place without a wall on three sides gave a wide view east, south and west.",
@@ -3986,8 +3986,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.446,
-    1.41
+    2.37289,
+    1.32076
    ],
    "positioning": "inferred",
    "position_note": "Text: from Esgaroth the Mountain was mostly screened by low hills at the far end of the lake, through a gap in which the Running River came down from the North. Placed where the existing river enters the Long Lake.",
@@ -4007,8 +4007,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    2.446,
-    1.42
+    2.37312,
+    1.33085
    ],
    "positioning": "inferred",
    "position_note": "Text: the head of the Elvenking's host went down the river and on the eleventh day passed the rock-gates at the end of the lake and came into the desolate lands. Placed at the lake head where the river comes in.",
@@ -4028,8 +4028,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.32516,
-    1.61868
+    2.25805,
+    1.53234
    ],
    "positioning": "text-derived",
    "position_note": "Text: the dwarves blocked the gate with a wall of squared stones laid dry, very thick and high, with holes to look through, no entrance, and ladders or ropes over it. Placed at the Front Gate.",
@@ -4049,8 +4049,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    2.32516,
-    1.61859
+    2.25805,
+    1.53225
    ],
    "positioning": "inferred",
    "position_note": "Text: for the issue of the stream they contrived a small low arch under the new wall.",
@@ -4070,8 +4070,8 @@
    "kind": "pool",
    "rank": 7,
    "coords": [
-    2.32621,
-    1.61824
+    2.25908,
+    1.53187
    ],
    "positioning": "inferred",
    "position_note": "Text: near the entrance they altered the narrow bed so that a wide pool stretched from the mountain-wall to the head of the fall over which the stream went toward Dale.",
@@ -4091,8 +4091,8 @@
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.331,
-    1.5715
+    2.26276,
+    1.48447
    ],
    "positioning": "text-derived",
    "position_note": "Text: the ponies were brought only to the head of the steps above the old bridge, then unloaded and sent back south.",
@@ -4112,8 +4112,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.322,
-    1.598
+    2.25455,
+    1.51143
    ],
    "positioning": "inferred",
    "position_note": "Text: the men and elves camped away south in Dale, with lights on both banks of the river; the rulers pressed up to the valley head; later the camp was moved to the east of the river, right between the arms of the Mountain.",
@@ -4133,8 +4133,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.34,
-    1.605
+    2.27246,
+    1.51819
    ],
    "positioning": "inferred",
    "position_note": "Text: the camp was later moved to the east of the river, right between the arms of the Mountain, with voices and song in the rocks. Placed between the southern and eastern spurs.",
@@ -4154,8 +4154,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.32604,
-    1.61833
+    2.25891,
+    1.53197
    ],
    "positioning": "inferred",
    "position_note": "Text: the parley party climbed the tumbled rocks and appeared at the top of the falls, where they saw the pool and the Gate blocked with the new wall.",
@@ -4175,8 +4175,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.2915,
-    1.58885
+    2.22419,
+    1.50273
    ],
    "positioning": "inferred",
    "position_note": "Text: Roac says the hill was named Ravenhill because Carc and his wife lived above the guard-chamber; ravens still held watch there.",
@@ -4196,8 +4196,8 @@
    "kind": "town",
    "rank": 8,
    "coords": [
-    2.452,
-    1.2
+    2.37074,
+    1.10982
    ],
    "positioning": "inferred",
    "position_note": "Text: after the burning the people rebuilt the town, but not in the same place; they removed northward higher up the shore, dreading the water where the dragon lay. Placed north of the old site on the west shore.",
@@ -4217,8 +4217,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    2.32472,
-    1.61886
+    2.25762,
+    1.53253
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo went to a corner of an inner chamber just within the gate and drew a rope from his bundle, then climbed over the wall.",
@@ -4238,8 +4238,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    2.318,
-    1.585
+    2.25026,
+    1.49835
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo left the newly made path, climbed down to the lower course of the stream, and forded the shallow but already broad bed in the dark, falling in near the far bank. Placed on the existing river below the falls.",
@@ -4259,8 +4259,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.322,
-    1.598
+    2.25455,
+    1.51143
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo was brought to a large tent, where he sat by a warm fire with the Elvenking and Bard; Gandalf sat at a tent door.",
@@ -4280,8 +4280,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    2.316,
-    1.585
+    2.24829,
+    1.49839
    ],
    "positioning": "inferred",
    "position_note": "Text: on leaving the camp Bilbo was guided to a safe ford and set across dry, then climbed back toward the Gate.",
@@ -4301,8 +4301,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.35,
-    1.6
+    2.28224,
+    1.51293
    ],
    "positioning": "inferred",
    "position_note": "Text: Dain came round the eastern spur from the north-east; the dwarves halted between the river and the eastern spur, while a few crossed the river toward the camp. Placed between the existing river and spur-east.",
@@ -4322,8 +4322,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.345,
-    1.64
+    2.27801,
+    1.55358
    ],
    "positioning": "inferred",
    "position_note": "Text: Bard and some nimble men and elves climbed to the height of the Eastern shoulder to see the land to the north before the Mountain's feet black with the goblin host.",
@@ -4343,8 +4343,8 @@
    "kind": "falls",
    "rank": 7,
    "coords": [
-    2.32639,
-    1.61807
+    2.25925,
+    1.5317
    ],
    "positioning": "inferred",
    "position_note": "Text: part of the wall, moved by levers, fell outward into the pool; Thorin and his companions leapt down to the falls' foot and rushed into battle.",
@@ -4364,8 +4364,8 @@
    "kind": "battlefield",
    "rank": 7,
    "coords": [
-    2.335,
-    1.592
+    2.26723,
+    1.50512
    ],
    "positioning": "inferred",
    "position_note": "Text: as the valley widened Thorin's onset slowed; his companions were forced into a great ring, facing every way, hemmed about with goblins and wolves. Placed in Dale near the existing battle point.",
@@ -4385,8 +4385,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.2915,
-    1.58859
+    2.22419,
+    1.50247
    ],
    "positioning": "text-derived",
    "position_note": "Text: Bilbo took his stand on Ravenhill among the Elves, partly to defend the Elvenking; Gandalf sat on the ground there as if in deep thought.",
@@ -4406,8 +4406,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.29159,
-    1.5885
+    2.22427,
+    1.50238
    ],
    "positioning": "text-derived",
    "position_note": "Text: Bilbo woke lying on the flat stones of Ravenhill; from there he saw the valley, a camp in the plain some distance off, a coming and going about the Gate, and dwarves removing the wall.",
@@ -4427,8 +4427,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    2.322,
-    1.602
+    2.25463,
+    1.51548
    ],
    "positioning": "inferred",
    "position_note": "Text: a man carried Bilbo down to the camp in the valley and set him before a tent in Dale, where Gandalf stood with his arm in a sling and Thorin lay dying.",
@@ -4448,8 +4448,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.411,
-    1.549
+    2.34131,
+    1.46063
    ],
    "positioning": "inferred",
    "position_note": "Text: the goblins fled in all directions; many were driven into the Running River, and those who fled south or west were hunted into the marshes about the Forest River, where most perished.",
@@ -4469,8 +4469,8 @@
    "kind": "tomb",
    "rank": 6,
    "coords": [
-    2.3164,
-    1.61955
+    2.24941,
+    1.53338
    ],
    "positioning": "inferred",
    "position_note": "Text: they buried Thorin deep beneath the Mountain, Bard laid the Arkenstone on his breast and the Elvenking laid Orcrist on the tomb; Dain made his abode there. Placed under the Mountain north of the hall.",
@@ -4490,8 +4490,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    2.32516,
-    1.61868
+    2.25805,
+    1.53234
    ],
    "positioning": "text-derived",
    "position_note": "Text: at departure the dwarves bowed low before their Gate and Balin bade Bilbo farewell.",
@@ -4511,8 +4511,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.02,
-    1.46
+    1.95237,
+    1.37261
    ],
    "positioning": "inferred",
    "position_note": "Text: the host marched until near the borders of Mirkwood, to the north of where the Forest River ran out; there Gandalf and Bilbo halted and refused the Elvenking's invitation to his halls, and the elves turned toward the Forest.",
@@ -4532,8 +4532,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    0.49214,
-    0.81229
+    0.41669,
+    0.71541
    ],
    "positioning": "text-derived",
    "position_note": "Text: by midwinter they came all the way back to the doors of Beorn's house and stayed there; Yule-tide was warm and merry, and men came from far and wide to feast at Beorn's bidding. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -4553,8 +4553,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -0.09,
-    0.868
+    -0.129,
+    0.81603
    ],
    "positioning": "text-derived",
    "position_note": "Text: coming up the long road in spring they reached the very pass where the goblins had captured them, and at morning looking back they saw Mirkwood blue in the distance and the Lonely Mountain on the edge of eyesight, its highest peak with unmelted snow. A view description: the sweep runs east.",
@@ -4574,8 +4574,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.0849,
-    0.4951
+    -1.09478,
+    0.50575
    ],
    "positioning": "text-derived",
    "position_note": "Text: on May the First they came to the brink of the valley of Rivendell, the Last (or First) Homely House, and rode down the steep path, hearing elves singing in the trees.",
@@ -4595,8 +4595,8 @@
    "kind": "glade",
    "rank": 8,
    "coords": [
-    -1.081,
-    0.4862
+    -1.09337,
+    0.49576
    ],
    "positioning": "text-derived",
    "position_note": "Text: coming down into the lower glades of the wood the elves burst into song, then led them across the water to the house of Elrond.",
@@ -4616,8 +4616,8 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    -1.0707,
-    0.4858
+    -1.08443,
+    0.49458
    ],
    "positioning": "text-derived",
    "position_note": "Text: the elves led them across the water to the house of Elrond; there they were welcomed and Gandalf told the tale.",
@@ -4637,8 +4637,8 @@
    "kind": "ford",
    "rank": 7,
    "coords": [
-    -1.19,
-    0.398
+    -1.20628,
+    0.41073
    ],
    "positioning": "text-derived",
    "position_note": "Text: on the way back they came to the river that marked the very edge of the borderland of the Wild, and the ford beneath the steep bank, swollen with melting snows and daylong rain.",
@@ -4658,8 +4658,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.7511,
-    0.3668
+    -1.75716,
+    0.49436
    ],
    "positioning": "text-derived",
    "position_note": "Text: not far from the road they found the gold of the trolls, still hidden and untouched; they dug it up, bagged it and put it on the ponies.",
@@ -4679,8 +4679,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -4.30435,
-    0.41886
+    -4.30438,
+    0.41971
    ],
    "positioning": "inferred",
    "position_note": "Text: coming to a rise Bilbo could see his own Hill in the distance, with the shapes of the land and trees he knew. Placed east of Bag End on the road from the Bridge.",
@@ -4700,8 +4700,8 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    -4.32363,
-    0.41842
+    -4.32365,
+    0.41865
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo and Gandalf crossed the bridge and passed the mill by the river and came right back to Bilbo's own door. Placed on the Water just east of Bag End.",
@@ -4721,7 +4721,7 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.33046,
+    -4.33047,
     0.4186
    ],
    "positioning": "inferred",
@@ -4742,7 +4742,7 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33064,
+    -4.33063,
     0.41912
    ],
    "positioning": "inferred",
@@ -4763,8 +4763,8 @@
    "kind": "town",
    "rank": 7,
    "coords": [
-    2.322,
-    1.601
+    2.25462,
+    1.51447
    ],
    "positioning": "inferred",
    "position_note": "Text: Bard rebuilt the town in Dale, men gathered to him from the Lake and from South and West, the valley was tilled again, and the desolation filled with birds and blossoms.",
@@ -4801,28 +4801,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.33055,
+       -4.33056,
        0.41862
       ],
       [
        -4.33046,
-       0.4188
+       0.41881
       ],
       [
        -4.33068,
        0.41897
       ],
       [
-       -4.33046,
-       0.41915
+       -4.33045,
+       0.41916
       ],
       [
-       -4.33064,
+       -4.33063,
        0.41932
       ],
       [
-       -4.33046,
-       0.4195
+       -4.33044,
+       0.41951
       ]
      ]
     }
@@ -4846,28 +4846,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.33055,
+       -4.33056,
        0.41862
       ],
       [
-       -4.33029,
+       -4.33038,
        0.41599
       ],
       [
-       -4.33209,
-       0.4071
+       -4.33247,
+       0.40701
       ],
       [
-       -4.33121,
-       0.4071
+       -4.33159,
+       0.40704
       ],
       [
-       -4.32771,
-       0.40622
+       -4.32813,
+       0.40627
       ],
       [
-       -4.319621499999999,
-       0.403733
+       -4.32014,
+       0.40404
       ]
      ]
     }
@@ -4892,24 +4892,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.18996,
-       0.39762
+       -1.20632,
+       0.41032
       ],
       [
-       -1.16367,
-       0.402
+       -1.18302,
+       0.41228
       ],
       [
-       -1.13739,
-       0.41076
+       -1.15876,
+       0.41897
       ],
       [
-       -1.1111,
-       0.42829
+       -1.13244,
+       0.43531
       ],
       [
-       -1.08907,
-       0.49587
+       -1.11546,
+       0.47096
+      ],
+      [
+       -1.09827,
+       0.50688
       ]
      ]
     }
@@ -4934,28 +4938,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.08469,
-       0.495
+       -1.09462,
+       0.50563
       ],
       [
-       -1.08294,
-       0.49325
+       -1.09347,
+       0.5036
       ],
       [
-       -1.08469,
-       0.49193
+       -1.09531,
+       0.50228
       ],
       [
-       -1.0825,
-       0.49062
+       -1.09368,
+       0.50069
       ],
       [
-       -1.08425,
-       0.4893
+       -1.09552,
+       0.49938
       ],
       [
-       -1.08206,
-       0.48799
+       -1.09389,
+       0.49779
       ]
      ]
     }
@@ -4980,32 +4984,108 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.06717,
-       0.48974
+       -1.08042,
+       0.49864
       ],
       [
-       -1.0146,
-       0.50726
+       -1.05525,
+       0.50647
       ],
       [
-       -0.9445,
-       0.54231
+       -1.02994,
+       0.51447
       ],
       [
-       -0.35299,
-       0.74533
+       -0.99482,
+       0.53285
       ],
       [
-       -0.21281,
-       0.82419
+       -0.95968,
+       0.55183
       ],
       [
-       -0.11643,
-       0.85924
+       -0.91563,
+       0.56834
       ],
       [
-       -0.09014,
-       0.868
+       -0.87129,
+       0.58466
+      ],
+      [
+       -0.82666,
+       0.60082
+      ],
+      [
+       -0.78265,
+       0.61419
+      ],
+      [
+       -0.74026,
+       0.62659
+      ],
+      [
+       -0.69761,
+       0.63894
+      ],
+      [
+       -0.65469,
+       0.65123
+      ],
+      [
+       -0.61131,
+       0.66309
+      ],
+      [
+       -0.56749,
+       0.67437
+      ],
+      [
+       -0.52355,
+       0.68556
+      ],
+      [
+       -0.47947,
+       0.69665
+      ],
+      [
+       -0.43525,
+       0.70764
+      ],
+      [
+       -0.39049,
+       0.71859
+      ],
+      [
+       -0.35466,
+       0.73495
+      ],
+      [
+       -0.31881,
+       0.75122
+      ],
+      [
+       -0.28325,
+       0.76744
+      ],
+      [
+       -0.24866,
+       0.78369
+      ],
+      [
+       -0.21743,
+       0.79224
+      ],
+      [
+       -0.18609,
+       0.80099
+      ],
+      [
+       -0.15472,
+       0.80973
+      ],
+      [
+       -0.12913,
+       0.81604
       ]
      ]
     }
@@ -5030,24 +5110,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.08751,
-       0.86931
+       -0.12653,
+       0.81712
       ],
       [
-       -0.1073825,
-       0.8837025000000001
+       -0.1435,
+       0.83413
       ],
       [
-       -0.12153,
-       0.89259
+       -0.15574,
+       0.84483
       ],
       [
-       -0.14403,
-       0.91136
+       -0.1747,
+       0.86665
       ],
       [
-       -0.167,
-       0.92688
+       -0.19449,
+       0.88517
       ]
      ]
     }
@@ -5072,20 +5152,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.167,
-       0.92688
+       -0.19449,
+       0.88517
       ],
       [
-       -0.16437,
-       0.92513
+       -0.19222,
+       0.88308
       ],
       [
-       -0.16525,
-       0.92337
+       -0.19324,
+       0.88134
       ],
       [
-       -0.1635,
-       0.92074
+       -0.19189,
+       0.87843
       ]
      ]
     }
@@ -5109,24 +5189,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.16525,
-       0.92381
+       -0.19319,
+       0.8818
       ],
       [
-       -0.16481,
-       0.92311
+       -0.19285,
+       0.88103
       ],
       [
-       -0.16428600000000002,
-       0.922162
+       -0.19247,
+       0.87999
       ],
       [
-       -0.16345,
-       0.92189
+       -0.19172,
+       0.87962
       ],
       [
-       -0.16438,
-       0.92179
+       -0.1926,
+       0.87961
       ]
      ]
     }
@@ -5152,104 +5232,104 @@
      "coordinates": [
       [
        [
-        -0.1635,
-        0.92381
+        -0.19155,
+        0.88162
        ],
        [
-        -0.16271,
-        0.9237
+        -0.19082,
+        0.88142
        ],
        [
-        -0.16197,
-        0.9234
+        -0.19016,
+        0.88103
        ],
        [
-        -0.16133,
-        0.92291
+        -0.18962,
+        0.88045
        ],
        [
-        -0.16084,
-        0.92227
+        -0.18923,
+        0.87974
        ],
        [
-        -0.16054,
-        0.92153
+        -0.18903,
+        0.87894
        ],
        [
-        -0.16043,
-        0.92074
+        -0.18902,
+        0.87811
        ],
        [
-        -0.16054,
-        0.91995
+        -0.18921,
+        0.8773
        ],
        [
-        -0.16084,
-        0.91921
+        -0.18957,
+        0.87657
        ],
        [
-        -0.16133,
-        0.91857
+        -0.1901,
+        0.87595
        ],
        [
-        -0.16197,
-        0.91808
+        -0.19076,
+        0.87551
        ],
        [
-        -0.16271,
-        0.91778
+        -0.19148,
+        0.87528
        ],
        [
-        -0.1635,
-        0.91767
+        -0.19223,
+        0.87525
        ],
        [
-        -0.16429,
-        0.91778
+        -0.19296,
+        0.87545
        ],
        [
-        -0.16503,
-        0.91808
+        -0.19362,
+        0.87584
        ],
        [
-        -0.16567,
-        0.91857
+        -0.19417,
+        0.87641
        ],
        [
-        -0.16616,
-        0.91921
+        -0.19455,
+        0.87713
        ],
        [
-        -0.16646,
-        0.91995
+        -0.19475,
+        0.87793
        ],
        [
-        -0.16657,
-        0.92074
+        -0.19477,
+        0.87876
        ],
        [
-        -0.16646,
-        0.92153
+        -0.19458,
+        0.87956
        ],
        [
-        -0.16616,
-        0.92227
+        -0.19421,
+        0.8803
        ],
        [
-        -0.16567,
-        0.92291
+        -0.19368,
+        0.88091
        ],
        [
-        -0.16503,
-        0.9234
+        -0.19303,
+        0.88135
        ],
        [
-        -0.16429,
-        0.9237
+        -0.1923,
+        0.88158
        ],
        [
-        -0.1635,
-        0.92381
+        -0.19155,
+        0.88162
        ]
       ]
      ]
@@ -5275,28 +5355,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.16438,
-       0.92179
+       -0.1926,
+       0.87961
       ],
       [
-       -0.16,
-       0.92179
+       -0.1885,
+       0.87915
       ],
       [
-       -0.15562,
-       0.92267
+       -0.18429,
+       0.8796
       ],
       [
-       -0.12,
-       0.9
+       -0.15347,
+       0.85234
       ],
       [
-       -0.085,
-       0.885
+       -0.1224,
+       0.83312
       ],
       [
-       -0.0525,
-       0.875
+       -0.09312,
+       0.81934
       ]
      ]
     }
@@ -5321,24 +5401,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.018,
-       0.858
+       -0.06278,
+       0.79811
       ],
       [
-       -0.012,
-       0.852
+       -0.05786,
+       0.79127
       ],
       [
-       0.0,
-       0.846
+       -0.04733,
+       0.7838
       ],
       [
-       0.006,
-       0.84
+       -0.04236,
+       0.77708
       ],
       [
-       0.01,
-       0.835
+       -0.03916,
+       0.77157
       ]
      ]
     }
@@ -5364,72 +5444,72 @@
      "coordinates": [
       [
        [
-        0.01,
-        0.8357
+        -0.03908,
+        0.77229
        ],
        [
-        0.01027,
-        0.83565
+        -0.03883,
+        0.77222
        ],
        [
-        0.0105,
-        0.8355
+        -0.03863,
+        0.77204
        ],
        [
-        0.01065,
-        0.83527
+        -0.03852,
+        0.77179
        ],
        [
-        0.0107,
-        0.835
+        -0.0385,
+        0.77151
        ],
        [
-        0.01065,
-        0.83473
+        -0.03858,
+        0.77123
        ],
        [
-        0.0105,
-        0.8345
+        -0.03875,
+        0.77101
        ],
        [
-        0.01027,
-        0.83435
+        -0.03898,
+        0.77087
        ],
        [
-        0.01,
-        0.8343
+        -0.03924,
+        0.77084
        ],
        [
-        0.00973,
-        0.83435
+        -0.03949,
+        0.77092
        ],
        [
-        0.0095,
-        0.8345
+        -0.03969,
+        0.77109
        ],
        [
-        0.00935,
-        0.83473
+        -0.0398,
+        0.77134
        ],
        [
-        0.0093,
-        0.835
+        -0.03982,
+        0.77162
        ],
        [
-        0.00935,
-        0.83527
+        -0.03974,
+        0.7719
        ],
        [
-        0.0095,
-        0.8355
+        -0.03957,
+        0.77213
        ],
        [
-        0.00973,
-        0.83565
+        -0.03934,
+        0.77226
        ],
        [
-        0.01,
-        0.8357
+        -0.03908,
+        0.77229
        ]
       ]
      ]
@@ -5456,88 +5536,88 @@
      "coordinates": [
       [
        [
-        0.01,
-        0.83894
+        -0.03871,
+        0.77564
        ],
        [
-        0.01122,
-        0.83875
+        -0.03758,
+        0.77534
        ],
        [
-        0.01232,
-        0.83819
+        -0.0366,
+        0.77467
        ],
        [
-        0.01319,
-        0.83732
+        -0.03588,
+        0.7737
        ],
        [
-        0.01375,
-        0.83622
+        -0.03548,
+        0.77251
        ],
        [
-        0.01394,
-        0.835
+        -0.03544,
+        0.77123
        ],
        [
-        0.01375,
-        0.83378
+        -0.03576,
+        0.76999
        ],
        [
-        0.01319,
-        0.83268
+        -0.03642,
+        0.76889
        ],
        [
-        0.01232,
-        0.83181
+        -0.03734,
+        0.76807
        ],
        [
-        0.01122,
-        0.83125
+        -0.03844,
+        0.76758
        ],
        [
-        0.01,
-        0.83106
+        -0.03961,
+        0.76749
        ],
        [
-        0.00878,
-        0.83125
+        -0.04074,
+        0.76779
        ],
        [
-        0.00768,
-        0.83181
+        -0.04172,
+        0.76846
        ],
        [
-        0.00681,
-        0.83268
+        -0.04244,
+        0.76943
        ],
        [
-        0.00625,
-        0.83378
+        -0.04284,
+        0.77062
        ],
        [
-        0.00606,
-        0.835
+        -0.04288,
+        0.7719
        ],
        [
-        0.00625,
-        0.83622
+        -0.04256,
+        0.77314
        ],
        [
-        0.00681,
-        0.83732
+        -0.0419,
+        0.77424
        ],
        [
-        0.00768,
-        0.83819
+        -0.04098,
+        0.77506
        ],
        [
-        0.00878,
-        0.83875
+        -0.03988,
+        0.77555
        ],
        [
-        0.01,
-        0.83894
+        -0.03871,
+        0.77564
        ]
       ]
      ]
@@ -5563,16 +5643,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.39782,
-       0.78631
+       0.3228,
+       0.69299
       ],
       [
-       0.3997,
-       0.78631
+       0.3246,
+       0.69287
       ],
       [
-       0.40158,
-       0.78631
+       0.3264,
+       0.69278
       ]
      ]
     }
@@ -5597,24 +5677,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.40158,
-       0.78631
+       0.3264,
+       0.69278
       ],
       [
-       0.42,
-       0.7885
+       0.34443,
+       0.69421
       ],
       [
-       0.43,
-       0.8
+       0.35565,
+       0.70547
       ],
       [
-       0.445,
-       0.81
+       0.37114,
+       0.71511
       ],
       [
-       0.4615,
-       0.81229
+       0.38724,
+       0.71675
       ]
      ]
     }
@@ -5640,88 +5720,88 @@
      "coordinates": [
       [
        [
-        0.46147,
-        0.82631
+        0.38871,
+        0.73118
        ],
        [
-        0.4658,
-        0.82562
+        0.3928,
+        0.73028
        ],
        [
-        0.46971,
-        0.82363
+        0.39634,
+        0.72806
        ],
        [
-        0.47281,
-        0.82053
+        0.39899,
+        0.72473
        ],
        [
-        0.4748,
-        0.81662
+        0.40049,
+        0.72062
        ],
        [
-        0.47549,
-        0.81229
+        0.40069,
+        0.71614
        ],
        [
-        0.4748,
-        0.80796
+        0.39956,
+        0.71171
        ],
        [
-        0.47281,
-        0.80405
+        0.39724,
+        0.70778
        ],
        [
-        0.46971,
-        0.80095
+        0.39392,
+        0.70472
        ],
        [
-        0.4658,
-        0.79896
+        0.38992,
+        0.70286
        ],
        [
-        0.46147,
-        0.79827
+        0.38567,
+        0.70234
        ],
        [
-        0.45714,
-        0.79896
+        0.3816,
+        0.70323
        ],
        [
-        0.45323,
-        0.80095
+        0.37808,
+        0.70544
        ],
        [
-        0.45013,
-        0.80405
+        0.37543,
+        0.70876
        ],
        [
-        0.44814,
-        0.80796
+        0.37394,
+        0.71287
        ],
        [
-        0.44745,
-        0.81229
+        0.37374,
+        0.71736
        ],
        [
-        0.44814,
-        0.81662
+        0.37487,
+        0.72179
        ],
        [
-        0.45013,
-        0.82053
+        0.3772,
+        0.72573
        ],
        [
-        0.45323,
-        0.82363
+        0.38051,
+        0.72878
        ],
        [
-        0.45714,
-        0.82562
+        0.38448,
+        0.73066
        ],
        [
-        0.46147,
-        0.82631
+        0.38871,
+        0.73118
        ]
       ]
      ]
@@ -5747,24 +5827,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.48776,
-       0.82105
+       0.41341,
+       0.72461
       ],
       [
-       0.50966,
-       0.82105
+       0.43445,
+       0.72366
       ],
       [
-       0.50966,
-       0.80353
+       0.4326,
+       0.70564
       ],
       [
-       0.48776,
-       0.80353
+       0.41155,
+       0.70659
       ],
       [
-       0.48776,
-       0.82105
+       0.41341,
+       0.72461
       ]
      ]
     }
@@ -5789,16 +5869,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.48776,
-       0.81229
+       0.41248,
+       0.7156
       ],
       [
-       0.48885,
-       0.81229
+       0.41353,
+       0.71556
       ],
       [
-       0.48995,
-       0.81229
+       0.41458,
+       0.71551
       ]
      ]
     }
@@ -5824,72 +5904,72 @@
      "coordinates": [
       [
        [
-        0.49214,
-        0.81098
+        0.41655,
+        0.71406
        ],
        [
-        0.49298,
-        0.81081
+        0.41734,
+        0.71385
        ],
        [
-        0.49369,
-        0.81034
+        0.41797,
+        0.71334
        ],
        [
-        0.49416,
-        0.80963
+        0.41835,
+        0.71259
        ],
        [
-        0.49433,
-        0.80879
+        0.41842,
+        0.71172
        ],
        [
-        0.49416,
-        0.80795
+        0.41817,
+        0.71086
        ],
        [
-        0.49369,
-        0.80724
+        0.41764,
+        0.71015
        ],
        [
-        0.49298,
-        0.80677
+        0.41691,
+        0.7097
        ],
        [
-        0.49214,
-        0.8066
+        0.41609,
+        0.70956
        ],
        [
-        0.4913,
-        0.80677
+        0.4153,
+        0.70977
        ],
        [
-        0.49059,
-        0.80724
+        0.41466,
+        0.71028
        ],
        [
-        0.49012,
-        0.80795
+        0.41429,
+        0.71104
        ],
        [
-        0.48995,
-        0.80879
+        0.41421,
+        0.71191
        ],
        [
-        0.49012,
-        0.80963
+        0.41447,
+        0.71276
        ],
        [
-        0.49059,
-        0.81034
+        0.41499,
+        0.71347
        ],
        [
-        0.4913,
-        0.81081
+        0.41572,
+        0.71393
        ],
        [
-        0.49214,
-        0.81098
+        0.41655,
+        0.71406
        ]
       ]
      ]
@@ -5914,28 +5994,84 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.49214,
-       0.81229
+       0.41669,
+       0.71541
       ],
       [
-       0.50441,
-       0.81667
+       0.42894,
+       0.71938
       ],
       [
-       0.51492,
-       0.83858
+       0.44134,
+       0.74145
       ],
       [
-       0.4,
-       1.3
+       0.43517,
+       0.78942
       ],
       [
-       0.398,
-       1.45
+       0.42904,
+       0.8374
       ],
       [
-       0.396,
-       1.585
+       0.42295,
+       0.88539
+      ],
+      [
+       0.41633,
+       0.93354
+      ],
+      [
+       0.40918,
+       0.98184
+      ],
+      [
+       0.40203,
+       1.03015
+      ],
+      [
+       0.39489,
+       1.07847
+      ],
+      [
+       0.3876,
+       1.12681
+      ],
+      [
+       0.37948,
+       1.17521
+      ],
+      [
+       0.37135,
+       1.22361
+      ],
+      [
+       0.37318,
+       1.26252
+      ],
+      [
+       0.37501,
+       1.30143
+      ],
+      [
+       0.3766,
+       1.34032
+      ],
+      [
+       0.37773,
+       1.37917
+      ],
+      [
+       0.37901,
+       1.4258
+      ],
+      [
+       0.3803,
+       1.47243
+      ],
+      [
+       0.38158,
+       1.51905
       ]
      ]
     }
@@ -5960,24 +6096,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.87893,
-       1.41883
+       1.81192,
+       1.32892
       ],
       [
-       1.87981,
-       1.40832
+       1.81244,
+       1.31825
       ],
       [
-       1.87981,
-       1.40131
+       1.81221,
+       1.31112
       ],
       [
-       1.88069,
-       1.3943
+       1.81275,
+       1.30401
       ],
       [
-       1.87981,
-       1.38379
+       1.81136,
+       1.29334
       ]
      ]
     }
@@ -6003,88 +6139,88 @@
      "coordinates": [
       [
        [
-        1.92422,
-        1.4064
+        1.85619,
+        1.31694
        ],
        [
-        1.92828,
-        1.40576
+        1.86018,
+        1.31635
        ],
        [
-        1.93194,
-        1.40389
+        1.86373,
+        1.31451
        ],
        [
-        1.93485,
-        1.40099
+        1.86651,
+        1.3116
        ],
        [
-        1.93672,
-        1.39732
+        1.86819,
+        1.3079
        ],
        [
-        1.93736,
-        1.39326
+        1.86862,
+        1.3038
        ],
        [
-        1.93672,
-        1.3892
+        1.86779,
+        1.29967
        ],
        [
-        1.93485,
-        1.38553
+        1.86576,
+        1.29592
        ],
        [
-        1.93194,
-        1.38263
+        1.86275,
+        1.29294
        ],
        [
-        1.92828,
-        1.38076
+        1.85904,
+        1.29099
        ],
        [
-        1.92422,
-        1.38012
+        1.855,
+        1.29028
        ],
        [
-        1.92016,
-        1.38076
+        1.85103,
+        1.29087
        ],
        [
-        1.91649,
-        1.38263
+        1.8475,
+        1.29271
        ],
        [
-        1.91359,
-        1.38553
+        1.84478,
+        1.29561
        ],
        [
-        1.91172,
-        1.3892
+        1.84312,
+        1.2993
        ],
        [
-        1.91108,
-        1.39326
+        1.84269,
+        1.30341
        ],
        [
-        1.91172,
-        1.39732
+        1.84352,
+        1.30754
        ],
        [
-        1.91359,
-        1.40099
+        1.84553,
+        1.31129
        ],
        [
-        1.91649,
-        1.40389
+        1.84848,
+        1.31428
        ],
        [
-        1.92016,
-        1.40576
+        1.85217,
+        1.31623
        ],
        [
-        1.92422,
-        1.4064
+        1.85619,
+        1.31694
        ]
       ]
      ]
@@ -6111,88 +6247,88 @@
      "coordinates": [
       [
        [
-        1.97878,
-        1.40089
+        1.90984,
+        1.31215
        ],
        [
-        1.98419,
-        1.40004
+        1.91516,
+        1.31136
        ],
        [
-        1.98908,
-        1.39755
+        1.91986,
+        1.30891
        ],
        [
-        1.99295,
-        1.39367
+        1.92349,
+        1.30504
        ],
        [
-        1.99544,
-        1.38879
+        1.92571,
+        1.30013
        ],
        [
-        1.9963,
-        1.38337
+        1.9263,
+        1.29465
        ],
        [
-        1.99544,
-        1.37795
+        1.92519,
+        1.28914
        ],
        [
-        1.99295,
-        1.37307
+        1.92249,
+        1.28416
        ],
        [
-        1.98908,
-        1.36919
+        1.91848,
+        1.28017
        ],
        [
-        1.98419,
-        1.3667
+        1.91354,
+        1.27757
        ],
        [
-        1.97878,
-        1.36585
+        1.90816,
+        1.27663
        ],
        [
-        1.97336,
-        1.3667
+        1.90285,
+        1.27741
        ],
        [
-        1.96848,
-        1.36919
+        1.89815,
+        1.27986
        ],
        [
-        1.9646,
-        1.37307
+        1.89451,
+        1.28373
        ],
        [
-        1.96211,
-        1.37795
+        1.89229,
+        1.28864
        ],
        [
-        1.96125,
-        1.38337
+        1.89171,
+        1.29413
        ],
        [
-        1.96211,
-        1.38879
+        1.89282,
+        1.29963
        ],
        [
-        1.9646,
-        1.39367
+        1.89552,
+        1.30462
        ],
        [
-        1.96848,
-        1.39755
+        1.89954,
+        1.30861
        ],
        [
-        1.97336,
-        1.40004
+        1.90447,
+        1.3112
        ],
        [
-        1.97878,
-        1.40089
+        1.90984,
+        1.31215
        ]
       ]
      ]
@@ -6219,72 +6355,72 @@
      "coordinates": [
       [
        [
-        2.00319,
-        1.38067
+        1.93297,
+        1.29199
        ],
        [
-        2.00359,
-        1.38059
+        1.93336,
+        1.29191
        ],
        [
-        2.00393,
-        1.38036
+        1.93369,
+        1.29168
        ],
        [
-        2.00416,
-        1.38002
+        1.9339,
+        1.29134
        ],
        [
-        2.00424,
-        1.37962
+        1.93396,
+        1.29093
        ],
        [
-        2.00416,
-        1.37922
+        1.93386,
+        1.29053
        ],
        [
-        2.00393,
-        1.37888
+        1.93362,
+        1.29018
        ],
        [
-        2.00359,
-        1.37865
+        1.93327,
+        1.28994
        ],
        [
-        2.00319,
-        1.37857
+        1.93287,
+        1.28986
        ],
        [
-        2.00279,
-        1.37865
+        1.93248,
+        1.28994
        ],
        [
-        2.00245,
-        1.37888
+        1.93216,
+        1.29017
        ],
        [
-        2.00222,
-        1.37922
+        1.93194,
+        1.29051
        ],
        [
-        2.00214,
-        1.37962
+        1.93188,
+        1.29092
        ],
        [
-        2.00222,
-        1.38002
+        1.93198,
+        1.29132
        ],
        [
-        2.00245,
-        1.38036
+        1.93223,
+        1.29167
        ],
        [
-        2.00279,
-        1.38059
+        1.93257,
+        1.2919
        ],
        [
-        2.00319,
-        1.38067
+        1.93297,
+        1.29199
        ]
       ]
      ]
@@ -6311,80 +6447,80 @@
      "coordinates": [
       [
        [
-        2.02868,
-        1.3774
+        1.95802,
+        1.28885
        ],
        [
-        2.02973,
-        1.37721
+        1.95905,
+        1.28866
        ],
        [
-        2.03065,
-        1.37668
+        1.95994,
+        1.28813
        ],
        [
-        2.03134,
-        1.37586
+        1.96058,
+        1.28731
        ],
        [
-        2.0317,
-        1.37486
+        1.96089,
+        1.2863
        ],
        [
-        2.0317,
-        1.3738
+        1.96084,
+        1.28522
        ],
        [
-        2.03134,
-        1.3728
+        1.96043,
+        1.28421
        ],
        [
-        2.03065,
-        1.37198
+        1.95971,
+        1.28337
        ],
        [
-        2.02973,
-        1.37145
+        1.95878,
+        1.28283
        ],
        [
-        2.02868,
-        1.37126
+        1.95773,
+        1.28263
        ],
        [
-        2.02763,
-        1.37145
+        1.9567,
+        1.28281
        ],
        [
-        2.02671,
-        1.37198
+        1.95582,
+        1.28334
        ],
        [
-        2.02602,
-        1.3728
+        1.95517,
+        1.28417
        ],
        [
-        2.02566,
-        1.3738
+        1.95486,
+        1.28518
        ],
        [
-        2.02566,
-        1.37486
+        1.95491,
+        1.28625
        ],
        [
-        2.02602,
-        1.37586
+        1.95532,
+        1.28727
        ],
        [
-        2.02671,
-        1.37668
+        1.95604,
+        1.28811
        ],
        [
-        2.02763,
-        1.37721
+        1.95698,
+        1.28865
        ],
        [
-        2.02868,
-        1.3774
+        1.95802,
+        1.28885
        ]
       ]
      ]
@@ -6410,20 +6546,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.02167,
-       1.37871
+       1.95115,
+       1.29013
       ],
       [
-       2.02605,
-       1.37652
+       1.95538,
+       1.28794
       ],
       [
-       2.04506,
-       1.37231
+       1.97398,
+       1.2838
       ],
       [
-       2.04839,
-       1.37126
+       1.97722,
+       1.28276
       ]
      ]
     }
@@ -6448,20 +6584,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.04812,
-       1.37056
+       1.97692,
+       1.28205
       ],
       [
-       2.0645,
-       1.369745
+       1.99308,
+       1.28134
       ],
       [
-       2.08088,
-       1.36893
+       2.00925,
+       1.28063
       ],
       [
-       2.08307,
-       1.36893
+       2.01141,
+       1.28064
       ]
      ]
     }
@@ -6486,32 +6622,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.04769,
-       1.37188
+       1.97656,
+       1.28339
       ],
       [
-       2.04944,
-       1.371
+       1.97825,
+       1.28251
       ],
       [
-       2.05207,
-       1.37012
+       1.98081,
+       1.28164
       ],
       [
-       2.085119,
-       1.37074575
+       2.01352,
+       1.2825
       ],
       [
-       2.120798,
-       1.3704915
+       2.0488,
+       1.28249
       ],
       [
-       2.143854,
-       1.37144575
+       2.07165,
+       1.28361
       ],
       [
-       2.16691,
-       1.3724
+       2.09449,
+       1.28473
       ]
      ]
     }
@@ -6537,104 +6673,104 @@
      "coordinates": [
       [
        [
-        2.29,
-        1.38943
+        2.21726,
+        1.30096
        ],
        [
-        2.3002,
-        1.38808
+        2.22732,
+        1.29946
        ],
        [
-        2.30971,
-        1.38415
+        2.23659,
+        1.29537
        ],
        [
-        2.31788,
-        1.37788
+        2.24443,
+        1.28895
        ],
        [
-        2.32415,
-        1.36971
+        2.2503,
+        1.28063
        ],
        [
-        2.32808,
-        1.3602
+        2.2538,
+        1.271
        ],
        [
-        2.32943,
-        1.35
+        2.25471,
+        1.26071
        ],
        [
-        2.32808,
-        1.3398
+        2.25294,
+        1.25045
        ],
        [
-        2.32415,
-        1.33029
+        2.24863,
+        1.24092
        ],
        [
-        2.31788,
-        1.32212
+        2.24205,
+        1.23276
        ],
        [
-        2.30971,
-        1.31585
+        2.23367,
+        1.22654
        ],
        [
-        2.3002,
-        1.31192
+        2.22405,
+        1.22268
        ],
        [
-        2.29,
-        1.31057
+        2.21386,
+        1.22144
        ],
        [
-        2.2798,
-        1.31192
+        2.20378,
+        1.22291
        ],
        [
-        2.27029,
-        1.31585
+        2.19451,
+        1.22698
        ],
        [
-        2.26212,
-        1.32212
+        2.18666,
+        1.23341
        ],
        [
-        2.25585,
-        1.33029
+        2.18079,
+        1.24172
        ],
        [
-        2.25192,
-        1.3398
+        2.17731,
+        1.25137
        ],
        [
-        2.25057,
-        1.35
+        2.17642,
+        1.26169
        ],
        [
-        2.25192,
-        1.3602
+        2.17821,
+        1.27197
        ],
        [
-        2.25585,
-        1.36971
+        2.18252,
+        1.28152
        ],
        [
-        2.26212,
-        1.37788
+        2.1891,
+        1.28968
        ],
        [
-        2.27029,
-        1.38415
+        2.19748,
+        1.2959
        ],
        [
-        2.2798,
-        1.38808
+        2.20709,
+        1.29974
        ],
        [
-        2.29,
-        1.38943
+        2.21726,
+        1.30096
        ]
       ]
      ]
@@ -6660,440 +6796,440 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.16691,
-       1.3724
+       2.09449,
+       1.28473
       ],
       [
-       2.16887,
-       1.37256
+       2.09644,
+       1.28491
       ],
       [
-       2.17067,
-       1.37077
+       2.09814,
+       1.28311
       ],
       [
-       2.17426,
-       1.37077
+       2.10169,
+       1.28314
       ],
       [
-       2.17606,
-       1.36897
+       2.10339,
+       1.28133
       ],
       [
-       2.18504,
-       1.36897
+       2.11227,
+       1.28139
       ],
       [
-       2.18684,
-       1.37077
+       2.11413,
+       1.28322
       ],
       [
-       2.18863,
-       1.37077
+       2.1159,
+       1.28324
       ],
       [
-       2.19582,
-       1.37795
+       2.12334,
+       1.29055
       ],
       [
-       2.19761,
-       1.37795
+       2.12511,
+       1.29056
       ],
       [
-       2.19941,
-       1.37975
+       2.12697,
+       1.29239
       ],
       [
-       2.203,
-       1.37975
+       2.13053,
+       1.29235
       ],
       [
-       2.2048,
-       1.38154
+       2.1324,
+       1.29414
       ],
       [
-       2.2066,
-       1.38154
+       2.13418,
+       1.29412
       ],
       [
-       2.21019,
-       1.38514
+       2.13791,
+       1.29771
       ],
       [
-       2.21019,
-       1.38693
+       2.13799,
+       1.29952
       ],
       [
-       2.21199,
-       1.38873
+       2.13985,
+       1.30131
       ],
       [
-       2.21378,
-       1.38873
+       2.14163,
+       1.30129
       ],
       [
-       2.22276,
-       1.39771
+       2.15094,
+       1.31024
       ],
       [
-       2.22456,
-       1.39771
+       2.15272,
+       1.31022
       ],
       [
-       2.22636,
-       1.39951
+       2.15459,
+       1.31201
       ],
       [
-       2.23893,
-       1.39951
+       2.16705,
+       1.31184
       ],
       [
-       2.24073,
-       1.39771
+       2.16876,
+       1.30999
       ],
       [
-       2.24253,
-       1.39771
+       2.17054,
+       1.30997
       ],
       [
-       2.24432,
-       1.39592
+       2.17224,
+       1.30814
       ],
       [
-       2.2569,
-       1.39592
+       2.18472,
+       1.30796
       ],
       [
-       2.26049,
-       1.39232
+       2.18812,
+       1.30428
       ],
       [
-       2.26229,
-       1.39232
+       2.1899,
+       1.30425
       ],
       [
-       2.26588,
-       1.38873
+       2.19331,
+       1.30058
       ],
       [
-       2.26768,
-       1.38873
+       2.19509,
+       1.30056
       ],
       [
-       2.27486,
-       1.38154
+       2.2019,
+       1.29321
       ],
       [
-       2.27486,
-       1.37975
+       2.20183,
+       1.2914
       ],
       [
-       2.27845,
-       1.37616
+       2.20523,
+       1.28773
       ],
       [
-       2.27845,
-       1.37436
+       2.20515,
+       1.28592
       ],
       [
-       2.28025,
-       1.37256
+       2.20686,
+       1.28408
       ],
       [
-       2.28025,
-       1.36897
+       2.20671,
+       1.28046
       ],
       [
-       2.28205,
-       1.36717
+       2.20841,
+       1.27862
       ],
       [
-       2.28205,
-       1.36538
+       2.20834,
+       1.27681
       ],
       [
-       2.28384,
-       1.36358
+       2.21003,
+       1.27497
       ],
       [
-       2.28384,
-       1.3546
+       2.20965,
+       1.26592
       ],
       [
-       2.28744,
-       1.351
+       2.21306,
+       1.26224
       ],
       [
-       2.28744,
-       1.34921
+       2.21299,
+       1.26043
       ],
       [
-       2.28923,
-       1.34741
+       2.21469,
+       1.2586
       ],
       [
-       2.28923,
-       1.33124
+       2.21399,
+       1.24229
       ],
       [
-       2.29103,
-       1.32945
+       2.2157,
+       1.24046
       ],
       [
-       2.29103,
-       1.32765
+       2.21562,
+       1.23865
       ],
       [
-       2.29283,
-       1.32585
+       2.21733,
+       1.23681
       ],
       [
-       2.29283,
-       1.32406
+       2.21725,
+       1.23501
       ],
       [
-       2.29462,
-       1.32226
+       2.21895,
+       1.23317
       ],
       [
-       2.29822,
-       1.32226
+       2.22253,
+       1.23313
       ],
       [
-       2.3036,
-       1.31687
+       2.22764,
+       1.22764
       ],
       [
-       2.3054,
-       1.31687
+       2.22943,
+       1.22761
       ],
       [
-       2.30899,
-       1.31328
+       2.23284,
+       1.22396
       ],
       [
-       2.31079,
-       1.31328
+       2.23463,
+       1.22394
       ],
       [
-       2.31259,
-       1.31148
+       2.23634,
+       1.2221
       ],
       [
-       2.31438,
-       1.31148
+       2.23812,
+       1.22208
       ],
       [
-       2.31798,
-       1.30789
+       2.24155,
+       1.21842
       ],
       [
-       2.31977,
-       1.30789
+       2.24333,
+       1.2184
       ],
       [
-       2.32696,
-       1.3007
+       2.25017,
+       1.21108
       ],
       [
-       2.32696,
-       1.29711
+       2.25001,
+       1.20747
       ],
       [
-       2.32876,
-       1.29531
+       2.25173,
+       1.20563
       ],
       [
-       2.32875,
-       1.29172
+       2.25156,
+       1.20202
       ],
       [
-       2.33235,
-       1.28813
+       2.25499,
+       1.19836
       ],
       [
-       2.33235,
-       1.28633
+       2.25492,
+       1.19655
       ],
       [
-       2.33414,
-       1.28454
+       2.25662,
+       1.19473
       ],
       [
-       2.33414,
-       1.27915
+       2.25639,
+       1.1893
       ],
       [
-       2.33594,
-       1.27735
+       2.25811,
+       1.18747
       ],
       [
-       2.33594,
-       1.27196
+       2.25788,
+       1.18204
       ],
       [
-       2.34133,
-       1.26657
+       2.26301,
+       1.17656
       ],
       [
-       2.34133,
-       1.25939
+       2.26271,
+       1.16933
       ],
       [
-       2.34672,
-       1.254
+       2.26784,
+       1.16385
       ],
       [
-       2.34672,
-       1.2522
+       2.26777,
+       1.16204
       ],
       [
-       2.34852,
-       1.2504
+       2.26948,
+       1.16021
       ],
       [
-       2.34852,
-       1.24681
+       2.26933,
+       1.1566
       ],
       [
-       2.35031,
-       1.24501
+       2.27104,
+       1.15477
       ],
       [
-       2.35031,
-       1.24142
+       2.27089,
+       1.15116
       ],
       [
-       2.35211,
-       1.23962
+       2.2726,
+       1.14933
       ],
       [
-       2.35211,
-       1.23783
+       2.27253,
+       1.14753
       ],
       [
-       2.35391,
-       1.23603
+       2.27425,
+       1.1457
       ],
       [
-       2.35391,
-       1.23244
+       2.2741,
+       1.14209
       ],
       [
-       2.3557,
-       1.23064
+       2.2758,
+       1.14026
       ],
       [
-       2.3557,
-       1.22525
+       2.27558,
+       1.13483
       ],
       [
-       2.36289,
-       1.21807
+       2.28244,
+       1.12755
       ],
       [
-       2.36828,
-       1.21807
+       2.2878,
+       1.1275
       ],
       [
-       2.37726,
-       1.20908
+       2.29637,
+       1.11838
       ],
       [
-       2.37906,
-       1.20908
+       2.29816,
+       1.11837
       ],
       [
-       2.38085,
-       1.20729
+       2.29987,
+       1.11656
       ],
       [
-       2.38444,
-       1.20729
+       2.30345,
+       1.11653
       ],
       [
-       2.38983,
-       1.2019
+       2.30859,
+       1.11106
       ],
       [
-       2.38983,
-       1.2001
+       2.30852,
+       1.10925
       ],
       [
-       2.39163,
-       1.19831
+       2.31023,
+       1.10745
       ],
       [
-       2.39163,
-       1.18573
+       2.30964,
+       1.09486
       ],
       [
-       2.39522,
-       1.18214
+       2.31305,
+       1.09124
       ],
       [
-       2.39522,
-       1.16956
+       2.31246,
+       1.07865
       ],
       [
-       2.39702,
-       1.16777
+       2.31417,
+       1.07684
       ],
       [
-       2.39702,
-       1.16597
+       2.31408,
+       1.07504
       ],
       [
-       2.39882,
-       1.16417
+       2.31579,
+       1.07323
       ],
       [
-       2.39882,
-       1.16238
+       2.31571,
+       1.07144
       ],
       [
-       2.40061,
-       1.16058
+       2.31741,
+       1.06964
       ],
       [
-       2.40061,
-       1.15878
+       2.31733,
+       1.06784
       ],
       [
-       2.4078,
-       1.1516
+       2.3242,
+       1.06076
       ],
       [
-       2.41319,
-       1.1516
+       2.32961,
+       1.06084
       ],
       [
-       2.41499,
-       1.1498
+       2.33133,
+       1.05907
       ],
       [
-       2.41678,
-       1.1516
+       2.33321,
+       1.06089
       ],
       [
-       2.42037,
-       1.1516
+       2.33681,
+       1.06095
       ],
       [
-       2.42217,
-       1.1534
+       2.3387,
+       1.06277
       ],
       [
-       2.43475,
-       1.15339
+       2.35132,
+       1.06295
       ],
       [
-       2.43654,
-       1.15519
+       2.3532,
+       1.06478
       ],
       [
-       2.44091,
-       1.15534
+       2.35759,
+       1.06499
       ]
      ]
     }
@@ -7118,28 +7254,40 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.4515,
-       1.162
+       2.36851,
+       1.07181
       ],
       [
-       2.455,
-       1.22
+       2.37159,
+       1.10084
       ],
       [
-       2.452,
-       1.3
+       2.37454,
+       1.12995
       ],
       [
-       2.447,
-       1.39
+       2.37461,
+       1.17012
       ],
       [
-       2.446,
-       1.414
+       2.37469,
+       1.21028
       ],
       [
-       2.4435,
-       1.4365
+       2.37397,
+       1.25546
+      ],
+      [
+       2.37326,
+       1.30063
+      ],
+      [
+       2.37298,
+       1.32479
+      ],
+      [
+       2.37101,
+       1.34747
       ]
      ]
     }
@@ -7164,20 +7312,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.437,
-       1.44
+       2.36462,
+       1.35092
       ],
       [
-       2.39,
-       1.49
+       2.34181,
+       1.37587
       ],
       [
-       2.34,
-       1.535
+       2.31907,
+       1.40111
       ],
       [
-       2.285,
-       1.595
+       2.29488,
+       1.42425
+      ],
+      [
+       2.27072,
+       1.44741
+      ],
+      [
+       2.24431,
+       1.47822
+      ],
+      [
+       2.21794,
+       1.50908
       ]
      ]
     }
@@ -7203,104 +7363,104 @@
      "coordinates": [
       [
        [
-        2.34,
-        1.61571
+        2.27265,
+        1.52905
        ],
        [
-        2.35701,
-        1.61347
+        2.2894,
+        1.52646
        ],
        [
-        2.37286,
-        1.60691
+        2.30493,
+        1.51951
        ],
        [
-        2.38647,
-        1.59647
+        2.31816,
+        1.50869
        ],
        [
-        2.39691,
-        1.58286
+        2.32814,
+        1.49476
        ],
        [
-        2.40347,
-        1.56701
+        2.33426,
+        1.47874
        ],
        [
-        2.40571,
-        1.55
+        2.33608,
+        1.46159
        ],
        [
-        2.40347,
-        1.53299
+        2.33345,
+        1.44439
        ],
        [
-        2.39691,
-        1.51714
+        2.32656,
+        1.4284
        ],
        [
-        2.38647,
-        1.50353
+        2.31591,
+        1.41483
        ],
        [
-        2.37286,
-        1.49309
+        2.30218,
+        1.40451
        ],
        [
-        2.35701,
-        1.48653
+        2.28633,
+        1.39813
        ],
        [
-        2.34,
-        1.48429
+        2.26944,
+        1.39614
        ],
        [
-        2.32299,
-        1.48653
+        2.25266,
+        1.39868
        ],
        [
-        2.30714,
-        1.49309
+        2.23714,
+        1.40556
        ],
        [
-        2.29353,
-        1.50353
+        2.22395,
+        1.41635
        ],
        [
-        2.28309,
-        1.51714
+        2.21398,
+        1.4303
        ],
        [
-        2.27653,
-        1.53299
+        2.20792,
+        1.44645
        ],
        [
-        2.27429,
-        1.55
+        2.20616,
+        1.46371
        ],
        [
-        2.27653,
-        1.56701
+        2.20883,
+        1.4809
        ],
        [
-        2.28309,
-        1.58286
+        2.21573,
+        1.49682
        ],
        [
-        2.29353,
-        1.59647
+        2.2264,
+        1.51041
        ],
        [
-        2.30714,
-        1.60691
+        2.24005,
+        1.52074
        ],
        [
-        2.32299,
-        1.61347
+        2.25581,
+        1.52709
        ],
        [
-        2.34,
-        1.61571
+        2.27265,
+        1.52905
        ]
       ]
      ]
@@ -7326,20 +7486,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.278,
-       1.598
+       2.2111,
+       1.51224
       ],
       [
-       2.285,
-       1.585
+       2.21767,
+       1.49896
       ],
       [
-       2.295,
-       1.58
+       2.22742,
+       1.49371
       ],
       [
-       2.3,
-       1.577
+       2.23228,
+       1.49059
       ]
      ]
     }
@@ -7365,36 +7525,36 @@
      "coordinates": [
       [
        [
-        2.3,
-        1.59
+        2.23262,
+        1.50374
        ],
        [
-        2.33,
-        1.585
+        2.26211,
+        1.49814
        ],
        [
-        2.375,
-        1.595
+        2.3068,
+        1.50742
        ],
        [
-        2.375,
-        1.63
+        2.30745,
+        1.54288
        ],
        [
-        2.34,
-        1.645
+        2.27316,
+        1.55875
        ],
        [
-        2.32,
-        1.64
+        2.25333,
+        1.55405
        ],
        [
-        2.3,
-        1.61
+        2.23305,
+        1.524
        ],
        [
-        2.3,
-        1.59
+        2.23262,
+        1.50374
        ]
       ]
      ]
@@ -7421,28 +7581,36 @@
      "coordinates": [
       [
        [
-        2.225,
-        1.655
+        2.15981,
+        1.57106
        ],
        [
-        2.285,
-        1.655
+        2.18943,
+        1.57049
        ],
        [
-        2.285,
-        1.68
+        2.21904,
+        1.56993
        ],
        [
-        2.225,
-        1.69
+        2.21948,
+        1.59528
        ],
        [
-        2.2,
-        1.67
+        2.18996,
+        1.60093
        ],
        [
-        2.225,
-        1.655
+        2.16043,
+        1.60657
+       ],
+       [
+        2.1354,
+        1.58675
+       ],
+       [
+        2.15981,
+        1.57106
        ]
       ]
      ]
@@ -7468,24 +7636,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.263,
-       1.648
+       2.1972,
+       1.56324
       ],
       [
-       2.266,
-       1.653
+       2.20025,
+       1.56826
       ],
       [
-       2.269,
-       1.658
+       2.2033,
+       1.57327
       ],
       [
-       2.272,
-       1.662
+       2.20633,
+       1.57727
       ],
       [
-       2.2735,
-       1.6655
+       2.20788,
+       1.58079
       ]
      ]
     }
@@ -7510,20 +7678,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.2776,
-       1.6695
+       2.21199,
+       1.58477
       ],
       [
-       2.286,
-       1.666
+       2.22022,
+       1.58107
       ],
       [
-       2.3,
-       1.64
+       2.23358,
+       1.55443
       ],
       [
-       2.312,
-       1.616
+       2.24501,
+       1.52986
       ]
      ]
     }
@@ -7548,16 +7716,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.32166,
-       1.61736
+       2.25457,
+       1.53106
       ],
       [
-       2.32253,
-       1.6178
+       2.25543,
+       1.53149
       ],
       [
-       2.32516,
-       1.61868
+       2.25805,
+       1.53234
       ]
      ]
     }
@@ -7582,20 +7750,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.32604,
-       1.61824
+       2.25891,
+       1.53187
       ],
       [
-       2.313,
-       1.608
+       2.24585,
+       1.52173
       ],
       [
-       2.304,
-       1.595
+       2.2367,
+       1.50873
       ],
       [
-       2.311,
-       1.583
+       2.2433,
+       1.49646
       ]
      ]
     }
@@ -7620,20 +7788,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.331,
-       1.571
+       2.26274,
+       1.48396
       ],
       [
-       2.318,
-       1.564
+       2.24972,
+       1.47711
       ],
       [
-       2.305,
-       1.567
+       2.23695,
+       1.48038
       ],
       [
-       2.296,
-       1.58
+       2.2284,
+       1.4937
       ]
      ]
     }
@@ -7659,56 +7827,56 @@
      "coordinates": [
       [
        [
-        2.32621,
-        1.61912
+        2.25909,
+        1.53276
        ],
        [
-        2.32665,
-        1.619
+        2.25952,
+        1.53263
        ],
        [
-        2.32697,
-        1.61868
+        2.25983,
+        1.5323
        ],
        [
-        2.32709,
-        1.61824
+        2.25994,
+        1.53185
        ],
        [
-        2.32697,
-        1.6178
+        2.25982,
+        1.53141
        ],
        [
-        2.32665,
-        1.61748
+        2.2595,
+        1.53109
        ],
        [
-        2.32621,
-        1.61736
+        2.25906,
+        1.53098
        ],
        [
-        2.32577,
-        1.61748
+        2.25863,
+        1.53111
        ],
        [
-        2.32545,
-        1.6178
+        2.25832,
+        1.53144
        ],
        [
-        2.32533,
-        1.61824
+        2.25821,
+        1.53189
        ],
        [
-        2.32545,
-        1.61868
+        2.25833,
+        1.53233
        ],
        [
-        2.32577,
-        1.619
+        2.25865,
+        1.53265
        ],
        [
-        2.32621,
-        1.61912
+        2.25909,
+        1.53276
        ]
       ]
      ]
@@ -7734,20 +7902,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.32472,
-       1.61842
+       2.25761,
+       1.53208
       ],
       [
-       2.3225,
-       1.6155
+       2.25536,
+       1.52916
       ],
       [
-       2.3195,
-       1.6125
+       2.25235,
+       1.52618
       ],
       [
-       2.314,
-       1.607
+       2.24682,
+       1.5207
       ]
      ]
     }
@@ -7772,20 +7940,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.4,
-       1.72
+       2.33371,
+       1.63364
       ],
       [
-       2.38,
-       1.66
+       2.32331,
+       1.60342
       ],
       [
-       2.362,
-       1.62
+       2.31291,
+       1.5732
       ],
       [
-       2.345,
-       1.6
+       2.29444,
+       1.53299
+      ],
+      [
+       2.27731,
+       1.51303
       ]
      ]
     }
@@ -7810,16 +7982,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.318,
-       1.642
+       2.25139,
+       1.55612
       ],
       [
-       2.305,
-       1.62
+       2.23817,
+       1.53405
       ],
       [
-       2.292,
-       1.589
+       2.22469,
+       1.50288
       ]
      ]
     }
@@ -7844,16 +8016,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.3335,
-       1.6575
+       2.26696,
+       1.57155
       ],
       [
-       2.347,
-       1.64
+       2.27998,
+       1.55355
       ],
       [
-       2.36067,
-       1.62157
+       2.29315,
+       1.5346
       ]
      ]
     }
@@ -7878,40 +8050,296 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.02,
-       1.46
+       1.95237,
+       1.37261
       ],
       [
-       1.9,
-       1.9
+       1.94187,
+       1.41722
       ],
       [
-       1.75,
-       2.25
+       1.9314,
+       1.46181
       ],
       [
-       1.45,
-       2.35
+       1.92096,
+       1.50634
       ],
       [
-       1.0,
-       2.3
+       1.91012,
+       1.55098
       ],
       [
-       0.7,
-       2.0
+       1.89922,
+       1.59566
       ],
       [
-       0.45,
-       1.8
+       1.88832,
+       1.64036
       ],
       [
-       0.4,
-       0.9
+       1.87745,
+       1.68507
       ],
       [
-       0.447,
-       0.812
+       1.86674,
+       1.72981
+      ],
+      [
+       1.85642,
+       1.77462
+      ],
+      [
+       1.8461,
+       1.81945
+      ],
+      [
+       1.82916,
+       1.86401
+      ],
+      [
+       1.81221,
+       1.90859
+      ],
+      [
+       1.79536,
+       1.95319
+      ],
+      [
+       1.77854,
+       1.99782
+      ],
+      [
+       1.76171,
+       2.04247
+      ],
+      [
+       1.74492,
+       2.08717
+      ],
+      [
+       1.72814,
+       2.13189
+      ],
+      [
+       1.71127,
+       2.17659
+      ],
+      [
+       1.66984,
+       2.1912
+      ],
+      [
+       1.6284,
+       2.20583
+      ],
+      [
+       1.58694,
+       2.22049
+      ],
+      [
+       1.54556,
+       2.23525
+      ],
+      [
+       1.50424,
+       2.25012
+      ],
+      [
+       1.46291,
+       2.265
+      ],
+      [
+       1.42156,
+       2.2799
+      ],
+      [
+       1.37753,
+       2.27502
+      ],
+      [
+       1.33362,
+       2.27038
+      ],
+      [
+       1.28973,
+       2.26577
+      ],
+      [
+       1.24584,
+       2.26116
+      ],
+      [
+       1.20196,
+       2.25654
+      ],
+      [
+       1.15812,
+       2.25205
+      ],
+      [
+       1.11433,
+       2.24771
+      ],
+      [
+       1.07055,
+       2.24338
+      ],
+      [
+       1.02677,
+       2.23904
+      ],
+      [
+       0.983,
+       2.23471
+      ],
+      [
+       0.94991,
+       2.20126
+      ],
+      [
+       0.91685,
+       2.16782
+      ],
+      [
+       0.88384,
+       2.13439
+      ],
+      [
+       0.85072,
+       2.10087
+      ],
+      [
+       0.81763,
+       2.06735
+      ],
+      [
+       0.78458,
+       2.03384
+      ],
+      [
+       0.75158,
+       2.00063
+      ],
+      [
+       0.71861,
+       1.96744
+      ],
+      [
+       0.68569,
+       1.93427
+      ],
+      [
+       0.65048,
+       1.90603
+      ],
+      [
+       0.6153,
+       1.87779
+      ],
+      [
+       0.58015,
+       1.84964
+      ],
+      [
+       0.54502,
+       1.82181
+      ],
+      [
+       0.50993,
+       1.79401
+      ],
+      [
+       0.47488,
+       1.76624
+      ],
+      [
+       0.43987,
+       1.7385
+      ],
+      [
+       0.43594,
+       1.68968
+      ],
+      [
+       0.43201,
+       1.64087
+      ],
+      [
+       0.42808,
+       1.59205
+      ],
+      [
+       0.42416,
+       1.54324
+      ],
+      [
+       0.41974,
+       1.49436
+      ],
+      [
+       0.41517,
+       1.44545
+      ],
+      [
+       0.4106,
+       1.39654
+      ],
+      [
+       0.40604,
+       1.34763
+      ],
+      [
+       0.401,
+       1.29869
+      ],
+      [
+       0.39557,
+       1.24972
+      ],
+      [
+       0.39014,
+       1.20075
+      ],
+      [
+       0.38472,
+       1.15177
+      ],
+      [
+       0.37895,
+       1.10282
+      ],
+      [
+       0.37251,
+       1.05389
+      ],
+      [
+       0.36607,
+       1.00496
+      ],
+      [
+       0.35962,
+       0.95602
+      ],
+      [
+       0.35304,
+       0.90711
+      ],
+      [
+       0.34537,
+       0.85845
+      ],
+      [
+       0.3377,
+       0.80977
+      ],
+      [
+       0.35545,
+       0.76341
+      ],
+      [
+       0.37328,
+       0.71708
       ]
      ]
     }

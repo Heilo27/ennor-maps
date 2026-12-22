@@ -161,7 +161,10 @@ def sculpt(dem):
 
 
 def relief(dem):
-    dem = sculpt(dem)
+    return relief_from(sculpt(dem))
+
+
+def relief_from(dem):
     shade_path = BUILD / "shade.tif"
     gdal.DEMProcessing(str(shade_path), str(dem), "hillshade", multiDirectional=True, zFactor=5.0,
                        scale=M_PER_DEG, computeEdges=True)
@@ -224,9 +227,12 @@ def main():
         dem = to_lonlat_raster(grid(write_contour_points()))
     dem = BUILD / "dem.tif"
     if stage in ("all", "relief", "dem"):
-        r = relief(dem)
+        relief(dem)
         write_elevation_lookup(BUILD / "dem_sculpt.tif")
-    if stage in ("all", "tiles", "relief", "dem"):
+    if stage == "reshade":
+        relief_from(BUILD / "dem_sculpt.tif")
+        write_elevation_lookup(BUILD / "dem_sculpt.tif")
+    if stage in ("all", "tiles", "relief", "dem", "reshade"):
         tiles(BUILD / "relief.tif")
 
 

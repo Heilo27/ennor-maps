@@ -13,7 +13,7 @@ from shapely.strtree import STRtree
 
 GAZ = ROOT / 'web' / 'data' / 'gazetteer'
 OUT = GAZ / 'minas-tirith.json'
-C = (1.08461, -3.42369)
+C = (1.16369, -3.38114)
 K = geo.MAP_M_PER_MILE / geo.M_PER_DEG
 rnd = random.Random(2026)
 
@@ -380,16 +380,16 @@ while cur < 315.0:
     cit_blocks += 1
     F(f"mt-cit-bld-{cit_blocks:03d}", "building", q, "Building inside the Citadel wall.", SRC, sub="grand", lvl=7, tone=rnd.randint(2, 3))
 
-ring_ctrl = [(-2.22, 3.31), (-1.66, 3.83), (-1.02, 4.32), (-0.27, 4.67), (0.55, 4.8), (1.51, 5.42), (2.67, 5.83), (4.65, 7.11), (7.91, 8.77), (9.04, 8.49), (9.29, 7.33), (7.43, 3.97), (6.0, 1.98), (5.57, 0.89), (4.95, 0), (4.59, -0.71), (4.04, -1.27), (3.65, -1.79), (3.01, -2.07), (2.45, -2.26), (2.33, -2.33), (2.09, -2.66), (1.72, -3.23), (1.16, -3.48), (0.55, -3.7), (-0.11, -3.74), (-0.76, -3.59), (-1.38, -3.34), (-1.95, -2.98), (-2.44, -2.51)]
+ring_ctrl = [(-1.50, 3.45), (-0.90, 3.91), (-0.23, 4.34), (0.53, 4.61), (1.34, 4.66), (2.34, 5.18), (3.51, 5.46), (5.57, 6.53), (8.92, 7.84), (9.99, 7.44), (10.10, 6.26), (7.92, 3.13), (6.24, 1.30), (5.58, 0.28), (4.79, -0.52), (4.29, -1.18), (3.63, -1.67), (3.14, -2.13), (2.46, -2.33), (1.88, -2.46), (1.75, -2.51), (1.44, -2.81), (0.96, -3.32), (0.36, -3.50), (-0.27, -3.65), (-0.92, -3.61), (-1.52, -3.40), (-2.06, -3.08), (-2.54, -2.67), (-2.91, -2.17)]
 ring_pts = catmull(ring_ctrl, 6, closed=False)
 RING = LineString(ring_pts)
 print("ring length miles", RING.length, "leagues", RING.length / 3)
 
-EXT_N = catmull([ring_ctrl[0], (-1.75, 2.65), (-1.2, 2.0), (-0.6, 1.4), (-0.15, 1.0), FOOT_PTS[0]], 8, closed=False)
-EXT_S = catmull([FOOT_PTS[-1], (-0.45, -1.05), (-1.0, -1.5), (-1.7, -2.0), ring_ctrl[-1]], 8, closed=False)
+EXT_N = catmull([ring_ctrl[0], (-1.12, 2.75), (-0.73, 2.06), (-0.28, 1.42), (-0.05, 0.99), FOOT_PTS[0]], 8, closed=False)
+EXT_S = catmull([FOOT_PTS[-1], (-0.58, -1.00), (-1.30, -1.35), (-2.08, -1.75), ring_ctrl[-1]], 8, closed=False)
 FOOTLINE_PTS = EXT_N[:-1] + FOOT_PTS + EXT_S[1:]
 FOOTLINE = LineString(FOOTLINE_PTS)
-WEST = [(-3.1, -2.7), (-3.7, -1.5), (-3.9, 0.2), (-3.7, 1.8), (-3.0, 3.2), (-2.6, 3.6)]
+WEST = [(-3.59, -2.28), (-3.91, -1.05), (-3.73, 0.60), (-3.19, 2.12), (-2.26, 3.42), (-1.84, 3.78)]
 WEST_SMOOTH = catmull([FOOTLINE_PTS[-1]] + WEST + [FOOTLINE_PTS[0]], 10, closed=False)[1:-1]
 MOUNT = Polygon(FOOTLINE_PTS + WEST_SMOOTH).buffer(0)
 MOUNT_P = prep(MOUNT)
@@ -487,7 +487,7 @@ for hx in [-0.62, -0.68, -0.74, -0.80, -0.85]:
             continue
         F(f"mt-dome-{dome_i}", "building", Point(hx + rnd.uniform(-0.01, 0.01), s * rnd.uniform(0.03, 0.042)).buffer(0.007, 8), "Domed tomb of a bygone king or lord (RK V.1, line 247).", SRC, sub="dome", lvl=0)
 
-ne = Point(9.04, 8.49)
+ne = Point(9.99, 7.44)
 
 
 def ring_pt(p):
@@ -512,14 +512,14 @@ def gate_on_ring(fid, p, note, positioning, place_id=None, sources=SRC):
     return pt
 
 
-gp_ne = gate_on_ring("mt-rammas-gate-ne", (9.04, 8.49), "Guarded gate of the walled causeway from Osgiliath, between embattled towers (RK V.1, line 227).", "text-derived", "gondor-causeway-forts")
-gp_n = gate_on_ring("mt-rammas-gate-north", (1.24, 5.25), "Gate of the Rammas Echor where the Anorien road enters (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
-gp_g = gate_on_ring("mt-rammas-grimbold-breach", (3.1, 6.0), "Gap in the Rammas Echor where Grimbold's company held the line before the host of Mordor broke in (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
+gp_ne = gate_on_ring("mt-rammas-gate-ne", (9.99, 7.44), "Guarded gate of the walled causeway from Osgiliath, between embattled towers (RK V.1, line 227).", "text-derived", "gondor-causeway-forts")
+gp_n = gate_on_ring("mt-rammas-gate-north", (2.06, 5.03), "Gate of the Rammas Echor where the Anorien road enters (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
+gp_g = gate_on_ring("mt-rammas-grimbold-breach", (3.94, 5.59), "Gap in the Rammas Echor where Grimbold's company held the line before the host of Mordor broke in (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
 
 new_roads = {
-    "mt-road-anorien-link": [(0.55, 0), (0.8, 0.4), (1.07, 0.99)],
-    "mt-road-harlond": [(0.55, 0), (1.0, -0.8), (1.7, -1.7), (2.2, -2.2), (2.75, -2.55)],
-    "mt-road-south-approach": [(-0.53, -0.49), (-0.1, -0.70), (0.35, -0.62), (0.62, -0.25), (0.57, -0.02)],
+    "mt-road-anorien-link": [(0.55, 0.00), (0.82, 0.37), (1.23, 0.86)],
+    "mt-road-harlond": [(0.55, 0.00), (0.85, -0.86), (1.27, -1.83), (1.65, -2.37), (2.11, -2.77)],
+    "mt-road-south-approach": [(-0.55, -0.48), (-0.12, -0.69), (0.33, -0.62), (0.61, -0.26), (0.57, -0.02)],
 }
 road_notes = {
     "mt-road-anorien-link": "Road from the Great Gate to the Anorien road, along which the fire-pits and the muster of the Rohirrim lay (RK V.4, V.5).",
@@ -574,8 +574,8 @@ REGION_P = prep(REGION)
 print("region area", round(REGION.area, 2))
 
 rill_defs = [
-    ((0.9, 3.0), (2.15, -2.45)), ((3.6, 5.2), (2.55, -2.28)), ((6.2, 3.0), (3.2, -1.95)),
-    ((7.4, 5.4), (3.55, -1.85)), ((4.6, 0.4), (2.9, -2.1)), ((-1.8, -2.0), (1.85, -3.1)), ((1.4, -1.0), (2.3, -2.5)),
+    ((1.49, 2.82), (1.55, -2.61)), ((4.34, 4.74), (1.97, -2.49)), ((6.62, 2.29), (2.67, -2.24)),
+    ((8.05, 4.55), (3.03, -2.18)), ((4.54, -0.10), (2.35, -2.35)), ((-2.18, -1.74), (1.12, -3.21)), ((1.14, -1.12), (1.68, -2.68)),
 ]
 rills = []
 for ri, (a, b) in enumerate(rill_defs):
@@ -755,11 +755,11 @@ for blk, hdg in zip(blocks, headings):
         y += w
 print("fields", field_n, "orchards", orchard_n, "bld", bld_count, "farm bld", farm_buildings)
 
-bank = substring(RING, RING.project(Point(7.91, 8.77)), RING.project(Point(9.29, 7.33)))
+bank = substring(RING, RING.project(Point(8.92, 7.84)), RING.project(Point(10.10, 6.26)))
 F("mt-frowning-bank", "embankment", bank, "The frowning bank on which the north-eastern Rammas stood above the long flats (RK V.1, line 227).", SRC, part="frowningbank")
 
-q0 = RING.project(Point(3.01, -2.07))
-q1 = RING.project(Point(1.72, -3.23))
+q0 = RING.project(Point(2.46, -2.33))
+q1 = RING.project(Point(0.96, -3.32))
 quay = substring(RING, min(q0, q1), max(q0, q1))
 mid = quay.interpolate(0.5, normalized=True)
 _, onx, ony = outward((mid.x, mid.y))

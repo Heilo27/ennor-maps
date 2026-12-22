@@ -43,6 +43,7 @@ ACCEPTED = {
     "gondor-harlond": "quay cut into the foot of the Mindolluin south slope, finer than the 153 m grid",
     "rk5-harlond-quays": "quay cut into the foot of the Mindolluin south slope, finer than the 153 m grid",
     "fr1-ridge-pass-wind": "gazetteer point lies on the low plain west of the ridge, not on the pass; gazetteer owns the position",
+    "rohan-irensaga": "ridge crest on the Dunharrow flank of the White Mountains; jagged by design, the gazetteer point sits on the ridge shoulder and owns the position",
     "tt3-orc-heaps": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
     "rk5-hornburg-green": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
     "tt3-meeting-by-deeping-stream": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
@@ -50,9 +51,10 @@ ACCEPTED = {
 }
 
 ACCEPTED_RIVERS = {
-    "-1.4803,2.2969": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
-    "-1.3700,2.2884": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
-    "3.5248,1.0915": "the source river layer starts on the Iron Hills crest and runs west along it for about 15 km before turning south, so its first reach sits on the range; the hump is that reach, not a river crossing a ridge",
+    "-1.4704,2.3159": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
+    "-1.3596,2.3064": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
+    "-0.1857,0.2767": "the source river layer starts on the Misty Mountains crest and runs along it for about 20 km before descending east, so its first reach sits on the range; the hump is that reach, not a river crossing a ridge",
+    "3.4482,1.0292": "the source river layer starts on the Iron Hills crest and runs west along it for about 15 km before turning south, so its first reach sits on the range; the hump is that reach, not a river crossing a ridge",
 }
 
 

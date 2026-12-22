@@ -7,8 +7,8 @@
    "kind": "farm",
    "rank": 7,
    "coords": [
-    -4.36,
-    0.014
+    -4.33996,
+    0.0135
    ],
    "positioning": "inferred",
    "position_note": "Prologue names Longbottom in the Southfarthing as where Tobold Hornblower first grew pipe-weed; the gardens are placed on the edge of the Longbottom base-map point.",
@@ -27,8 +27,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -3.60399,
-    0.40601
+    -3.59062,
+    0.30033
    ],
    "positioning": "inferred",
    "position_note": "Prologue says pipe-weed grows well on the south slopes of Bree-hill; placed just south of the Bree-hill point, on the slope above the village.",
@@ -47,8 +47,8 @@
    "kind": "tower",
    "rank": 6,
    "coords": [
-    -5.1743,
-    0.4729
+    -5.16659,
+    0.46472
    ],
    "positioning": "inferred",
    "position_note": "Prologue: three towers, the tallest (Elostirion) furthest away and alone; the other two are placed about three miles east of Elostirion, nearer the Shire.",
@@ -67,8 +67,8 @@
    "kind": "house",
    "rank": 6,
    "coords": [
-    -5.15,
-    0.455
+    -5.14277,
+    0.44666
    ],
    "positioning": "inferred",
    "position_note": "Prologue names Undertowers as home of the Fairbairns, Wardens of the Westmarch; placed at the foot of the Tower Hills near the western marches.",
@@ -91,7 +91,7 @@
    "rank": 8,
    "coords": [
     -4.33169,
-    0.41886
+    0.41883
    ],
    "positioning": "inferred",
    "position_note": "Text says the small room window looks west onto the garden, so it is on the west face of the hill-house; placed a little west of the Bag End point.",
@@ -110,8 +110,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33169,
-    0.41974
+    -4.33166,
+    0.41971
    ],
    "positioning": "inferred",
    "position_note": "Gandalf and Frodo talk by the open window of the study, with Sam working on the grass outside; the study is taken to be on the garden side, near the west window.",
@@ -130,7 +130,7 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.33046,
+    -4.33047,
     0.41848
    ],
    "positioning": "inferred",
@@ -150,8 +150,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.33095,
-    0.41603
+    -4.33104,
+    0.41601
    ],
    "positioning": "inferred",
    "position_note": "A special entrance with wide steps and a large white gate was cut into the bank leading to the road; the road is the Hill lane on the field west side, so the gate is placed there.",
@@ -170,8 +170,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.32757,
-    0.41982
+    -4.32754,
+    0.41992
    ],
    "positioning": "inferred",
    "position_note": "Text puts the kitchen in the north corner of the field; placed on the north edge of the party-field area, away from Bagshot Row on the west.",
@@ -190,7 +190,7 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.3302,
+    -4.3303,
     0.41571
    ],
    "positioning": "inferred",
@@ -210,7 +210,7 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.33064,
+    -4.33067,
     0.41798
    ],
    "positioning": "inferred",
@@ -230,8 +230,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    -4.345,
-    0.4105
+    -4.34524,
+    0.41
    ],
    "positioning": "inferred",
    "position_note": "Hobbits crossed the Water west of Hobbiton by a narrow plank-bridge after following the lane west and turning left across fields; placed on the Water west of the Hobbiton point per the route leg. Conflict, unsettled: text puts the Great East Road crossing \"a mile or two further south\" of the plank bridge; the base map has the Water at lat 0.41 and the Road at lat 0.376, 3.9 mi apart. Neither is moved: the Water and Road are base-map lines and no stretch of the Water lies nearer the Road. Logged in audit-crossfile.md.",
@@ -250,8 +250,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.346,
-    0.3761
+    -4.34596,
+    0.37555
    ],
    "positioning": "inferred",
    "position_note": "They crossed the great road from the Brandywine Bridge a mile or two south of the plank-bridge, in the Tookland; placed on the base Great East Road.",
@@ -270,8 +270,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.27,
-    0.36
+    -4.26977,
+    0.3619
    ],
    "positioning": "inferred",
    "position_note": "The narrow road to Woodhall and the Ferry climbs away from the main road in the Water-valley after about three hours of walking; the junction is placed on the Great East Road south-east of Bywater.",
@@ -290,8 +290,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -4.228,
-    0.3712
+    -4.22817,
+    0.37447
    ],
    "positioning": "inferred",
    "position_note": "Pippin tired near midnight; the dry fir-wood is just over the top of a steep slope on the Green Hill road; the existing route leg gives the camp site.",
@@ -310,8 +310,8 @@
    "kind": "falls",
    "rank": 8,
    "coords": [
-    -4.225,
-    0.356
+    -4.22479,
+    0.35931
    ],
    "positioning": "inferred",
    "position_note": "The stream at the foot of the hill is reached next morning below the camp; the hollow and stream lie on the road south-east of the fir-wood.",
@@ -330,8 +330,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    -4.224,
-    0.355
+    -4.22376,
+    0.35834
    ],
    "positioning": "inferred",
    "position_note": "The same stream dives under the road at the foot of the hollow; shares the fall site.",
@@ -350,8 +350,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.225,
-    0.349
+    -4.22461,
+    0.35229
    ],
    "positioning": "inferred",
    "position_note": "After some miles the road climbs a steep bank in a zig-zag and gives a view east over Woody End; placed on the route between the fall and the hiding hollow.",
@@ -370,8 +370,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.217,
-    0.337
+    -4.21632,
+    0.3405
    ],
    "positioning": "inferred",
    "position_note": "Frodo, Sam and Pippin hid in a hollow near the road on the level grass-land afternoon stretch, before the road bends into the Yale; placed on the route leg.",
@@ -390,8 +390,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -4.2,
-    0.307
+    -4.19858,
+    0.31089
    ],
    "positioning": "inferred",
    "position_note": "The road bends left into the lowlands of the Yale toward Stock, while a lane branches right through oaks to Woodhall; placed just before the Gildor meeting.",
@@ -410,8 +410,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.2018,
-    0.3082
+    -4.20041,
+    0.31204
    ],
    "positioning": "inferred",
    "position_note": "The great hulk of a tree stands not far from the road-meeting; placed just north-west of the fork.",
@@ -430,8 +430,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -4.169,
-    0.2935
+    -4.16721,
+    0.2946
    ],
    "positioning": "inferred",
    "position_note": "Elves led them up a green ride on a shoulder of the hills standing out into the river-valley, with Woodhall lights nearby; placed on the slope west of Woodhall.",
@@ -450,8 +450,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.1692,
-    0.2937
+    -4.16741,
+    0.29482
    ],
    "positioning": "inferred",
    "position_note": "The wood-fire burns in the middle of the glade, torches on the tree-pillars about it; same site as the glade.",
@@ -470,8 +470,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.17,
-    0.295
+    -4.16825,
+    0.29619
    ],
    "positioning": "inferred",
    "position_note": "Frodo woke in a bower made by a living tree with drooping branches; placed at the edge of the glade.",
@@ -490,8 +490,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.165,
-    0.2935
+    -4.16321,
+    0.29425
    ],
    "positioning": "inferred",
    "position_note": "The hobbits scrambled down a steep green bank into thick trees east of the glade, ground falling east to the river-valley.",
@@ -510,8 +510,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -4.162,
-    0.295
+    -4.16024,
+    0.29548
    ],
    "positioning": "inferred",
    "position_note": "Stream runs down from the hills behind in a deep bed with brambled slippery sides, then widens toward the Marish; placed at the foot of the bank.",
@@ -530,8 +530,8 @@
    "kind": "marsh",
    "rank": 8,
    "coords": [
-    -4.125,
-    0.291
+    -4.12312,
+    0.28825
    ],
    "positioning": "inferred",
    "position_note": "After waded crossing there is a wide open rush-grown, treeless space on the further side; placed east of Woodhall along the straight line to the Ferry.",
@@ -550,8 +550,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -4.11,
-    0.289
+    -4.10807,
+    0.28496
    ],
    "positioning": "inferred",
    "position_note": "Beyond the flat is a belt of trees no more than a mile wide at its widest, mostly oaks; placed on the line to Maggot.",
@@ -570,8 +570,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -4.103,
-    0.285
+    -4.10098,
+    0.2804
    ],
    "positioning": "inferred",
    "position_note": "They halted under an elm in rain a couple of miles after entering the oaks; placed on the route toward Maggot.",
@@ -590,8 +590,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -4.075,
-    0.272
+    -4.0727,
+    0.26521
    ],
    "positioning": "inferred",
    "position_note": "They passed along the edge of a huge turnip-field before the stout gate and lane to Maggot farm; placed on the line west of the farm.",
@@ -610,8 +610,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.069,
-    0.27
+    -4.06666,
+    0.26275
    ],
    "positioning": "inferred",
    "position_note": "Beyond the turnip-field is a stout gate with a rutted lane between low hedges toward Maggot farm; placed on the way to the farm.",
@@ -630,8 +630,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -4.056,
-    0.263
+    -4.05353,
+    0.25481
    ],
    "positioning": "inferred",
    "position_note": "The wide wooden gate opens out of the high wall into the lane; placed on the lane side of the farm.",
@@ -650,8 +650,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -4.0535,
-    0.2626
+    -4.05102,
+    0.25421
    ],
    "positioning": "inferred",
    "position_note": "Mr Maggot took them into the farmer kitchen with a wide fire-place; at the farm house.",
@@ -670,8 +670,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    -4.042,
-    0.27
+    -4.03967,
+    0.26048
    ],
    "positioning": "inferred",
    "position_note": "After a mile or two the lane ends, crossing a deep dike, and climbs a short slope to the high-banked causeway; placed about 1.2 miles east of the farm.",
@@ -690,8 +690,8 @@
    "kind": "harbour",
    "rank": 8,
    "coords": [
-    -4.0093,
-    0.2905
+    -4.00735,
+    0.27762
    ],
    "positioning": "inferred",
    "position_note": "A broad wooden landing-stage, a hundred yards down the Ferry lane from the causeway on the west bank, with a flat ferry-boat moored and two lamps on high posts.",
@@ -710,8 +710,8 @@
    "kind": "harbour",
    "rank": 8,
    "coords": [
-    -4.0083,
-    0.2908
+    -4.00635,
+    0.27783
    ],
    "positioning": "inferred",
    "position_note": "The far bank is steep; a winding path climbs from the further landing with lamps; placed across the river.",
@@ -730,8 +730,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -4.006,
-    0.291
+    -4.00405,
+    0.27782
    ],
    "positioning": "inferred",
    "position_note": "The winding path climbs the steep far bank toward Buck Hill; placed on the east bank.",
@@ -750,8 +750,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.9916,
-    0.2998
+    -3.98935,
+    0.28296
    ],
    "positioning": "inferred",
    "position_note": "On the Buckland road half a mile north of the point where the hobbits struck it on the outskirts of Bucklebury (the south end of the drawn road, at the Bucklebury base point); the lane opens on the right (east) of the road going north.",
@@ -770,8 +770,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.9856,
-    0.3086
+    -3.98321,
+    0.28945
    ],
    "positioning": "inferred",
    "position_note": "They came to a narrow gate in a thick hedge; a green path leads up from the gate; placed on the lane side of the house.",
@@ -790,8 +790,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.9855,
-    0.31
+    -3.98313,
+    0.29077
    ],
    "positioning": "inferred",
    "position_note": "The bathroom with three tubs lies at the far end of the wide hall; interior at the house site.",
@@ -810,8 +810,8 @@
    "kind": "farm",
    "rank": 8,
    "coords": [
-    -3.982,
-    0.306
+    -3.97937,
+    0.28571
    ],
    "positioning": "inferred",
    "position_note": "Five ponies are in a stable across the fields from the house; placed east of the house.",
@@ -830,8 +830,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -3.979,
-    0.302
+    -3.97613,
+    0.28082
    ],
    "positioning": "inferred",
    "position_note": "Merry led a laden pony along a path through a spinney behind the house, then across fields to the Hedge; placed on the route leg east of Crickhollow.",
@@ -850,8 +850,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.963,
-    0.2911
+    -3.95904,
+    0.26483
    ],
    "positioning": "inferred",
    "position_note": "After an hour of riding they reached the Hedge, turned left (north) along it to a point where it bent inwards along a hollow and a cutting led to the tunnel; placed on the High Hay beside the start of the existing Old Forest path.",
@@ -870,8 +870,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.9605,
-    0.291
+    -3.9564,
+    0.26388
    ],
    "positioning": "inferred",
    "position_note": "The tunnel comes out in a wide hollow the hobbits ride across; the Hedge runs along the lip of the hollow; placed immediately east of the tunnel.",
@@ -890,8 +890,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.964,
-    0.295
+    -3.96018,
+    0.26895
    ],
    "positioning": "inferred",
    "position_note": "The hobbits burned the ground in a long strip east of the Hedge after the trees attacked; placed along the Hedge between the tunnel and Haysend.",
@@ -910,8 +910,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.9104,
-    0.204
+    -3.90101,
+    0.16243
    ],
    "positioning": "inferred",
    "position_note": "The fold the hobbits see to the south from the hill-top is the Withywindle valley itself (Merry: \"that is the line of the Withywindle\"); placed on the base river line, which flows south-west through the Forest.",
@@ -930,8 +930,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.922,
-    0.2135
+    -3.91364,
+    0.17562
    ],
    "positioning": "inferred",
    "position_note": "They followed the brook down a deep gully into the river valley, \"some way\" before the cleft; placed on the brook about a mile and a half north-west of the cleft, above the Withywindle.",
@@ -950,8 +950,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.9135,
-    0.2085
+    -3.90445,
+    0.16786
    ],
    "positioning": "inferred",
    "position_note": "The brook ran out through a cleft in a high bank with a wide space of grass and reeds at its foot and then the river; placed on the north bank about half a mile from the base Withywindle, not the two miles it was before the audit.",
@@ -970,8 +970,8 @@
    "kind": "marsh",
    "rank": 8,
    "coords": [
-    -3.9115,
-    0.2065
+    -3.90226,
+    0.16523
    ],
    "positioning": "inferred",
    "position_note": "Wide grass-and-reed flat between the cliff-foot and the river, with firm ground to the water; placed on the north bank between the cleft and the Withywindle, about 0.3 mile from the river.",
@@ -990,8 +990,8 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    -3.906,
-    0.2065
+    -3.8964,
+    0.16335
    ],
    "positioning": "inferred",
    "position_note": "Footpath crosses rills running down gullies into the Withywindle; placed on the footpath between the reed flat and the willow, on the river bank.",
@@ -1010,8 +1010,8 @@
    "kind": "falls",
    "rank": 8,
    "coords": [
-    -3.845,
-    0.225
+    -3.83209,
+    0.16049
    ],
    "positioning": "inferred",
    "position_note": "In the dark, east of the willow, the foam of a short fall glimmers where the river flows over; the forest ends soon after; placed on the existing Withywindle line before Bombadil land.",
@@ -1030,8 +1030,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.84,
-    0.23
+    -3.82697,
+    0.16365
    ],
    "positioning": "inferred",
    "position_note": "Past the fall the trees end; the eaves of the Forest behind are clipped as a hedge, with the Bombadil path beyond; placed at the east edge of the Forest.",
@@ -1050,8 +1050,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.8218,
-    0.2371
+    -3.80792,
+    0.16435
    ],
    "positioning": "inferred",
    "position_note": "The hobbits step over the wide stone threshold into the long low main room; entrance is from the path coming up the hillside from the west, so it is placed at the west of the existing house point.",
@@ -1070,8 +1070,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    -3.82148,
-    0.23713
+    -3.80758,
+    0.16427
    ],
    "positioning": "inferred",
    "position_note": "Main room of the house; the outer door faces the chair at its far side, with Goldberry among water-lily bowls. Placed at the existing house point.",
@@ -1090,8 +1090,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.8211,
-    0.2376
+    -3.8072,
+    0.1646
    ],
    "positioning": "inferred",
    "position_note": "Described as a penthouse built on to the north end of the house, reached by a short passage and a sharp turn; placed just north of the house point. It has windows at the east and west ends, so the room lies along an east-west axis.",
@@ -1110,8 +1110,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.8202,
-    0.2374
+    -3.80624,
+    0.16409
    ],
    "positioning": "inferred",
    "position_note": "The eastern window looks into a kitchen-garden with beans on poles, with the grey top of the hill beyond against the sunrise; placed east of the house.",
@@ -1130,8 +1130,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.8229,
-    0.2372
+    -3.8091,
+    0.16482
    ],
    "positioning": "inferred",
    "position_note": "From the western window Pippin sees a flower-garden and a clipped hedge, then grey shaven grass, with the stream running down the hill on the left (south), so garden is placed west of the house.",
@@ -1150,8 +1150,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.835,
-    0.233
+    -3.82177,
+    0.16486
    ],
    "positioning": "inferred",
    "position_note": "The west window looks down into a pool of mist over the valley, where the stream runs down the hill on the left and vanishes; placed on the slope west of the house.",
@@ -1170,8 +1170,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.824,
-    0.2352
+    -3.81018,
+    0.16325
    ],
    "positioning": "inferred",
    "position_note": "In the heavy rain the white chalky path before the door turns to a little river of milk running down into the valley; placed on the lower path from the door.",
@@ -1190,8 +1190,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.812,
-    0.248
+    -3.79798,
+    0.17162
    ],
    "positioning": "inferred",
    "position_note": "The path wound from behind the house up to the north end of the hill-brow under which the house sheltered; Goldberry stood on the brow and the hobbits looked out from the top. Placed north-north-east of the house, on the slope; the knoll in the Forest was visible to the west.",
@@ -1210,8 +1210,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -3.818,
-    0.242
+    -3.80409,
+    0.16782
    ],
    "positioning": "inferred",
    "position_note": "The path winds behind the house and slants up to the north end of the hill-brow, ending in a last steep slope the hobbits climbed leading their ponies; placed between the house and the brow.",
@@ -1230,8 +1230,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.8,
-    0.252
+    -3.78544,
+    0.17143
    ],
    "positioning": "inferred",
    "position_note": "After leaving the brow they went down a gentle slope behind the hill and reached a green hollow between green walls of hillside; Goldberry stood watching on the hill. Placed east-north-east of the brow, on the leg toward the Downs.",
@@ -1250,8 +1250,8 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -3.676,
-    0.193
+    -3.64976,
+    0.09612
    ],
    "positioning": "inferred",
    "position_note": "Midday hill whose wide flattened top is a shallow saucer with a green mounded rim; it contains the single standing stone, so it is placed at the existing standing stone, a little north-west of it. A long valley lay below winding north to a gap between two steep shoulders.",
@@ -1270,8 +1270,8 @@
    "kind": "region",
    "rank": 8,
    "coords": [
-    -3.655,
-    0.195
+    -3.62748,
+    0.09496
    ],
    "positioning": "inferred",
    "position_note": "From the saucer the hills to the east are higher and crowned with green mounds, some with standing stones pointing up like jagged teeth; placed east of the saucer hill. Positions of individual stones are not given.",
@@ -1290,8 +1290,8 @@
    "kind": "stone",
    "rank": 7,
    "coords": [
-    -3.662,
-    0.203
+    -3.63569,
+    0.10371
    ],
    "positioning": "inferred",
    "position_note": "Frodo found two huge stones leaning towards each other like the pillars of a headless door at the gap; the existing north-gate point is the gap itself, and the stones are placed on either side of it.",
@@ -1310,8 +1310,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -3.667,
-    0.186
+    -3.63942,
+    0.08819
    ],
    "positioning": "inferred",
    "position_note": "Frodo, hurrying east then uphill from the stones, came out facing south on a round hill-top that he must have climbed from the north, with a great barrow before him; matches the existing barrow point, which this refines to the hill-top.",
@@ -1330,8 +1330,8 @@
    "kind": "tomb",
    "rank": 8,
    "coords": [
-    -3.6677,
-    0.1864
+    -3.64021,
+    0.08867
    ],
    "positioning": "inferred",
    "position_note": "Frodo found himself flat on his back on a cold stone with his hands on his breast, in a chamber lit by a pale light with the hobbits lying beside him; the existing barrow point is the mound.",
@@ -1350,8 +1350,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.669,
-    0.1864
+    -3.6416,
+    0.08886
    ],
    "positioning": "inferred",
    "position_note": "The three hobbits were laid on their backs on the grass at the west side of the mound.",
@@ -1370,8 +1370,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.6677,
-    0.18
+    -3.63957,
+    0.08261
    ],
    "positioning": "inferred",
    "position_note": "Tom ran southwards along the green hollow between their hill and the next to fetch the ponies; placed directly south of the barrow.",
@@ -1390,8 +1390,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.66,
-    0.392
+    -3.64717,
+    0.29205
    ],
    "positioning": "inferred",
    "position_note": "They rode north of the northern gap towards the dark line they took for trees: a line of bushes on the edge of a deep dike with a steep wall on the further side. The text gives no distance from the dike to the Road; placed on leg 8 just south of the Road, inferred.",
@@ -1410,8 +1410,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.657,
-    0.396
+    -3.64437,
+    0.29571
    ],
    "positioning": "inferred",
    "position_note": "They climbed down and out of the dike through a gap in the wall, then Tom turned due north; placed just beyond the dike.",
@@ -1430,8 +1430,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.6488,
-    0.411
+    -3.63705,
+    0.31058
    ],
    "positioning": "inferred",
    "position_note": "They halted under a line of tall trees on the top of a sloping bank with the Road below, running nearly SW to NE; to the right (east) it fell into a wide hollow; placed on the existing journey point where the Road is first reached.",
@@ -1450,8 +1450,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.6154,
-    0.4025
+    -3.60202,
+    0.29779
    ],
    "positioning": "inferred",
    "position_note": "Just inside the West-gate there is a lodge for the gatekeeper; the keeper, Harry, jumps up from his door and looks over the gate. Placed just east of the existing West-gate point.",
@@ -1470,8 +1470,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.6049,
-    0.3999
+    -3.59097,
+    0.29383
    ],
    "positioning": "inferred",
    "position_note": "The prologue says small lodges for gatekeepers stand just inside the gates, and a gate stands at the southern corner where the Road ran out of the village; placed just inside the existing south-gate point.",
@@ -1490,8 +1490,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    -3.6162,
-    0.4027
+    -3.60286,
+    0.2981
    ],
    "positioning": "inferred",
    "position_note": "The Road crosses the deep dike west of the village by a causeway and pierces the hedge at a great gate; placed at the existing West-gate point, west of it, on the Road.",
@@ -1510,8 +1510,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.611,
-    0.401
+    -3.59735,
+    0.29569
    ],
    "positioning": "inferred",
    "position_note": "Inside the West-gate the hobbits rode up a gentle slope past a few detached houses to the inn; placed between the West-gate and the inn along the Road.",
@@ -1530,8 +1530,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.6075,
-    0.4005
+    -3.5937,
+    0.29476
    ],
    "positioning": "inferred",
    "position_note": "The inn stands where the Road swept to the right to go round the foot of the hill; placed just west of the inn on the Road.",
@@ -1550,8 +1550,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.624,
-    0.403
+    -3.61092,
+    0.29928
    ],
    "positioning": "inferred",
    "position_note": "Another ancient road crossed the East Road just outside the dike at the western end of the village; the Greenway (north-south road) is the road, and the crossing is placed just west of the existing West-gate.",
@@ -1570,8 +1570,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.60603,
-    0.4001
+    -3.59215,
+    0.29416
    ],
    "positioning": "inferred",
    "position_note": "A wide arch leads to a courtyard between the two wings; on the left under the arch is the large doorway reached by broad steps; placed on the existing inn point.",
@@ -1590,8 +1590,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -3.6061,
-    0.40012
+    -3.59222,
+    0.29419
    ],
    "positioning": "inferred",
    "position_note": "On the left under the arch is a large doorway reached by a few broad steps; placed just inside the arch on the left.",
@@ -1610,8 +1610,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.40005
+    -3.59214,
+    0.29411
    ],
    "positioning": "inferred",
    "position_note": "A large signboard hangs beneath a lamp above the arch.",
@@ -1630,8 +1630,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.40025
+    -3.59216,
+    0.29433
    ],
    "positioning": "inferred",
    "position_note": "The courtyard lies between the two wings behind the arch, which runs back from the Road toward the hill; placed just north of the arch.",
@@ -1650,8 +1650,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.6058,
-    0.4005
+    -3.59195,
+    0.29457
    ],
    "positioning": "inferred",
    "position_note": "The north wing has rooms made for hobbits, on the ground floor with round windows; the wings run back into the hill, so placed north-east of the arch. The text does not say which side of the inn faces the Road or which wing is north.",
@@ -1670,8 +1670,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.4006
+    -3.5922,
+    0.2947
    ],
    "positioning": "inferred",
    "position_note": "The two wings run back on land partly cut out of the lower slopes of the hill so the rear second-floor windows are level with the ground; placed behind the inn.",
@@ -1690,8 +1690,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    -3.60603,
-    0.4
+    -3.59214,
+    0.29406
    ],
    "positioning": "inferred",
    "position_note": "The big common room has a blazing log-fire and three lamps hanging from the beams; placed at the existing inn point.",
@@ -1710,8 +1710,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60585,
-    0.40048
+    -3.592,
+    0.29455
    ],
    "positioning": "inferred",
    "position_note": "The hobbits sit in their sitting-room (parlour) in the north wing, with a window and door, a hearth and a low chair; Strider chooses it for the night. Placed in the north wing with the other hobbit rooms.",
@@ -1730,8 +1730,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60575,
-    0.40055
+    -3.5919,
+    0.29462
    ],
    "positioning": "inferred",
    "position_note": "Bedrooms in the north wing, windows looking north and close to the ground; the Riders raid them later (Ch.11). Placed beside the parlour.",
@@ -1750,8 +1750,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.602,
-    0.401
+    -3.58808,
+    0.29469
    ],
    "positioning": "inferred",
    "position_note": "Merry followed the shadow up the Road eastward, went round the corner and on to the last house on the Road, where he heard voices by the hedge; placed east of the Pony along the Road toward the south corner of the hedge/dike.",
@@ -1770,8 +1770,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.60555,
-    0.40025
+    -3.59167,
+    0.29427
    ],
    "positioning": "inferred",
    "position_note": "Nob found Merry lying by the roadside just nigh Bill Ferny house on the Road between West-gate and South-gate; placed next to the existing Bill Ferny house point.",
@@ -1790,8 +1790,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.628,
-    0.403
+    -3.61503,
+    0.29972
    ],
    "positioning": "inferred",
    "position_note": "Strider says he was behind the hedge on the Road west of Bree that evening when four hobbits came out of the Downlands; the existing Road runs west of the West-gate, so the hedge is placed there.",
@@ -1810,8 +1810,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.9845,
-    0.309
+    -3.98206,
+    0.28946
    ],
    "positioning": "inferred",
    "position_note": "Fatty Bolger ran out of the back door, through the garden and over the fields; the front door and gate face the lane, so the back lies on the opposite side from the gate (existing fr1-crickhollow-gate is at the lane).",
@@ -1830,8 +1830,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    -3.984,
-    0.303
+    -3.98141,
+    0.28348
    ],
    "positioning": "inferred",
    "position_note": "Fatty ran over the fields to the nearest house, more than a mile away, and collapsed on its doorstep; drawn south of Crickhollow away from the lane, direction unstated, so the placement is a guess.",
@@ -1850,8 +1850,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -3.981,
-    0.307
+    -3.97833,
+    0.28634
    ],
    "positioning": "inferred",
    "position_note": "The horn rang out among the trees nearby the house; the tree-belt and spinney of Crickhollow are the only trees recorded, so it is placed with them.",
@@ -1870,8 +1870,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.6054,
-    0.4005
+    -3.59154,
+    0.29453
    ],
    "positioning": "inferred",
    "position_note": "Frodo saw a dark ill-kept house behind a thick hedge, the last house in the village, as they drew near the further gate; the existing Bill Ferny house point is the same house, so the hedge is placed beside it.",
@@ -1890,8 +1890,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.596,
-    0.4004
+    -3.58208,
+    0.29466
    ],
    "positioning": "text-derived",
    "position_note": "The Road bent to the left, curving back into its eastward line round the feet of Bree-hill, then ran swiftly down into wooded country; placed just past the South-gate along journey leg 9.",
@@ -1910,8 +1910,8 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -3.5985,
-    0.4046
+    -3.58492,
+    0.29868
    ],
    "positioning": "text-derived",
    "position_note": "Text: Staddle's houses and hobbit-holes are seen on the left of travellers going east, 'on the gentler south-eastern slopes' of Bree-hill, north of the Road (FR I.10). Placed south-east of the Bree-hill point and about half a mile north of the Road. The base-map Staddle point lies north-east of the hill, which the text does not support; see audit-crossfile.",
@@ -1930,8 +1930,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -3.556,
-    0.419
+    -3.54525,
+    0.32312
    ],
    "positioning": "text-derived",
    "position_note": "Combe lies down in a deep hollow away north of the Road, known by rising smoke; the existing Combe point [-3.55588,0.41965] is used.",
@@ -1950,8 +1950,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.5704,
-    0.406
+    -3.55779,
+    0.3061
    ],
    "positioning": "inferred",
    "position_note": "The Road ran down some way after leaving Bree-hill behind, then they came on a narrow track leading north; journey leg 9 turns north at about [-3.5704,0.406].",
@@ -1970,8 +1970,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -3.567,
-    0.44
+    -3.55813,
+    0.34346
    ],
    "positioning": "inferred",
    "position_note": "Strider led down towards the wooded valley, the woods leafy and coloured, among many crossing paths, before the Chetwood; placed on journey leg 9 north of the track junction.",
@@ -1990,8 +1990,8 @@
    "kind": "marsh",
    "rank": 6,
    "coords": [
-    -3.36,
-    0.463
+    -3.36237,
+    0.41004
    ],
    "positioning": "inferred",
    "position_note": "Third day out they left the Chetwood and entered a wide flat expanse of damp, boggy ground with pools and wide stretches of reeds and rushes; the fifth day left the last straggling pools behind. Placed on the existing Midgewater point and journey leg 10.",
@@ -2010,8 +2010,8 @@
    "kind": "marsh",
    "rank": 7,
    "coords": [
-    -3.28,
-    0.468
+    -3.28587,
+    0.43149
    ],
    "positioning": "inferred",
    "position_note": "On the fifth day they left the last straggling pools and reed-beds behind; journey leg 10 lies roughly 0.1 degree east of the Midgewater point after about one day, so the edge is placed between.",
@@ -2030,8 +2030,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    -3.14,
-    0.472
+    -3.15033,
+    0.46246
    ],
    "positioning": "inferred",
    "position_note": "At day end they came to a stream wandering down from the hills to lose itself in the marsh, went up along its banks, and camped under stunted alders; placed on journey leg 10 west of the hills.",
@@ -2050,8 +2050,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.015,
-    0.49
+    -3.03063,
+    0.50263
    ],
    "positioning": "inferred",
    "position_note": "Along the crest of the ridge the hobbits saw remains of green-grown walls and dikes; the ridge is the line of hills between the marsh and Weathertop, placed on its crest north of leg 10.",
@@ -2070,8 +2070,8 @@
    "kind": "ruin",
    "rank": 7,
    "coords": [
-    -3.005,
-    0.475
+    -3.01817,
+    0.48949
    ],
    "positioning": "inferred",
    "position_note": "In the clefts and low passes through the ridge stood ruins of old works of stone; placed in one cleft where journey leg 10 meets the hills.",
@@ -2090,8 +2090,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.985,
-    0.466
+    -2.99682,
+    0.48322
    ],
    "positioning": "inferred",
    "position_note": "The path turned right (south) and dived into dells and hugged steep banks, with lines of large boulders and hewn stones screening travellers like a hedge; it served the forts along the walls. Placed on leg 10 near [-2.968,0.455].",
@@ -2110,8 +2110,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.94,
-    0.456
+    -2.95058,
+    0.47863
    ],
    "positioning": "inferred",
    "position_note": "At mid-day they drew near the southern end of the path and saw a grey-green bank leading up like a bridge on to the northward slope of the hill; the path comes from the north so the bank is placed on Weathertop north flank.",
@@ -2130,8 +2130,8 @@
    "kind": "ruin",
    "rank": 7,
    "coords": [
-    -2.93575,
-    0.44131
+    -2.94391,
+    0.46456
    ],
    "positioning": "text-derived",
    "position_note": "The wide ring of ancient stone-work on the top is the remains of Amon Sul; placed on the existing Weathertop point.",
@@ -2150,8 +2150,8 @@
    "kind": "stone",
    "rank": 8,
    "coords": [
-    -2.93575,
-    0.44131
+    -2.94391,
+    0.46456
    ],
    "positioning": "text-derived",
    "position_note": "The cairn lies in the centre of the ring; the top stone was flat and white, scratched with signs by Gandalf.",
@@ -2170,8 +2170,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.93575,
-    0.44
+    -2.94369,
+    0.46326
    ],
    "positioning": "inferred",
    "position_note": "They stood near the southward edge of the hill-top; they crawled up and peered through a cleft between two jagged stones to see the Riders on the Road; placed on the south side of the ring.",
@@ -2190,8 +2190,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.938,
-    0.448
+    -2.94725,
+    0.47093
    ],
    "positioning": "inferred",
    "position_note": "Hastily they slipped down the north side of the hill to find their companions in the dell; the dell lies on the western flank, so the descent runs north-west.",
@@ -2210,8 +2210,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -2.942,
-    0.44
+    -2.94986,
+    0.46252
    ],
    "positioning": "inferred",
    "position_note": "On the western flank they found a sheltered hollow with a bowl-shaped dell at its bottom; the existing dell lies at [-2.94101,0.44131], so the hollow surrounds it.",
@@ -2230,8 +2230,8 @@
    "kind": "spring",
    "rank": 8,
    "coords": [
-    -2.944,
-    0.4455
+    -2.95276,
+    0.46774
    ],
    "positioning": "inferred",
    "position_note": "Not far from the dell they found a spring of clear water in the hillside, with footprints a day or two old; placed on the slope north-west of the dell.",
@@ -2250,8 +2250,8 @@
    "kind": "rock",
    "rank": 8,
    "coords": [
-    -2.9395,
-    0.442
+    -2.94773,
+    0.4648
    ],
    "positioning": "inferred",
    "position_note": "There were fallen rocks on the edge of the dell nearest to the hill; behind them Sam found a stacked store of firewood; placed on the east edge of the dell.",
@@ -2270,8 +2270,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    -2.942,
-    0.4405
+    -2.94994,
+    0.46301
    ],
    "positioning": "inferred",
    "position_note": "They lit a fire in the lowest, most sheltered corner of the dell; the lowest point is taken as the bottom of the bowl.",
@@ -2290,8 +2290,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.936,
-    0.4045
+    -2.93797,
+    0.42801
    ],
    "positioning": "text-derived",
    "position_note": "Beneath them on the southern side the Old Road ran like a ribbon from the west and faded behind a ridge of dark land to the east; existing Great East Road is 4.2 miles south of Weathertop.",
@@ -2310,8 +2310,8 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -2.948,
-    0.415
+    -2.95155,
+    0.43699
    ],
    "positioning": "inferred",
    "position_note": "Strider led them slowly round the south-western slopes of the hill to the edge of the Road; journey leg 12 crosses the Road at about latitude 0.401.",
@@ -2330,8 +2330,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.9533,
-    0.4013
+    -2.95444,
+    0.42277
    ],
    "positioning": "text-derived",
    "position_note": "They went to the edge of the Road and crossed it to reach more wooded country; taken from journey leg 12.",
@@ -2350,8 +2350,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -2.9,
-    0.385
+    -2.90013,
+    0.41258
    ],
    "positioning": "inferred",
    "position_note": "The land sloped away southwards, wild and pathless, bushes and stunted trees in dense patches with wide barren spaces; placed on leg 12 south-east of the crossing.",
@@ -2370,8 +2370,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -2.97,
-    0.395
+    -2.97002,
+    0.4144
    ],
    "positioning": "inferred",
    "position_note": "Strider found athelas in the dark by scent in the thickets away south of the Road during the night at Weathertop; placed just south of the Road near Weathertop.",
@@ -2390,8 +2390,8 @@
    "kind": "valley",
    "rank": 6,
    "coords": [
-    -2.6,
-    0.385
+    -2.60662,
+    0.44251
    ],
    "positioning": "inferred",
    "position_note": "At the end of the fifth day the ground began to rise out of the wide shallow valley into which they had descended; placed on leg 12 midway.",
@@ -2410,8 +2410,8 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -2.3,
-    0.405
+    -2.31299,
+    0.49023
    ],
    "positioning": "inferred",
    "position_note": "On the sixth day they reached the top of a long slow-climbing slope and saw a huddle of wooded hills, the Road sweeping round their feet, a grey river on the right and Loudwater beyond; placed on leg 12 at [-2.3,0.405].",
@@ -2430,8 +2430,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.1,
-    0.45
+    -2.11291,
+    0.55166
    ],
    "positioning": "inferred",
    "position_note": "Strider at the slope top looks north-east; the grey river lies to their right, which is the Hoarwell above the Last Bridge. Placed on the existing Hoarwell line north-east of the slope top; the exact reach is a guess.",
@@ -2450,8 +2450,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -1.5,
-    0.38
+    -1.49828,
+    0.4873
    ],
    "positioning": "inferred",
    "position_note": "Strider names it the Loudwater of Rivendell; seen far off east from the slope top, half-veiled in mist; placed on the Loudwater line toward the Ford.",
@@ -2470,8 +2470,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.0857,
-    0.4288
+    -2.09833,
+    0.53286
    ],
    "positioning": "inferred",
    "position_note": "Text (FR II.1 'Flight to the Ford'): next morning 'they hurried along with all the speed they could make, and after a mile or two they saw the Last Bridge ahead', then took cover in the thicket. Placed about 1.5 miles before the thicket (which is 2 miles before the Bridge) on the Road; previously 5.4 miles away.",
@@ -2490,8 +2490,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -2.0727,
-    0.4303
+    -2.08512,
+    0.53545
    ],
    "positioning": "text-derived",
    "position_note": "Strider made them take cover in a thicket at the side of the Road while he went forward; taken from the end of journey leg 12.",
@@ -2510,8 +2510,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -2.065,
-    0.4285
+    -2.07731,
+    0.53444
    ],
    "positioning": "inferred",
    "position_note": "The bridge lies at the bottom of a short steep slope after a mile or two of the road; placed between the thicket and the bridge.",
@@ -2530,8 +2530,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.0557,
-    0.4262
+    -2.06788,
+    0.53311
    ],
    "positioning": "text-derived",
    "position_note": "Strider found the elf-stone beryl, Glorfindel token, in the mud in the middle of the bridge.",
@@ -2550,8 +2550,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -2.0471,
-    0.4244
+    -2.05917,
+    0.53219
    ],
    "positioning": "text-derived",
    "position_note": "A mile beyond the bridge they came to a narrow ravine leading north through the steep lands on the left of the Road; taken from journey leg 14.",
@@ -2570,8 +2570,8 @@
    "kind": "wood",
    "rank": 6,
    "coords": [
-    -2.03,
-    0.47
+    -2.0412,
+    0.57664
    ],
    "positioning": "inferred",
    "position_note": "After the ravine they were lost in a sombre country of dark trees winding among the feet of sullen hills; leg 14 at [-2.03,0.47].",
@@ -2590,8 +2590,8 @@
    "kind": "ruin",
    "rank": 7,
    "coords": [
-    -1.98,
-    0.5
+    -1.98876,
+    0.60846
    ],
    "positioning": "inferred",
    "position_note": "As the hills rose they caught glimpses upon heights and ridges of ancient walls and the ruins of towers; north of the Road, on leg 14 in the hills.",
@@ -2610,8 +2610,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -1.99,
-    0.495
+    -1.9994,
+    0.60322
    ],
    "positioning": "inferred",
    "position_note": "The hills shut them in and they came into a long valley, narrow, deeply cloven, dark and silent, with cliffs and pine slopes; on leg 14.",
@@ -2630,8 +2630,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.97,
-    0.505
+    -1.97809,
+    0.61368
    ],
    "positioning": "inferred",
    "position_note": "Trees with old and twisted roots hung over cliffs and piled behind into mounting slopes of pine-wood; same valley, further along leg 14.",
@@ -2650,8 +2650,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.95,
-    0.515
+    -1.9567,
+    0.6241
    ],
    "positioning": "inferred",
    "position_note": "That night they camped on a stony shelf with a rock-wall behind in which was a shallow cave, a mere scoop in the cliff; turned north after the hills rose, leg 14 at [-1.93,0.515].",
@@ -2670,8 +2670,8 @@
    "kind": "pass",
    "rank": 7,
    "coords": [
-    -1.9,
-    0.495
+    -1.90475,
+    0.60822
    ],
    "positioning": "inferred",
    "position_note": "They found a passage between two hills leading to a valley running south-east, then found the way barred by a ridge of high land; leg 14 between [-1.93,0.515] and [-1.84,0.46].",
@@ -2690,8 +2690,8 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -1.85,
-    0.465
+    -1.85375,
+    0.58331
    ],
    "positioning": "inferred",
    "position_note": "Their road was barred by a ridge whose dark edge against the sky was broken into many bare points like teeth of a blunted saw; leg 14 at [-1.84,0.46].",
@@ -2710,8 +2710,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -1.845,
-    0.462
+    -1.84869,
+    0.58084
    ],
    "positioning": "inferred",
    "position_note": "On the high ridge they lit a small fire under the gnarled roots of an old pine hanging over a shallow pit that looked like an old stone quarry; at the pass of the ridge, leg 14.",
@@ -2730,8 +2730,8 @@
    "kind": "pass",
    "rank": 8,
    "coords": [
-    -1.84,
-    0.46
+    -1.84357,
+    0.57929
    ],
    "positioning": "inferred",
    "position_note": "The wind blew chill through the pass on the high ridge; same camp.",
@@ -2750,8 +2750,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -1.82,
-    0.44
+    -1.82388,
+    0.56207
    ],
    "positioning": "inferred",
    "position_note": "They climbed down the southern side of the ridge, the slope far less steep; leg 14 at about [-1.82,0.44].",
@@ -2770,8 +2770,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.8,
-    0.42
+    -1.80436,
+    0.54494
    ],
    "positioning": "text-derived",
    "position_note": "Strider found the beginnings of a path climbing with many windings out of the woods below, fading on the hill-top; leg 14 at [-1.8,0.42].",
@@ -2790,8 +2790,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.785,
-    0.41
+    -1.78932,
+    0.53551
    ],
    "positioning": "inferred",
    "position_note": "Coming out of a belt of fir-trees the path ran steeply down a slope and turned sharply left round a rocky shoulder of the hill; between the path beginning and the cave strip.",
@@ -2810,8 +2810,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.7524,
-    0.3937
+    -1.75646,
+    0.51985
    ],
    "positioning": "inferred",
    "position_note": "The path ran on over a level strip under the face of a low cliff overhung with trees to a cave or rock-chamber with a door, not far above the troll clearing; the trolls cave is placed at the same point, about 0.3 mi up the path north-west of the clearing.",
@@ -2830,8 +2830,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -1.7513,
-    0.3926
+    -1.7554,
+    0.51879
    ],
    "positioning": "inferred",
    "position_note": "The path went on from the door, turned right across the level space, and plunged down a thick wooded slope, broad enough for four or five hobbits abreast; between the cave strip and the trolls.",
@@ -2850,8 +2850,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -1.7504,
-    0.3914
+    -1.75455,
+    0.51764
    ],
    "positioning": "text-derived",
    "position_note": "The trolls stand in a clearing in the woods not far below the door, in sunlight; existing stone trolls point.",
@@ -2870,8 +2870,8 @@
    "kind": "glade",
    "rank": 8,
    "coords": [
-    -1.75,
-    0.391
+    -1.75416,
+    0.51726
    ],
    "positioning": "text-derived",
    "position_note": "They halted at the edge, then rested in the glade and ate right under the shadow of the trolls; the same clearing.",
@@ -2890,8 +2890,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -1.72,
-    0.39
+    -1.72301,
+    0.51586
    ],
    "positioning": "inferred",
    "position_note": "In the afternoon they went on down the woods, and after a few miles came out on the top of a high bank above the Road; placed a few miles east of the trolls in the Trollshaws.",
@@ -2910,8 +2910,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.68,
-    0.389
+    -1.68146,
+    0.51431
    ],
    "positioning": "inferred",
    "position_note": "They came out on the top of a high bank above the Road, with the Road at some distance from the Hoarwell and clinging to the hills; a few miles east of the trolls.",
@@ -2930,8 +2930,8 @@
    "kind": "stone",
    "rank": 8,
    "coords": [
-    -1.675,
-    0.3885
+    -1.67631,
+    0.51376
    ],
    "positioning": "inferred",
    "position_note": "Not far down the bank Strider pointed out a stone in the grass, marking where the gold was hidden; placed just below the bank.",
@@ -2950,8 +2950,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.65,
-    0.39
+    -1.65014,
+    0.51479
    ],
    "positioning": "inferred",
    "position_note": "The Road had left the Hoarwell far behind in its narrow valley and clung close to the feet of the hills, rolling east among woods and heather slopes; seen from the bank.",
@@ -2970,8 +2970,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -1.57,
-    0.395
+    -1.56718,
+    0.51354
    ],
    "positioning": "inferred",
    "position_note": "Hearing hoofs, they scrambled up into deep heather and bilberry brushwood to a small patch of thick-growing hazels, some thirty feet above the Road; placed beside the Glorfindel meeting point.",
@@ -2990,8 +2990,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.3,
-    0.392
+    -1.30578,
+    0.44338
    ],
    "positioning": "inferred",
    "position_note": "The Road was still running steadily downhill with much grass at either side in the late afternoon of the second day; placed west of the cutting.",
@@ -3010,8 +3010,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.4,
-    0.39
+    -1.39587,
+    0.47947
    ],
    "positioning": "inferred",
    "position_note": "After almost twenty miles from the camp the Road bent right and ran down towards the bottom of the valley, now making straight for the Bruinen; twenty miles east of Glorfindel point at [-1.5667,0.3933].",
@@ -3030,8 +3030,8 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    -1.23,
-    0.4005
+    -1.2413,
+    0.4257
    ],
    "positioning": "inferred",
    "position_note": "The Road went under the dark shadow of tall pines and plunged into a deep cutting of red moist stone; its end opens on a long flat mile before the Ford, which lies at -1.19, so the cutting is placed about a mile and a quarter west.",
@@ -3050,8 +3050,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -1.21,
-    0.399
+    -1.22359,
+    0.41661
    ],
    "positioning": "inferred",
    "position_note": "The Road ran out of the end of the tunnel into the open as through a gate of light; Riders later come out of it. Placed a long flat mile west of the Ford at -1.19.",
@@ -3070,8 +3070,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    -1.207,
-    0.3992
+    -1.22085,
+    0.4157
    ],
    "positioning": "inferred",
    "position_note": "At the bottom of a sharp incline they saw before them a long flat mile; immediately east of the cutting end.",
@@ -3090,8 +3090,8 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    -1.2,
-    0.398
+    -1.2148,
+    0.41178
    ],
    "positioning": "text-derived",
    "position_note": "A long flat mile lies beyond the incline, then the Ford of Rivendell; the flat lies between -1.209 and -1.19 on the Road.",
@@ -3110,8 +3110,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.18,
-    0.397
+    -1.19797,
+    0.4086
    ],
    "positioning": "text-derived",
    "position_note": "On the far side was a steep brown bank threaded by a winding path, behind which the mountains climb; Frodo urged the horse up the stony path.",
@@ -3130,8 +3130,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -1.2,
-    0.403
+    -1.21382,
+    0.41707
    ],
    "positioning": "inferred",
    "position_note": "Four other Riders came from out of the trees and rocks away on the left; going east the left side is north, so placed north of the Road on the flat.",
@@ -3150,8 +3150,8 @@
    "kind": "ford",
    "rank": 7,
    "coords": [
-    -1.191,
-    0.3975
+    -1.20723,
+    0.4103
    ],
    "positioning": "text-derived",
    "position_note": "At the top of the bank Frodo turned; Nine Riders at the water edge below; the leader rode half across the Ford before the flood.",
@@ -3170,8 +3170,8 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -1.188,
-    0.3978
+    -1.20462,
+    0.41031
    ],
    "positioning": "text-derived",
    "position_note": "The horse left the river and struggled up the stony path, climbing the steep bank; just east of the Ford.",
@@ -3190,8 +3190,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.19,
-    0.397
+    -1.20648,
+    0.40966
    ],
    "positioning": "text-derived",
    "position_note": "The river rose with a plumed cavalry of waves and loud waters rolling many stones; at the Ford.",
@@ -3232,28 +3232,28 @@
      "coordinates": [
       [
        [
-        -4.3318,
-        0.4205
+        -4.33175,
+        0.42047
        ],
        [
-        -4.335,
-        0.4195
+        -4.33497,
+        0.41936
        ],
        [
-        -4.3385,
-        0.414
+        -4.33864,
+        0.41373
        ],
        [
-        -4.3365,
-        0.4125
+        -4.3367,
+        0.41228
        ],
        [
-        -4.3325,
-        0.4165
+        -4.33257,
+        0.41643
        ],
        [
-        -4.3318,
-        0.4205
+        -4.33175,
+        0.42047
        ]
       ]
      ]
@@ -3278,20 +3278,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.3318,
-       0.419
+       -4.33179,
+       0.41896
       ],
       [
-       -4.3345,
-       0.417
+       -4.33455,
+       0.41687
       ],
       [
-       -4.3372,
-       0.414
+       -4.33735,
+       0.41377
       ],
       [
-       -4.3395,
-       0.4112
+       -4.33973,
+       0.41088
       ]
      ]
     }
@@ -3315,16 +3315,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.342,
-       0.414
+       -4.34214,
+       0.41361
       ],
       [
-       -4.3405,
-       0.4105
+       -4.34075,
+       0.41015
       ],
       [
-       -4.3385,
-       0.4085
+       -4.33882,
+       0.4082
       ]
      ]
     }
@@ -3348,16 +3348,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.3316,
-       0.42
+       -4.33156,
+       0.41997
       ],
       [
-       -4.332,
-       0.418
+       -4.33203,
+       0.41795
       ],
       [
-       -4.3318,
-       0.4165
+       -4.33188,
+       0.41645
       ]
      ]
     }
@@ -3381,32 +3381,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.228,
-       0.3712
+       -4.22817,
+       0.37447
       ],
       [
-       -4.225,
-       0.356
+       -4.22479,
+       0.35931
       ],
       [
-       -4.223,
-       0.349
+       -4.22261,
+       0.35235
       ],
       [
-       -4.218,
-       0.342
+       -4.21744,
+       0.34548
       ],
       [
-       -4.215,
-       0.335
+       -4.21427,
+       0.33855
       ],
       [
-       -4.206,
-       0.313
+       -4.20472,
+       0.31674
       ],
       [
-       -4.2,
-       0.307
+       -4.19858,
+       0.31089
       ]
      ]
     }
@@ -3430,24 +3430,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.2,
-       0.307
+       -4.19858,
+       0.31089
       ],
       [
-       -4.1894,
-       0.2966
+       -4.1877,
+       0.2995
       ],
       [
-       -4.178,
-       0.293
+       -4.1762,
+       0.29489
       ],
       [
-       -4.164,
-       0.291
+       -4.16215,
+       0.29166
       ],
       [
-       -4.1579,
-       0.2905
+       -4.15603,
+       0.29063
       ]
      ]
     }
@@ -3471,20 +3471,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.181,
-       0.2955
+       -4.17927,
+       0.29766
       ],
       [
-       -4.176,
-       0.292
+       -4.17418,
+       0.29372
       ],
       [
-       -4.172,
-       0.2925
+       -4.17019,
+       0.29386
       ],
       [
-       -4.169,
-       0.2935
+       -4.16721,
+       0.2946
       ]
      ]
     }
@@ -3509,24 +3509,24 @@
      "coordinates": [
       [
        [
-        -4.19,
-        0.3
+        -4.18839,
+        0.30297
        ],
        [
-        -4.178,
-        0.298
+        -4.17633,
+        0.29989
        ],
        [
-        -4.177,
-        0.289
+        -4.1751,
+        0.2908
        ],
        [
-        -4.19,
-        0.291
+        -4.18816,
+        0.29394
        ],
        [
-        -4.19,
-        0.3
+        -4.18839,
+        0.30297
        ]
       ]
      ]
@@ -3552,24 +3552,24 @@
      "coordinates": [
       [
        [
-        -4.174,
-        0.297
+        -4.1723,
+        0.29854
        ],
        [
-        -4.165,
-        0.2975
+        -4.1633,
+        0.29824
        ],
        [
-        -4.165,
-        0.29
+        -4.16312,
+        0.29075
        ],
        [
-        -4.174,
-        0.29
+        -4.17213,
+        0.29154
        ],
        [
-        -4.174,
-        0.297
+        -4.1723,
+        0.29854
        ]
       ]
      ]
@@ -3595,24 +3595,24 @@
      "coordinates": [
       [
        [
-        -4.0545,
-        0.2634
+        -4.05204,
+        0.25508
        ],
        [
-        -4.0525,
-        0.2634
+        -4.05004,
+        0.25491
        ],
        [
-        -4.0525,
-        0.2618
+        -4.05001,
+        0.25335
        ],
        [
-        -4.0545,
-        0.2618
+        -4.052,
+        0.25351
        ],
        [
-        -4.0545,
-        0.2634
+        -4.05204,
+        0.25508
        ]
       ]
      ]
@@ -3637,20 +3637,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.069,
-       0.27
+       -4.06666,
+       0.26275
       ],
       [
-       -4.063,
-       0.267
+       -4.0606,
+       0.2593
       ],
       [
-       -4.059,
-       0.265
+       -4.05657,
+       0.25701
       ],
       [
-       -4.056,
-       0.263
+       -4.05353,
+       0.25481
       ]
      ]
     }
@@ -3674,16 +3674,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.0535,
-       0.2626
+       -4.05102,
+       0.25421
       ],
       [
-       -4.048,
-       0.265
+       -4.04557,
+       0.2561
       ],
       [
-       -4.042,
-       0.27
+       -4.03967,
+       0.26048
       ]
      ]
     }
@@ -3707,20 +3707,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.07,
-       0.276
+       -4.06778,
+       0.26871
       ],
       [
-       -4.06,
-       0.274
+       -4.05774,
+       0.26591
       ],
       [
-       -4.05,
-       0.272
+       -4.04771,
+       0.26311
       ],
       [
-       -4.042,
-       0.2705
+       -4.03968,
+       0.26097
       ]
      ]
     }
@@ -3744,12 +3744,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.01,
-       0.2915
+       -4.00806,
+       0.27865
       ],
       [
-       -4.0093,
-       0.2907
+       -4.00735,
+       0.27782
       ]
      ]
     }
@@ -3773,32 +3773,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.95,
-       0.388
+       -3.94767,
+       0.35436
       ],
       [
-       -3.956,
-       0.37
+       -3.9535,
+       0.33894
       ],
       [
-       -3.965,
-       0.35
+       -3.96245,
+       0.32259
       ],
       [
-       -3.974,
-       0.333
+       -3.97151,
+       0.30916
       ],
       [
-       -3.983,
-       0.318
+       -3.98065,
+       0.29767
       ],
       [
-       -3.99,
-       0.303
+       -3.98773,
+       0.28552
       ],
       [
-       -3.9937,
-       0.2955
+       -3.99149,
+       0.27951
       ]
      ]
     }
@@ -3822,28 +3822,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.9916,
-       0.2998
+       -3.98935,
+       0.28296
       ],
       [
-       -3.9935,
-       0.3035
+       -3.99142,
+       0.28719
       ],
       [
-       -3.99,
-       0.3075
+       -3.98781,
+       0.28988
       ],
       [
-       -3.9885,
-       0.304
+       -3.98617,
+       0.28598
       ],
       [
-       -3.987,
-       0.3075
+       -3.98466,
+       0.28886
       ],
       [
-       -3.9856,
-       0.3086
+       -3.98321,
+       0.28945
       ]
      ]
     }
@@ -3868,72 +3868,72 @@
      "coordinates": [
       [
        [
-        -3.98395,
-        0.30974
+        -3.98149,
+        0.28999
        ],
        [
-        -3.98403,
-        0.31012
+        -3.98158,
+        0.29039
        ],
        [
-        -3.98424,
-        0.31045
+        -3.98181,
+        0.29078
        ],
        [
-        -3.98457,
-        0.31066
+        -3.98216,
+        0.2911
        ],
        [
-        -3.98495,
-        0.31074
+        -3.98256,
+        0.2913
        ],
        [
-        -3.98533,
-        0.31066
+        -3.98296,
+        0.29135
        ],
        [
-        -3.98566,
-        0.31045
+        -3.9833,
+        0.29126
        ],
        [
-        -3.98587,
-        0.31012
+        -3.98352,
+        0.29101
        ],
        [
-        -3.98595,
-        0.30974
+        -3.9836,
+        0.29067
        ],
        [
-        -3.98587,
-        0.30936
+        -3.9835,
+        0.29028
        ],
        [
-        -3.98566,
-        0.30903
+        -3.98328,
+        0.28989
        ],
        [
-        -3.98533,
-        0.30882
+        -3.98293,
+        0.28957
        ],
        [
-        -3.98495,
-        0.30874
+        -3.98252,
+        0.28937
        ],
        [
-        -3.98457,
-        0.30882
+        -3.98213,
+        0.28931
        ],
        [
-        -3.98424,
-        0.30903
+        -3.98178,
+        0.28941
        ],
        [
-        -3.98403,
-        0.30936
+        -3.98157,
+        0.28965
        ],
        [
-        -3.98395,
-        0.30974
+        -3.98149,
+        0.28999
        ]
       ]
      ]
@@ -3959,72 +3959,72 @@
      "coordinates": [
       [
        [
-        -3.98355,
-        0.30974
+        -3.98107,
+        0.28986
        ],
        [
-        -3.98366,
-        0.31028
+        -3.9812,
+        0.29042
        ],
        [
-        -3.98396,
-        0.31073
+        -3.98152,
+        0.29096
        ],
        [
-        -3.98441,
-        0.31103
+        -3.982,
+        0.2914
        ],
        [
-        -3.98495,
-        0.31114
+        -3.98257,
+        0.29169
        ],
        [
-        -3.98549,
-        0.31103
+        -3.98314,
+        0.29177
        ],
        [
-        -3.98594,
-        0.31073
+        -3.9836,
+        0.29163
        ],
        [
-        -3.98624,
-        0.31028
+        -3.98391,
+        0.29129
        ],
        [
-        -3.98635,
-        0.30974
+        -3.98402,
+        0.29081
        ],
        [
-        -3.98624,
-        0.3092
+        -3.98389,
+        0.29025
        ],
        [
-        -3.98594,
-        0.30875
+        -3.98357,
+        0.28971
        ],
        [
-        -3.98549,
-        0.30845
+        -3.98309,
+        0.28927
        ],
        [
-        -3.98495,
-        0.30834
+        -3.98252,
+        0.28898
        ],
        [
-        -3.98441,
-        0.30845
+        -3.98195,
+        0.2889
        ],
        [
-        -3.98396,
-        0.30875
+        -3.98148,
+        0.28904
        ],
        [
-        -3.98366,
-        0.3092
+        -3.98118,
+        0.28937
        ],
        [
-        -3.98355,
-        0.30974
+        -3.98107,
+        0.28986
        ]
       ]
      ]
@@ -4050,72 +4050,72 @@
      "coordinates": [
       [
        [
-        -3.98315,
-        0.30974
+        -3.98065,
+        0.28972
        ],
        [
-        -3.98329,
-        0.31043
+        -3.98081,
+        0.29044
        ],
        [
-        -3.98368,
-        0.31101
+        -3.98123,
+        0.29113
        ],
        [
-        -3.98426,
-        0.3114
+        -3.98185,
+        0.29171
        ],
        [
-        -3.98495,
-        0.31154
+        -3.98258,
+        0.29208
        ],
        [
-        -3.98564,
-        0.3114
+        -3.9833,
+        0.29218
        ],
        [
-        -3.98622,
-        0.31101
+        -3.9839,
+        0.29199
        ],
        [
-        -3.98661,
-        0.31043
+        -3.9843,
+        0.29156
        ],
        [
-        -3.98675,
-        0.30974
+        -3.98444,
+        0.29094
        ],
        [
-        -3.98661,
-        0.30905
+        -3.98428,
+        0.29023
        ],
        [
-        -3.98622,
-        0.30847
+        -3.98385,
+        0.28953
        ],
        [
-        -3.98564,
-        0.30808
+        -3.98324,
+        0.28896
        ],
        [
-        -3.98495,
-        0.30794
+        -3.98251,
+        0.28859
        ],
        [
-        -3.98426,
-        0.30808
+        -3.98179,
+        0.28849
        ],
        [
-        -3.98368,
-        0.30847
+        -3.98118,
+        0.28867
        ],
        [
-        -3.98329,
-        0.30905
+        -3.98078,
+        0.2891
        ],
        [
-        -3.98315,
-        0.30974
+        -3.98065,
+        0.28972
        ]
       ]
      ]
@@ -4140,16 +4140,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.9856,
-       0.3086
+       -3.98321,
+       0.28945
       ],
       [
-       -3.9852,
-       0.3092
+       -3.9828,
+       0.2899
       ],
       [
-       -3.98495,
-       0.30974
+       -3.98254,
+       0.29033
       ]
      ]
     }
@@ -4173,16 +4173,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.97,
-       0.2911
+       -3.96642,
+       0.26721
       ],
       [
-       -3.9665,
-       0.2911
+       -3.96273,
+       0.26602
       ],
       [
-       -3.963,
-       0.2911
+       -3.95904,
+       0.26483
       ]
      ]
     }
@@ -4206,16 +4206,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.963,
-       0.2911
+       -3.95904,
+       0.26483
       ],
       [
-       -3.962,
-       0.2911
+       -3.95798,
+       0.26449
       ],
       [
-       -3.961,
-       0.2911
+       -3.95693,
+       0.26415
       ]
      ]
     }
@@ -4240,32 +4240,32 @@
      "coordinates": [
       [
        [
-        -3.96392,
-        0.2858
+        -3.95989,
+        0.26001
        ],
        [
-        -3.96129,
-        0.29456
+        -3.95731,
+        0.2676
        ],
        [
-        -3.9683,
-        0.30508
+        -3.96493,
+        0.28018
        ],
        [
-        -3.9668,
-        0.30508
+        -3.96335,
+        0.27967
        ],
        [
-        -3.9598,
-        0.29456
+        -3.95574,
+        0.2671
        ],
        [
-        -3.9624,
-        0.2858
+        -3.95829,
+        0.25949
        ],
        [
-        -3.96392,
-        0.2858
+        -3.95989,
+        0.26001
        ]
       ]
      ]
@@ -4292,72 +4292,72 @@
      "coordinates": [
       [
        [
-        -3.95036,
-        0.28843
+        -3.94565,
+        0.25795
        ],
        [
-        -3.95046,
-        0.28893
+        -3.94576,
+        0.25847
        ],
        [
-        -3.95074,
-        0.28935
+        -3.94607,
+        0.25897
        ],
        [
-        -3.95116,
-        0.28963
+        -3.94652,
+        0.25939
        ],
        [
-        -3.95166,
-        0.28973
+        -3.94705,
+        0.25965
        ],
        [
-        -3.95216,
-        0.28963
+        -3.94757,
+        0.25973
        ],
        [
-        -3.95258,
-        0.28935
+        -3.94801,
+        0.2596
        ],
        [
-        -3.95286,
-        0.28893
+        -3.9483,
+        0.25928
        ],
        [
-        -3.95296,
-        0.28843
+        -3.94839,
+        0.25883
        ],
        [
-        -3.95286,
-        0.28793
+        -3.94827,
+        0.25832
        ],
        [
-        -3.95258,
-        0.28751
+        -3.94797,
+        0.25781
        ],
        [
-        -3.95216,
-        0.28723
+        -3.94752,
+        0.2574
        ],
        [
-        -3.95166,
-        0.28713
+        -3.94699,
+        0.25713
        ],
        [
-        -3.95116,
-        0.28723
+        -3.94646,
+        0.25706
        ],
        [
-        -3.95074,
-        0.28751
+        -3.94603,
+        0.25719
        ],
        [
-        -3.95046,
-        0.28793
+        -3.94574,
+        0.2575
        ],
        [
-        -3.95036,
-        0.28843
+        -3.94565,
+        0.25795
        ]
       ]
      ]
@@ -4382,16 +4382,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.918,
-       0.2105
+       -3.9093,
+       0.17134
       ],
       [
-       -3.9135,
-       0.2085
+       -3.90445,
+       0.16786
       ],
       [
-       -3.908,
-       0.2075
+       -3.89856,
+       0.16501
       ]
      ]
     }
@@ -4415,32 +4415,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.9115,
-       0.2065
+       -3.90226,
+       0.16523
       ],
       [
-       -3.905,
-       0.2058
+       -3.89531,
+       0.16233
       ],
       [
-       -3.8905,
-       0.2094
+       -3.87997,
+       0.16087
       ],
       [
-       -3.88,
-       0.215
+       -3.86897,
+       0.16272
       ],
       [
-       -3.865,
-       0.22
+       -3.85318,
+       0.16246
       ],
       [
-       -3.845,
-       0.226
+       -3.83213,
+       0.16146
       ],
       [
-       -3.84,
-       0.23
+       -3.82697,
+       0.16365
       ]
      ]
     }
@@ -4464,20 +4464,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.935,
-       0.226
+       -3.92781,
+       0.19218
       ],
       [
-       -3.928,
-       0.219
+       -3.92018,
+       0.183
       ],
       [
-       -3.922,
-       0.2135
+       -3.91364,
+       0.17562
       ],
       [
-       -3.9135,
-       0.2085
+       -3.90445,
+       0.16786
       ]
      ]
     }
@@ -4501,20 +4501,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.84,
-       0.23
+       -3.82697,
+       0.16365
       ],
       [
-       -3.833,
-       0.229
+       -3.81949,
+       0.16029
       ],
       [
-       -3.828,
-       0.232
+       -3.8143,
+       0.1615
       ],
       [
-       -3.8215,
-       0.2371
+       -3.8076,
+       0.16425
       ]
      ]
     }
@@ -4539,28 +4539,28 @@
      "coordinates": [
       [
        [
-        -3.835,
-        0.227
+        -3.82154,
+        0.15902
        ],
        [
-        -3.823,
-        0.23
+        -3.8089,
+        0.15785
        ],
        [
-        -3.819,
-        0.235
+        -3.80486,
+        0.16135
        ],
        [
-        -3.825,
-        0.24
+        -3.81144,
+        0.16826
        ],
        [
-        -3.834,
-        0.233
+        -3.82071,
+        0.16452
        ],
        [
-        -3.835,
-        0.227
+        -3.82154,
+        0.15902
        ]
       ]
      ]
@@ -4585,24 +4585,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.812,
-       0.222
+       -3.79687,
+       0.14631
       ],
       [
-       -3.818,
-       0.224
+       -3.80334,
+       0.1503
       ],
       [
-       -3.825,
-       0.226
+       -3.81087,
+       0.15464
       ],
       [
-       -3.835,
-       0.229
+       -3.82162,
+       0.16097
       ],
       [
-       -3.845,
-       0.226
+       -3.83213,
+       0.16146
       ]
      ]
     }
@@ -4626,16 +4626,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.8245,
-       0.2362
+       -3.81075,
+       0.16439
       ],
       [
-       -3.824,
-       0.2372
+       -3.81026,
+       0.1652
       ],
       [
-       -3.8245,
-       0.2382
+       -3.81083,
+       0.16634
       ]
      ]
     }
@@ -4661,32 +4661,32 @@
      "coordinates": [
       [
        [
-        -3.8228,
-        0.2366
+        -3.80896,
+        0.1642
        ],
        [
-        -3.8202,
-        0.2366
+        -3.8062,
+        0.16332
        ],
        [
-        -3.8202,
-        0.2376
+        -3.80625,
+        0.16429
        ],
        [
-        -3.8211,
-        0.2376
+        -3.8072,
+        0.1646
        ],
        [
-        -3.8211,
-        0.2381
+        -3.80722,
+        0.16508
        ],
        [
-        -3.8228,
-        0.2381
+        -3.80903,
+        0.16566
        ],
        [
-        -3.8228,
-        0.2366
+        -3.80896,
+        0.1642
        ]
       ]
      ]
@@ -4711,16 +4711,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.8215,
-       0.2371
+       -3.8076,
+       0.16425
       ],
       [
-       -3.82,
-       0.31
+       -3.80832,
+       0.19947
       ],
       [
-       -3.815,
-       0.39
+       -3.80905,
+       0.23469
+      ],
+      [
+       -3.8081,
+       0.27277
+      ],
+      [
+       -3.80718,
+       0.31087
       ]
      ]
     }
@@ -4744,20 +4752,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.676,
-       0.193
+       -3.64976,
+       0.09612
       ],
       [
-       -3.673,
-       0.196
+       -3.64685,
+       0.09853
       ],
       [
-       -3.668,
-       0.2
+       -3.6419,
+       0.10159
       ],
       [
-       -3.662,
-       0.203
+       -3.63569,
+       0.10371
       ]
      ]
     }
@@ -4782,72 +4790,72 @@
      "coordinates": [
       [
        [
-        -3.6744,
-        0.193
+        -3.64805,
+        0.09589
        ],
        [
-        -3.67452,
-        0.19361
+        -3.64823,
+        0.09648
        ],
        [
-        -3.67487,
-        0.19413
+        -3.64866,
+        0.09703
        ],
        [
-        -3.67539,
-        0.19448
+        -3.64925,
+        0.09743
        ],
        [
-        -3.676,
-        0.1946
+        -3.64992,
+        0.09764
        ],
        [
-        -3.67661,
-        0.19448
+        -3.65056,
+        0.09761
        ],
        [
-        -3.67713,
-        0.19413
+        -3.65108,
+        0.09736
        ],
        [
-        -3.67748,
-        0.19361
+        -3.6514,
+        0.09691
        ],
        [
-        -3.6776,
-        0.193
+        -3.65147,
+        0.09635
        ],
        [
-        -3.67748,
-        0.19239
+        -3.65128,
+        0.09576
        ],
        [
-        -3.67713,
-        0.19187
+        -3.65086,
+        0.09522
        ],
        [
-        -3.67661,
-        0.19152
+        -3.65026,
+        0.09481
        ],
        [
-        -3.676,
-        0.1914
+        -3.6496,
+        0.09461
        ],
        [
-        -3.67539,
-        0.19152
+        -3.64896,
+        0.09463
        ],
        [
-        -3.67487,
-        0.19187
+        -3.64844,
+        0.09489
        ],
        [
-        -3.67452,
-        0.19239
+        -3.64811,
+        0.09533
        ],
        [
-        -3.6744,
-        0.193
+        -3.64805,
+        0.09589
        ]
       ]
      ]
@@ -4872,16 +4880,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.672,
-       0.391
+       -3.65949,
+       0.2924
       ],
       [
-       -3.66,
-       0.3925
+       -3.64721,
+       0.29255
       ],
       [
-       -3.645,
-       0.394
+       -3.63184,
+       0.29237
       ]
      ]
     }
@@ -4905,16 +4913,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.672,
-       0.3945
+       -3.65973,
+       0.29589
       ],
       [
-       -3.66,
-       0.396
+       -3.64746,
+       0.29605
       ],
       [
-       -3.645,
-       0.3975
+       -3.63211,
+       0.29587
       ]
      ]
     }
@@ -4938,20 +4946,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6616,
-       0.2013
+       -3.63514,
+       0.10195
       ],
       [
-       -3.66,
-       0.28
+       -3.63711,
+       0.1411
       ],
       [
-       -3.657,
-       0.396
+       -3.6391,
+       0.18027
       ],
       [
-       -3.6488,
-       0.411
+       -3.64084,
+       0.21874
+      ],
+      [
+       -3.6426,
+       0.25722
+      ],
+      [
+       -3.64437,
+       0.29571
+      ],
+      [
+       -3.63705,
+       0.31058
       ]
      ]
     }
@@ -4975,20 +4995,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.8215,
-       0.2371
+       -3.8076,
+       0.16425
       ],
       [
-       -3.818,
-       0.242
+       -3.80409,
+       0.16782
       ],
       [
-       -3.812,
-       0.248
+       -3.79798,
+       0.17162
       ],
       [
-       -3.8,
-       0.252
+       -3.78544,
+       0.17143
       ]
      ]
     }
@@ -5012,28 +5032,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.625,
-       0.403
+       -3.61195,
+       0.29939
       ],
       [
-       -3.618,
-       0.4027
+       -3.60472,
+       0.29829
       ],
       [
-       -3.6156,
-       0.4027
+       -3.60225,
+       0.29803
       ],
       [
-       -3.611,
-       0.401
+       -3.59735,
+       0.29569
       ],
       [
-       -3.6075,
-       0.4005
+       -3.5937,
+       0.29476
       ],
       [
-       -3.606,
-       0.4
+       -3.59211,
+       0.29405
       ]
      ]
     }
@@ -5057,16 +5077,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.62,
-       0.4027
+       -3.60677,
+       0.29851
       ],
       [
-       -3.618,
-       0.4027
+       -3.60472,
+       0.29829
       ],
       [
-       -3.616,
-       0.4027
+       -3.60266,
+       0.29807
       ]
      ]
     }
@@ -5090,16 +5110,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.606,
-       0.4
+       -3.59211,
+       0.29405
       ],
       [
-       -3.6047,
-       0.3997
+       -3.59074,
+       0.29361
       ],
       [
-       -3.604,
-       0.396
+       -3.58971,
+       0.2898
       ]
      ]
     }
@@ -5125,40 +5145,40 @@
      "coordinates": [
       [
        [
-        -3.607,
-        0.3996
+        -3.5931,
+        0.29376
        ],
        [
-        -3.605,
-        0.3996
+        -3.59104,
+        0.29354
        ],
        [
-        -3.605,
-        0.4012
+        -3.59119,
+        0.29524
        ],
        [
-        -3.6054,
-        0.4012
+        -3.5916,
+        0.29528
        ],
        [
-        -3.6054,
-        0.4001
+        -3.5915,
+        0.29409
        ],
        [
-        -3.6066,
-        0.4001
+        -3.59274,
+        0.29423
        ],
        [
-        -3.6066,
-        0.4012
+        -3.59284,
+        0.29542
        ],
        [
-        -3.607,
-        0.4012
+        -3.59325,
+        0.29546
        ],
        [
-        -3.607,
-        0.3996
+        -3.5931,
+        0.29376
        ]
       ]
      ]
@@ -5184,32 +5204,32 @@
      "coordinates": [
       [
        [
-        -3.612,
-        0.403
+        -3.59857,
+        0.29796
        ],
        [
-        -3.602,
-        0.403
+        -3.58828,
+        0.29685
        ],
        [
-        -3.6,
-        0.41
+        -3.58691,
+        0.30421
        ],
        [
-        -3.604,
-        0.415
+        -3.5915,
+        0.31006
        ],
        [
-        -3.61,
-        0.413
+        -3.59745,
+        0.30854
        ],
        [
-        -3.614,
-        0.408
+        -3.60109,
+        0.30357
        ],
        [
-        -3.612,
-        0.403
+        -3.59857,
+        0.29796
        ]
       ]
      ]
@@ -5234,16 +5254,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.627,
-       0.37
+       -3.61139,
+       0.26627
       ],
       [
-       -3.625,
-       0.39
+       -3.61089,
+       0.28612
       ],
       [
-       -3.624,
-       0.403
+       -3.61092,
+       0.29928
       ]
      ]
     }
@@ -5267,16 +5287,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6061,
-       0.4001
+       -3.59222,
+       0.29417
       ],
       [
-       -3.606,
-       0.402
+       -3.5923,
+       0.29621
       ],
       [
-       -3.6059,
-       0.404
+       -3.59239,
+       0.29837
       ]
      ]
     }
@@ -5300,20 +5320,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.0,
-       0.478
+       -3.01378,
+       0.49336
       ],
       [
-       -2.985,
-       0.466
+       -2.99682,
+       0.48322
       ],
       [
-       -2.968,
-       0.455
+       -2.9781,
+       0.47432
       ],
       [
-       -2.94,
-       0.456
+       -2.95058,
+       0.47863
       ]
      ]
     }
@@ -5337,24 +5357,40 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.02,
-       0.49
+       -3.03554,
+       0.50175
       ],
       [
-       -3.08,
-       0.482
+       -3.06433,
+       0.49247
       ],
       [
-       -3.14,
-       0.472
+       -3.09311,
+       0.48316
       ],
       [
-       -3.2,
-       0.466
+       -3.12172,
+       0.47283
       ],
       [
-       -3.26,
-       0.464
+       -3.15033,
+       0.46246
+      ],
+      [
+       -3.17928,
+       0.45408
+      ],
+      [
+       -3.20824,
+       0.44569
+      ],
+      [
+       -3.23706,
+       0.43857
+      ],
+      [
+       -3.26588,
+       0.43144
       ]
      ]
     }
@@ -5378,24 +5414,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.03,
-       0.52
+       -3.05064,
+       0.52988
       ],
       [
-       -3.015,
-       0.49
+       -3.03063,
+       0.50263
       ],
       [
-       -3.005,
-       0.475
+       -3.01817,
+       0.48949
       ],
       [
-       -2.985,
-       0.455
+       -2.99491,
+       0.4723
       ],
       [
-       -2.94,
-       0.45
+       -2.94957,
+       0.47268
       ]
      ]
     }
@@ -5420,72 +5456,72 @@
      "coordinates": [
       [
        [
-        -2.93525,
-        0.44131
+        -2.94341,
+        0.46462
        ],
        [
-        -2.93529,
-        0.4415
+        -2.94349,
+        0.4648
        ],
        [
-        -2.9354,
-        0.44166
+        -2.94362,
+        0.46495
        ],
        [
-        -2.93556,
-        0.44177
+        -2.9438,
+        0.46504
        ],
        [
-        -2.93575,
-        0.44181
+        -2.94399,
+        0.46505
        ],
        [
-        -2.93594,
-        0.44177
+        -2.94417,
+        0.46499
        ],
        [
-        -2.9361,
-        0.44166
+        -2.94431,
+        0.46486
        ],
        [
-        -2.93621,
-        0.4415
+        -2.94439,
+        0.46469
        ],
        [
-        -2.93625,
-        0.44131
+        -2.9444,
+        0.4645
        ],
        [
-        -2.93621,
-        0.44112
+        -2.94433,
+        0.46431
        ],
        [
-        -2.9361,
-        0.44096
+        -2.94419,
+        0.46417
        ],
        [
-        -2.93594,
-        0.44085
+        -2.94402,
+        0.46408
        ],
        [
-        -2.93575,
-        0.44081
+        -2.94382,
+        0.46406
        ],
        [
-        -2.93556,
-        0.44085
+        -2.94364,
+        0.46412
        ],
        [
-        -2.9354,
-        0.44096
+        -2.9435,
+        0.46425
        ],
        [
-        -2.93529,
-        0.44112
+        -2.94342,
+        0.46442
        ],
        [
-        -2.93525,
-        0.44131
+        -2.94341,
+        0.46462
        ]
       ]
      ]
@@ -5511,56 +5547,56 @@
      "coordinates": [
       [
        [
-        -2.93545,
-        0.44131
+        -2.94361,
+        0.46459
        ],
        [
-        -2.93549,
-        0.44146
+        -2.94368,
+        0.46474
        ],
        [
-        -2.9356,
-        0.44157
+        -2.9438,
+        0.46483
        ],
        [
-        -2.93575,
-        0.44161
+        -2.94396,
+        0.46486
        ],
        [
-        -2.9359,
-        0.44157
+        -2.9441,
+        0.4648
        ],
        [
-        -2.93601,
-        0.44146
+        -2.94419,
+        0.46468
        ],
        [
-        -2.93605,
-        0.44131
+        -2.9442,
+        0.46452
        ],
        [
-        -2.93601,
-        0.44116
+        -2.94414,
+        0.46438
        ],
        [
-        -2.9359,
-        0.44105
+        -2.94401,
+        0.46428
        ],
        [
-        -2.93575,
-        0.44101
+        -2.94386,
+        0.46426
        ],
        [
-        -2.9356,
-        0.44105
+        -2.94372,
+        0.46432
        ],
        [
-        -2.93549,
-        0.44116
+        -2.94363,
+        0.46444
        ],
        [
-        -2.93545,
-        0.44131
+        -2.94361,
+        0.46459
        ]
       ]
      ]
@@ -5585,20 +5621,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6047,
-       0.3997
+       -3.59074,
+       0.29361
       ],
       [
-       -3.5921,
-       0.4006
+       -3.57831,
+       0.2957
       ],
       [
-       -3.5848,
-       0.4053
+       -3.57169,
+       0.30232
       ],
       [
-       -3.5704,
-       0.406
+       -3.55779,
+       0.3061
       ]
      ]
     }
@@ -5622,16 +5658,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.5704,
-       0.406
+       -3.55779,
+       0.3061
       ],
       [
-       -3.568,
-       0.43
+       -3.55803,
+       0.33247
       ],
       [
-       -3.565,
-       0.46
+       -3.55837,
+       0.36541
       ]
      ]
     }
@@ -5655,28 +5691,92 @@
      "type": "LineString",
      "coordinates": [
       [
-       -2.9533,
-       0.4013
+       -2.95444,
+       0.42277
       ],
       [
-       -2.93,
-       0.385
+       -2.92956,
+       0.409
       ],
       [
-       -2.75,
-       0.385
+       -2.88541,
+       0.41437
       ],
       [
-       -2.5,
-       0.395
+       -2.84126,
+       0.41973
       ],
       [
-       -2.3,
-       0.405
+       -2.79713,
+       0.42495
       ],
       [
-       -2.0727,
-       0.4303
+       -2.75317,
+       0.429
+      ],
+      [
+       -2.71262,
+       0.43445
+      ],
+      [
+       -2.67206,
+       0.4399
+      ],
+      [
+       -2.63148,
+       0.44534
+      ],
+      [
+       -2.59087,
+       0.4508
+      ],
+      [
+       -2.55019,
+       0.45627
+      ],
+      [
+       -2.50949,
+       0.46173
+      ],
+      [
+       -2.47044,
+       0.46738
+      ],
+      [
+       -2.43136,
+       0.47302
+      ],
+      [
+       -2.39206,
+       0.47872
+      ],
+      [
+       -2.35254,
+       0.48448
+      ],
+      [
+       -2.31299,
+       0.49023
+      ],
+      [
+       -2.26809,
+       0.49943
+      ],
+      [
+       -2.22309,
+       0.50859
+      ],
+      [
+       -2.17732,
+       0.5176
+      ],
+      [
+       -2.13128,
+       0.52655
+      ],
+      [
+       -2.08512,
+       0.53545
       ]
      ]
     }
@@ -5700,16 +5800,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -2.06,
-       0.4264
+       -2.07225,
+       0.53291
       ],
       [
-       -2.0557,
-       0.4262
+       -2.06788,
+       0.53311
       ],
       [
-       -2.0514,
-       0.426
+       -2.06352,
+       0.53331
       ]
      ]
     }
@@ -5733,28 +5833,52 @@
      "type": "LineString",
      "coordinates": [
       [
-       -2.0471,
-       0.4244
+       -2.05917,
+       0.53219
       ],
       [
-       -2.03,
-       0.47
+       -2.0412,
+       0.57664
       ],
       [
-       -1.93,
-       0.515
+       -2.00663,
+       0.59348
       ],
       [
-       -1.84,
-       0.46
+       -1.97121,
+       0.60937
       ],
       [
-       -1.8,
-       0.42
+       -1.93558,
+       0.62517
       ],
       [
-       -1.7504,
-       0.3914
+       -1.90468,
+       0.60977
+      ],
+      [
+       -1.87401,
+       0.59448
+      ],
+      [
+       -1.84357,
+       0.57929
+      ],
+      [
+       -1.82388,
+       0.56207
+      ],
+      [
+       -1.80436,
+       0.54494
+      ],
+      [
+       -1.77937,
+       0.53141
+      ],
+      [
+       -1.75455,
+       0.51764
       ]
      ]
     }
@@ -5778,24 +5902,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.8,
-       0.42
+       -1.80436,
+       0.54494
       ],
       [
-       -1.785,
-       0.41
+       -1.78932,
+       0.53551
       ],
       [
-       -1.7524,
-       0.3937
+       -1.75646,
+       0.51985
       ],
       [
-       -1.7513,
-       0.3926
+       -1.7554,
+       0.51879
       ],
       [
-       -1.7504,
-       0.3914
+       -1.75455,
+       0.51764
       ]
      ]
     }
@@ -5819,16 +5943,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.69,
-       0.39
+       -1.69178,
+       0.5154
       ],
       [
-       -1.67,
-       0.3895
+       -1.67101,
+       0.51463
       ],
       [
-       -1.66,
-       0.389
+       -1.66065,
+       0.51401
       ]
      ]
     }
@@ -5852,32 +5976,64 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.68,
-       0.388
+       -1.68156,
+       0.51337
       ],
       [
-       -1.5667,
-       0.3933
+       -1.64208,
+       0.51446
       ],
       [
-       -1.4,
-       0.39
+       -1.60258,
+       0.51554
       ],
       [
-       -1.3,
-       0.392
+       -1.56404,
+       0.51138
       ],
       [
-       -1.23,
-       0.4005
+       -1.52198,
+       0.50341
       ],
       [
-       -1.21,
-       0.399
+       -1.47992,
+       0.49544
       ],
       [
-       -1.19,
-       0.3976
+       -1.43789,
+       0.48746
+      ],
+      [
+       -1.39587,
+       0.47947
+      ],
+      [
+       -1.36585,
+       0.46742
+      ],
+      [
+       -1.33582,
+       0.45538
+      ],
+      [
+       -1.30578,
+       0.44338
+      ],
+      [
+       -1.27357,
+       0.43446
+      ],
+      [
+       -1.2413,
+       0.4257
+      ],
+      [
+       -1.22359,
+       0.41661
+      ],
+      [
+       -1.20636,
+       0.4103
       ]
      ]
     }
@@ -5901,20 +6057,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.24,
-       0.4008
+       -1.25024,
+       0.42976
       ],
       [
-       -1.23,
-       0.4005
+       -1.2413,
+       0.4257
       ],
       [
-       -1.22,
-       0.4
+       -1.23239,
+       0.42143
       ],
       [
-       -1.21,
-       0.399
+       -1.22359,
+       0.41661
       ]
      ]
     }
@@ -5938,16 +6094,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.2088,
-       0.399
+       -1.22251,
+       0.41616
       ],
       [
-       -1.2,
-       0.3984
+       -1.21472,
+       0.41221
       ],
       [
-       -1.19,
-       0.3976
+       -1.20636,
+       0.4103
       ]
      ]
     }
@@ -5971,16 +6127,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.186,
-       0.399
+       -1.20267,
+       0.41139
       ],
       [
-       -1.184,
-       0.397
+       -1.20138,
+       0.40903
       ],
       [
-       -1.183,
-       0.395
+       -1.20094,
+       0.40676
       ]
      ]
     }

@@ -8,8 +8,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08752,
-        -3.4266
+        1.16587,
+        -3.38427
       ],
       "positioning": "inferred",
       "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-2 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
@@ -31,8 +31,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08703,
-        -3.42127
+        1.16656,
+        -3.37905
       ],
       "positioning": "inferred",
       "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-3 wall at bearing 45 (half-way between east and north), on the north of the east axis.",
@@ -53,8 +53,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08653,
-        -3.42561
+        1.16513,
+        -3.38321
       ],
       "positioning": "inferred",
       "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-4 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
@@ -75,8 +75,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08603,
-        -3.42227
+        1.16537,
+        -3.37992
       ],
       "positioning": "inferred",
       "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-5 wall at bearing 45 (half-way between east and north), on the north of the east axis.",
@@ -97,8 +97,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08554,
-        -3.42462
+        1.16439,
+        -3.38214
       ],
       "positioning": "inferred",
       "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-6 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
@@ -119,8 +119,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.08724,
-        -3.42369
+        1.16623,
+        -3.38142
       ],
       "positioning": "inferred",
       "position_note": "Text: from the rear of the wide court behind the Gate a towering bastion rose to the topmost circle, its edge sharp as a ship-keel facing east. Placed on the east axis midway up the circles; the existing schematic keel feature lies on the same axis.",
@@ -142,8 +142,8 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        1.08908,
-        -3.42369
+        1.16802,
+        -3.38162
       ],
       "positioning": "inferred",
       "position_note": "Text: the pier stood at the rear of the wide court behind the Gate; the first circle is the only one not divided by the pier. Placed just inside the Great Gate on the east axis.",
@@ -164,8 +164,8 @@
       "kind": "stair",
       "rank": 8,
       "coords": [
-        1.08549,
-        -3.42443
+        1.16438,
+        -3.38195
       ],
       "positioning": "inferred",
       "position_note": "Text: the Citadel entrance looked east and was delved in the heart of the rock; a long lamp-lit slope ran up to the seventh gate. Placed on the east axis between the sixth and seventh walls, within the pier.",
@@ -186,8 +186,8 @@
       "kind": "field",
       "rank": 8,
       "coords": [
-        1.08496,
-        -3.42372
+        1.16402,
+        -3.38121
       ],
       "positioning": "inferred",
       "position_note": "Text: past the seventh gate men reached the High Court and the Place of the Fountain before the feet of the White Tower. Placed inside the seventh wall between the gate and the Court of the Fountain, which the base map puts nearby.",
@@ -208,8 +208,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08527,
-        -3.42371
+        1.16432,
+        -3.38123
       ],
       "positioning": "inferred",
       "position_note": "Text: at the east end of the great out-thrust battlement is an embrasure with a stone seat under the sill; placed at the existing prow-battlement position.",
@@ -229,8 +229,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        1.0769,
-        -3.42369
+        1.15623,
+        -3.38033
       ],
       "positioning": "inferred",
       "position_note": "Text: a narrow shoulder joined the Hill of Guard to the mountain mass, rising to the height of the fifth wall and hedged with ramparts to the precipice at its western end; the tombs lay on it. Placed west of the Citadel on the axis toward Mindolluin, where the existing Hallows and Rath Dinen sit. The text puts the tombs on the shoulder at the height of the fifth wall (RK V.1, line 247) and Rath Dinen on the narrow land under the precipice (RK V.4, lines 1612 to 1614); both are modelled on one strip west of the Fen Hollen door.",
@@ -251,8 +251,8 @@
       "kind": "tomb",
       "rank": 7,
       "coords": [
-        1.07813,
-        -3.42334
+        1.15749,
+        -3.38012
       ],
       "positioning": "inferred",
       "position_note": "Text: on the shoulder stood the houses and domed tombs of bygone kings and lords, between the mountain and the tower. Placed on the shoulder beside the existing Hallows. The text puts the tombs on the shoulder at the height of the fifth wall (RK V.1, line 247) and Rath Dinen on the narrow land under the precipice (RK V.4, lines 1612 to 1614); both are modelled on one strip west of the Fen Hollen door.",
@@ -273,8 +273,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08527,
-        -3.42369
+        1.16433,
+        -3.38121
       ],
       "positioning": "inferred",
       "position_note": "Text: seventh gate has smooth walls, rooted pillars, and a great arch with a keystone carved as a crowned kingly head. Placed on the existing Citadel gate.",
@@ -294,8 +294,8 @@
       "kind": "house",
       "rank": 8,
       "coords": [
-        1.08422,
-        -3.42301
+        1.16346,
+        -3.38044
       ],
       "positioning": "inferred",
       "position_note": "Text: across the Court of the Fountain and into a lane between tall stone buildings, to a house close to the citadel wall on the north side, not far from the shoulder; room with three high narrow windows looking north over the Anduin toward Emyn Muil and Rauros. Placed north of the Court within the Citadel.",
@@ -315,8 +315,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08535,
-        -3.42295
+        1.16457,
+        -3.3805
       ],
       "positioning": "inferred",
       "position_note": "Text: stables in the sixth circle outside the citadel walls, hard by the lodgings of the errand-riders. Placed on the sixth circle wall northeast of the axis.",
@@ -336,8 +336,8 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        1.09048,
-        -3.42369
+        1.16937,
+        -3.38176
       ],
       "positioning": "inferred",
       "position_note": "Text: beyond the Gate lay the great paved space into which all the ways to Minas Tirith ran. Placed immediately east of the Great Gate.",
@@ -358,8 +358,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.0955,
-        -3.378
+        1.18172,
+        -3.33735
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf and Pippin, coming by the Anórien road, reach a partly ruinous wall of stone and pass a narrow gate; Gandalf calls it the Rammas Echor in the next paragraph. Placed where the existing Anórien road crosses the northern stretch of the Rammas ring; the text gives no distance.",
@@ -380,8 +380,8 @@
       "kind": "farm",
       "rank": 8,
       "coords": [
-        1.10739,
-        -3.41843
+        1.18688,
+        -3.37843
       ],
       "positioning": "inferred",
       "position_note": "Text: the Pelennor was dotted into the distance with farmsteads and little walls, barns and byres. Generic placement mid-way between City and wall in the north-east of the field; the text names no single farm.",
@@ -406,8 +406,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.0925,
-        -3.43158
+        1.16961,
+        -3.38964
       ],
       "positioning": "inferred",
       "position_note": "Text: wains moved in three lines (horse-drawn, ox-drawn, and carts along the west rim). Placed on the south road below the Gate.",
@@ -427,8 +427,8 @@
       "kind": "tomb",
       "rank": 8,
       "coords": [
-        -1.764,
-        -1.9585
+        -1.81941,
+        -1.99717
       ],
       "positioning": "inferred",
       "position_note": "Text: the king's company had not long passed the mounds at the Fords of Isen when a rider overtook them, riding south from Isengard toward the Hornburg. The mounds are named but not located more closely; placed just south-east of the existing Fords of Isen.",
@@ -448,8 +448,8 @@
       "kind": "tomb",
       "rank": 8,
       "coords": [
-        -1.7436,
-        -2.0928
+        -1.76323,
+        -2.12116
       ],
       "positioning": "inferred",
       "position_note": "Text: Legolas, Gimli and Merry went down from the broken gate and passed the mounds of the fallen on the greensward beside the road before standing on the Dike. Placed beside the existing road from the Hornburg to the Dike, on the gore.",
@@ -469,8 +469,8 @@
       "kind": "field",
       "rank": 8,
       "coords": [
-        -1.7432,
-        -2.0911
+        -1.76334,
+        -2.11945
       ],
       "positioning": "inferred",
       "position_note": "Text: the king passed down from the gate of the Burg to where the Riders were assembling on the green. The same open ground as the gore below Helm's Gate in the tt3 file; placed on that gore.",
@@ -490,8 +490,8 @@
       "kind": "stone",
       "rank": 8,
       "coords": [
-        -1.0302,
-        -2.593
+        -1.06329,
+        -2.70356
       ],
       "positioning": "inferred",
       "position_note": "Text: under the black trees of the Dimholt they found a hollow opening at the mountain's root, and right in their path stood a single mighty stone; the horses would not pass until led about it. Placed on the line between the existing Dimholt wood and the Dark Door.",
@@ -511,8 +511,8 @@
       "kind": "valley",
       "rank": 8,
       "coords": [
-        -1.0293,
-        -2.593
+        -1.06246,
+        -2.70357
       ],
       "positioning": "inferred",
       "position_note": "Text: the company came deep into the glen, where stood a sheer wall of rock and in it the Dark Door. Placed on the line between the single stone and the Door.",
@@ -532,8 +532,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        -1.0283,
-        -2.593
+        -1.06153,
+        -2.70358
       ],
       "positioning": "inferred",
       "position_note": "Text: signs and figures were carved above the wide arch of the Door, too dim to read. Placed at the existing Dark Door.",
@@ -553,8 +553,8 @@
       "kind": "cave",
       "rank": 8,
       "coords": [
-        -1.03016,
-        -2.61482
+        -1.06142,
+        -2.72587
       ],
       "positioning": "inferred",
       "position_note": "Text: the road was wide, then the Company came into a great empty space with no walls on either side. No distance is given; placed a third of the way along the drawn course.",
@@ -574,8 +574,8 @@
       "kind": "cave",
       "rank": 8,
       "coords": [
-        -1.03013,
-        -2.62088
+        -1.06071,
+        -2.73208
       ],
       "positioning": "inferred",
       "position_note": "Text: away to the left something glittered; the bones of a mighty man in mail lay near the far wall of the cave before a stony door closed fast. Facing south, left is east, so placed east of the way.",
@@ -595,8 +595,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        -1.04866,
-        -2.66917
+        -1.07251,
+        -2.78162
       ],
       "positioning": "inferred",
       "position_note": "Text: the Company heard the tinkle of water and passed through another gateway, high-arched and broad, with a rill running beside them; two hours before sunset. Placed at the end of the drawn course.",
@@ -616,8 +616,8 @@
       "kind": "falls",
       "rank": 8,
       "coords": [
-        -1.06488,
-        -2.71202
+        -1.08284,
+        -2.82579
       ],
       "positioning": "inferred",
       "position_note": "Text: out of the ravine the stream beside them went down with a cold voice over many falls. Placed at the mouth of the ravine.",
@@ -637,8 +637,8 @@
       "kind": "bridge",
       "rank": 8,
       "coords": [
-        -1.0782,
-        -2.7553
+        -1.09047,
+        -2.87057
       ],
       "positioning": "inferred",
       "position_note": "Text: they rode the mountain-fields until they came to a bridge over the growing torrent and found a road that went down into the land. Midway between the ravine and Erech.",
@@ -658,8 +658,8 @@
       "kind": "camp",
       "rank": 8,
       "coords": [
-        -1.1118,
-        -2.8639
+        -1.11538,
+        -2.98177
       ],
       "positioning": "inferred",
       "position_note": "Text: the Company camped beside the Stone and slept little. Placed beside the existing Stone of Erech.",
@@ -679,8 +679,8 @@
       "kind": "hamlet",
       "rank": 8,
       "coords": [
-        -1.09319,
-        -2.80399
+        -1.09946,
+        -2.92104
       ],
       "positioning": "inferred",
       "position_note": "Text: far below lights twinkled in the homes of Men; lights went out in house and hamlet as they came; bells rang far below. No settlement is named; generic placement on the road from the bridge to Erech.",
@@ -700,8 +700,8 @@
       "kind": "ford",
       "rank": 7,
       "coords": [
-        -0.6,
-        -3.2085
+        -0.61823,
+        -3.23515
       ],
       "positioning": "inferred",
       "position_note": "Text: the Company came to Calembel upon Ciril; the township and the fords of Ciril they found deserted. Placed beside the existing Calembel.",
@@ -721,8 +721,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        -1.07652,
-        -2.54763
+        -1.10753,
+        -2.65659
       ],
       "positioning": "inferred",
       "position_note": "Text: the king's company came down a long winding path through a gorge with waterfalls, beside a leaping stream, and the stream flowed out through a stony gate into the wider vale where Harrowdale lay before them. They came from the west hills (the Snowbourn runs from the dale east to Edoras), so the gate is placed about two miles west of the dale's middle.",
@@ -742,8 +742,8 @@
       "kind": "falls",
       "rank": 8,
       "coords": [
-        -1.08178,
-        -2.54588
+        -1.11247,
+        -2.65469
       ],
       "positioning": "inferred",
       "position_note": "Text: twilight lay upon the waterfalls at the bottom of the gorge; the stream was a leaping one cleaving its way between pine-clad walls. Placed in the gorge above the stony gate.",
@@ -763,8 +763,8 @@
       "kind": "ford",
       "rank": 7,
       "coords": [
-        -1.07293,
-        -2.56847
+        -1.10357,
+        -2.67799
       ],
       "positioning": "inferred",
       "position_note": "Text: the Snowbourn flowed near the western walls of the dale and the path led to a ford where the shallow waters murmured loudly on the stones; it was guarded. The road then ran east straight across a valley little more than half a mile wide to the cliff where the stair begins. So the ford is placed half a mile west of the foot of the existing stair.",
@@ -785,8 +785,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        -1.07074,
-        -2.56847
+        -1.10154,
+        -2.67802
       ],
       "positioning": "inferred",
       "position_note": "Text: on all the level spaces by the road were ordered rows of tents and booths, lines of picketed horses and piled spears, with no lanterns or fires lit. Placed on the flats between the ford and the foot of the cliff.",
@@ -807,8 +807,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        -1.06767,
-        -2.56716
+        -1.09873,
+        -2.67673
       ],
       "positioning": "inferred",
       "position_note": "Text: on the far side of the dale lay a frowning wall, a last outlier of the roots of the Starkhorn, cloven by the river in ages past; the stair begins under the looming cliff on the eastern side. Placed just east of the foot of the stair.",
@@ -830,8 +830,8 @@
       "kind": "stone",
       "rank": 8,
       "coords": [
-        -1.0675,
-        -2.56365
+        -1.09868,
+        -2.67315
       ],
       "positioning": "inferred",
       "position_note": "Text: at each turn of the road stood great standing stones carved in the likeness of men, squatting cross-legged with folded arms. Placed on the middle of the existing zigzag as one cluster; each turn had one.",
@@ -852,8 +852,8 @@
       "kind": "pass",
       "rank": 8,
       "coords": [
-        -1.08695,
-        -2.59212
+        -1.11584,
+        -2.70203
       ],
       "positioning": "inferred",
       "position_note": "Text: at last the road came to a sharp brink and passed into a cutting between walls of rock and up a short slope onto the wide upland. Placed at the head of the existing zigzag, west of the Firienfeld.",
@@ -873,8 +873,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        -1.06724,
-        -2.56584
+        -1.09837,
+        -2.67539
       ],
       "positioning": "inferred",
       "position_note": "Text: the road is steep as a stair, looped backwards and forwards, up which horses could walk and wains be hauled; no enemy could come that way except out of the air, if it was defended from above. Placed partway up the existing zigzag.",
@@ -895,8 +895,8 @@
       "kind": "wood",
       "rank": 8,
       "coords": [
-        -1.0668,
-        -2.593
+        -1.09716,
+        -2.70316
       ],
       "positioning": "inferred",
       "position_note": "Text: the grim black wall of the Dwimorberg rose out of steep slopes of sombre pines; the double line of stones dwindled into the dusk and vanished in the trees, leading to the black Dimholt. Placed at the east end of the upland, before the mountain.",
@@ -916,8 +916,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        -1.05803,
-        -2.59037
+        -1.08912,
+        -2.70057
       ],
       "positioning": "inferred",
       "position_note": "Text: riding east along the stones, clusters of tents and booths lay on either side, huddled towards the cliff brink; the greater number on the right (south) where the Firienfeld was wider, and on the left (north) a smaller camp with a tall pavilion. Placed on the north side of the avenue.",
@@ -938,8 +938,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        -1.05803,
-        -2.59607
+        -1.08896,
+        -2.70639
       ],
       "positioning": "inferred",
       "position_note": "Text: the greater number of tents and booths were on the right where the Firienfeld was wider. Facing east along the stones, right is south.",
@@ -959,8 +959,8 @@
       "kind": "camp",
       "rank": 8,
       "coords": [
-        -1.05716,
-        -2.59081
+        -1.0883,
+        -2.70103
       ],
       "positioning": "inferred",
       "position_note": "Text: Eowyn led Merry to a booth among the lodges of the king's guard where an armourer brought out a small helm and round shield. Placed near the pavilion camp.",
@@ -980,8 +980,8 @@
       "kind": "camp",
       "rank": 8,
       "coords": [
-        -1.05935,
-        -2.59475
+        -1.09022,
+        -2.70503
       ],
       "positioning": "inferred",
       "position_note": "Text: in the camp in the Hold the exiles from Edoras, women, children and old men, were housed. The text does not place it more closely; put with the south camp.",
@@ -1001,8 +1001,8 @@
       "kind": "field",
       "rank": 8,
       "coords": [
-        -1.07118,
-        -2.56978
+        -1.10191,
+        -2.67936
       ],
       "positioning": "inferred",
       "position_note": "Text: next morning on the wide flats beside the noisy river were marshalled well nigh five and fifty hundreds of Riders and many hundreds of other men with spare horses; the king then rode down the grey road past Underharrow and Upbourn. Placed in the dale beside the Snowbourn.",
@@ -1022,8 +1022,8 @@
       "kind": "marsh",
       "rank": 8,
       "coords": [
-        -0.4,
-        -2.4
+        -0.46306,
+        -2.42805
       ],
       "positioning": "inferred",
       "position_note": "Text: to the left of the riders in the Fenmarch the mists lay on the marshes fed by the mouths of Entwash. Facing east, left is north; placed north of the Fenmarch.",
@@ -1043,8 +1043,8 @@
       "kind": "hall",
       "rank": 8,
       "coords": [
-        1.08443,
-        -3.42339
+        1.16358,
+        -3.38083
       ],
       "positioning": "inferred",
       "position_note": "Text: Denethor sends Pippin from the Tower Hall to the armouries of the Citadel, where the black-and-silver livery of the Tower was ready for him. Placed in the seventh circle beside the Tower; the text gives no position.",
@@ -1066,8 +1066,8 @@
       "kind": "hall",
       "rank": 8,
       "coords": [
-        1.08412,
-        -3.42351
+        1.16325,
+        -3.38092
       ],
       "positioning": "inferred",
       "position_note": "Text: released from service about the eleventh hour, Pippin met Beregond in the messes, and the two then went out to the walls and sat in the east-facing embrasure. Placed in the Citadel; the text gives no position.",
@@ -1088,8 +1088,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08435,
-        -3.42351
+        1.16348,
+        -3.38094
       ],
       "positioning": "inferred",
       "position_note": "Text: Denethor sat in a high chamber above the Hall of the White Tower with windows north, south and east, from which he looked most to the north. Placed at the Tower.",
@@ -1111,8 +1111,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08435,
-        -3.42349
+        1.16348,
+        -3.38092
       ],
       "positioning": "inferred",
       "position_note": "Text: Denethor went up alone into the secret room under the summit of the Tower; a pale light was seen to gleam and flicker from its narrow windows. Placed at the Tower.",
@@ -1133,8 +1133,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08435,
-        -3.42367
+        1.16344,
+        -3.3811
       ],
       "positioning": "inferred",
       "position_note": "Text: from the Tower Hall the party came to the private chamber of the Lord of the City, with deep seats about a charcoal brazier. Placed at the Tower; the text gives no position.",
@@ -1155,8 +1155,8 @@
       "kind": "pool",
       "rank": 8,
       "coords": [
-        1.08491,
-        -3.42365
+        1.16399,
+        -3.38114
       ],
       "positioning": "inferred",
       "position_note": "Text: Denethor halted beside the Withered Tree; water dripped from its dead branches into the dark pool. Placed beside the existing Tree.",
@@ -1177,8 +1177,8 @@
       "kind": "house",
       "rank": 8,
       "coords": [
-        1.08299,
-        -3.42387
+        1.16208,
+        -3.38115
       ],
       "positioning": "inferred",
       "position_note": "Text: a porter sat in a little house beside the way; at the Lord's command he unlocked the door and handed over a lantern. Placed at the door in the rear wall of the sixth circle, which the text puts to the west.",
@@ -1200,8 +1200,8 @@
       "kind": "ruin",
       "rank": 7,
       "coords": [
-        1.1629,
-        -3.34934
+        1.25034,
+        -3.31589
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf rode in with wains of wounded saved from the wreck of the Causeway Forts; the Guard-towers had stood upon the Causeway. Placed at the existing Forts.",
@@ -1221,8 +1221,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.15562,
-        -2.94
+        1.28437,
+        -2.9234
       ],
       "positioning": "inferred",
       "position_note": "Text: Faramir lay at Cair Andros, the long isle in the River that Gondor held, and horses were kept on the hither bank, where he took horse with three others. The hither bank is the west one; placed half a mile west of the isle.",
@@ -1242,8 +1242,8 @@
       "kind": "ford",
       "rank": 7,
       "coords": [
-        1.21436,
-        -3.33039
+        1.30278,
+        -3.30251
       ],
       "positioning": "inferred",
       "position_note": "Text: Faramir sent his company south to strengthen the garrison at the fords of Osgiliath, and the Enemy's passage there was won; Denethor expected the weight of the attack at Osgiliath. Placed beside the ruined city; the exact crossing is not given.",
@@ -1263,8 +1263,8 @@
       "kind": "bridge",
       "rank": 7,
       "coords": [
-        1.21611,
-        -3.32426
+        1.30525,
+        -3.29666
       ],
       "positioning": "inferred",
       "position_note": "Text: far behind the battle the River had been swiftly bridged and force and gear of war poured across all day. The text gives no place; placed a little above Osgiliath.",
@@ -1284,8 +1284,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.21348,
-        -3.32864
+        1.30213,
+        -3.30071
       ],
       "positioning": "inferred",
       "position_note": "Text: the great siege-towers built in Osgiliath rolled forward through the dark. Placed in the ruins.",
@@ -1305,8 +1305,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.096,
-        -3.42369
+        1.17471,
+        -3.38235
       ],
       "positioning": "inferred",
       "position_note": "Text: all about the beleaguered city sprouted great camps of tents, black or sombre red, covering the plain. Placed east of the City on the open fields.",
@@ -1326,8 +1326,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.09194,
-        -3.4224
+        1.17106,
+        -3.38066
       ],
       "positioning": "inferred",
       "position_note": "Text: behind the cover of each trench companies set up great engines for casting missiles; none on the City walls could reach so far. Placed east, before the Gate.",
@@ -1349,8 +1349,8 @@
       "kind": "battlefield",
       "rank": 7,
       "coords": [
-        1.09004,
-        -3.42388
+        1.1689,
+        -3.3819
       ],
       "positioning": "inferred",
       "position_note": "Text: Grond, a ram a hundred feet long hung on chains, was dragged to the Gate; the ground on either side of the Gate was choked with wreck and slain. Placed just beyond the first wall, east.",
@@ -1372,8 +1372,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.08934,
-        -3.42369
+        1.16827,
+        -3.38164
       ],
       "positioning": "inferred",
       "position_note": "Text: the Lord of the Nazgûl rode in under the archway that no enemy ever yet had passed. Placed in the Gate.",
@@ -1394,8 +1394,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08986,
-        -3.42351
+        1.16881,
+        -3.38152
       ],
       "positioning": "inferred",
       "position_note": "Text: the mounted men waited drawn up within the shadow of the Gate and under the looming walls outside until Denethor released the sortie. Placed outside the Gate.",
@@ -1416,8 +1416,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        0.90165,
-        -3.19866
+        1.00777,
+        -3.12935
       ],
       "positioning": "inferred",
       "position_note": "Text: the host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien. Placed at the foot of the existing hill.",
@@ -1438,8 +1438,8 @@
       "kind": "glade",
       "rank": 8,
       "coords": [
-        0.90428,
-        -3.19954
+        1.01035,
+        -3.13066
       ],
       "positioning": "inferred",
       "position_note": "Text: in an open space a small tent had been set up for the king under a great tree, with a covered lantern hung from a bough; there Théoden and Éomer sat before the Wild Man. Placed in the camp.",
@@ -1459,8 +1459,8 @@
       "kind": "pass",
       "rank": 8,
       "coords": [
-        0.96158,
-        -3.18811
+        1.06858,
+        -3.13021
       ],
       "positioning": "inferred",
       "position_note": "Text: Ghân says the way is wide for four horses in Stonewain Valley but narrow at beginning and at end. The beginning is taken west of the existing valley, where the host came down from the ridges.",
@@ -1480,8 +1480,8 @@
       "kind": "pass",
       "rank": 7,
       "coords": [
-        1.06094,
-        -3.18106
+        1.16834,
+        -3.13774
       ],
       "positioning": "inferred",
       "position_note": "Text: late in the afternoon the leaders came to wide grey thickets east of Amon Dîn, masking a great gap in the line of hills that from Nardol to Dîn ran east and west. Placed east of the existing hill.",
@@ -1502,8 +1502,8 @@
       "kind": "hill",
       "rank": 8,
       "coords": [
-        1.07409,
-        -3.19858
+        1.17951,
+        -3.15599
       ],
       "positioning": "inferred",
       "position_note": "Text: east and south of the gap the slopes were bare and rocky, as the writhen hills gathered and climbed bastion upon bastion into the great mass and shoulders of Mindolluin. Placed southeast of the gap.",
@@ -1523,8 +1523,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.02151,
-        -3.18194
+        1.12907,
+        -3.13381
       ],
       "positioning": "inferred",
       "position_note": "Text: scouts reported a host of the enemy encamped on the road three miles west of Amon Dîn. Ghân also speaks of many men in camp beyond Dîn, an hour's walk west toward the black beacon; taken here as the same camp, though the text does not say so.",
@@ -1545,8 +1545,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.09988,
-        -3.194
+        1.20556,
+        -3.15471
       ],
       "positioning": "inferred",
       "position_note": "Text: Elfhelm says that when they come to the road it will veer south, with seven leagues still before them to the wall of the townlands. Seven leagues (21 miles) taken straight north of the north gate in the Rammas.",
@@ -1567,8 +1567,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.0955,
-        -3.37712
+        1.18181,
+        -3.33647
       ],
       "positioning": "inferred",
       "position_note": "Text: the king halted before the ruin of the north-gate in the Rammas. The existing Anórien-side gate in the Rammas is taken to be this gate.",
@@ -1589,8 +1589,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.11138,
-        -3.37053
+        1.19793,
+        -3.33155
       ],
       "positioning": "inferred",
       "position_note": "Text: Grimbold's men turned aside and passed round to a great gap in the wall further eastward. Placed east of the north-gate along the wall; the text gives no distance. Snapped onto the modelled line of the Rammas Echor.",
@@ -1610,8 +1610,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.12179,
-        -3.39114
+        1.20579,
+        -3.35313
       ],
       "positioning": "inferred",
       "position_note": "Text: after a while the king led his men somewhat eastward to come between the fires of the siege and the outer fields, and halted again, facing the City and the dawn. Placed inside the wall, east of the north-gate.",
@@ -1631,8 +1631,8 @@
       "kind": "battlefield",
       "rank": 6,
       "coords": [
-        1.09134,
-        -3.4188
+        1.17127,
+        -3.37711
       ],
       "positioning": "inferred",
       "position_note": "Text: Théoden reached the road from the Gate to the River and turned towards the City, then less than a mile distant; there the Lord of the Nazgûl struck and Éowyn and Merry fought him. Placed on the road to Osgiliath, which runs northeast from the Gate, less than a mile from the walls.",
@@ -1653,8 +1653,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.09493,
-        -3.4285
+        1.17263,
+        -3.3869
       ],
       "positioning": "inferred",
       "position_note": "Text: south beyond the road lay the main force of the Haradrim, with their horsemen about the standard of their chieftain. Placed southeast of the City, south of the road to the River.",
@@ -1674,8 +1674,8 @@
       "kind": "tomb",
       "rank": 7,
       "coords": [
-        1.09178,
-        -3.4188
+        1.17169,
+        -3.37715
       ],
       "positioning": "inferred",
       "position_note": "Text: a grave was dug for Snowmane, Théoden's horse, with a stone carved in the tongues of Gondor and the Mark. Placed where he fell, beside the king.",
@@ -1697,8 +1697,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.09064,
-        -3.41845
+        1.17067,
+        -3.37669
       ],
       "positioning": "inferred",
       "position_note": "Text: after the battle men made a fire where the beast fell and burned its carcase; the ground stayed black and bare. Placed beside the king's fall.",
@@ -1719,8 +1719,8 @@
       "kind": "tomb",
       "rank": 6,
       "coords": [
-        1.09397,
-        -3.41968
+        1.17362,
+        -3.37824
       ],
       "positioning": "inferred",
       "position_note": "Text: the Rohirrim who fell are said in the Rohan song to lie in the Mounds of Mundburg under grass in Gondor by the Great River; Éomer spoke of the king's mound being raised. The text does not place them. Placed on the field near where the king fell.",
@@ -1741,8 +1741,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.09119,
-        -3.42019
+        1.17082,
+        -3.37844
       ],
       "positioning": "inferred",
       "position_note": "Text: the king was borne away towards the City on a bier of cloaks and spears and Merry walked beside, and the van of Gondor under Imrahil met them as they went. Placed between the field and the walls.",
@@ -1763,8 +1763,8 @@
       "kind": "battlefield",
       "rank": 7,
       "coords": [
-        1.084,
-        -3.43067
+        1.16158,
+        -3.38784
       ],
       "positioning": "inferred",
       "position_note": "Text: under the south walls of the City the footmen of Gondor drove against the legions of Morgul still gathered there. Placed south of the first wall.",
@@ -1786,8 +1786,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.21261,
-        -3.32864
+        1.30128,
+        -3.30062
       ],
       "positioning": "inferred",
       "position_note": "Text: new strength came streaming to the field out of Osgiliath, where Gothmog had them mustered for the sack of the City. Placed in the ruined city.",
@@ -1808,8 +1808,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08964,
-        -3.41947
+        1.16948,
+        -3.37758
       ],
       "positioning": "inferred",
       "position_note": "Text: Elfhelm's men among the siege-engines drove foes into the fire-pits; the camps there were blazing. Taken as the fire-trenches of the siege, on the north side.",
@@ -1830,8 +1830,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.11145,
-        -3.44276
+        1.18552,
+        -3.40256
       ],
       "positioning": "text-derived",
       "position_note": "Text: from the bend at the Harlond the River so flowed that men in the City could look down it lengthwise for some leagues and see approaching ships. Placed on the Anduin where it bends sharply west and the Rammas Echor rises upon its very brink above the Harlond (RK V.1 Minas Tirith).",
@@ -1851,8 +1851,8 @@
       "kind": "harbour",
       "rank": 7,
       "coords": [
-        1.10769,
-        -3.44414
+        1.18158,
+        -3.40349
       ],
       "positioning": "inferred",
       "position_note": "Text: the ships turned to the Harlond and men leaped from them onto its quays to sweep north. Placed at the existing haven.",
@@ -1873,8 +1873,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        1.10944,
-        -3.43625
+        1.18499,
+        -3.396
       ],
       "positioning": "inferred",
       "position_note": "Text: Éomer, scarcely a mile from the Harlond, cut off from Prince Imrahil and the haven by foes, rode to a green hillock and there set his banner. Placed a little under a mile north of the Harlond.",
@@ -1894,8 +1894,8 @@
       "kind": "battlefield",
       "rank": 7,
       "coords": [
-        1.10769,
-        -3.43888
+        1.18272,
+        -3.39837
       ],
       "positioning": "inferred",
       "position_note": "Text: Dol Amroth drove east, Éomer south, and men from the ships swept north from the quays; Éomer and Aragorn met in the midst of the battle. Placed between the hillock and the quays.",
@@ -1915,8 +1915,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08233,
-        -3.42378
+        1.16146,
+        -3.38099
       ],
       "positioning": "inferred",
       "position_note": "Text: walking down the steep winding road beyond the Closed Door, Gandalf and Pippin saw the tall columns and carven figures beside the way go slowly by like grey ghosts. Placed on the descent from Fen Hollen.",
@@ -1937,8 +1937,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08198,
-        -3.42369
+        1.16114,
+        -3.38087
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf, bearing Faramir back, came to the end of Rath Dínen and from there saw the dome of the House of the Stewards crack and fall. Taken as the end where the winding road comes down.",
@@ -1959,8 +1959,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08023,
-        -3.42397
+        1.15939,
+        -3.38095
       ],
       "positioning": "inferred",
       "position_note": "Text: Beregond stood alone in the porch upon the topmost step, holding the door against Denethor's servants; two fell to his sword, staining the hallows with their blood. Placed at the house, on the side nearer the road.",
@@ -1982,8 +1982,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.08019,
-        -3.42411
+        1.15932,
+        -3.38108
       ],
       "positioning": "inferred",
       "position_note": "Text: within the house of the dead Faramir lay upon the table; wood was piled under it and high about it, drenched with oil. Placed inside the House of the Stewards.",
@@ -2005,8 +2005,8 @@
       "kind": "ruin",
       "rank": 7,
       "coords": [
-        1.0801,
-        -3.42411
+        1.15923,
+        -3.38107
       ],
       "positioning": "inferred",
       "position_note": "Text: the dome of the house cracked, smoke came out, and with a rush and rumble of stone it fell in a flurry of fire; the flames still danced among the ruins. Placed at the existing house.",
@@ -2027,8 +2027,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08488,
-        -3.42498
+        1.16367,
+        -3.38242
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf went up on to the walls nearby and stood looking out on the field before the Gate. The Houses stood in the sixth circle nigh its southward wall; placed at that wall.",
@@ -2049,8 +2049,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08917,
-        -3.42369
+        1.1681,
+        -3.38162
       ],
       "positioning": "inferred",
       "position_note": "Text: the wrecked Gate and the lower city were wrapped in smouldering reek; the bearers of Theoden and Eowyn passed through the ash and fume of the burned circle and went up along the streets of stone. Placed just within the Great Gate.",
@@ -2071,8 +2071,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08739,
-        -3.42499
+        1.1661,
+        -3.3827
       ],
       "positioning": "inferred",
       "position_note": "Text: Merry and Pippin met in a narrow lane, otherwise empty; they turned out of the lane that ran between tall houses and the outer wall of the fourth circle and regained the main street climbing to the Citadel. Bearing is arbitrary; radius is between the third and fourth walls.",
@@ -2093,8 +2093,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.08435,
-        -3.42363
+        1.16345,
+        -3.38106
       ],
       "positioning": "inferred",
       "position_note": "Text: in the Hall of the Tower the Steward's chair stood empty and before the dais lay Theoden on a bed of state, with twelve torches and twelve guards, hangings of green and white, the cloth of gold up to his breast, sword and shield. Placed in the Tower of Ecthelion.",
@@ -2116,8 +2116,8 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        1.08487,
-        -3.42469
+        1.16372,
+        -3.38214
       ],
       "positioning": "inferred",
       "position_note": "Text: Imrahil and Eomer met Gandalf and the cloaked Aragorn before the doors of the Houses of Healing, where a lantern stood by the door; two Citadel guards stood at the door within. Placed at the existing Houses.",
@@ -2138,8 +2138,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.0849,
-        -3.42463
+        1.16376,
+        -3.38208
       ],
       "positioning": "inferred",
       "position_note": "Text: Faramir, Eowyn and Merry lay in separate rooms; in Eowyn's chamber a keen wind seemed to blow through the window as athelas was bruised. The House also had a store of herbs and a herb-master. Placed within the Houses.",
@@ -2160,8 +2160,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08491,
-        -3.42466
+        1.16377,
+        -3.38211
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf and Pippin came to Merry's room, where Aragorn stood by the bed; Pippin's pack lay by the bed. Room position inside the House is unknown.",
@@ -2182,8 +2182,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.09031,
-        -3.42395
+        1.16915,
+        -3.382
       ],
       "positioning": "inferred",
       "position_note": "Text: Aragorn would not enter unbidden: men were to pitch his tents upon the field before the Gate, and he went to his tent just ere dawn after healing through the night. Placed on the Pelennor east of the Great Gate.",
@@ -2209,8 +2209,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08487,
-        -3.425
+        1.16365,
+        -3.38244
       ],
       "positioning": "inferred",
       "position_note": "Text: Merry, Pippin, Legolas and Gimli sat upon the wall with the greensward of the Houses of Healing behind them, looking south over the Anduin toward Lebennin and South Ithilien; Legolas saw sea-birds beating up the River. Placed at the south edge of the sixth circle, where the Houses stand nigh its southward wall.",
@@ -2232,8 +2232,8 @@
       "kind": "harbour",
       "rank": 6,
       "coords": [
-        0.69728,
-        -4.26836
+        0.64593,
+        -4.13302
       ],
       "positioning": "inferred",
       "position_note": "Text: at Pelargir lay the main fleet of Umbar, fifty great ships and smaller vessels beyond count; some ships had put off down the River or toward the far shore and many small craft were ablaze. Aragorn's host took the havens and manned the captured ships. Placed at the existing city of Pelargir; the text gives no separate coordinates.",
@@ -2254,8 +2254,8 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        1.09206,
-        -3.42281
+        1.17109,
+        -3.38108
       ],
       "positioning": "inferred",
       "position_note": "Text: two days after the debate the army was assembled on the Pelennor; at the trumpets it wheeled and went off eastward down the great road to the Causeway while Merry watched. Placed on the field east of the Great Gate.",
@@ -2276,8 +2276,8 @@
       "kind": "bridge",
       "rank": 7,
       "coords": [
-        1.21436,
-        -3.32951
+        1.30289,
+        -3.30165
       ],
       "positioning": "inferred",
       "position_note": "Text: before noon the army came to Osgiliath where workers were strengthening the ferries and boat-bridges the enemy had made and in part destroyed when they fled. Placed at the river crossing already marked at Osgiliath.",
@@ -2297,8 +2297,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.21786,
-        -3.32733
+        1.3066,
+        -3.29986
       ],
       "positioning": "inferred",
       "position_note": "Text: others on the eastern side across the River were throwing up hasty works of defence. Placed east of the river at Osgiliath.",
@@ -2318,8 +2318,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.25647,
-        -3.31656
+        1.34601,
+        -3.29329
       ],
       "positioning": "inferred",
       "position_note": "Text: the vanguard passed through the ruins of Old Gondor, over the River and up the long straight road toward Minas Morgul, and five miles beyond Osgiliath halted. The bearing is that of the straight line from Osgiliath to the Cross-roads, since the road ran straight toward the Tower of the Moon.",
@@ -2339,8 +2339,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.46781,
-        -3.25705
+        1.57257,
+        -3.24677
       ],
       "positioning": "text-derived",
       "position_note": "Text: Aragorn set trumpeters at each of the four roads that ran into the ring of trees and heralds proclaimed the return of the Lords of Gondor; the orc-head was cast down and the old king's head set back, still crowned with white and golden flowers. Same ring as the existing Cross-roads.",
@@ -2361,8 +2361,8 @@
       "kind": "camp",
       "rank": 8,
       "coords": [
-        1.47131,
-        -3.25968
+        1.57589,
+        -3.24884
       ],
       "positioning": "inferred",
       "position_note": "Text: a strong guard of archers who knew the ways of Ithilien was set to lie hid in the woods and slopes about the meeting of the ways, against force coming over the Morgul Pass or up from the South. Placed beside the Cross-roads.",
@@ -2382,8 +2382,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.4905,
-        -3.2573
+        1.59748,
+        -3.24472
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf and Aragorn rode with the vanguard to the entrance of Morgul Vale and looked on the evil city. Placed at the vale's western mouth, east of the Cross-roads.",
@@ -2403,8 +2403,8 @@
       "kind": "field",
       "rank": 8,
       "coords": [
-        1.5,
-        -3.2548
+        1.60847,
+        -3.24148
       ],
       "positioning": "inferred",
       "position_note": "Text: they broke the evil bridge and set red flames in the noisome fields and departed. Placed in the vale near the broken bridge.",
@@ -2424,8 +2424,8 @@
       "kind": "battlefield",
       "rank": 7,
       "coords": [
-        1.36529,
-        -2.83484
+        1.50471,
+        -2.87491
       ],
       "positioning": "text-derived",
       "position_note": "Text: near the end of the second day's march north from the Cross-roads, a force of Orcs and Easterlings ambushed the leading companies where Faramir had waylaid the Haradrim, the road in a deep cutting through an out-thrust of the eastward hills; horsemen went wide westward and trapped them. Placed beside the existing Slope of the Southron ambush.",
@@ -2445,8 +2445,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.59573,
-        -2.53944
+        1.71303,
+        -2.57602
       ],
       "positioning": "inferred",
       "position_note": "Text: on the fourth day from the Cross-roads they came to the end of the living lands and began to pass into the desolation before the Pass of Cirith Gorgor, seeing the marshes and desert stretching north and west to the Emyn Muil. Placed southwest of the Desolation, on the line of the road.",
@@ -2466,8 +2466,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.56769,
-        -2.46585
+        1.67316,
+        -2.50755
       ],
       "positioning": "inferred",
       "position_note": "Text: at nightfall of the fifth day from Morgul Vale they made their last camp and set fires of dead wood and heath; wolves howled and smokes rose out of the earth. In the morning they approached the Morannon from the northwest. Placed some miles northwest of the Slag-mounds.",
@@ -2487,8 +2487,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.58521,
-        -2.51842
+        1.69918,
+        -2.55688
       ],
       "positioning": "inferred",
       "position_note": "Text: in their last march the Captains turned away from the old road as it bent east, avoiding the lurking hills, and so approached the Morannon from the northwest. The distance and side are not given; this is a guess on the line between the end of the living lands and the mounds.",
@@ -2508,8 +2508,8 @@
       "kind": "hill",
       "rank": 8,
       "coords": [
-        1.6115,
-        -2.46147
+        1.71373,
+        -2.49527
       ],
       "positioning": "inferred",
       "position_note": "Text: in the morning the first of the great heaps and hills of slag lay north amid their noisome pits, while south and near loomed Cirith Gorgor. Placed north of the Captains' mounds.",
@@ -2529,8 +2529,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        1.6115,
-        -2.48074
+        1.71727,
+        -2.51458
       ],
       "positioning": "inferred",
       "position_note": "Text: the host was drawn up on two great hills of blasted stone and earth piled by orcs; on one hill stood Aragorn and Gandalf with the banner of the Tree and Stars, on the other hard by the banners of Rohan and Dol Amroth. Sons of Elrond and the Dunedain held the left of the front, Imrahil the right; facing east, left is north, so this hill is placed north of the other.",
@@ -2550,8 +2550,8 @@
       "kind": "hill",
       "rank": 7,
       "coords": [
-        1.6115,
-        -2.486
+        1.71824,
+        -2.51985
       ],
       "positioning": "inferred",
       "position_note": "Text: upon the other hill hard by stood the banners of Rohan and Dol Amroth, White Horse and Silver Swan. Placed south of the Tree-and-Stars hill, because Imrahil's men held the right (south) of the front.",
@@ -2571,8 +2571,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.62596,
-        -2.48599
+        1.73192,
+        -2.51752
       ],
       "positioning": "inferred",
       "position_note": "Text: the Captains rode forth toward the Black Gate with guard, banner, heralds and trumpeters, and came within cry of the Morannon; the Mouth of Sauron halted a few paces before them. Before the hills lay a mire like a moat. Placed between the mounds and the Gate.",
@@ -2608,16 +2608,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.21436,
-              -3.32864
+              1.303,
+              -3.30079
             ],
             [
-              1.19,
-              -3.3385
+              1.27798,
+              -3.30804
             ],
             [
-              1.16378,
-              -3.34934
+              1.2512,
+              -3.31599
             ]
           ]
         }
@@ -2641,16 +2641,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.01261,
-              -3.489
+              1.0797,
+              -3.43596
             ],
             [
-              1.04061,
-              -3.46
+              1.11316,
+              -3.41139
             ],
             [
-              1.08061,
-              -3.428
+              1.13602,
+              -3.3982
+            ],
+            [
+              1.15888,
+              -3.38489
             ]
           ]
         }
@@ -2674,28 +2678,28 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.74315,
-              -2.09106
+              -1.76331,
+              -2.1194
             ],
             [
-              -1.7285,
-              -2.0865
+              -1.75137,
+              -2.11186
             ],
             [
-              -1.7135,
-              -2.083
+              -1.73881,
+              -2.10523
             ],
             [
-              -1.6975,
-              -2.0838
+              -1.72416,
+              -2.10252
             ],
             [
-              -1.6955,
-              -2.0958
+              -1.71907,
+              -2.11372
             ],
             [
-              -1.6975,
-              -2.1065
+              -1.71793,
+              -2.12451
             ]
           ]
         }
@@ -2720,20 +2724,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.02825,
-              -2.593
+              -1.06149,
+              -2.70358
             ],
             [
-              -1.03054,
-              -2.61919
+              -1.06128,
+              -2.73035
             ],
             [
-              -1.03738,
-              -2.64477
+              -1.06476,
+              -2.75656
             ],
             [
-              -1.04866,
-              -2.66917
+              -1.07251,
+              -2.78162
             ]
           ]
         }
@@ -2757,16 +2761,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.04866,
-              -2.66917
+              -1.07251,
+              -2.78162
             ],
             [
-              -1.05489,
-              -2.67956
+              -1.07714,
+              -2.79231
             ],
             [
-              -1.06322,
-              -2.70661
+              -1.08189,
+              -2.8202
             ]
           ]
         }
@@ -2790,20 +2794,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.0782,
-              -2.7553
+              -1.09047,
+              -2.87057
             ],
             [
-              -1.09069,
-              -2.79588
+              -1.09768,
+              -2.91271
             ],
             [
-              -1.10318,
-              -2.83645
+              -1.10795,
+              -2.95393
             ],
             [
-              -1.1115,
-              -2.8635
+              -1.11511,
+              -2.98136
             ]
           ]
         }
@@ -2827,20 +2831,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.09405,
-              -2.5415
+              -1.124,
+              -2.64995
             ],
             [
-              -1.08529,
-              -2.545
+              -1.11576,
+              -2.65372
             ],
             [
-              -1.07652,
-              -2.54763
+              -1.10753,
+              -2.65659
             ],
             [
-              -1.06426,
-              -2.54675
+              -1.09616,
+              -2.65594
             ]
           ]
         }
@@ -2864,28 +2868,36 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.06855,
-              -2.56847
+              -1.09951,
+              -2.67806
             ],
             [
-              -1.07,
-              -2.5585
+              -1.10115,
+              -2.66784
             ],
             [
-              -1.065,
-              -2.558
+              -1.09652,
+              -2.66742
             ],
             [
-              -1.0608,
-              -2.5158
+              -1.09385,
+              -2.62441
             ],
             [
-              -0.98,
-              -2.49
+              -1.05655,
+              -2.61241
             ],
             [
-              -0.925,
-              -2.47047
+              -1.01895,
+              -2.59585
+            ],
+            [
+              -0.99318,
+              -2.5803
+            ],
+            [
+              -0.96738,
+              -2.56475
             ]
           ]
         }
@@ -2909,32 +2921,104 @@
           "type": "LineString",
           "coordinates": [
             [
-              -0.92521,
-              -2.47047
+              -0.96758,
+              -2.56479
             ],
             [
-              -0.78,
-              -2.42
+              -0.93345,
+              -2.54452
             ],
             [
-              -0.62341,
-              -2.38165
+              -0.89925,
+              -2.52423
             ],
             [
-              -0.52,
-              -2.4378
+              -0.86499,
+              -2.50392
             ],
             [
-              -0.415,
-              -2.494
+              -0.83068,
+              -2.48597
             ],
             [
-              -0.25,
-              -2.65
+              -0.7937,
+              -2.47286
             ],
             [
-              -0.102,
-              -2.841
+              -0.75681,
+              -2.45986
+            ],
+            [
+              -0.71905,
+              -2.44679
+            ],
+            [
+              -0.68117,
+              -2.4337
+            ],
+            [
+              -0.64963,
+              -2.4494
+            ],
+            [
+              -0.61489,
+              -2.46383
+            ],
+            [
+              -0.58005,
+              -2.47807
+            ],
+            [
+              -0.54459,
+              -2.49208
+            ],
+            [
+              -0.50904,
+              -2.5059
+            ],
+            [
+              -0.47339,
+              -2.51953
+            ],
+            [
+              -0.43833,
+              -2.5446
+            ],
+            [
+              -0.4026,
+              -2.56891
+            ],
+            [
+              -0.36677,
+              -2.59284
+            ],
+            [
+              -0.33005,
+              -2.61616
+            ],
+            [
+              -0.29283,
+              -2.63893
+            ],
+            [
+              -0.25851,
+              -2.66829
+            ],
+            [
+              -0.22378,
+              -2.69751
+            ],
+            [
+              -0.18803,
+              -2.72698
+            ],
+            [
+              -0.15229,
+              -2.75606
+            ],
+            [
+              -0.11697,
+              -2.78452
             ]
           ]
         }
@@ -2958,152 +3042,152 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.08461,
-              -3.41738
+              1.16506,
+              -3.37503
             ],
             [
-              1.08571,
-              -3.41748
+              1.16611,
+              -3.37524
             ],
             [
-              1.08677,
-              -3.41776
+              1.16707,
+              -3.37562
             ],
             [
-              1.08776,
-              -3.41823
+              1.16793,
+              -3.37618
             ],
             [
-              1.08867,
-              -3.41886
+              1.16867,
+              -3.37689
             ],
             [
-              1.08944,
-              -3.41963
+              1.16925,
+              -3.37771
             ],
             [
-              1.09007,
-              -3.42054
+              1.16966,
+              -3.37866
             ],
             [
-              1.09054,
-              -3.42153
+              1.1699,
+              -3.37967
             ],
             [
-              1.09082,
-              -3.42259
+              1.16994,
+              -3.38073
             ],
             [
-              1.09092,
-              -3.42369
+              1.1698,
+              -3.38181
             ],
             [
-              1.09082,
-              -3.42479
+              1.16946,
+              -3.38287
             ],
             [
-              1.09054,
-              -3.42585
+              1.16896,
+              -3.38387
             ],
             [
-              1.09007,
-              -3.42684
+              1.16829,
+              -3.38478
             ],
             [
-              1.08944,
-              -3.42775
+              1.16748,
+              -3.38559
             ],
             [
-              1.08867,
-              -3.42852
+              1.16657,
+              -3.38626
             ],
             [
-              1.08776,
-              -3.42915
+              1.16555,
+              -3.38677
             ],
             [
-              1.08677,
-              -3.42962
+              1.16449,
+              -3.38712
             ],
             [
-              1.08571,
-              -3.4299
+              1.1634,
+              -3.38728
             ],
             [
-              1.08461,
-              -3.43
+              1.16231,
+              -3.38726
             ],
             [
-              1.08351,
-              -3.4299
+              1.16127,
+              -3.38704
             ],
             [
-              1.08245,
-              -3.42962
+              1.1603,
+              -3.38666
             ],
             [
-              1.08146,
-              -3.42915
+              1.15945,
+              -3.3861
             ],
             [
-              1.08055,
-              -3.42852
+              1.15871,
+              -3.38539
             ],
             [
-              1.07978,
-              -3.42775
+              1.15813,
+              -3.38456
             ],
             [
-              1.07915,
-              -3.42684
+              1.15772,
+              -3.38362
             ],
             [
-              1.07868,
-              -3.42585
+              1.15748,
+              -3.38261
             ],
             [
-              1.0784,
-              -3.42479
+              1.15744,
+              -3.38155
             ],
             [
-              1.0783,
-              -3.42369
+              1.15758,
+              -3.38048
             ],
             [
-              1.0784,
-              -3.42259
+              1.15792,
+              -3.37942
             ],
             [
-              1.07868,
-              -3.42153
+              1.15842,
+              -3.37843
             ],
             [
-              1.07915,
-              -3.42054
+              1.15909,
+              -3.37752
             ],
             [
-              1.07978,
-              -3.41963
+              1.1599,
+              -3.3767
             ],
             [
-              1.08055,
-              -3.41886
+              1.16081,
+              -3.37604
             ],
             [
-              1.08146,
-              -3.41823
+              1.16183,
+              -3.37552
             ],
             [
-              1.08245,
-              -3.41776
+              1.16289,
+              -3.37517
             ],
             [
-              1.08351,
-              -3.41748
+              1.16398,
+              -3.37501
             ],
             [
-              1.08461,
-              -3.41738
+              1.16506,
+              -3.37503
             ]
           ]
         }
@@ -3127,36 +3211,36 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.90165,
-              -3.19866
+              1.00777,
+              -3.12935
             ],
             [
-              0.92794,
-              -3.20479
+              1.03355,
+              -3.14011
             ],
             [
-              0.95422,
-              -3.19603
+              1.06057,
+              -3.13642
             ],
             [
-              0.98489,
-              -3.20041
+              1.09089,
+              -3.1462
             ],
             [
-              0.98787,
-              -3.18636
+              1.09512,
+              -3.13327
             ],
             [
-              1.01416,
-              -3.18286
+              1.12168,
+              -3.13381
             ],
             [
-              1.03466,
-              -3.18106
+              1.14223,
+              -3.13456
             ],
             [
-              1.06094,
-              -3.18106
+              1.16834,
+              -3.13774
             ]
           ]
         }
@@ -3180,56 +3264,56 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.07892,
-              -3.4204
+              1.1589,
+              -3.37736
             ],
             [
-              1.07814,
-              -3.42255
+              1.15767,
+              -3.37936
             ],
             [
-              1.07814,
-              -3.42483
+              1.15718,
+              -3.38156
             ],
             [
-              1.07892,
-              -3.42698
+              1.15746,
+              -3.38373
             ],
             [
-              1.08039,
-              -3.42872
+              1.15851,
+              -3.38557
             ],
             [
-              1.08236,
-              -3.42987
+              1.16016,
+              -3.38689
             ],
             [
-              1.08461,
-              -3.43026
+              1.16226,
+              -3.38751
             ],
             [
-              1.08686,
-              -3.42987
+              1.16452,
+              -3.38737
             ],
             [
-              1.08883,
-              -3.42872
+              1.16668,
+              -3.38647
             ],
             [
-              1.0903,
-              -3.42698
+              1.16848,
+              -3.38494
             ],
             [
-              1.09108,
-              -3.42483
+              1.1697,
+              -3.38293
             ],
             [
-              1.09108,
-              -3.42255
+              1.1702,
+              -3.38072
             ],
             [
-              1.0903,
-              -3.4204
+              1.16991,
+              -3.37855
             ]
           ]
         }

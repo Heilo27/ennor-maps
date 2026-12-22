@@ -22,7 +22,7 @@ const pitchAfterFlatten = me.map.getPitch();
 me.earth.toggleTilt();
 await settle(4000);
 const pitchAfterTilt = me.map.getPitch();
-me.map.jumpTo({ center: [-1.1455, -0.546], zoom: 10.2, pitch: 62, bearing: 20 });
+me.map.jumpTo({ center: [-1.2367, -0.7256], zoom: 10.2, pitch: 62, bearing: 20 });
 await settle(8000);
 const gl = me.map.getCanvas();
 return JSON.stringify({

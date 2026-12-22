@@ -7,8 +7,8 @@
    "kind": "gate",
    "rank": 5,
    "coords": [
-    1.63078,
-    -2.48687
+    1.73664,
+    -2.51763
    ],
    "positioning": "canon-map",
    "summary": "A stone rampart across the mouth of the pass of Cirith Gorgor, from cliff to cliff, with a single gate of iron. Its two vast iron doors stood under a frowning arch, between two fortified towers.",
@@ -52,8 +52,8 @@
    "kind": "tower",
    "rank": 6,
    "coords": [
-    1.63078,
-    -2.47986
+    1.73535,
+    -2.51061
    ],
    "positioning": "inferred",
    "summary": "One of the Towers of the Teeth, the fortified towers flanking the Black Gate.",
@@ -76,8 +76,8 @@
    "kind": "tower",
    "rank": 6,
    "coords": [
-    1.63078,
-    -2.49388
+    1.73794,
+    -2.52466
    ],
    "positioning": "inferred",
    "summary": "The other Tower of the Teeth, standing on the opposite side of the Gate from Narchost.",
@@ -100,8 +100,8 @@
    "kind": "pass",
    "rank": 4,
    "coords": [
-    1.64392,
-    -2.48687
+    1.74908,
+    -2.51553
    ],
    "positioning": "inferred",
    "summary": "The Haunted Pass between the Ered Lithui and the Ephel Dúath, closed at its mouth by the Black Gate.",
@@ -127,8 +127,8 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    1.6115,
-    -2.48337
+    1.71775,
+    -2.51722
    ],
    "positioning": "inferred",
    "summary": "Two great hills of blasted stone and earth that orcs had piled before the Gate, on which the Captains of the West drew up their host.",
@@ -151,8 +151,8 @@
    "kind": "battlefield",
    "rank": 5,
    "coords": [
-    1.62027,
-    -2.48687
+    1.7267,
+    -2.51932
    ],
    "positioning": "inferred",
    "summary": "The ground before the Black Gate where the last host of the West stood ringed on two hills against Sauron's armies.",
@@ -184,8 +184,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.6297,
-    -2.49407
+    1.73695,
+    -2.52502
    ],
    "positioning": "text-derived",
    "summary": "A hollow delved in the side of a low hill, at some little height above a long trench-like valley, where Frodo and Sam lay hidden while watching the Black Gate and deciding what to do.",
@@ -203,8 +203,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    1.60449,
-    -2.48687
+    1.71176,
+    -2.52185
    ],
    "positioning": "inferred",
    "summary": "The desolation that lay before the gates of the Pass of Cirith Gorgor, with heaps and hills of slag north amid noisome pits.",
@@ -230,8 +230,8 @@
    "kind": "bridge",
    "rank": 6,
    "coords": [
-    1.51728,
-    -3.25034
+    1.62849,
+    -3.23565
    ],
    "positioning": "inferred",
    "summary": "The white bridge by which the Morgul road crosses the Morgulduin, the polluted stream flowing from the Valley of the Wraiths, before climbing to the city gate. Pale luminous flowers with a sickening charnel-smell grew by the stream.",
@@ -250,8 +250,8 @@
    "kind": "city",
    "rank": 3,
    "coords": [
-    1.52476,
-    -3.25705
+    1.63522,
+    -3.24105
    ],
    "positioning": "canon-map",
    "summary": "Once Minas Ithil, taken by the Nazgûl in TA 2002 and renamed. Its pale walls gave off a faint sickly light.",
@@ -287,8 +287,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    1.52476,
-    -3.25442
+    1.63582,
+    -3.23864
    ],
    "positioning": "text-derived",
    "summary": "The city's gate, a black mouth opening in the outer circle of the northward walls, later shaped like an open mouth with gleaming teeth.",
@@ -306,8 +306,8 @@
    "kind": "tower",
    "rank": 7,
    "coords": [
-    1.52739,
-    -3.25617
+    1.63831,
+    -3.23998
    ],
    "positioning": "inferred",
    "summary": "The city's high tower, whose topmost course revolved slowly, first one way and then another.",
@@ -325,8 +325,8 @@
    "kind": "valley",
    "rank": 4,
    "coords": [
-    1.49847,
-    -3.25705
+    1.6063,
+    -3.24369
    ],
    "positioning": "inferred",
    "summary": "The long-tilted valley of the Morgulduin below Minas Morgul, the Valley of the Wraiths (Imlad Morgul), with the Morgul road in it.",
@@ -349,8 +349,8 @@
    "kind": "stair",
    "rank": 6,
    "coords": [
-    1.52604,
-    -3.24421
+    1.63954,
+    -3.22914
    ],
    "positioning": "inferred",
    "summary": "The first of the Stairs of Cirith Ungol, cut into the mountain between walls almost as steep as a ladder and ending in a dark sloping passage, on the north side of the valley opposite Minas Morgul.",
@@ -369,8 +369,8 @@
    "kind": "stair",
    "rank": 6,
    "coords": [
-    1.58274,
-    -3.23889
+    1.70355,
+    -3.21856
    ],
    "positioning": "inferred",
    "summary": "The much longer second stair, where the cliff-face sloped backwards and the path wound to and fro across it like a snake; it ends in a lesser cleft rather than at the Cleft itself.",
@@ -388,8 +388,8 @@
    "kind": "pass",
    "rank": 6,
    "coords": [
-    1.67431,
-    -3.2303
+    1.80174,
+    -3.21253
    ],
    "positioning": "text-derived",
    "summary": "The notch in the ridge reached by a long flight of broad shallow steps, a couple of hundred yards or less beyond the mouth of the tunnel of Torech Ungol, with the orc-tower right above it.",
@@ -412,8 +412,8 @@
    "kind": "cave",
    "rank": 6,
    "coords": [
-    1.65599,
-    -3.23202
+    1.78233,
+    -3.21324
    ],
    "positioning": "inferred",
    "summary": "Torech Ungol, Shelob's Lair, a foul cave opening at the foot of a great grey wall about a mile up a ravine; its tunnel is high and wide with a smooth floor and climbs at a stiff slope.",
@@ -448,8 +448,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    1.66472,
-    -3.2312
+    1.79157,
+    -3.2129
    ],
    "positioning": "inferred",
    "summary": "Passages that the hobbits climbed through, whose outlet was blocked by a vast web of Shelob's making; the orcs had side-passages of their own and a stone door in the orc-passage.",
@@ -472,8 +472,8 @@
    "kind": "tower",
    "rank": 5,
    "coords": [
-    1.67555,
-    -3.22906
+    1.80336,
+    -3.21144
    ],
    "positioning": "canon-map",
    "summary": "Orc-guarded tower at the head of the pass, built by Men of Westernesse after the Last Alliance as an eastern outpost of Ithilien; treachery yielded it to the Lord of the Ringwraiths, and Sauron found it useful.",
@@ -498,8 +498,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    1.6771,
-    -3.23061
+    1.80454,
+    -3.21296
    ],
    "positioning": "text-derived",
    "summary": "The tower gate on the near south-eastern side, opening on the broad road, flanked by two Watchers sitting upon thrones, each with three joined bodies and three vulture-faced heads, carved from huge blocks of stone.",
@@ -525,8 +525,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.67418,
-    -3.22827
+    1.80216,
+    -3.21064
    ],
    "positioning": "inferred",
    "summary": "The tower's lower gate on the mountain side, with brazen doors; orc-passages and tunnels lead from it back to Shelob's tunnel.",
@@ -549,8 +549,8 @@
    "kind": "hall",
    "rank": 8,
    "coords": [
-    1.67555,
-    -3.22862
+    1.80348,
+    -3.21103
    ],
    "positioning": "inferred",
    "summary": "The topmost chamber in the tower where Frodo was imprisoned, a large round chamber reached by a ladder to a trap-door in the roof of the passage, with a red lamp and a west-facing window-slit.",
@@ -568,8 +568,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    1.7106,
-    -3.2203
+    1.84208,
+    -3.20493
    ],
    "positioning": "inferred",
    "summary": "The inner ridge of Mordor, a sharp barrier beyond the Ephel Dúath with a dark trench between the two.",
@@ -588,8 +588,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    1.67678,
-    -3.22275
+    1.80636,
+    -3.20563
    ],
    "positioning": "inferred",
    "summary": "A cleft in the cliff, so narrow it looked axe-cloven, where a trickle of water crossed the orc-path beside the valley; Sam found it and the hobbits drank.",
@@ -608,8 +608,8 @@
    "kind": "pool",
    "rank": 8,
    "coords": [
-    2.0133,
-    -2.8482
+    2.16643,
+    -2.88814
    ],
    "positioning": "inferred",
    "summary": "A cistern on the orc-road to the Dark Tower, one of several built at long intervals for troops sent in haste through the waterless regions. Sam found stale water in one, muddied by the orcs, a day before the hobbits' last halt.",
@@ -631,8 +631,8 @@
    "kind": "valley",
    "rank": 4,
    "coords": [
-    1.64948,
-    -2.66511
+    1.78406,
+    -2.69049
    ],
    "positioning": "canon-map",
    "summary": "The deep dale behind the Morannon, with tunnels and deep armouries made for the defence of the Black Gate, and many orc-holds clustered about it.",
@@ -657,8 +657,8 @@
    "kind": "fortress",
    "rank": 6,
    "coords": [
-    1.5877,
-    -2.7245
+    1.73062,
+    -2.75603
    ],
    "positioning": "text-derived",
    "summary": "The old castle of Durthang, now one of the many orc-holds clustered about the dale of Udûn, high up in the angle where the western spur branched away from the main range.",
@@ -684,8 +684,8 @@
    "kind": "fortress",
    "rank": 5,
    "coords": [
-    1.76227,
-    -2.73977
+    1.90563,
+    -2.74722
    ],
    "positioning": "canon-map",
    "summary": "Carach Angren, the Isenmouthe: a narrow gap between a spur of the Ephel Dúath and an arm of the Ered Lithui, closed by an earth-wall and a deep trench crossed by a single bridge, with forts and towers on the spurs and a gate at the bridge-end. Beyond it lies Udûn.",
@@ -705,8 +705,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    1.69277,
-    -2.74241
+    1.83721,
+    -2.75896
    ],
    "positioning": "text-derived",
    "summary": "The halt, some twelve miles along the orc-road from the point where the hobbits joined it, where the orc column came up behind them and swept them into its ranks.",
@@ -725,8 +725,8 @@
    "kind": "region",
    "rank": 3,
    "coords": [
-    2.30873,
-    -3.15162
+    2.42973,
+    -3.24019
    ],
    "positioning": "canon-map",
    "summary": "The valley or inner plain of Mordor, a land of pits, ash and slag; the mournful plains of Lithlad and of Gorgoroth.",
@@ -756,8 +756,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.26492,
-    -3.12533
+    2.39179,
+    -3.21114
    ],
    "positioning": "inferred",
    "summary": "Fumes in hollows, fissures and smokes across the plain, and at the start of the next chapter ground pocked with great holes, rimmed with ridges of broken rock and broad fissures.",
@@ -779,8 +779,8 @@
    "kind": "fortress",
    "rank": 2,
    "coords": [
-    2.27514,
-    -2.95392
+    2.42059,
+    -3.03822
    ],
    "positioning": "canon-map",
    "summary": "Sauron's Dark Tower, reared upon a long spur of the Ashen Mountains (Ered Lithui) thrust down from the north.",
@@ -809,8 +809,8 @@
    "kind": "peak",
    "rank": 2,
    "coords": [
-    2.11,
-    -3.032
+    2.25881,
+    -3.09522
    ],
    "positioning": "canon-map",
    "summary": "The volcanic mountain of Mordor, standing in Gorgoroth.",
@@ -837,8 +837,8 @@
    "kind": "cave",
    "rank": 4,
    "coords": [
-    2.11792,
-    -3.02825
+    2.26703,
+    -3.09328
    ],
    "positioning": "text-derived",
    "summary": "The Chambers of Fire, a door on the mountain side leading to the Crack of Doom.",
@@ -856,8 +856,8 @@
    "kind": "cave",
    "rank": 3,
    "coords": [
-    2.11175,
-    -3.032
+    2.2605,
+    -3.09561
    ],
    "positioning": "inferred",
    "summary": "The Crack of Doom (also the Cracks of Doom or the Fire of Doom), the fiery chasm where the Ring was cast and unmade.",
@@ -885,8 +885,8 @@
    "kind": "hill",
    "rank": 8,
    "coords": [
-    2.12314,
-    -3.032
+    2.27143,
+    -3.09815
    ],
    "positioning": "inferred",
    "summary": "A low ashen hill piled at the Mountain's foot, where Frodo and Sam fled down the winding road; it became an island in the fire until Gwaihir found them.",
@@ -908,8 +908,8 @@
    "kind": "region",
    "rank": 5,
    "coords": [
-    2.30873,
-    -3.18667
+    2.42399,
+    -3.27544
    ],
    "positioning": "inferred",
    "summary": "A plain named with Gorgoroth as the mournful plains of Lithlad and of Gorgoroth.",
@@ -927,8 +927,8 @@
    "kind": "region",
    "rank": 4,
    "coords": [
-    2.60066,
-    -4.08498
+    2.56785,
+    -4.1385
    ],
    "positioning": "inferred",
    "summary": "The great slave-worked fields away south in the wide realm of Mordor, beyond the fumes of the Mountain by the dark sad waters of Lake Núrnen.",
@@ -951,8 +951,8 @@
    "kind": "lake",
    "rank": 4,
    "coords": [
-    3.59689,
-    -4.0701
+    3.59332,
+    -4.10851
    ],
    "positioning": "canon-map",
    "summary": "The dark sad inland sea of Núrnen in the south of Mordor, by whose shores lay the slave-worked fields.",
@@ -978,8 +978,8 @@
    "kind": "pass",
    "rank": 5,
    "coords": [
-    1.6685,
-    -3.2338
+    1.79477,
+    -3.2155
    ],
    "positioning": "inferred",
    "summary": "The high pass above the Stairs, whose name is usually glossed as the Pass of the Spider, closed at its head by the orc tower.",
@@ -1005,8 +1005,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    1.76227,
-    -2.73714
+    1.90521,
+    -2.74464
    ],
    "positioning": "text-derived",
    "summary": "The gate at the bridge-end of the Isenmouthe, the entrance to Udûn.",
@@ -1024,8 +1024,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    1.6776,
-    -3.21
+    1.81071,
+    -3.1938
    ],
    "positioning": "inferred",
    "summary": "The black trough or great ravine between the Ephel Dúath and the Morgai that the hobbits descended into, sloping up gently northward, with a dry stream-bed along its bottom.",
@@ -1043,8 +1043,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.67506,
-    -3.24422
+    1.7987,
+    -3.22552
    ],
    "positioning": "inferred",
    "summary": "The way-meeting where the cutting from the Tower road joins the Morgul-road; a short way beyond it a flying bridge of stone crosses the chasm into the Morgai, and the road continues through a jagged rift to Gorgoroth and Barad-dûr.",
@@ -1066,8 +1066,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.10665,
-    -3.01302
+    2.25864,
+    -3.07574
    ],
    "positioning": "text-derived",
    "summary": "The foot of the mountain where Sauron's Road ended and the climbing path began.",
@@ -1085,8 +1085,8 @@
    "kind": "bridge",
    "rank": 7,
    "coords": [
-    1.67853,
-    -3.24465
+    1.80216,
+    -3.22609
    ],
    "positioning": "text-derived",
    "position_note": "RK VI.2: \"A short way beyond the way-meeting, after another steep incline, a flying bridge of stone leapt over the chasm\". Placed 0.4 mi along the base Morgul road beyond the way-meeting.",
@@ -1105,8 +1105,8 @@
    "kind": "fortress",
    "rank": 8,
    "coords": [
-    1.67328,
-    -3.1877
+    1.8104,
+    -3.1731
    ],
    "positioning": "inferred",
    "position_note": "RK VI.2: \"After a mile or more they saw, huddled in a hollow at the cliff's foot, the orc-hold\". Placed on the west side of the trough about 4 mi north of the gully, a mile beyond the ravine the hobbits climbed; the miles are a judgment.",
@@ -1125,8 +1125,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    1.68904,
-    -3.19646
+    1.82577,
+    -3.18175
    ],
    "positioning": "text-derived",
    "position_note": "RK VI.2: \"Barely a mile out into the plain it clustered like some huge nest of insects\". Placed 1 mi east of the point on the Morgai crest above the ravine the hobbits climbed.",
@@ -1144,8 +1144,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.27426,
-    -2.95392
+    2.41976,
+    -3.03819
    ],
    "positioning": "inferred",
    "position_note": "RK VI.3: \"a dark entrance that gazed back east straight to the Window of the Eye in Sauron's shadow-mantled fortress.\" Placed 0.1 mi west of the Barad-dûr point, on its mountain-facing side.",
@@ -1163,8 +1163,8 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    2.27076,
-    -2.95392
+    2.41645,
+    -3.03808
    ],
    "positioning": "inferred",
    "position_note": "RK VI.3: \"Out from the Dark Tower's huge western gate it came over a deep abyss by a vast bridge of iron\". Placed 0.3 mi west of the western gate; its length is not stated.",
@@ -1182,8 +1182,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.1496,
-    -3.01327
+    2.29995,
+    -3.08555
    ],
    "positioning": "text-derived",
    "position_note": "RK VI.3: \"passing into the plain it ran for a league between two smoking chasms, and so reached a long sloping causeway\". The league (3 mi) is measured back from the causeway; placed at its midpoint on the line to Barad-dûr.",
@@ -1201,8 +1201,8 @@
    "kind": "marsh",
    "rank": 7,
    "coords": [
-    1.61668,
-    -2.48428
+    1.72282,
+    -2.5173
    ],
    "positioning": "inferred",
    "position_note": "RK V.10: \"Before them towards Mordor lay like a moat a great mire of reeking mud and foul-smelling pools.\" Placed 0.6 mi east of the slag-mounds, between them and the Gate.",
@@ -1220,8 +1220,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.5877,
-    -2.7464
+    1.73314,
+    -2.77677
    ],
    "positioning": "text-derived",
    "position_note": "RK VI.2: \"only a mile or two from where the hobbits lay it turned east\", at \"the point where it swung east towards the Isenmouthe twenty miles away\". Placed 20 mi west of the Isenmouthe and 2.5 mi south of Durthang.",
@@ -1239,8 +1239,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.76227,
-    -2.73828
+    1.90539,
+    -2.74576
    ],
    "positioning": "inferred",
    "position_note": "RK VI.2: \"Some way in front of it, before the gate at the bridge-end, the road from the west converged with others coming from the south\". Placed about a furlong south of the wall, in the plain.",
@@ -1258,8 +1258,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    1.76217,
-    -2.73828
+    1.90529,
+    -2.74577
    ],
    "positioning": "text-derived",
    "position_note": "RK VI.3: Sam feared the watchful eyes \"on the wall of the Isenmouthe, no more than a furlong away northward\". Placed one furlong south of the wall, 20 yards off the road-meeting.",
@@ -1299,20 +1299,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.485,
-       -3.253
+       1.59233,
+       -3.24133
       ],
       [
-       1.505,
-       -3.246
+       1.61589,
+       -3.2329
       ],
       [
-       1.51728,
-       -3.25034
+       1.62849,
+       -3.23565
       ],
       [
-       1.52476,
-       -3.25442
+       1.63582,
+       -3.23864
       ]
      ]
     }
@@ -1337,16 +1337,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.52604,
-       -3.24421
+       1.63954,
+       -3.22914
       ],
       [
-       1.58274,
-       -3.23889
+       1.67151,
+       -3.22385
       ],
       [
-       1.59147,
-       -3.23807
+       1.70355,
+       -3.21856
+      ],
+      [
+       1.71343,
+       -3.21693
       ]
      ]
     }
@@ -1372,24 +1376,24 @@
      "coordinates": [
       [
        [
-        1.6738,
-        -3.23081
+        1.80107,
+        -3.21298
        ],
        [
-        1.6773,
-        -3.23081
+        1.80469,
+        -3.21315
        ],
        [
-        1.6773,
-        -3.22731
+        1.80565,
+        -3.2099
        ],
        [
-        1.6738,
-        -3.22731
+        1.80203,
+        -3.20973
        ],
        [
-        1.6738,
-        -3.23081
+        1.80107,
+        -3.21298
        ]
       ]
      ]
@@ -1415,32 +1419,64 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.6771,
-       -3.23061
+       1.80454,
+       -3.21296
       ],
       [
-       1.67506,
-       -3.24422
+       1.7987,
+       -3.22552
       ],
       [
-       1.67853,
-       -3.24465
+       1.80216,
+       -3.22609
       ],
       [
-       1.67678,
-       -3.22275
+       1.80636,
+       -3.20563
       ],
       [
-       1.68028,
-       -3.19646
+       1.81665,
+       -3.18138
       ],
       [
-       1.67328,
-       -3.1877
+       1.8104,
+       -3.1731
       ],
       [
-       1.5877,
-       -2.7464
+       1.80629,
+       -3.12827
+      ],
+      [
+       1.80221,
+       -3.08383
+      ],
+      [
+       1.79815,
+       -3.03978
+      ],
+      [
+       1.79288,
+       -2.996
+      ],
+      [
+       1.78179,
+       -2.95197
+      ],
+      [
+       1.77083,
+       -2.90832
+      ],
+      [
+       1.76001,
+       -2.86503
+      ],
+      [
+       1.74876,
+       -2.82191
+      ],
+      [
+       1.73314,
+       -2.77677
       ]
      ]
     }
@@ -1465,24 +1501,44 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.5877,
-       -2.7464
+       1.73314,
+       -2.77677
       ],
       [
-       1.69277,
-       -2.74241
+       1.76815,
+       -2.77072
       ],
       [
-       1.76227,
-       -2.73828
+       1.80269,
+       -2.76485
       ],
       [
-       1.76227,
-       -2.73714
+       1.83721,
+       -2.75896
       ],
       [
-       1.64948,
-       -2.66511
+       1.87132,
+       -2.75238
+      ],
+      [
+       1.90539,
+       -2.74576
+      ],
+      [
+       1.90521,
+       -2.74464
+      ],
+      [
+       1.86436,
+       -2.72623
+      ],
+      [
+       1.82398,
+       -2.70818
+      ],
+      [
+       1.78406,
+       -2.69049
       ]
      ]
     }
@@ -1507,12 +1563,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.75789,
-       -2.73714
+       1.90087,
+       -2.74522
       ],
       [
-       1.76665,
-       -2.73714
+       1.90954,
+       -2.74406
       ]
      ]
     }
@@ -1537,20 +1593,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.27339,
-       -2.95392
+       2.41894,
+       -3.03816
       ],
       [
-       2.16148,
-       -3.00766
+       2.38424,
+       -3.05566
       ],
       [
-       2.13772,
-       -3.01889
+       2.3493,
+       -3.07277
       ],
       [
-       2.12584,
-       -3.02451
+       2.31233,
+       -3.08266
+      ],
+      [
+       2.28759,
+       -3.08845
+      ],
+      [
+       2.27525,
+       -3.09135
       ]
      ]
     }
@@ -1575,40 +1639,40 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.12584,
-       -3.02451
+       2.27525,
+       -3.09135
       ],
       [
-       2.12547,
-       -3.03754
+       2.27277,
+       -3.10413
       ],
       [
-       2.11655,
-       -3.04586
+       2.26287,
+       -3.11036
       ],
       [
-       2.1052,
-       -3.04541
+       2.25206,
+       -3.1074
       ],
       [
-       2.09812,
-       -3.03762
+       2.24651,
+       -3.09813
       ],
       [
-       2.09866,
-       -3.02794
+       2.24857,
+       -3.08869
       ],
       [
-       2.10532,
-       -3.0221
+       2.2559,
+       -3.08441
       ],
       [
-       2.11332,
-       -3.02272
+       2.2635,
+       -3.0868
       ],
       [
-       2.11792,
-       -3.02825
+       2.26703,
+       -3.09328
       ]
      ]
     }

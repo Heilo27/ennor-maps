@@ -8,8 +8,8 @@
       "kind": "cave",
       "rank": 7,
       "coords": [
-        -0.09014,
-        0.868
+        -0.12913,
+        0.81604
       ],
       "positioning": "inferred",
       "summary": "A dry cave not far round the next corner from where the company sheltered from the storm-giants' thunder-battle on the High Pass; in the night a crack opened in its back wall and goblins seized Bilbo, the dwarves and the ponies.",
@@ -33,8 +33,8 @@
       "kind": "gate",
       "rank": 6,
       "coords": [
-        -0.19239,
-        0.9328
+        -0.21762,
+        0.89399
       ],
       "positioning": "inferred",
       "summary": "The goblins' door on the western side of the mountains; they call it their 'Front Porch', where they found the dwarves sheltering. Their main gate once opened onto a different, easier pass.",
@@ -58,8 +58,8 @@
       "kind": "hall",
       "rank": 7,
       "coords": [
-        -0.167,
-        0.92688
+        -0.19449,
+        0.88517
       ],
       "positioning": "inferred",
       "summary": "A great cavern deep in Goblin-town, red-lit by torches, where the Great Goblin judged the captured dwarves and was killed by Gandalf's sword Glamdring.",
@@ -78,8 +78,8 @@
       "kind": "lake",
       "rank": 7,
       "coords": [
-        -0.1635,
-        0.92074
+        -0.19189,
+        0.87843
       ],
       "positioning": "inferred",
       "summary": "A cold underground lake deep below the goblin tunnels, where Gollum lived on an island; Bilbo, who had earlier found the ring on the tunnel floor, met Gollum here and won the riddle-game.",
@@ -99,8 +99,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        -0.0525,
-        0.875
+        -0.09312,
+        0.81934
       ],
       "positioning": "inferred",
       "summary": "The lower gate of the goblin tunnels, which the goblins called the back-door: a great stone door left ajar and pushed nearly shut by a goblin, with steps running down to a narrow valley. Bilbo squeezed through it, losing his buttons, while invisible.",
@@ -124,8 +124,8 @@
       "kind": "glade",
       "rank": 7,
       "coords": [
-        0.01,
-        0.835
+        -0.03916,
+        0.77157
       ],
       "positioning": "inferred",
       "summary": "A clearing in a pine wood, a meeting-place of the wolves, where they treed the company; Gandalf set the trees alight with burning pine-cones and the goblins fed a ring of fire round the trees before the eagles came.",
@@ -144,8 +144,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        0.2,
-        0.88
+        0.14528,
+        0.802
       ],
       "positioning": "inferred",
       "summary": "The eagles carried the company first to an eyrie and then set them on a wide shelf of rock on the mountain-side, reachable only by flying; the eagles brought rabbits, hares and a small sheep, and bore the company off next morning. The Lord of the Eagles sat on a lonely pinnacle at the mountains' eastern edge.",
@@ -165,8 +165,8 @@
       "kind": "stair",
       "rank": 7,
       "coords": [
-        0.39733,
-        0.786
+        0.32229,
+        0.6927
       ],
       "positioning": "inferred",
       "summary": "A well-worn path with many steps leads from the flat top of the Carrock down to the river, across which a ford of huge flat stones runs; a little cave with a pebbly floor lies at the foot of the steps near the end of the ford.",
@@ -185,8 +185,8 @@
       "kind": "ford",
       "rank": 5,
       "coords": [
-        0.37605,
-        0.665
+        0.28478,
+        0.57099
       ],
       "positioning": "inferred",
       "summary": "Beorn's advice described a deep ford where a stream from the mountain pass joined the great river miles south of the Carrock; beyond it a track led to the skirts of the wood and the entrance of the old forest road. The name Old Ford is from the Wilderland map.",
@@ -210,8 +210,8 @@
       "kind": "house",
       "rank": 5,
       "coords": [
-        0.49214,
-        0.81229
+        0.41669,
+        0.71541
       ],
       "positioning": "inferred",
       "summary": "Beorn's long low wooden house, with a wide hall with a central hearth, a courtyard walled on three sides by house and wings, and a south-facing veranda, inside a high thorn-hedge; he lent the company ponies and food for the journey to the forest.",
@@ -230,8 +230,8 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        0.46147,
-        0.81229
+        0.38721,
+        0.71675
       ],
       "positioning": "inferred",
       "summary": "Wide stretches of clover with great bees on the approach to Beorn's house, before a belt of ancient oaks and a high thorn-hedge; the hives stood inside the hedge on the south side.",
@@ -250,8 +250,8 @@
       "kind": "wood",
       "rank": 7,
       "coords": [
-        0.479,
-        0.81229
+        0.40406,
+        0.71598
       ],
       "positioning": "inferred",
       "summary": "Gandalf says Beorn lives in an oak-wood; a belt of tall, very ancient oaks lay before the high thorn-hedge around his house.",
@@ -270,8 +270,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        0.396,
-        1.585
+        0.38158,
+        1.51905
       ],
       "positioning": "text-derived",
       "summary": "The gate of a little-known path through Mirkwood toward the Lonely Mountain, a few days' ride due north of the Carrock; the path begins under an arch made by two great trees that lean together.",
@@ -294,8 +294,8 @@
       "kind": "ford",
       "rank": 6,
       "coords": [
-        1.87981,
-        1.40131
+        1.81221,
+        1.31112
       ],
       "positioning": "text-derived",
       "summary": "A black, fast-flowing river across the path, crossed in a small boat drawn over by rope and hook; Beorn warned against drinking from it, as its water carries enchantment, drowsiness and forgetfulness, and Bombur fell in and slept.",
@@ -318,8 +318,8 @@
       "kind": "wood",
       "rank": 6,
       "coords": [
-        2.02868,
-        1.37433
+        1.95788,
+        1.28574
       ],
       "positioning": "inferred",
       "summary": "A dark part of Mirkwood beyond the Enchanted River where the company left the path and giant spiders bound the dwarves in webs until Bilbo freed them with his sword.",
@@ -338,8 +338,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        2.04944,
-        1.371
+        1.97825,
+        1.28251
       ],
       "positioning": "inferred",
       "summary": "The Elvenking's halls are entered by a bridge over the dark, swift and strong Forest River, to great gates that close a cave mouth in a steep wooded slope where beeches grow down to the bank.",
@@ -363,8 +363,8 @@
       "kind": "hall",
       "rank": 7,
       "coords": [
-        2.04812,
-        1.37056
+        1.97692,
+        1.28205
       ],
       "positioning": "inferred",
       "summary": "Deep cellars under the halls where the king's wine was kept; the dwarves were put in twelve separate cells, and Thorin in a deep dungeon not far from the cellars.",
@@ -383,8 +383,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        2.08088,
-        1.36893
+        2.00925,
+        1.28063
       ],
       "positioning": "inferred",
       "summary": "Empty barrels were cast through trapdoors in the cellars into an underground stream running beneath the palace, out through a water-gate with a portcullis to join the Forest River some way east of the main gates; the dwarves escaped in barrels.",
@@ -404,8 +404,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        2.16691,
-        1.3724
+        2.09449,
+        1.28473
       ],
       "positioning": "inferred",
       "summary": "A place far down the Forest River where the bank jutted out, near the very eastern edge of Mirkwood, where the floated barrels were collected, tied together and sent on as a raft; the raft took a full day to reach the Long Lake.",
@@ -430,8 +430,8 @@
       "kind": "bridge",
       "rank": 6,
       "coords": [
-        2.4443,
-        1.16016
+        2.36121,
+        1.06986
       ],
       "positioning": "inferred",
       "summary": "A great bridge made of wood ran from the shore out to the town on its huge piles; the townsmen threw the bridge down and destroyed it when Smaug came.",
@@ -455,8 +455,8 @@
       "kind": "pool",
       "rank": 7,
       "coords": [
-        2.4501,
-        1.16016
+        2.36703,
+        1.06995
       ],
       "positioning": "inferred",
       "summary": "The market-place, a wide circle of quiet water surrounded by tall piles carrying the greater houses and by long wooden quays with steps and ladders down to the lake.",
@@ -476,8 +476,8 @@
       "kind": "house",
       "rank": 7,
       "coords": [
-        2.450789,
-        1.160849
+        2.36775,
+        1.07065
       ],
       "positioning": "inferred",
       "summary": "The Master's great hall, where the Master sat in a great chair and the dwarves were feasted; the Great House's roof crumbled under Smaug's attack.",
@@ -502,8 +502,8 @@
       "kind": "ruin",
       "rank": 5,
       "coords": [
-        2.322,
-        1.601
+        2.25462,
+        1.51447
       ],
       "positioning": "text-derived",
       "summary": "The broken town of Dale in the valley before the Mountain, destroyed by Smaug; after the Battle of Five Armies Bard rebuilt it and the valley was tilled again.",
@@ -536,8 +536,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        2.32516,
-        1.61868
+        2.25805,
+        1.53234
       ],
       "positioning": "canon-map",
       "summary": "A dark cavernous opening in a great cliff-wall between the arms of the Mountain, from which the River Running issues with steam and smoke.",
@@ -560,8 +560,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        2.2915,
-        1.5885
+        2.22418,
+        1.50238
       ],
       "positioning": "inferred",
       "summary": "A height at the end of the great southern spur of the Mountain, with an old watch-post and guard-chamber; ravens of the old friendship with Thror's people once nested above it. In the Battle of Five Armies the Elvenking and his host stood near it, with Bilbo and Gandalf.",
@@ -588,8 +588,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        2.27743,
-        1.66976
+        2.21183,
+        1.58504
       ],
       "positioning": "inferred",
       "summary": "A hidden door five feet high and three wide, reached by a ledge from the valley to a little grassy shut-in bay in the west face of the Mountain; the last light of the setting sun on Durin's Day with a thin new moon shows the keyhole.",
@@ -618,8 +618,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        2.27305,
-        1.66626
+        2.20744,
+        1.58157
       ],
       "positioning": "inferred",
       "summary": "The little shut-in grassy space before the hidden door, walled with cool rock and open to the west, where the company made their third camp; the second camp lay in the long valley below.",
@@ -638,8 +638,8 @@
       "kind": "battlefield",
       "rank": 5,
       "coords": [
-        2.33067,
-        1.59233
+        2.26296,
+        1.50554
       ],
       "positioning": "inferred",
       "summary": "The goblins and wargs came into Dale between the arms of the Mountain; Elves held the southern spur and men and dwarves the eastern spur, and the fighting ran across Dale, the spurs and Ravenhill until Beorn and the eagles turned it.",
@@ -670,8 +670,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        0.259,
-        0.274
+        0.09994,
+        0.19204
       ],
       "positioning": "canon-map",
       "summary": "The Gladden Fields on the Great River, with great beds of iris and flowering reeds and dark pools.",
@@ -700,8 +700,8 @@
       "kind": "battlefield",
       "rank": 6,
       "coords": [
-        0.25199,
-        0.27663
+        0.09332,
+        0.19502
       ],
       "positioning": "inferred",
       "summary": "Isildur, marching north along the east banks of the Great River, was waylaid by the Orcs of the Mountains near the Gladden Fields; he leaped into the water, the Ring slipped from his finger as he swam, and the Orcs shot him.",
@@ -740,8 +740,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        0.26426,
-        0.2705
+        0.10464,
+        0.18832
       ],
       "positioning": "inferred",
       "summary": "Déagol and Sméagol took a boat down to the Gladden Fields; a great fish dragged Déagol in and he found the Ring on the river-bed, and Sméagol took it.",
@@ -770,8 +770,8 @@
       "kind": "battlefield",
       "rank": 5,
       "coords": [
-        -0.08,
-        -1.099
+        -0.24984,
+        -1.1027
       ],
       "positioning": "text-derived",
       "summary": "The green land between the Silverlode and the Limlight, where the Orc-host assailed Gondor's northern army and Eorl's Riders broke upon the enemy's rear.",
@@ -796,8 +796,8 @@
       "kind": "falls",
       "rank": 6,
       "coords": [
-        -0.85515,
-        -0.84741
+        -0.97864,
+        -1.01927
       ],
       "positioning": "inferred",
       "summary": "The stream Nimrodel falls among the shadows of the trees, where the Silvan Elves long sang of the rainbow on its falls; Legolas sang the lay of the elf-maid Nimrodel to the company beside it.",
@@ -828,8 +828,8 @@
       "kind": "ford",
       "rank": 6,
       "coords": [
-        -0.85156,
-        -0.84014
+        -0.97638,
+        -1.00862
       ],
       "positioning": "inferred",
       "summary": "The company waded the Nimrodel, which ran across the path to join the Silverlode; Frodo felt the stain of travel and weariness washed from his limbs. They rested on the far bank, where Legolas told tales and sang the song of Nimrodel.",
@@ -860,8 +860,8 @@
       "kind": "tree",
       "rank": 7,
       "coords": [
-        -0.85513,
-        -0.84567
+        -0.97877,
+        -1.01749
       ],
       "positioning": "inferred",
       "summary": "A talan, or flet, high in a great mallorn near the falls of Nimrodel, reached by a silver-grey rope ladder through a round hole; Haldir and his brothers sheltered the hobbits there on the company's first night in Lórien.",
@@ -882,8 +882,8 @@
       "kind": "harbour",
       "rank": 6,
       "coords": [
-        -0.23359,
-        -0.77676
+        -0.42298,
+        -0.7761
       ],
       "positioning": "text-derived",
       "summary": "The Elves' landing on the Silverlode, of white stones and white wood, some way up from where it meets Anduin; the Company took three grey boats here and the Lady Galadriel stood near the point of the Tongue as they passed out onto the Great River.",
@@ -917,8 +917,8 @@
       "kind": "region",
       "rank": 5,
       "coords": [
-        -0.2934,
-        -0.6865
+        -0.48664,
+        -0.68836
       ],
       "positioning": "text-derived",
       "summary": "The land of Lórien that lies like a spearhead between the arms of the Silverlode and Anduin, where Caras Galadhon and the Elves' dwellings lie; strangers were not allowed to spy out its secrets.",
@@ -943,8 +943,8 @@
       "kind": "gate",
       "rank": 6,
       "coords": [
-        -0.28264,
-        -0.70943
+        -0.47468,
+        -0.71071
       ],
       "positioning": "text-derived",
       "summary": "The great gates of the City of the Trees, set between the overlapping ends of the encircling green wall; they faced south-west, were tall and strong and hung with many lamps, and were reached by a white bridge over the fosse.",
@@ -975,8 +975,8 @@
       "kind": "tree",
       "rank": 7,
       "coords": [
-        -0.276,
-        -0.70169
+        -0.46872,
+        -0.70306
       ],
       "positioning": "inferred",
       "summary": "The mightiest of all the trees, on the south side of a lawn with a fountain, with a broad white ladder and a great house on a high talan where Celeborn and Galadriel received the company.",
@@ -999,8 +999,8 @@
       "kind": "glade",
       "rank": 7,
       "coords": [
-        -0.27688,
-        -0.70826
+        -0.46915,
+        -0.7095
       ],
       "positioning": "inferred",
       "summary": "A silver basin at the bottom of a deep green hollow in an enclosed garden on the southern slopes of the hill of Caras Galadhon, where Galadriel showed Frodo and Sam visions.",
@@ -1031,8 +1031,8 @@
       "kind": "region",
       "rank": 4,
       "coords": [
-        0.11531,
-        -1.21854
+        -0.0458,
+        -1.23298
       ],
       "positioning": "inferred",
       "summary": "The vast, desolate lands east of Anduin between Southern Mirkwood and the hills of the Emyn Muil, brown and withered as if fire had passed over them; the company first saw them on the third day of their voyage.",
@@ -1053,8 +1053,8 @@
       "kind": "falls",
       "rank": 5,
       "coords": [
-        0.80836,
-        -1.93434
+        0.77708,
+        -1.96616
       ],
       "positioning": "inferred",
       "summary": "Rapids on Anduin where the River runs over sharp reefs and stony teeth; the company was swept toward the east shore above them in the night and carried the boats along an old portage-way on the west bank.",
@@ -1081,8 +1081,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        0.71696,
-        -2.12548
+        0.71678,
+        -2.13984
       ],
       "positioning": "canon-map",
       "summary": "Two great stone kings stand on pedestals in the deep water on either side of the gap at the head of Nen Hithoel, each with a raised left hand and an axe in the right, frowning on the North; they were built by Rómendacil.",
@@ -1116,8 +1116,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.62912,
-        -2.283
+        0.64557,
+        -2.27761
       ],
       "positioning": "text-derived",
       "summary": "The Hill of Sight, called the Hill of the Eye of the Men of Númenor, on the west side of the River at the southern end of Nen Hithoel; Aragorn said high seats were built on it and on Amon Lhaw in the days of the great kings, where watch was kept.",
@@ -1146,8 +1146,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        0.62012,
-        -2.289
+        0.6364,
+        -2.28242
       ],
       "positioning": "inferred",
       "summary": "A high seat on the summit of Amon Hen, upon four carven pillars and reached by a stair of many steps, standing in a paved circle with a crumbling battlement; from it Frodo saw the lands in every direction.",
@@ -1176,8 +1176,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.7284,
-        -2.28007
+        0.75521,
+        -2.28077
       ],
       "positioning": "text-derived",
       "summary": "The Hill of Hearing, on the east side of the River at the southern end of Nen Hithoel, opposite Amon Hen across Tol Brandir; Frodo and Sam landed on its southern slopes after leaving the company.",
@@ -1212,8 +1212,8 @@
       "kind": "field",
       "rank": 5,
       "coords": [
-        0.63876,
-        -2.283
+        0.65626,
+        -2.27817
       ],
       "positioning": "text-derived",
       "summary": "A green lawn on the western side of the right arm of the River, running down to the water from the feet of Amon Hen under the shadow of Tol Brandir, where the company camped the last night and where the Fellowship broke up.",
@@ -1248,8 +1248,8 @@
       "kind": "falls",
       "rank": 4,
       "coords": [
-        0.67,
-        -2.2954
+        0.69267,
+        -2.29104
       ],
       "positioning": "canon-map",
       "summary": "The great falls where Anduin plunges into a foaming pit south of Tol Brandir at the southern end of Nen Hithoel; the company heard its roar from the lake and it fixed the point at which the Fellowship had to choose its road.",
@@ -1281,8 +1281,8 @@
       "kind": "pass",
       "rank": 5,
       "coords": [
-        -1.09781,
-        -0.54863
+        -1.19785,
+        -0.76184
       ],
       "positioning": "inferred",
       "summary": "The pass under the far side of Caradhras, by which the company meant to come down the Dimrill Stair; snow drove them back.",
@@ -1311,8 +1311,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        -1.15914,
-        -0.55914
+        -1.24623,
+        -0.73279
       ],
       "positioning": "inferred",
       "summary": "A flat shelf at the head of a steep slope where the first snow fell; higher up the company sheltered beneath a south-facing cliff-wall.",
@@ -1331,8 +1331,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        -1.3742,
-        -0.7095
+        -1.39296,
+        -0.74284
       ],
       "positioning": "canon-map",
       "summary": "The West-door of Moria, hidden in the cliff until moonlight showed the ithildin design; Gandalf found the word 'Mellon' and the doors opened.",
@@ -1354,8 +1354,8 @@
       "kind": "pool",
       "rank": 6,
       "coords": [
-        -1.37683,
-        -0.71038
+        -1.39478,
+        -0.74174
       ],
       "positioning": "inferred",
       "summary": "The Sirannon had been dammed and filled the valley into a dark still lake against the cliff; the creature in it is named in the Book of Mazarbul as the Watcher in the Water.",
@@ -1378,8 +1378,8 @@
       "kind": "tree",
       "rank": 7,
       "coords": [
-        -1.3742,
-        -0.7091
+        -1.39302,
+        -0.7423
       ],
       "positioning": "text-derived",
       "summary": "Two tall living hollies stand close under the cliff either side of the doors, among rotting stumps of older thickets; holly was the token of the people of Hollin, planted to mark the end of their domain.",
@@ -1398,8 +1398,8 @@
       "kind": "falls",
       "rank": 7,
       "coords": [
-        -1.3799,
-        -0.7007
+        -1.39857,
+        -0.72588
       ],
       "positioning": "text-derived",
       "summary": "A low cliff about five fathoms high with a broken top and a wide cleft over which water trickled; a flight of steps is cut beside it and the road looped up to the level ground above.",
@@ -1418,8 +1418,8 @@
       "kind": "hall",
       "rank": 7,
       "coords": [
-        -1.17004,
-        -0.67128
+        -1.24332,
+        -0.86504
       ],
       "positioning": "inferred",
       "summary": "A great hall with a vast roof upheld by many pillars, where the company slept; Gandalf later identified it as the Twenty-first Hall of the North-end, on the Seventh Level, six above the Gates.",
@@ -1452,8 +1452,8 @@
       "kind": "hall",
       "rank": 7,
       "coords": [
-        -1.15148,
-        -0.6678
+        -1.22863,
+        -0.87213
       ],
       "positioning": "inferred",
       "summary": "A chamber off the Twenty-first Hall holding Balin's tomb and the Book of Mazarbul; the company was attacked there by orcs and a cave-troll.",
@@ -1478,8 +1478,8 @@
       "kind": "bridge",
       "rank": 5,
       "coords": [
-        -1.01785,
-        -0.64278
+        -1.12229,
+        -0.92715
       ],
       "positioning": "inferred",
       "summary": "A slender bridge of stone, without kerb or rail, spanning the chasm in one curving spring of fifty feet; Gandalf broke it against the Balrog, whose whip dragged him down as it fell.",
@@ -1504,8 +1504,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        -1.003,
-        -0.64
+        -1.11041,
+        -0.93368
       ],
       "positioning": "inferred",
       "summary": "The Great Gates, East-gate of Moria, shattered and cast down; the company ran out past the orc guard and down huge age-worn steps, the threshold of Moria.",
@@ -1524,8 +1524,8 @@
       "kind": "stair",
       "rank": 6,
       "coords": [
-        -0.99825,
-        -0.59875
+        -1.10998,
+        -0.89009
       ],
       "positioning": "inferred",
       "summary": "At the northern head of Dimrill glen a torrent flows over an endless ladder of short falls; Aragorn names it the Dimrill Stair, the deep-cloven way climbing beside the torrent that the company would have come down had they crossed the Redhorn Gate.",
@@ -1544,8 +1544,8 @@
       "kind": "stone",
       "rank": 8,
       "coords": [
-        -0.9972,
-        -0.6525
+        -1.1049,
+        -0.94642
       ],
       "positioning": "inferred",
       "summary": "A cracked, weather-worn standing stone, a single column broken at the top, beside the road above the Mirrormere, marking where Durin first looked in the water and saw a crown of stars.",
@@ -1564,8 +1564,8 @@
       "kind": "spring",
       "rank": 6,
       "coords": [
-        -0.9855,
-        -0.6915
+        -1.09299,
+        -0.97737
       ],
       "positioning": "inferred",
       "summary": "Some way below the mere the road passes a deep well of clear water, from which a freshet falls over a stone lip down a steep rocky channel; Gimli names it the spring from which the Silverlode rises, and the Dwarvish name Kibil-nâla is given to the springs.",
@@ -1588,8 +1588,8 @@
       "kind": "glade",
       "rank": 7,
       "coords": [
-        2.00669,
-        1.37831
+        1.93632,
+        1.28962
       ],
       "positioning": "inferred",
       "summary": "A clearing of felled trees beyond the enchanted stream, where wood-elves sat on sawn tree-rings round a fire to feast; the lights went out whenever the dwarves stepped in, and it happened at three feasts.",
@@ -1608,8 +1608,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        2.451,
-        1.158601
+        2.36786,
+        1.06841
       ],
       "positioning": "inferred",
       "summary": "Bard's black arrow struck Smaug in the hollow by his left breast; he crashed down full on Lake-town, his last throes splintered it, and the lake roared in.",
@@ -1634,8 +1634,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        0.63256,
-        -2.2768
+        0.64854,
+        -2.2723
       ],
       "positioning": "text-derived",
       "summary": "A little glade by the lake, about a mile from Parth Galen, where Aragorn found Boromir sitting against a great tree, pierced with arrows, his sword broken and his horn cloven, with twenty or more slain Orcs about him.",
@@ -1670,8 +1670,8 @@
       "kind": "hall",
       "rank": 6,
       "coords": [
-        2.31202,
-        1.61605
+        2.24503,
+        1.52991
       ],
       "positioning": "inferred",
       "summary": "The hall of Thror under the Mountain, to which Bilbo went down a long tunnel from the hidden door; Smaug lay asleep on piles of treasure, with armour and jars along the walls.",
@@ -1694,8 +1694,8 @@
       "kind": "spring",
       "rank": 7,
       "coords": [
-        0.3925,
-        1.585
+        0.37823,
+        1.51928
       ],
       "positioning": "inferred",
       "position_note": "“fill their water-skins at a clear spring they found close to the forest-gate” (H 7 Queer Lodgings). Placed 0.4 mi west of the forest-gate on the approach side; the text gives no distance. Moved with the Carrock (now in the river, see peaks-carrock): the text puts the gate due north of the Carrock, so the forest-gate cluster sits on the Carrock's meridian (lon 0.396) at the south-west edge of the Mirkwood polygon, about 91 mi north.",
@@ -1714,8 +1714,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        0.48776,
-        0.81229
+        0.41248,
+        0.7156
       ],
       "positioning": "inferred",
       "position_note": "“a high thorn-hedge through which you could neither see nor scramble” (H 7 Queer Lodgings). The hedge lies beyond the oak belt on the approach, and a high wooden gate stands somewhere along it; placed 0.5 mi west of the house. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1734,8 +1734,8 @@
       "kind": "hall",
       "rank": 8,
       "coords": [
-        0.49258,
-        0.81229
+        0.41711,
+        0.71539
       ],
       "positioning": "inferred",
       "position_note": "“Following him they found themselves in a wide hall with a fire-place in the middle.” (H 7 Queer Lodgings). It lies inside the long wooden house, past the courtyard; placed beside the house point. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
@@ -1754,8 +1754,8 @@
       "kind": "cave",
       "rank": 7,
       "coords": [
-        0.39764,
-        0.78631
+        0.32263,
+        0.693
       ],
       "positioning": "inferred",
       "position_note": "“There was a little cave (a wholesome one with a pebbly floor) at the foot of the steps and near the end of the stony ford.” (H 7 Queer Lodgings). Placed beside the steps and near the east end of the ford, with the Carrock moved onto the Great River.",
@@ -1776,8 +1776,8 @@
       "kind": "region",
       "rank": 5,
       "coords": [
-        -0.21922,
-        -0.78079
+        -0.40887,
+        -0.77988
       ],
       "positioning": "inferred",
       "position_note": "“our dwellings, down in Egladil, in the Angle between the waters” (FR II.6 Lothlórien); the parting feast was held “in the last end of Egladil upon the green grass” beside the hythe (FR II.8). Placed on the Tongue, midway between the hythe and the mouth of the Silverlode, 0.5 mi north of the river.",
@@ -1800,8 +1800,8 @@
       "kind": "ford",
       "rank": 7,
       "coords": [
-        -0.83723,
-        -0.84207
+        -0.96477,
+        -0.99742
       ],
       "positioning": "inferred",
       "position_note": "“Haldir skilfully cast over the stream a coil of grey rope” (FR II.6 Lothlórien). They went back to the path along the west side of the Silverlode and followed it southward “for some way”; placed on the base Silverlode 2 mi below the Nimrodel junction.",
@@ -1820,8 +1820,8 @@
       "kind": "pool",
       "rank": 7,
       "coords": [
-        0.80298,
-        -1.94302
+        0.77324,
+        -1.97409
       ],
       "positioning": "inferred",
       "position_note": "“the portage-way, turning back to the water-side, ran gently down to the shallow edge of a little pool” (FR II.9 The Great River). Placed at the south end of the portage line, about 1 mi below the head of the rapids.",
@@ -1840,8 +1840,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        0.07721,
-        -1.27684
+        -0.07514,
+        -1.28898
       ],
       "positioning": "inferred",
       "position_note": "“Ere long we shall come to the mouth of the Limlight that runs down from Fangorn to join the Great River.” (FR II.9 The Great River). Placed at the downstream end of the base Limlight line.",
@@ -1860,8 +1860,8 @@
       "kind": "falls",
       "rank": 6,
       "coords": [
-        2.47859,
-        1.06722
+        2.39144,
+        0.97746
       ],
       "positioning": "inferred",
       "position_note": "“At the southern end the doubled waters poured out again over high waterfalls and ran away hurriedly to unknown lands.” (H 10 A Warm Welcome). Placed where the base River Running leaves the south end of the Long Lake.",
@@ -1880,8 +1880,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        2.4477,
-        1.16016
+        2.36462,
+        1.06992
       ],
       "positioning": "inferred",
       "position_note": "At the town end of the great bridge: the dwarves were led 'over the bridge through the gates and into the market-place' (H 10).",
@@ -1901,8 +1901,8 @@
       "kind": "town",
       "rank": 6,
       "coords": [
-        2.4385,
-        1.1745
+        2.35605,
+        1.08412
       ],
       "positioning": "inferred",
       "position_note": "The Lake-men built anew 'not in the same place. They removed northward higher up the shore' (H 14); no distance is given.",
@@ -1923,8 +1923,8 @@
       "kind": "lake",
       "rank": 4,
       "coords": [
-        -0.9838,
-        -0.6595
+        -1.0943,
+        -0.94205
       ],
       "positioning": "text-derived",
       "position_note": "From the Gates the company saw the mere less than a mile away and a little below them. The base map's Mirrormere point sits about 6 mi east of the Gates, which the text rules out, so this entry replaces that base point; the base lake polygon, about 0.9 mi from the Gates, agrees with the text and its centre is used here.",
@@ -1965,16 +1965,128 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.396,
-              1.585
+              0.38158,
+              1.51905
             ],
             [
-              1.1379,
-              1.49316
+              0.42867,
+              1.5102
             ],
             [
-              1.87981,
-              1.40131
+              0.47574,
+              1.50141
+            ],
+            [
+              0.52281,
+              1.49261
+            ],
+            [
+              0.56988,
+              1.48382
+            ],
+            [
+              0.61702,
+              1.47561
+            ],
+            [
+              0.66417,
+              1.46749
+            ],
+            [
+              0.71133,
+              1.45938
+            ],
+            [
+              0.75847,
+              1.45126
+            ],
+            [
+              0.80577,
+              1.44367
+            ],
+            [
+              0.8531,
+              1.43618
+            ],
+            [
+              0.90043,
+              1.42871
+            ],
+            [
+              0.94776,
+              1.42124
+            ],
+            [
+              0.99526,
+              1.4142
+            ],
+            [
+              1.04283,
+              1.4073
+            ],
+            [
+              1.09039,
+              1.4004
+            ],
+            [
+              1.13796,
+              1.39351
+            ],
+            [
+              1.18572,
+              1.38698
+            ],
+            [
+              1.23355,
+              1.38058
+            ],
+            [
+              1.28138,
+              1.37418
+            ],
+            [
+              1.32922,
+              1.3678
+            ],
+            [
+              1.37725,
+              1.36179
+            ],
+            [
+              1.42536,
+              1.35594
+            ],
+            [
+              1.47348,
+              1.35011
+            ],
+            [
+              1.52162,
+              1.34429
+            ],
+            [
+              1.56991,
+              1.33866
+            ],
+            [
+              1.6183,
+              1.33314
+            ],
+            [
+              1.66669,
+              1.32762
+            ],
+            [
+              1.7151,
+              1.32212
+            ],
+            [
+              1.76362,
+              1.31662
+            ],
+            [
+              1.81221,
+              1.31112
             ]
           ]
         }
@@ -1998,12 +2110,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.3335,
-              1.6575
+              2.26696,
+              1.57155
             ],
             [
-              2.36067,
-              1.62157
+              2.29315,
+              1.5346
             ]
           ]
         }
@@ -2027,12 +2139,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.32474,
-              1.6575
+              2.25832,
+              1.57171
             ],
             [
-              2.28442,
-              1.6575
+              2.21851,
+              1.57247
             ]
           ]
         }
@@ -2058,80 +2170,80 @@
           "coordinates": [
             [
               [
-                -0.26636,
-                -0.703
+                -0.45926,
+                -0.70424
               ],
               [
-                -0.26694,
-                -0.6997
+                -0.46003,
+                -0.70101
               ],
               [
-                -0.26862,
-                -0.6968
+                -0.46185,
+                -0.69819
               ],
               [
-                -0.27118,
-                -0.69465
+                -0.46448,
+                -0.69611
               ],
               [
-                -0.27433,
-                -0.69351
+                -0.46761,
+                -0.69503
               ],
               [
-                -0.27767,
-                -0.69351
+                -0.47087,
+                -0.69506
               ],
               [
-                -0.28082,
-                -0.69465
+                -0.47386,
+                -0.69621
               ],
               [
-                -0.28338,
-                -0.6968
+                -0.47621,
+                -0.69834
               ],
               [
-                -0.28506,
-                -0.6997
+                -0.47766,
+                -0.7012
               ],
               [
-                -0.28564,
-                -0.703
+                -0.47801,
+                -0.70444
               ],
               [
-                -0.28506,
-                -0.7063
+                -0.47723,
+                -0.70767
               ],
               [
-                -0.28338,
-                -0.7092
+                -0.47541,
+                -0.71049
               ],
               [
-                -0.28082,
-                -0.71135
+                -0.47279,
+                -0.71257
               ],
               [
-                -0.27767,
-                -0.71249
+                -0.46965,
+                -0.71365
               ],
               [
-                -0.27433,
-                -0.71249
+                -0.46641,
+                -0.71362
               ],
               [
-                -0.27118,
-                -0.71135
+                -0.46342,
+                -0.71247
               ],
               [
-                -0.26862,
-                -0.7092
+                -0.46107,
+                -0.71033
               ],
               [
-                -0.26694,
-                -0.7063
+                -0.45962,
+                -0.70747
               ],
               [
-                -0.26636,
-                -0.703
+                -0.45926,
+                -0.70424
               ]
             ]
           ]
@@ -2158,80 +2270,80 @@
           "coordinates": [
             [
               [
-                -0.26505,
-                -0.703
+                -0.45798,
+                -0.70422
               ],
               [
-                -0.26571,
-                -0.69925
+                -0.45886,
+                -0.70056
               ],
               [
-                -0.26761,
-                -0.69596
+                -0.46092,
+                -0.69735
               ],
               [
-                -0.27052,
-                -0.69352
+                -0.4639,
+                -0.69499
               ],
               [
-                -0.2741,
-                -0.69221
+                -0.46747,
+                -0.69375
               ],
               [
-                -0.2779,
-                -0.69221
+                -0.47117,
+                -0.69379
               ],
               [
-                -0.28148,
-                -0.69352
+                -0.47457,
+                -0.69511
               ],
               [
-                -0.28439,
-                -0.69596
+                -0.47725,
+                -0.69753
               ],
               [
-                -0.28629,
-                -0.69925
+                -0.47888,
+                -0.70078
               ],
               [
-                -0.28695,
-                -0.703
+                -0.47928,
+                -0.70446
               ],
               [
-                -0.28629,
-                -0.70675
+                -0.4784,
+                -0.70812
               ],
               [
-                -0.28439,
-                -0.71004
+                -0.47634,
+                -0.71133
               ],
               [
-                -0.28148,
-                -0.71248
+                -0.47335,
+                -0.71368
               ],
               [
-                -0.2779,
-                -0.71379
+                -0.46979,
+                -0.71493
               ],
               [
-                -0.2741,
-                -0.71379
+                -0.4661,
+                -0.71489
               ],
               [
-                -0.27052,
-                -0.71248
+                -0.4627,
+                -0.71357
               ],
               [
-                -0.26761,
-                -0.71004
+                -0.46003,
+                -0.71114
               ],
               [
-                -0.26571,
-                -0.70675
+                -0.45839,
+                -0.7079
               ],
               [
-                -0.26505,
-                -0.703
+                -0.45798,
+                -0.70422
               ]
             ]
           ]
@@ -2257,16 +2369,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.80836,
-              -1.93434
+              0.77708,
+              -1.96616
             ],
             [
-              0.80838,
-              -1.94202
+              0.7787,
+              -1.97344
             ],
             [
-              0.80824,
-              -1.94302
+              0.77877,
+              -1.97438
             ]
           ]
         }
@@ -2291,20 +2403,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.8052,
-              -1.9301
+              0.77288,
+              -1.96196
             ],
             [
-              0.8031,
-              -1.93434
+              0.77156,
+              -1.96586
             ],
             [
-              0.80312,
-              -1.94202
+              0.77318,
+              -1.97315
             ],
             [
-              0.80298,
-              -1.94302
+              0.77324,
+              -1.97409
             ]
           ]
         }
@@ -2329,16 +2441,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.63876,
-              -2.283
+              0.65626,
+              -2.27817
             ],
             [
-              0.63476,
-              -2.31
+              0.65552,
+              -2.30196
             ],
             [
-              0.64676,
-              -2.355
+              0.67513,
+              -2.34273
             ]
           ]
         }
@@ -2363,12 +2475,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.63412,
-              -2.306
+              0.65426,
+              -2.29836
             ],
             [
-              0.62212,
-              -2.291
+              0.63889,
+              -2.28431
             ]
           ]
         }
@@ -2393,24 +2505,36 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.21609,
-              -0.55651
+              -1.29216,
+              -0.68642
             ],
             [
-              -1.15914,
-              -0.55914
+              -1.26945,
+              -0.71151
             ],
             [
-              -1.14074,
-              -0.55301
+              -1.24623,
+              -0.73279
             ],
             [
-              -1.09781,
-              -0.54863
+              -1.23203,
+              -0.73773
             ],
             [
-              -1.0,
-              -0.597
+              -1.19785,
+              -0.76184
+            ],
+            [
+              -1.16933,
+              -0.8045
+            ],
+            [
+              -1.14056,
+              -0.84703
+            ],
+            [
+              -1.11153,
+              -0.88942
             ]
           ]
         }
@@ -2434,28 +2558,48 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.3742,
-              -0.7095
+              -1.39296,
+              -0.74284
             ],
             [
-              -1.26284,
-              -0.68865
+              -1.36638,
+              -0.766
             ],
             [
-              -1.17004,
-              -0.67128
+              -1.33966,
+              -0.78943
             ],
             [
-              -1.0958,
-              -0.65738
+              -1.3128,
+              -0.81312
             ],
             [
-              -1.01785,
-              -0.64278
+              -1.27902,
+              -0.84313
             ],
             [
-              -1.003,
-              -0.64
+              -1.24332,
+              -0.86504
+            ],
+            [
+              -1.21391,
+              -0.87937
+            ],
+            [
+              -1.18444,
+              -0.89423
+            ],
+            [
+              -1.1534,
+              -0.91039
+            ],
+            [
+              -1.12229,
+              -0.92715
+            ],
+            [
+              -1.11041,
+              -0.93368
             ]
           ]
         }
@@ -2480,12 +2624,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.01829,
-              -0.64278
+              -1.12265,
+              -0.92686
             ],
             [
-              -1.01741,
-              -0.64278
+              -1.12193,
+              -0.92743
             ]
           ]
         }
@@ -2514,20 +2658,28 @@
           "type": "LineString",
           "coordinates": [
             [
-              -0.9855,
-              -0.6915
+              -1.09299,
+              -0.97737
             ],
             [
-              -0.9825,
-              -0.7015
+              -1.0899,
+              -0.98526
             ],
             [
-              -0.93,
-              -0.74
+              -1.0683,
+              -0.98195
             ],
             [
-              -0.8797,
-              -0.7686
+              -1.04648,
+              -0.97832
+            ],
+            [
+              -1.02578,
+              -0.97025
+            ],
+            [
+              -1.00493,
+              -0.96195
             ]
           ]
         }
@@ -2552,16 +2704,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.27743,
-              1.66976
+              2.21183,
+              1.58504
             ],
             [
-              2.28619,
-              1.66626
+              2.22042,
+              1.58133
             ],
             [
-              2.31202,
-              1.61605
+              2.23272,
+              1.55562
+            ],
+            [
+              2.24503,
+              1.52991
             ]
           ]
         }
@@ -2572,12 +2728,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.318,
-              1.642
+              2.25139,
+              1.55612
             ],
             [
-              2.2915,
-              1.5885
+              2.23784,
+              1.52924
+            ],
+            [
+              2.22418,
+              1.50238
             ]
           ]
         },
@@ -2607,40 +2767,40 @@
           "coordinates": [
             [
               [
-                2.451338,
-                1.160334
+                2.36828,
+                1.07014
               ],
               [
-                2.451306,
-                1.160491
+                2.36825,
+                1.0703
               ],
               [
-                2.451253,
-                1.160642
+                2.3682,
+                1.07045
               ],
               [
-                2.451183,
-                1.160785
+                2.36814,
+                1.07059
               ],
               [
-                2.450758,
-                1.16054
+                2.3677,
+                1.07034
               ],
               [
-                2.450801,
-                1.160453
+                2.36774,
+                1.07025
               ],
               [
-                2.450833,
-                1.160361
+                2.36777,
+                1.07016
               ],
               [
-                2.450853,
-                1.160266
+                2.36779,
+                1.07007
               ],
               [
-                2.451338,
-                1.160334
+                2.36828,
+                1.07014
               ]
             ]
           ]
@@ -2667,40 +2827,40 @@
           "coordinates": [
             [
               [
-                2.449926,
-                1.161398
+                2.36691,
+                1.07119
               ],
               [
-                2.449769,
-                1.161366
+                2.36675,
+                1.07115
               ],
               [
-                2.449618,
-                1.161313
+                2.3666,
+                1.0711
               ],
               [
-                2.449475,
-                1.161243
+                2.36645,
+                1.07102
               ],
               [
-                2.44972,
-                1.160818
+                2.36668,
+                1.0706
               ],
               [
-                2.449807,
-                1.160861
+                2.36676,
+                1.07065
               ],
               [
-                2.449899,
-                1.160893
+                2.36686,
+                1.07068
               ],
               [
-                2.449994,
-                1.160913
+                2.36695,
+                1.0707
               ],
               [
-                2.449926,
-                1.161398
+                2.36691,
+                1.07119
               ]
             ]
           ]
@@ -2727,40 +2887,40 @@
           "coordinates": [
             [
               [
-                2.449419,
-                1.161208
+                2.36639,
+                1.07099
               ],
               [
-                2.449291,
-                1.161113
+                2.36626,
+                1.07089
               ],
               [
-                2.449176,
-                1.161002
+                2.36614,
+                1.07078
               ],
               [
-                2.449076,
-                1.160877
+                2.36603,
+                1.07065
               ],
               [
-                2.449477,
-                1.160596
+                2.36642,
+                1.07038
               ],
               [
-                2.449538,
-                1.160672
+                2.36649,
+                1.07045
               ],
               [
-                2.449608,
-                1.160739
+                2.36656,
+                1.07052
               ],
               [
-                2.449686,
-                1.160797
+                2.36664,
+                1.07058
               ],
               [
-                2.449419,
-                1.161208
+                2.36639,
+                1.07099
               ]
             ]
           ]
@@ -2787,40 +2947,40 @@
           "coordinates": [
             [
               [
-                2.44904,
-                1.160822
+                2.36599,
+                1.0706
               ],
               [
-                2.448964,
-                1.160682
+                2.36591,
+                1.07046
               ],
               [
-                2.448907,
-                1.160532
+                2.36585,
+                1.07031
               ],
               [
-                2.448869,
-                1.160377
+                2.3658,
+                1.07015
               ],
               [
-                2.449352,
-                1.160292
+                2.36628,
+                1.07007
               ],
               [
-                2.449375,
-                1.160386
+                2.36631,
+                1.07017
               ],
               [
-                2.449409,
-                1.160477
+                2.36635,
+                1.07026
               ],
               [
-                2.449455,
-                1.160563
+                2.3664,
+                1.07034
               ],
               [
-                2.44904,
-                1.160822
+                2.36599,
+                1.0706
               ]
             ]
           ]
@@ -2847,40 +3007,40 @@
           "coordinates": [
             [
               [
-                2.448862,
-                1.159986
+                2.36578,
+                1.06976
               ],
               [
-                2.448894,
-                1.159829
+                2.3658,
+                1.0696
               ],
               [
-                2.448947,
-                1.159678
+                2.36585,
+                1.06945
               ],
               [
-                2.449017,
-                1.159535
+                2.36591,
+                1.06931
               ],
               [
-                2.449442,
-                1.15978
+                2.36635,
+                1.06956
               ],
               [
-                2.449399,
-                1.159867
+                2.36631,
+                1.06965
               ],
               [
-                2.449367,
-                1.159959
+                2.36628,
+                1.06974
               ],
               [
-                2.449347,
-                1.160054
+                2.36627,
+                1.06983
               ],
               [
-                2.448862,
-                1.159986
+                2.36578,
+                1.06976
               ]
             ]
           ]
@@ -2907,40 +3067,40 @@
           "coordinates": [
             [
               [
-                2.449052,
-                1.159479
+                2.36594,
+                1.06925
               ],
               [
-                2.449147,
-                1.159351
+                2.36603,
+                1.06913
               ],
               [
-                2.449258,
-                1.159236
+                2.36614,
+                1.06901
               ],
               [
-                2.449383,
-                1.159136
+                2.36626,
+                1.06892
               ],
               [
-                2.449664,
-                1.159537
+                2.36656,
+                1.06932
               ],
               [
-                2.449588,
-                1.159598
+                2.36649,
+                1.06938
               ],
               [
-                2.449521,
-                1.159668
+                2.36642,
+                1.06945
               ],
               [
-                2.449463,
-                1.159746
+                2.36637,
+                1.06953
               ],
               [
-                2.449052,
-                1.159479
+                2.36594,
+                1.06925
               ]
             ]
           ]
@@ -2967,40 +3127,40 @@
           "coordinates": [
             [
               [
-                2.449438,
-                1.1591
+                2.36631,
+                1.06888
               ],
               [
-                2.449578,
-                1.159024
+                2.36645,
+                1.06881
               ],
               [
-                2.449728,
-                1.158967
+                2.3666,
+                1.06875
               ],
               [
-                2.449883,
-                1.158929
+                2.36675,
+                1.06872
               ],
               [
-                2.449968,
-                1.159412
+                2.36686,
+                1.0692
               ],
               [
-                2.449874,
-                1.159435
+                2.36677,
+                1.06922
               ],
               [
-                2.449783,
-                1.159469
+                2.36668,
+                1.06926
               ],
               [
-                2.449697,
-                1.159515
+                2.36659,
+                1.0693
               ],
               [
-                2.449438,
-                1.1591
+                2.36631,
+                1.06888
               ]
             ]
           ]
@@ -3027,40 +3187,40 @@
           "coordinates": [
             [
               [
-                2.450274,
-                1.158922
+                2.36714,
+                1.06872
               ],
               [
-                2.450431,
-                1.158954
+                2.3673,
+                1.06875
               ],
               [
-                2.450582,
-                1.159007
+                2.36746,
+                1.0688
               ],
               [
-                2.450725,
-                1.159077
+                2.3676,
+                1.06888
               ],
               [
-                2.45048,
-                1.159502
+                2.36738,
+                1.0693
               ],
               [
-                2.450393,
-                1.159459
+                2.36729,
+                1.06925
               ],
               [
-                2.450301,
-                1.159427
+                2.36719,
+                1.06922
               ],
               [
-                2.450206,
-                1.159407
+                2.3671,
+                1.0692
               ],
               [
-                2.450274,
-                1.158922
+                2.36714,
+                1.06872
               ]
             ]
           ]
@@ -3087,40 +3247,40 @@
           "coordinates": [
             [
               [
-                2.450781,
-                1.159112
+                2.36766,
+                1.06891
               ],
               [
-                2.450909,
-                1.159207
+                2.36779,
+                1.06901
               ],
               [
-                2.451024,
-                1.159318
+                2.36791,
+                1.06912
               ],
               [
-                2.451124,
-                1.159443
+                2.36802,
+                1.06925
               ],
               [
-                2.450723,
-                1.159724
+                2.36763,
+                1.06952
               ],
               [
-                2.450662,
-                1.159648
+                2.36757,
+                1.06945
               ],
               [
-                2.450592,
-                1.159581
+                2.36749,
+                1.06938
               ],
               [
-                2.450514,
-                1.159523
+                2.36741,
+                1.06932
               ],
               [
-                2.450781,
-                1.159112
+                2.36766,
+                1.06891
               ]
             ]
           ]
@@ -3147,40 +3307,40 @@
           "coordinates": [
             [
               [
-                2.45116,
-                1.159498
+                2.36806,
+                1.0693
               ],
               [
-                2.451236,
-                1.159638
+                2.36814,
+                1.06945
               ],
               [
-                2.451293,
-                1.159788
+                2.36821,
+                1.0696
               ],
               [
-                2.451331,
-                1.159943
+                2.36825,
+                1.06975
               ],
               [
-                2.450848,
-                1.160028
+                2.36777,
+                1.06983
               ],
               [
-                2.450825,
-                1.159934
+                2.36774,
+                1.06974
               ],
               [
-                2.450791,
-                1.159843
+                2.3677,
+                1.06964
               ],
               [
-                2.450745,
-                1.159757
+                2.36765,
+                1.06956
               ],
               [
-                2.45116,
-                1.159498
+                2.36806,
+                1.0693
               ]
             ]
           ]
@@ -3207,32 +3367,32 @@
           "coordinates": [
             [
               [
-                2.448155,
-                1.160024
+                2.36507,
+                1.06979
               ],
               [
-                2.448169,
-                1.159885
+                2.36508,
+                1.06965
               ],
               [
-                2.448194,
-                1.159748
+                2.3651,
+                1.06951
               ],
               [
-                2.448585,
-                1.159832
+                2.36549,
+                1.0696
               ],
               [
-                2.448565,
-                1.159942
+                2.36548,
+                1.06971
               ],
               [
-                2.448554,
-                1.160052
+                2.36547,
+                1.06982
               ],
               [
-                2.448155,
-                1.160024
+                2.36507,
+                1.06979
               ]
             ]
           ]
@@ -3259,32 +3419,32 @@
           "coordinates": [
             [
               [
-                2.447706,
-                1.159993
+                2.36462,
+                1.06975
               ],
               [
-                2.447724,
-                1.159822
+                2.36463,
+                1.06958
               ],
               [
-                2.447754,
-                1.159653
+                2.36465,
+                1.06941
               ],
               [
-                2.448116,
-                1.159731
+                2.36502,
+                1.06949
               ],
               [
-                2.44809,
-                1.159874
+                2.365,
+                1.06964
               ],
               [
-                2.448075,
-                1.160018
+                2.36499,
+                1.06978
               ],
               [
-                2.447706,
-                1.159993
+                2.36462,
+                1.06975
               ]
             ]
           ]
@@ -3311,32 +3471,32 @@
           "coordinates": [
             [
               [
-                2.448205,
-                1.159701
+                2.3651,
+                1.06946
               ],
               [
-                2.448242,
-                1.159567
+                2.36514,
+                1.06933
               ],
               [
-                2.448289,
-                1.159436
+                2.36518,
+                1.0692
               ],
               [
-                2.448661,
-                1.159584
+                2.36556,
+                1.06935
               ],
               [
-                2.448623,
-                1.159689
+                2.36552,
+                1.06946
               ],
               [
-                2.448593,
-                1.159796
+                2.3655,
+                1.06956
               ],
               [
-                2.448205,
-                1.159701
+                2.3651,
+                1.06946
               ]
             ]
           ]
@@ -3363,32 +3523,32 @@
           "coordinates": [
             [
               [
-                2.447767,
-                1.159596
+                2.36466,
+                1.06935
               ],
               [
-                2.447814,
-                1.15943
+                2.3647,
+                1.06919
               ],
               [
-                2.447872,
-                1.159269
+                2.36475,
+                1.06903
               ],
               [
-                2.448215,
-                1.159406
+                2.3651,
+                1.06917
               ],
               [
-                2.448166,
-                1.159543
+                2.36506,
+                1.06931
               ],
               [
-                2.448127,
-                1.159683
+                2.36503,
+                1.06944
               ],
               [
-                2.447767,
-                1.159596
+                2.36466,
+                1.06935
               ]
             ]
           ]
@@ -3415,32 +3575,32 @@
           "coordinates": [
             [
               [
-                2.448308,
-                1.159392
+                2.36519,
+                1.06916
               ],
               [
-                2.448367,
-                1.159266
+                2.36525,
+                1.06903
               ],
               [
-                2.448436,
-                1.159144
+                2.36531,
+                1.06891
               ],
               [
-                2.448777,
-                1.159352
+                2.36566,
+                1.06912
               ],
               [
-                2.448723,
-                1.159449
+                2.36561,
+                1.06922
               ],
               [
-                2.448675,
-                1.159549
+                2.36557,
+                1.06932
               ],
               [
-                2.448308,
-                1.159392
+                2.36519,
+                1.06916
               ]
             ]
           ]
@@ -3467,32 +3627,32 @@
           "coordinates": [
             [
               [
-                2.447894,
-                1.159215
+                2.36477,
+                1.06897
               ],
               [
-                2.447967,
-                1.159059
+                2.36484,
+                1.06882
               ],
               [
-                2.448051,
-                1.15891
+                2.36491,
+                1.06867
               ],
               [
-                2.448367,
-                1.159102
+                2.36524,
+                1.06887
               ],
               [
-                2.448296,
-                1.159229
+                2.36517,
+                1.06899
               ],
               [
-                2.448234,
-                1.15936
+                2.36512,
+                1.06912
               ],
               [
-                2.447894,
-                1.159215
+                2.36477,
+                1.06897
               ]
             ]
           ]
@@ -3519,32 +3679,32 @@
           "coordinates": [
             [
               [
-                2.448606,
-                1.158907
+                2.36547,
+                1.06868
               ],
               [
-                2.4487,
-                1.158803
+                2.36556,
+                1.06857
               ],
               [
-                2.4488,
-                1.158706
+                2.36566,
+                1.06848
               ],
               [
-                2.449067,
-                1.159005
+                2.36594,
+                1.06878
               ],
               [
-                2.448987,
-                1.159081
+                2.36586,
+                1.06886
               ],
               [
-                2.448913,
-                1.159164
+                2.36579,
+                1.06894
               ],
               [
-                2.448606,
-                1.158907
+                2.36547,
+                1.06868
               ]
             ]
           ]
@@ -3571,32 +3731,32 @@
           "coordinates": [
             [
               [
-                2.448261,
-                1.158617
+                2.36511,
+                1.06838
               ],
               [
-                2.448376,
-                1.15849
+                2.36522,
+                1.06826
               ],
               [
-                2.4485,
-                1.158371
+                2.36534,
+                1.06814
               ],
               [
-                2.448747,
-                1.158647
+                2.3656,
+                1.06842
               ],
               [
-                2.448642,
-                1.158747
+                2.3655,
+                1.06852
               ],
               [
-                2.448545,
-                1.158855
+                2.36541,
+                1.06862
               ],
               [
-                2.448261,
-                1.158617
+                2.36511,
+                1.06838
               ]
             ]
           ]
@@ -3623,32 +3783,32 @@
           "coordinates": [
             [
               [
-                2.448836,
-                1.158675
+                2.36569,
+                1.06845
               ],
               [
-                2.448946,
-                1.158588
+                2.3658,
+                1.06836
               ],
               [
-                2.449061,
-                1.15851
+                2.36591,
+                1.06829
               ],
               [
-                2.449274,
-                1.158848
+                2.36614,
+                1.06863
               ],
               [
-                2.449182,
-                1.158911
+                2.36605,
+                1.06869
               ],
               [
-                2.449095,
-                1.15898
+                2.36596,
+                1.06876
               ],
               [
-                2.448836,
-                1.158675
+                2.36569,
+                1.06845
               ]
             ]
           ]
@@ -3675,32 +3835,32 @@
           "coordinates": [
             [
               [
-                2.448545,
-                1.158332
+                2.36538,
+                1.0681
               ],
               [
-                2.448679,
-                1.158226
+                2.36551,
+                1.068
               ],
               [
-                2.448821,
-                1.158129
+                2.36565,
+                1.0679
               ],
               [
-                2.449018,
-                1.158442
+                2.36586,
+                1.06822
               ],
               [
-                2.448898,
-                1.158524
+                2.36575,
+                1.0683
               ],
               [
-                2.448784,
-                1.158614
+                2.36564,
+                1.06839
               ],
               [
-                2.448545,
-                1.158332
+                2.36538,
+                1.0681
               ]
             ]
           ]
@@ -3727,32 +3887,32 @@
           "coordinates": [
             [
               [
-                2.449102,
-                1.158485
+                2.36595,
+                1.06826
               ],
               [
-                2.449224,
-                1.158418
+                2.36607,
+                1.0682
               ],
               [
-                2.449351,
-                1.15836
+                2.36619,
+                1.06814
               ],
               [
-                2.449504,
-                1.158729
+                2.36636,
+                1.06851
               ],
               [
-                2.449404,
-                1.158775
+                2.36627,
+                1.06856
               ],
               [
-                2.449306,
-                1.158829
+                2.36617,
+                1.06861
               ],
               [
-                2.449102,
-                1.158485
+                2.36595,
+                1.06826
               ]
             ]
           ]
@@ -3779,32 +3939,32 @@
           "coordinates": [
             [
               [
-                2.448871,
-                1.158098
+                2.3657,
+                1.06787
               ],
               [
-                2.449022,
-                1.158016
+                2.36585,
+                1.06779
               ],
               [
-                2.449178,
-                1.157944
+                2.366,
+                1.06772
               ],
               [
-                2.44932,
-                1.158286
+                2.36616,
+                1.06807
               ],
               [
-                2.449188,
-                1.158346
+                2.36603,
+                1.06812
               ],
               [
-                2.449061,
-                1.158416
+                2.3659,
+                1.06819
               ],
               [
-                2.448871,
-                1.158098
+                2.3657,
+                1.06787
               ]
             ]
           ]
@@ -3831,32 +3991,32 @@
           "coordinates": [
             [
               [
-                2.449628,
-                1.158268
+                2.36647,
+                1.06805
               ],
               [
-                2.449765,
-                1.158239
+                2.3666,
+                1.06802
               ],
               [
-                2.449903,
-                1.15822
+                2.36674,
+                1.06801
               ],
               [
-                2.449943,
-                1.158618
+                2.3668,
+                1.06841
               ],
               [
-                2.449834,
-                1.158633
+                2.36669,
+                1.06842
               ],
               [
-                2.449725,
-                1.158656
+                2.36658,
+                1.06844
               ],
               [
-                2.449628,
-                1.158268
+                2.36647,
+                1.06805
               ]
             ]
           ]
@@ -3883,32 +4043,32 @@
           "coordinates": [
             [
               [
-                2.449519,
-                1.157831
+                2.36634,
+                1.06761
               ],
               [
-                2.449687,
-                1.157796
+                2.3665,
+                1.06758
               ],
               [
-                2.449857,
-                1.157772
+                2.36667,
+                1.06756
               ],
               [
-                2.449895,
-                1.15814
+                2.36673,
+                1.06793
               ],
               [
-                2.449751,
-                1.15816
+                2.36659,
+                1.06795
               ],
               [
-                2.449609,
-                1.15819
+                2.36644,
+                1.06797
               ],
               [
-                2.449519,
-                1.157831
+                2.36634,
+                1.06761
               ]
             ]
           ]
@@ -3935,32 +4095,32 @@
           "coordinates": [
             [
               [
-                2.44995,
-                1.158216
+                2.36679,
+                1.068
               ],
               [
-                2.45009,
-                1.15821
+                2.36693,
+                1.068
               ],
               [
-                2.450229,
-                1.158214
+                2.36707,
+                1.06801
               ],
               [
-                2.450203,
-                1.158613
+                2.36706,
+                1.06841
               ],
               [
-                2.450092,
-                1.15861
+                2.36695,
+                1.0684
               ],
               [
-                2.449981,
-                1.158615
+                2.36684,
+                1.0684
               ],
               [
-                2.44995,
-                1.158216
+                2.36679,
+                1.068
               ]
             ]
           ]
@@ -3987,32 +4147,32 @@
           "coordinates": [
             [
               [
-                2.449916,
-                1.157767
+                2.36673,
+                1.06755
               ],
               [
-                2.450087,
-                1.15776
+                2.3669,
+                1.06755
               ],
               [
-                2.450259,
-                1.157765
+                2.36708,
+                1.06756
               ],
               [
-                2.450235,
-                1.158134
+                2.36707,
+                1.06793
               ],
               [
-                2.450089,
-                1.15813
+                2.36692,
+                1.06792
               ],
               [
-                2.449944,
-                1.158136
+                2.36678,
+                1.06792
               ],
               [
-                2.449916,
-                1.157767
+                2.36673,
+                1.06755
               ]
             ]
           ]
@@ -4039,32 +4199,32 @@
           "coordinates": [
             [
               [
-                2.450277,
-                1.158218
+                2.36712,
+                1.06801
               ],
               [
-                2.450415,
-                1.158236
+                2.36725,
+                1.06803
               ],
               [
-                2.450552,
-                1.158263
+                2.36739,
+                1.06806
               ],
               [
-                2.450459,
-                1.158652
+                2.36732,
+                1.06845
               ],
               [
-                2.45035,
-                1.15863
+                2.36721,
+                1.06842
               ],
               [
-                2.45024,
-                1.158616
+                2.3671,
+                1.06841
               ],
               [
-                2.450277,
-                1.158218
+                2.36712,
+                1.06801
               ]
             ]
           ]
@@ -4091,32 +4251,32 @@
           "coordinates": [
             [
               [
-                2.450318,
-                1.15777
+                2.36714,
+                1.06756
               ],
               [
-                2.450488,
-                1.157792
+                2.36731,
+                1.06759
               ],
               [
-                2.450656,
-                1.157825
+                2.36748,
+                1.06762
               ],
               [
-                2.45057,
-                1.158185
+                2.36741,
+                1.06798
               ],
               [
-                2.450428,
-                1.158157
+                2.36726,
+                1.06795
               ],
               [
-                2.450284,
-                1.158138
+                2.36712,
+                1.06793
               ],
               [
-                2.450318,
-                1.15777
+                2.36714,
+                1.06756
               ]
             ]
           ]
@@ -4143,32 +4303,32 @@
           "coordinates": [
             [
               [
-                2.45083,
-                1.158352
+                2.36768,
+                1.06815
               ],
               [
-                2.450958,
-                1.158409
+                2.36781,
+                1.06821
               ],
               [
-                2.451081,
-                1.158475
+                2.36793,
+                1.06828
               ],
               [
-                2.45088,
-                1.15882
+                2.36775,
+                1.06862
               ],
               [
-                2.450782,
-                1.158768
+                2.36765,
+                1.06857
               ],
               [
-                2.450681,
-                1.158723
+                2.36754,
+                1.06852
               ],
               [
-                2.45083,
-                1.158352
+                2.36768,
+                1.06815
               ]
             ]
           ]
@@ -4195,32 +4355,32 @@
           "coordinates": [
             [
               [
-                2.450999,
-                1.157935
+                2.36783,
+                1.06774
               ],
               [
-                2.451156,
-                1.158005
+                2.36799,
+                1.06781
               ],
               [
-                2.451307,
-                1.158086
+                2.36814,
+                1.06789
               ],
               [
-                2.451121,
-                1.158406
+                2.36797,
+                1.06821
               ],
               [
-                2.450993,
-                1.158337
+                2.36784,
+                1.06814
               ],
               [
-                2.45086,
-                1.158278
+                2.3677,
+                1.06808
               ],
               [
-                2.450999,
-                1.157935
+                2.36783,
+                1.06774
               ]
             ]
           ]
@@ -4247,32 +4407,32 @@
           "coordinates": [
             [
               [
-                2.451122,
-                1.158499
+                2.36798,
+                1.0683
               ],
               [
-                2.451238,
-                1.158576
+                2.3681,
+                1.06838
               ],
               [
-                2.451348,
-                1.158662
+                2.36821,
+                1.06847
               ],
               [
-                2.451092,
-                1.158969
+                2.36797,
+                1.06877
               ],
               [
-                2.451004,
-                1.158901
+                2.36788,
+                1.06871
               ],
               [
-                2.450912,
-                1.15884
+                2.36778,
+                1.06864
               ],
               [
-                2.451122,
-                1.158499
+                2.36798,
+                1.0683
               ]
             ]
           ]
@@ -4299,32 +4459,32 @@
           "coordinates": [
             [
               [
-                2.451358,
-                1.158116
+                2.3682,
+                1.06793
               ],
               [
-                2.4515,
-                1.158211
+                2.36834,
+                1.06802
               ],
               [
-                2.451636,
-                1.158316
+                2.36848,
+                1.06813
               ],
               [
-                2.451399,
-                1.1586
+                2.36826,
+                1.06841
               ],
               [
-                2.451285,
-                1.158511
+                2.36814,
+                1.06832
               ],
               [
-                2.451164,
-                1.158431
+                2.36801,
+                1.06824
               ],
               [
-                2.451358,
-                1.158116
+                2.3682,
+                1.06793
               ]
             ]
           ]
@@ -4351,32 +4511,32 @@
           "coordinates": [
             [
               [
-                2.451384,
-                1.158693
+                2.36825,
+                1.0685
               ],
               [
-                2.451486,
-                1.158788
+                2.36835,
+                1.0686
               ],
               [
-                2.451581,
-                1.158891
+                2.36845,
+                1.0687
               ],
               [
-                2.451277,
-                1.159151
+                2.36816,
+                1.06896
               ],
               [
-                2.451202,
-                1.15907
+                2.36808,
+                1.06888
               ],
               [
-                2.451121,
-                1.158994
+                2.368,
+                1.0688
               ],
               [
-                2.451384,
-                1.158693
+                2.36825,
+                1.0685
               ]
             ]
           ]
@@ -4403,32 +4563,32 @@
           "coordinates": [
             [
               [
-                2.451681,
-                1.158354
+                2.36853,
+                1.06817
               ],
               [
-                2.451806,
-                1.158472
+                2.36866,
+                1.06829
               ],
               [
-                2.451922,
-                1.158598
+                2.36878,
+                1.06842
               ],
               [
-                2.451641,
-                1.158839
+                2.36851,
+                1.06865
               ],
               [
-                2.451543,
-                1.158732
+                2.36841,
+                1.06854
               ],
               [
-                2.451437,
-                1.158633
+                2.3683,
+                1.06844
               ],
               [
-                2.451681,
-                1.158354
+                2.36853,
+                1.06817
               ]
             ]
           ]
@@ -4455,32 +4615,32 @@
           "coordinates": [
             [
               [
-                2.451754,
-                1.159127
+                2.36864,
+                1.06894
               ],
               [
-                2.451823,
-                1.159248
+                2.36871,
+                1.06906
               ],
               [
-                2.451884,
-                1.159373
+                2.36878,
+                1.06919
               ],
               [
-                2.451518,
-                1.159535
+                2.36842,
+                1.06935
               ],
               [
-                2.45147,
-                1.159435
+                2.36837,
+                1.06925
               ],
               [
-                2.451414,
-                1.159339
+                2.36831,
+                1.06915
               ],
               [
-                2.451754,
-                1.159127
+                2.36864,
+                1.06894
               ]
             ]
           ]
@@ -4507,32 +4667,32 @@
           "coordinates": [
             [
               [
-                2.452135,
-                1.158888
+                2.36901,
+                1.06871
               ],
               [
-                2.452221,
-                1.159037
+                2.3691,
+                1.06886
               ],
               [
-                2.452296,
-                1.159191
+                2.36918,
+                1.06901
               ],
               [
-                2.451957,
-                1.159341
+                2.36885,
+                1.06916
               ],
               [
-                2.451894,
-                1.15921
+                2.36878,
+                1.06903
               ],
               [
-                2.451822,
-                1.159084
+                2.3687,
+                1.0689
               ],
               [
-                2.452135,
-                1.158888
+                2.36901,
+                1.06871
               ]
             ]
           ]
@@ -4559,32 +4719,32 @@
           "coordinates": [
             [
               [
-                2.451903,
-                1.159417
+                2.3688,
+                1.06923
               ],
               [
-                2.451951,
-                1.159548
+                2.36885,
+                1.06937
               ],
               [
-                2.45199,
-                1.159682
+                2.3689,
+                1.0695
               ],
               [
-                2.451603,
-                1.15978
+                2.36852,
+                1.06959
               ],
               [
-                2.451572,
-                1.159673
+                2.36848,
+                1.06949
               ],
               [
-                2.451533,
-                1.159569
+                2.36844,
+                1.06938
               ],
               [
-                2.451903,
-                1.159417
+                2.3688,
+                1.06923
               ]
             ]
           ]
@@ -4611,32 +4771,32 @@
           "coordinates": [
             [
               [
-                2.452319,
-                1.159245
+                2.36921,
+                1.06907
               ],
               [
-                2.452379,
-                1.159406
+                2.36928,
+                1.06923
               ],
               [
-                2.452427,
-                1.159571
+                2.36933,
+                1.0694
               ],
               [
-                2.452068,
-                1.159662
+                2.36898,
+                1.06948
               ],
               [
-                2.452027,
-                1.159523
+                2.36893,
+                1.06934
               ],
               [
-                2.451977,
-                1.159386
+                2.36887,
+                1.0692
               ],
               [
-                2.452319,
-                1.159245
+                2.36921,
+                1.06907
               ]
             ]
           ]
@@ -4663,32 +4823,32 @@
           "coordinates": [
             [
               [
-                2.452002,
-                1.159728
+                2.36891,
+                1.06955
               ],
               [
-                2.452028,
-                1.159865
+                2.36895,
+                1.06968
               ],
               [
-                2.452044,
-                1.160004
+                2.36897,
+                1.06982
               ],
               [
-                2.451645,
-                1.160036
+                2.36857,
+                1.06985
               ],
               [
-                2.451632,
-                1.159926
+                2.36855,
+                1.06974
               ],
               [
-                2.451611,
-                1.159817
+                2.36853,
+                1.06963
               ],
               [
-                2.452002,
-                1.159728
+                2.36891,
+                1.06955
               ]
             ]
           ]
@@ -4715,32 +4875,32 @@
           "coordinates": [
             [
               [
-                2.45244,
-                1.159628
+                2.36935,
+                1.06945
               ],
               [
-                2.452472,
-                1.159797
+                2.36939,
+                1.06962
               ],
               [
-                2.452492,
-                1.159968
+                2.36942,
+                1.06979
               ],
               [
-                2.452123,
-                1.159997
+                2.36905,
+                1.06982
               ],
               [
-                2.452107,
-                1.159853
+                2.36903,
+                1.06967
               ],
               [
-                2.45208,
-                1.15971
+                2.36899,
+                1.06953
               ],
               [
-                2.45244,
-                1.159628
+                2.36935,
+                1.06945
               ]
             ]
           ]
@@ -4767,32 +4927,32 @@
           "coordinates": [
             [
               [
-                2.452045,
-                1.160296
+                2.36898,
+                1.07012
               ],
               [
-                2.452031,
-                1.160435
+                2.36898,
+                1.07025
               ],
               [
-                2.452006,
-                1.160572
+                2.36896,
+                1.07039
               ],
               [
-                2.451615,
-                1.160488
+                2.36856,
+                1.0703
               ],
               [
-                2.451635,
-                1.160378
+                2.36858,
+                1.07019
               ],
               [
-                2.451646,
-                1.160268
+                2.36858,
+                1.07008
               ],
               [
-                2.452045,
-                1.160296
+                2.36898,
+                1.07012
               ]
             ]
           ]
@@ -4819,32 +4979,32 @@
           "coordinates": [
             [
               [
-                2.452494,
-                1.160327
+                2.36943,
+                1.07015
               ],
               [
-                2.452476,
-                1.160498
+                2.36942,
+                1.07032
               ],
               [
-                2.452446,
-                1.160667
+                2.3694,
+                1.07049
               ],
               [
-                2.452084,
-                1.160589
+                2.36904,
+                1.07041
               ],
               [
-                2.45211,
-                1.160446
+                2.36906,
+                1.07027
               ],
               [
-                2.452125,
-                1.160302
+                2.36906,
+                1.07012
               ],
               [
-                2.452494,
-                1.160327
+                2.36943,
+                1.07015
               ]
             ]
           ]
@@ -4871,32 +5031,32 @@
           "coordinates": [
             [
               [
-                2.451995,
-                1.160619
+                2.36895,
+                1.07044
               ],
               [
-                2.451958,
-                1.160753
+                2.36892,
+                1.07057
               ],
               [
-                2.451911,
-                1.160884
+                2.36888,
+                1.0707
               ],
               [
-                2.451539,
-                1.160736
+                2.3685,
+                1.07055
               ],
               [
-                2.451577,
-                1.160631
+                2.36853,
+                1.07044
               ],
               [
-                2.451607,
-                1.160524
+                2.36855,
+                1.07034
               ],
               [
-                2.451995,
-                1.160619
+                2.36895,
+                1.07044
               ]
             ]
           ]
@@ -4923,32 +5083,32 @@
           "coordinates": [
             [
               [
-                2.452433,
-                1.160724
+                2.36939,
+                1.07055
               ],
               [
-                2.452386,
-                1.16089
+                2.36935,
+                1.07071
               ],
               [
-                2.452328,
-                1.161051
+                2.3693,
+                1.07087
               ],
               [
-                2.451985,
-                1.160914
+                2.36895,
+                1.07073
               ],
               [
-                2.452034,
-                1.160777
+                2.36899,
+                1.0706
               ],
               [
-                2.452073,
-                1.160637
+                2.36903,
+                1.07046
               ],
               [
-                2.452433,
-                1.160724
+                2.36939,
+                1.07055
               ]
             ]
           ]
@@ -4975,32 +5135,32 @@
           "coordinates": [
             [
               [
-                2.451892,
-                1.160928
+                2.36886,
+                1.07075
               ],
               [
-                2.451833,
-                1.161054
+                2.36881,
+                1.07087
               ],
               [
-                2.451764,
-                1.161176
+                2.36874,
+                1.07099
               ],
               [
-                2.451423,
-                1.160968
+                2.36839,
+                1.07078
               ],
               [
-                2.451477,
-                1.160871
+                2.36844,
+                1.07068
               ],
               [
-                2.451525,
-                1.160771
+                2.36848,
+                1.07058
               ],
               [
-                2.451892,
-                1.160928
+                2.36886,
+                1.07075
               ]
             ]
           ]
@@ -5027,32 +5187,32 @@
           "coordinates": [
             [
               [
-                2.452306,
-                1.161105
+                2.36928,
+                1.07093
               ],
               [
-                2.452233,
-                1.161261
+                2.36922,
+                1.07108
               ],
               [
-                2.452149,
-                1.16141
+                2.36914,
+                1.07123
               ],
               [
-                2.451833,
-                1.161218
+                2.36881,
+                1.07103
               ],
               [
-                2.451904,
-                1.161091
+                2.36888,
+                1.07091
               ],
               [
-                2.451966,
-                1.16096
+                2.36893,
+                1.07078
               ],
               [
-                2.452306,
-                1.161105
+                2.36928,
+                1.07093
               ]
             ]
           ]
@@ -5079,32 +5239,32 @@
           "coordinates": [
             [
               [
-                2.451594,
-                1.161413
+                2.36858,
+                1.07123
               ],
               [
-                2.4515,
-                1.161517
+                2.36849,
+                1.07133
               ],
               [
-                2.4514,
-                1.161614
+                2.3684,
+                1.07142
               ],
               [
-                2.451133,
-                1.161315
+                2.36811,
+                1.07112
               ],
               [
-                2.451213,
-                1.161239
+                2.36819,
+                1.07105
               ],
               [
-                2.451287,
-                1.161156
+                2.36826,
+                1.07096
               ],
               [
-                2.451594,
-                1.161413
+                2.36858,
+                1.07123
               ]
             ]
           ]
@@ -5131,32 +5291,32 @@
           "coordinates": [
             [
               [
-                2.451939,
-                1.161703
+                2.36894,
+                1.07152
               ],
               [
-                2.451824,
-                1.16183
+                2.36883,
+                1.07165
               ],
               [
-                2.4517,
-                1.161949
+                2.36871,
+                1.07176
               ],
               [
-                2.451453,
-                1.161673
+                2.36845,
+                1.07148
               ],
               [
-                2.451558,
-                1.161573
+                2.36855,
+                1.07139
               ],
               [
-                2.451655,
-                1.161465
+                2.36865,
+                1.07128
               ],
               [
-                2.451939,
-                1.161703
+                2.36894,
+                1.07152
               ]
             ]
           ]
@@ -5183,32 +5343,32 @@
           "coordinates": [
             [
               [
-                2.451364,
-                1.161645
+                2.36836,
+                1.07145
               ],
               [
-                2.451254,
-                1.161732
+                2.36826,
+                1.07154
               ],
               [
-                2.451139,
-                1.16181
+                2.36814,
+                1.07162
               ],
               [
-                2.450926,
-                1.161472
+                2.36791,
+                1.07128
               ],
               [
-                2.451018,
-                1.161409
+                2.368,
+                1.07121
               ],
               [
-                2.451105,
-                1.16134
+                2.36809,
+                1.07115
               ],
               [
-                2.451364,
-                1.161645
+                2.36836,
+                1.07145
               ]
             ]
           ]
@@ -5235,32 +5395,32 @@
           "coordinates": [
             [
               [
-                2.451655,
-                1.161988
+                2.36867,
+                1.0718
               ],
               [
-                2.451521,
-                1.162094
+                2.36854,
+                1.07191
               ],
               [
-                2.451379,
-                1.162191
+                2.3684,
+                1.072
               ],
               [
-                2.451182,
-                1.161878
+                2.36819,
+                1.07168
               ],
               [
-                2.451302,
-                1.161796
+                2.36831,
+                1.0716
               ],
               [
-                2.451416,
-                1.161706
+                2.36842,
+                1.07152
               ],
               [
-                2.451655,
-                1.161988
+                2.36867,
+                1.0718
               ]
             ]
           ]
@@ -5287,32 +5447,32 @@
           "coordinates": [
             [
               [
-                2.451098,
-                1.161835
+                2.3681,
+                1.07164
               ],
               [
-                2.450976,
-                1.161902
+                2.36798,
+                1.07171
               ],
               [
-                2.450849,
-                1.16196
+                2.36786,
+                1.07176
               ],
               [
-                2.450696,
-                1.161591
+                2.36769,
+                1.07139
               ],
               [
-                2.450796,
-                1.161545
+                2.36779,
+                1.07135
               ],
               [
-                2.450894,
-                1.161491
+                2.36788,
+                1.07129
               ],
               [
-                2.451098,
-                1.161835
+                2.3681,
+                1.07164
               ]
             ]
           ]
@@ -5339,32 +5499,32 @@
           "coordinates": [
             [
               [
-                2.451329,
-                1.162222
+                2.36835,
+                1.07203
               ],
               [
-                2.451178,
-                1.162304
+                2.36821,
+                1.07211
               ],
               [
-                2.451022,
-                1.162376
+                2.36805,
+                1.07218
               ],
               [
-                2.45088,
-                1.162034
+                2.36789,
+                1.07184
               ],
               [
-                2.451012,
-                1.161974
+                2.36802,
+                1.07178
               ],
               [
-                2.451139,
-                1.161904
+                2.36815,
+                1.07171
               ],
               [
-                2.451329,
-                1.162222
+                2.36835,
+                1.07203
               ]
             ]
           ]
@@ -5391,32 +5551,32 @@
           "coordinates": [
             [
               [
-                2.450572,
-                1.162052
+                2.36759,
+                1.07185
               ],
               [
-                2.450435,
-                1.162081
+                2.36745,
+                1.07188
               ],
               [
-                2.450297,
-                1.1621
+                2.36731,
+                1.07189
               ],
               [
-                2.450257,
-                1.161702
+                2.36725,
+                1.0715
               ],
               [
-                2.450366,
-                1.161687
+                2.36736,
+                1.07148
               ],
               [
-                2.450475,
-                1.161664
+                2.36747,
+                1.07146
               ],
               [
-                2.450572,
-                1.162052
+                2.36759,
+                1.07185
               ]
             ]
           ]
@@ -5443,32 +5603,32 @@
           "coordinates": [
             [
               [
-                2.450681,
-                1.162489
+                2.36772,
+                1.07229
               ],
               [
-                2.450513,
-                1.162524
+                2.36755,
+                1.07232
               ],
               [
-                2.450343,
-                1.162548
+                2.36738,
+                1.07234
               ],
               [
-                2.450305,
-                1.16218
+                2.36732,
+                1.07197
               ],
               [
-                2.450449,
-                1.16216
+                2.36747,
+                1.07196
               ],
               [
-                2.450591,
-                1.16213
+                2.36761,
+                1.07193
               ],
               [
-                2.450681,
-                1.162489
+                2.36772,
+                1.07229
               ]
             ]
           ]
@@ -5495,32 +5655,32 @@
           "coordinates": [
             [
               [
-                2.45025,
-                1.162104
+                2.36727,
+                1.0719
               ],
               [
-                2.45011,
-                1.16211
+                2.36713,
+                1.0719
               ],
               [
-                2.449971,
-                1.162106
+                2.36699,
+                1.07189
               ],
               [
-                2.449997,
-                1.161707
+                2.36699,
+                1.0715
               ],
               [
-                2.450108,
-                1.16171
+                2.3671,
+                1.0715
               ],
               [
-                2.450219,
-                1.161705
+                2.36722,
+                1.0715
               ],
               [
-                2.45025,
-                1.162104
+                2.36727,
+                1.0719
               ]
             ]
           ]
@@ -5547,32 +5707,32 @@
           "coordinates": [
             [
               [
-                2.450284,
-                1.162553
+                2.36732,
+                1.07235
               ],
               [
-                2.450113,
-                1.16256
+                2.36715,
+                1.07235
               ],
               [
-                2.449941,
-                1.162555
+                2.36698,
+                1.07234
               ],
               [
-                2.449965,
-                1.162186
+                2.36698,
+                1.07197
               ],
               [
-                2.450111,
-                1.16219
+                2.36713,
+                1.07198
               ],
               [
-                2.450256,
-                1.162184
+                2.36727,
+                1.07198
               ],
               [
-                2.450284,
-                1.162553
+                2.36732,
+                1.07235
               ]
             ]
           ]
@@ -5599,32 +5759,32 @@
           "coordinates": [
             [
               [
-                2.449923,
-                1.162102
+                2.36694,
+                1.07189
               ],
               [
-                2.449785,
-                1.162084
+                2.3668,
+                1.07187
               ],
               [
-                2.449648,
-                1.162057
+                2.36666,
+                1.07184
               ],
               [
-                2.449741,
-                1.161668
+                2.36673,
+                1.07145
               ],
               [
-                2.44985,
-                1.16169
+                2.36685,
+                1.07148
               ],
               [
-                2.44996,
-                1.161704
+                2.36696,
+                1.07149
               ],
               [
-                2.449923,
-                1.162102
+                2.36694,
+                1.07189
               ]
             ]
           ]
@@ -5651,32 +5811,32 @@
           "coordinates": [
             [
               [
-                2.449882,
-                1.16255
+                2.36692,
+                1.07234
               ],
               [
-                2.449712,
-                1.162528
+                2.36675,
+                1.07231
               ],
               [
-                2.449544,
-                1.162495
+                2.36658,
+                1.07228
               ],
               [
-                2.44963,
-                1.162135
+                2.36664,
+                1.07192
               ],
               [
-                2.449772,
-                1.162163
+                2.36679,
+                1.07195
               ],
               [
-                2.449916,
-                1.162182
+                2.36693,
+                1.07197
               ],
               [
-                2.449882,
-                1.16255
+                2.36692,
+                1.07234
               ]
             ]
           ]
@@ -5703,32 +5863,32 @@
           "coordinates": [
             [
               [
-                2.44937,
-                1.161968
+                2.36638,
+                1.07175
               ],
               [
-                2.449242,
-                1.161911
+                2.36625,
+                1.07169
               ],
               [
-                2.449119,
-                1.161845
+                2.36612,
+                1.07162
               ],
               [
-                2.44932,
-                1.1615
+                2.36631,
+                1.07128
               ],
               [
-                2.449418,
-                1.161552
+                2.36641,
+                1.07133
               ],
               [
-                2.449519,
-                1.161597
+                2.36651,
+                1.07138
               ],
               [
-                2.44937,
-                1.161968
+                2.36638,
+                1.07175
               ]
             ]
           ]
@@ -5755,32 +5915,32 @@
           "coordinates": [
             [
               [
-                2.449201,
-                1.162385
+                2.36623,
+                1.07216
               ],
               [
-                2.449044,
-                1.162315
+                2.36607,
+                1.07209
               ],
               [
-                2.448893,
-                1.162234
+                2.36591,
+                1.07201
               ],
               [
-                2.449079,
-                1.161914
+                2.36608,
+                1.07169
               ],
               [
-                2.449207,
-                1.161983
+                2.36621,
+                1.07176
               ],
               [
-                2.44934,
-                1.162042
+                2.36635,
+                1.07182
               ],
               [
-                2.449201,
-                1.162385
+                2.36623,
+                1.07216
               ]
             ]
           ]
@@ -5807,32 +5967,32 @@
           "coordinates": [
             [
               [
-                2.449078,
-                1.161821
+                2.36608,
+                1.0716
               ],
               [
-                2.448962,
-                1.161744
+                2.36596,
+                1.07152
               ],
               [
-                2.448852,
-                1.161658
+                2.36584,
+                1.07143
               ],
               [
-                2.449108,
-                1.161351
+                2.36609,
+                1.07113
               ],
               [
-                2.449196,
-                1.161419
+                2.36618,
+                1.0712
               ],
               [
-                2.449288,
-                1.16148
+                2.36627,
+                1.07126
               ],
               [
-                2.449078,
-                1.161821
+                2.36608,
+                1.0716
               ]
             ]
           ]
@@ -5859,32 +6019,32 @@
           "coordinates": [
             [
               [
-                2.448842,
-                1.162204
+                2.36586,
+                1.07198
               ],
               [
-                2.4487,
-                1.162109
+                2.36571,
+                1.07188
               ],
               [
-                2.448564,
-                1.162004
+                2.36557,
+                1.07177
               ],
               [
-                2.448801,
-                1.16172
+                2.36579,
+                1.07149
               ],
               [
-                2.448915,
-                1.161809
+                2.36591,
+                1.07158
               ],
               [
-                2.449036,
-                1.161889
+                2.36604,
+                1.07166
               ],
               [
-                2.448842,
-                1.162204
+                2.36586,
+                1.07198
               ]
             ]
           ]
@@ -5911,32 +6071,32 @@
           "coordinates": [
             [
               [
-                2.448816,
-                1.161627
+                2.36581,
+                1.0714
               ],
               [
-                2.448714,
-                1.161532
+                2.3657,
+                1.0713
               ],
               [
-                2.448619,
-                1.161429
+                2.3656,
+                1.0712
               ],
               [
-                2.448923,
-                1.161169
+                2.36589,
+                1.07094
               ],
               [
-                2.448998,
-                1.16125
+                2.36597,
+                1.07102
               ],
               [
-                2.449079,
-                1.161326
+                2.36606,
+                1.0711
               ],
               [
-                2.448816,
-                1.161627
+                2.36581,
+                1.0714
               ]
             ]
           ]
@@ -5963,32 +6123,32 @@
           "coordinates": [
             [
               [
-                2.448519,
-                1.161966
+                2.36552,
+                1.07173
               ],
               [
-                2.448394,
-                1.161848
+                2.36539,
+                1.07161
               ],
               [
-                2.448278,
-                1.161722
+                2.36527,
+                1.07149
               ],
               [
-                2.448559,
-                1.161481
+                2.36554,
+                1.07125
               ],
               [
-                2.448657,
-                1.161588
+                2.36564,
+                1.07136
               ],
               [
-                2.448763,
-                1.161687
+                2.36576,
+                1.07146
               ],
               [
-                2.448519,
-                1.161966
+                2.36552,
+                1.07173
               ]
             ]
           ]
@@ -6015,32 +6175,32 @@
           "coordinates": [
             [
               [
-                2.448446,
-                1.161193
+                2.36541,
+                1.07096
               ],
               [
-                2.448377,
-                1.161072
+                2.36534,
+                1.07084
               ],
               [
-                2.448316,
-                1.160947
+                2.36527,
+                1.07071
               ],
               [
-                2.448682,
-                1.160785
+                2.36563,
+                1.07055
               ],
               [
-                2.44873,
-                1.160885
+                2.36569,
+                1.07066
               ],
               [
-                2.448786,
-                1.160981
+                2.36575,
+                1.07075
               ],
               [
-                2.448446,
-                1.161193
+                2.36541,
+                1.07096
               ]
             ]
           ]
@@ -6067,32 +6227,32 @@
           "coordinates": [
             [
               [
-                2.448065,
-                1.161432
+                2.36504,
+                1.07119
               ],
               [
-                2.447979,
-                1.161283
+                2.36495,
+                1.07104
               ],
               [
-                2.447904,
-                1.161129
+                2.36487,
+                1.07089
               ],
               [
-                2.448243,
-                1.160979
+                2.3652,
+                1.07074
               ],
               [
-                2.448306,
-                1.16111
+                2.36527,
+                1.07087
               ],
               [
-                2.448378,
-                1.161236
+                2.36535,
+                1.071
               ],
               [
-                2.448065,
-                1.161432
+                2.36504,
+                1.07119
               ]
             ]
           ]
@@ -6119,32 +6279,32 @@
           "coordinates": [
             [
               [
-                2.448297,
-                1.160903
+                2.36525,
+                1.07067
               ],
               [
-                2.448249,
-                1.160772
+                2.3652,
+                1.07054
               ],
               [
-                2.44821,
-                1.160638
+                2.36515,
+                1.0704
               ],
               [
-                2.448597,
-                1.16054
+                2.36554,
+                1.07031
               ],
               [
-                2.448628,
-                1.160647
+                2.36557,
+                1.07042
               ],
               [
-                2.448667,
-                1.160751
+                2.36562,
+                1.07052
               ],
               [
-                2.448297,
-                1.160903
+                2.36525,
+                1.07067
               ]
             ]
           ]
@@ -6171,32 +6331,32 @@
           "coordinates": [
             [
               [
-                2.447881,
-                1.161075
+                2.36484,
+                1.07083
               ],
               [
-                2.447821,
-                1.160914
+                2.36478,
+                1.07067
               ],
               [
-                2.447773,
-                1.160749
+                2.36472,
+                1.07051
               ],
               [
-                2.448132,
-                1.160658
+                2.36508,
+                1.07042
               ],
               [
-                2.448173,
-                1.160797
+                2.36512,
+                1.07056
               ],
               [
-                2.448223,
-                1.160934
+                2.36518,
+                1.0707
               ],
               [
-                2.447881,
-                1.161075
+                2.36484,
+                1.07083
               ]
             ]
           ]
@@ -6223,32 +6383,32 @@
           "coordinates": [
             [
               [
-                2.448198,
-                1.160592
+                2.36514,
+                1.07035
               ],
               [
-                2.448172,
-                1.160455
+                2.36511,
+                1.07022
               ],
               [
-                2.448156,
-                1.160316
+                2.36508,
+                1.07008
               ],
               [
-                2.448555,
-                1.160284
+                2.36548,
+                1.07005
               ],
               [
-                2.448568,
-                1.160394
+                2.3655,
+                1.07016
               ],
               [
-                2.448589,
-                1.160503
+                2.36553,
+                1.07027
               ],
               [
-                2.448198,
-                1.160592
+                2.36514,
+                1.07035
               ]
             ]
           ]
@@ -6275,32 +6435,32 @@
           "coordinates": [
             [
               [
-                2.44776,
-                1.160692
+                2.3647,
+                1.07045
               ],
               [
-                2.447728,
-                1.160523
+                2.36466,
+                1.07028
               ],
               [
-                2.447708,
-                1.160352
+                2.36464,
+                1.07011
               ],
               [
-                2.448077,
-                1.160323
+                2.365,
+                1.07008
               ],
               [
-                2.448093,
-                1.160467
+                2.36503,
+                1.07023
               ],
               [
-                2.44812,
-                1.16061
+                2.36506,
+                1.07037
               ],
               [
-                2.44776,
-                1.160692
+                2.3647,
+                1.07045
               ]
             ]
           ]
@@ -6326,104 +6486,104 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4508,
-              1.16016
+              2.36773,
+              1.06996
             ],
             [
-              2.450776,
-              1.160341
+              2.36771,
+              1.07014
             ],
             [
-              2.450706,
-              1.16051
+              2.36765,
+              1.07031
             ],
             [
-              2.450595,
-              1.160655
+              2.36755,
+              1.07045
             ],
             [
-              2.45045,
-              1.160766
+              2.3674,
+              1.07056
             ],
             [
-              2.450281,
-              1.160836
+              2.36724,
+              1.07063
             ],
             [
-              2.4501,
-              1.16086
+              2.36706,
+              1.07065
             ],
             [
-              2.449919,
-              1.160836
+              2.36688,
+              1.07062
             ],
             [
-              2.44975,
-              1.160766
+              2.3667,
+              1.07055
             ],
             [
-              2.449605,
-              1.160655
+              2.36655,
+              1.07044
             ],
             [
-              2.449494,
-              1.16051
+              2.36643,
+              1.07029
             ],
             [
-              2.449424,
-              1.160341
+              2.36636,
+              1.07012
             ],
             [
-              2.4494,
-              1.16016
+              2.36632,
+              1.06994
             ],
             [
-              2.449424,
-              1.159979
+              2.36634,
+              1.06976
             ],
             [
-              2.449494,
-              1.15981
+              2.3664,
+              1.06959
             ],
             [
-              2.449605,
-              1.159665
+              2.36651,
+              1.06945
             ],
             [
-              2.44975,
-              1.159554
+              2.36665,
+              1.06934
             ],
             [
-              2.449919,
-              1.159484
+              2.36681,
+              1.06927
             ],
             [
-              2.4501,
-              1.15946
+              2.36699,
+              1.06925
             ],
             [
-              2.450281,
-              1.159484
+              2.36718,
+              1.06928
             ],
             [
-              2.45045,
-              1.159554
+              2.36735,
+              1.06935
             ],
             [
-              2.450595,
-              1.159665
+              2.3675,
+              1.06946
             ],
             [
-              2.450706,
-              1.15981
+              2.36762,
+              1.06961
             ],
             [
-              2.450776,
-              1.159979
+              2.3677,
+              1.06978
             ],
             [
-              2.4508,
-              1.16016
+              2.36773,
+              1.06996
             ]
           ]
         },
@@ -6448,12 +6608,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4508,
-              1.16016
+              2.36773,
+              1.06996
             ],
             [
-              2.4525,
-              1.16016
+              2.36943,
+              1.06999
             ]
           ]
         },
@@ -6482,12 +6642,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4501,
-              1.16086
+              2.36706,
+              1.07065
             ],
             [
-              2.4501,
-              1.16256
+              2.36714,
+              1.07235
             ]
           ]
         },
@@ -6516,12 +6676,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4494,
-              1.16016
+              2.36632,
+              1.06994
             ],
             [
-              2.4477,
-              1.16016
+              2.36462,
+              1.06992
             ]
           ]
         },
@@ -6550,12 +6710,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4501,
-              1.15946
+              2.36699,
+              1.06925
             ],
             [
-              2.4501,
-              1.15776
+              2.36692,
+              1.06755
             ]
           ]
         },
@@ -6584,152 +6744,152 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4515,
-              1.16016
+              2.36843,
+              1.06997
             ],
             [
-              2.451479,
-              1.160403
+              2.36842,
+              1.07021
             ],
             [
-              2.451416,
-              1.160639
+              2.36837,
+              1.07045
             ],
             [
-              2.451312,
-              1.16086
+              2.36827,
+              1.07067
             ],
             [
-              2.451172,
-              1.16106
+              2.36814,
+              1.07087
             ],
             [
-              2.451,
-              1.161232
+              2.36798,
+              1.07104
             ],
             [
-              2.4508,
-              1.161372
+              2.36778,
+              1.07117
             ],
             [
-              2.450579,
-              1.161476
+              2.36757,
+              1.07127
             ],
             [
-              2.450343,
-              1.161539
+              2.36733,
+              1.07133
             ],
             [
-              2.4501,
-              1.16156
+              2.36709,
+              1.07135
             ],
             [
-              2.449857,
-              1.161539
+              2.36685,
+              1.07133
             ],
             [
-              2.449621,
-              1.161476
+              2.36661,
+              1.07126
             ],
             [
-              2.4494,
-              1.161372
+              2.36638,
+              1.07115
             ],
             [
-              2.4492,
-              1.161232
+              2.36617,
+              1.07101
             ],
             [
-              2.449028,
-              1.16106
+              2.36599,
+              1.07083
             ],
             [
-              2.448888,
-              1.16086
+              2.36584,
+              1.07063
             ],
             [
-              2.448784,
-              1.160639
+              2.36573,
+              1.07041
             ],
             [
-              2.448721,
-              1.160403
+              2.36565,
+              1.07017
             ],
             [
-              2.4487,
-              1.16016
+              2.36562,
+              1.06993
             ],
             [
-              2.448721,
-              1.159917
+              2.36563,
+              1.06969
             ],
             [
-              2.448784,
-              1.159681
+              2.36568,
+              1.06945
             ],
             [
-              2.448888,
-              1.15946
+              2.36578,
+              1.06923
             ],
             [
-              2.449028,
-              1.15926
+              2.36591,
+              1.06903
             ],
             [
-              2.4492,
-              1.159088
+              2.36607,
+              1.06887
             ],
             [
-              2.4494,
-              1.158948
+              2.36627,
+              1.06873
             ],
             [
-              2.449621,
-              1.158844
+              2.36649,
+              1.06863
             ],
             [
-              2.449857,
-              1.158781
+              2.36672,
+              1.06857
             ],
             [
-              2.4501,
-              1.15876
+              2.36696,
+              1.06855
             ],
             [
-              2.450343,
-              1.158781
+              2.36721,
+              1.06858
             ],
             [
-              2.450579,
-              1.158844
+              2.36745,
+              1.06864
             ],
             [
-              2.4508,
-              1.158948
+              2.36767,
+              1.06875
             ],
             [
-              2.451,
-              1.159088
+              2.36788,
+              1.06889
             ],
             [
-              2.451172,
-              1.15926
+              2.36806,
+              1.06907
             ],
             [
-              2.451312,
-              1.15946
+              2.36821,
+              1.06927
             ],
             [
-              2.451416,
-              1.159681
+              2.36832,
+              1.06949
             ],
             [
-              2.451479,
-              1.159917
+              2.3684,
+              1.06973
             ],
             [
-              2.4515,
-              1.16016
+              2.36843,
+              1.06997
             ]
           ]
         },
@@ -6754,12 +6914,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.4409,
-              1.16016
+              2.3578,
+              1.06981
             ],
             [
-              2.4477,
-              1.16016
+              2.36462,
+              1.06992
             ]
           ]
         },
@@ -6789,64 +6949,64 @@
           "coordinates": [
             [
               [
-                2.451275,
-                1.160588
+                2.36822,
+                1.0704
               ],
               [
-                2.4512,
-                1.160753
+                2.36816,
+                1.07056
               ],
               [
-                2.451103,
-                1.160906
+                2.36807,
+                1.07071
               ],
               [
-                2.450984,
-                1.161044
+                2.36795,
+                1.07085
               ],
               [
-                2.450846,
-                1.161163
+                2.36782,
+                1.07096
               ],
               [
-                2.450693,
-                1.16126
+                2.36767,
+                1.07106
               ],
               [
-                2.450528,
-                1.161335
+                2.36751,
+                1.07113
               ],
               [
-                2.45036,
-                1.160874
+                2.36732,
+                1.07067
               ],
               [
-                2.450461,
-                1.160829
+                2.36742,
+                1.07063
               ],
               [
-                2.450554,
-                1.16077
+                2.36751,
+                1.07057
               ],
               [
-                2.450637,
-                1.160697
+                2.36759,
+                1.0705
               ],
               [
-                2.45071,
-                1.160614
+                2.36766,
+                1.07041
               ],
               [
-                2.450769,
-                1.160521
+                2.36771,
+                1.07032
               ],
               [
-                2.450814,
-                1.16042
+                2.36775,
+                1.07022
               ],
               [
-                2.451275,
-                1.160588
+                2.36822,
+                1.0704
               ]
             ]
           ]
@@ -6872,12 +7032,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              2.450637,
-              1.160697
+              2.36759,
+              1.0705
             ],
             [
-              2.450524,
-              1.160584
+              2.36747,
+              1.07038
             ]
           ]
         },
@@ -6903,40 +7063,40 @@
           "coordinates": [
             [
               [
-                2.4395,
-                1.1572
+                2.35626,
+                1.06683
               ],
               [
-                2.4432,
-                1.1568
+                2.35995,
+                1.06649
               ],
               [
-                2.4455,
-                1.1571
+                2.36227,
+                1.06682
               ],
               [
-                2.4468,
-                1.1578
+                2.36361,
+                1.06754
               ],
               [
-                2.4464,
-                1.1584
+                2.36324,
+                1.06814
               ],
               [
-                2.4448,
-                1.1581
+                2.36162,
+                1.06781
               ],
               [
-                2.4428,
-                1.158
+                2.35961,
+                1.06768
               ],
               [
-                2.4395,
-                1.1584
+                2.35631,
+                1.06803
               ],
               [
-                2.4395,
-                1.1572
+                2.35626,
+                1.06683
               ]
             ]
           ]
@@ -6962,24 +7122,24 @@
           "coordinates": [
             [
               [
-                2.44,
-                1.16076
+                2.35692,
+                1.0704
               ],
               [
-                2.44022,
-                1.16076
+                2.35714,
+                1.0704
               ],
               [
-                2.44022,
-                1.1609800000000001
+                2.35715,
+                1.07062
               ],
               [
-                2.44,
-                1.1609800000000001
+                2.35693,
+                1.07062
               ],
               [
-                2.44,
-                1.16076
+                2.35692,
+                1.0704
               ]
             ]
           ]
@@ -7005,24 +7165,24 @@
           "coordinates": [
             [
               [
-                2.4398,
-                1.1597600000000001
+                2.35668,
+                1.0694
               ],
               [
-                2.44002,
-                1.1597600000000001
+                2.3569,
+                1.0694
               ],
               [
-                2.44002,
-                1.1599800000000002
+                2.35691,
+                1.06962
               ],
               [
-                2.4398,
-                1.1599800000000002
+                2.35669,
+                1.06962
               ],
               [
-                2.4398,
-                1.1597600000000001
+                2.35668,
+                1.0694
               ]
             ]
           ]
@@ -7048,24 +7208,24 @@
           "coordinates": [
             [
               [
-                2.4392,
-                1.16036
+                2.3561,
+                1.06999
               ],
               [
-                2.43942,
-                1.16036
+                2.35632,
+                1.06999
               ],
               [
-                2.43942,
-                1.1605800000000002
+                2.35633,
+                1.07021
               ],
               [
-                2.4392,
-                1.1605800000000002
+                2.35611,
+                1.07021
               ],
               [
-                2.4392,
-                1.16036
+                2.3561,
+                1.06999
               ]
             ]
           ]
