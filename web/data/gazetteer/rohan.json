@@ -170,8 +170,8 @@
       "kind": "landmark",
       "rank": 5,
       "coords": [
-        -1.47248,
-        -1.655
+        -1.4809,
+        -1.57
       ],
       "positioning": "inferred",
       "summary": "The springs high on the slope of Methedras above Wellinghall, from which the young Entwash leaps down into Fangorn.",
@@ -181,7 +181,7 @@
           "ref": "III.4 Treebeard"
         }
       ],
-      "position_note": "At the head of the base Entwash line; the text puts the springs high above Wellinghall at the roots of the Last Mountain."
+      "position_note": "The text puts the springs 'high above' the Wellinghall, up the hillside at the roots of Methedras (III.4); placed 2.5 mi west of the hall, up-slope. The base Entwash line still heads 5 mi south of here (see audit-crossfile)."
     },
     {
       "id": "rohan-treebeards-hill",
@@ -371,8 +371,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        -1.70738,
-        -1.67952
+        -1.74292,
+        -1.66698
       ],
       "positioning": "inferred",
       "summary": "The pools and dams that the Ents dug north of Isengard, gathering the waters of the Isen and other streams, which they released through a gap in the northern wall.",
@@ -386,7 +386,7 @@
           "ref": "III.8 The Road to Isengard"
         }
       ],
-      "position_note": "North of Isengard at the head of the valley: “making great pools and dams, gathering all the waters of the Isen” (TT III.9 Flotsam and Jetsam); the waters were loosed through a gap in the northern wall.",
+      "position_note": "Text: Ents and Huorns dug pits, trenches, pools and dams 'gathering all the waters of the Isen' with 'a great shadowy wood of Huorns at the head of the valley, and another round the northern wall' (TT III.9); the flood came through 'a gap in the northern wall'. Placed 1.2 mi due north of the centre, just beyond the north wall (ring radius 0.5 mi), at the head of the vale. It was 4 mi east of the axis, which matches no text.",
       "events": [
         {
           "date": "TA 3019 Mar 2",
@@ -512,7 +512,7 @@
           "ref": "III.8 The Road to Isengard"
         }
       ],
-      "position_note": "Placed in the Isen valley between Isengard and the Fords; extent not stated here."
+      "position_note": "Text: 'a great open vale that lies between the Misty Mountains and the northmost foothills of the White Mountains' (FR II.2), seen west from the Coomb road (TT III.8) and 'almost due west' of Edoras (TT III.6); Isengard is 'not far' from it. Placed in the Isen valley south-west of the Fords, in the opening between the two ranges; extent not stated."
     },
     {
       "id": "rohan-westfold",
@@ -965,19 +965,19 @@
       "kind": "tomb",
       "rank": 5,
       "coords": [
-        -0.92871,
-        -2.47047
+        -0.92521,
+        -2.4693
       ],
       "positioning": "inferred",
-      "summary": "The green mounds of the Kings of the Mark, grown with white simbelmyne.",
+      "summary": "The green mounds of the Kings of the Mark at the foot of the walled hill, grown with white simbelmyne; the road runs between them, nine mounds on the west side and eight on the east.",
       "sources": [
         {
           "work": "TT",
           "ref": "III.6 The King of the Golden Hall"
         }
       ],
-      "position_note": "At the foot of the walled hill beside the road, seven mounds on the left and nine on the right; the grass is white on their western sides.",
-      "details": "Théoden was laid in a house of stone with his arms, and over him was raised \"a great mound, covered with green turves of grass and of white evermind\"; with it there were \"eight mounds on the east-side of the Barrowfield\" (RK VI.6)."
+      "position_note": "Text (TT III.6): after the ford over the stream, 'at the foot of the walled hill the way ran under the shadow of many mounds'; Aragorn counts 'Seven mounds upon the left, and nine upon the right' (coming from the north, east on the left, west on the right), and the white flowers grow on their western sides. RK VI.6 names nine mounds of the west-side and eight of the east-side, Theoden's the latest. Placed on the road between the Snowbourn ford and the gate, 0.4 mi north of the hall; the earlier point sat on the hill itself.",
+      "details": "Théoden was laid in a house of stone with his arms, and over him was raised “a great mound, covered with green turves of grass and of white evermind” (RK VI.6). The west row of nine ends with Helm; the east row begins with Fréaláf and ends with Théoden."
     },
     {
       "id": "rohan-snowbourn",

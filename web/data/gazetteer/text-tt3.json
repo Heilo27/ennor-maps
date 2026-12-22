@@ -219,11 +219,11 @@
    "kind": "marsh",
    "rank": 8,
    "coords": [
-    0.52486,
-    -2.07198
+    0.53056,
+    -2.07033
    ],
    "positioning": "inferred",
-   "position_note": "Text: the falling stream vanished into a deep growth of cresses and water-plants at the foot. Placed a mile west of the cleft foot.",
+   "position_note": "At the very foot of the Emyn Muil, where the falling stream vanishes into cresses (III.2); placed 0.35 mi west of the east-wall cleft, as the grass of Rohan swells up to the foot of the Muil.",
    "summary": "The cleft stream sank into thick cresses and water-plants where the green plain met the Emyn Muil.",
    "quote": "The falling stream vanished into a deep growth of cresses and water-plants",
    "sources": [
@@ -240,11 +240,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.5196,
-    -2.06847
+    0.52516,
+    -2.06795
    ],
    "positioning": "inferred",
-   "position_note": "Text: Aragorn ran quickly to the right, away from the main trail, and found the brooch where small prints branched off and were lost. III.3 says the hobbits swerved a mile or so from the cliff into soft wet ground. Placed about a mile west of the cleft foot, a little north of the trail.",
+   "position_note": "Pippin dropped it 'only a mile or so from the cliff' (III.3) where the Orcs halted; placed 1.0 mi from the east-wall cleft, swerved right (north) of the near-due-west orc trail (Aragorn ran to the right of the trail, III.2).",
    "summary": "Aragorn found the leaf-shaped brooch, fair and strange in that treeless plain, where Pippin's small prints branched from the orc-track.",
    "quote": "It looked like the new-opened leaf of a beech-tree, fair and strange in that treeless plain.",
    "sources": [
@@ -1547,11 +1547,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.74333,
+    -1.74262,
     -2.09103
    ],
    "positioning": "inferred",
-   "position_note": "Text: the rampart loomed suddenly as a high shadow beyond a dark pit; the ditch lay on the west side toward Helm's Gate. Orcs later filled it.",
+   "position_note": "Text: the Riders, coming up from the east (below) to the breach, saw 'the rampart loomed suddenly before them, a high shadow beyond a dark pit' (III.7), so the trench lies on the outer (east) side of the rampart; placed about 0.06 mi east of the Dike line. Orcs later filled it.",
    "summary": "A dark pit (the Dike's trench) lies before the rampart, which stands as a high shadow behind it.",
    "quote": "a high shadow beyond a dark pit",
    "sources": [
@@ -1907,10 +1907,10 @@
    "rank": 7,
    "coords": [
     -1.73531,
-    -1.82617
+    -1.83187
    ],
    "positioning": "inferred",
-   "position_note": "Text: Isengard's gates stand in the west of the valley sixteen miles or more from its mouth. Placed 16 miles back along the highway from the gate, which falls close to the night halt.",
+   "position_note": "Text: Isengard's gates stand in the west of the valley 'sixteen miles or more from its mouth' (III.8); placed about 16.2 mi back along the highway from the gate. The king's night halt lies a little south of it, since the party rode into Nan Curunir only at dawn.",
    "summary": "The mouth of the Wizard's Vale, where the long arms of the Misty Mountains reach down to the plain; the vale is sheltered and open only to the south.",
    "quote": "sixteen miles or more from its mouth",
    "sources": [
@@ -3024,10 +3024,10 @@
    "rank": 8,
    "coords": [
     -1.74292,
-    -1.75884
+    -1.70627
    ],
    "positioning": "inferred",
-   "position_note": "Text: leaving Isengard the party came to the pillar of the White Hand; the pillar still stood but the graven hand was broken into small pieces, and the long forefinger lay in the middle of the road, its red nail darkening to black. Placed at the existing pillar-stone entry, 8 mi south of the gate per III.8.",
+   "position_note": "Text: leaving Isengard the party came to the pillar of the White Hand; the pillar still stood but the graven hand was broken into small pieces, and the long forefinger lay in the middle of the road, its red nail darkening to black. Same pillar as tt3-white-hand-pillar-stone and rohan-white-hand-pillar, 2 mi south of the gate ('Not far now they knew that the gates of Isengard must stand', TT III.8, after the paved street that begins 'some miles' back). It was placed 8 mi south of the gate, at the paved-street start, which is not where the pillar stands.",
    "summary": "The pillar still stands; the hand is thrown down and its forefinger lies in the road.",
    "quote": "Right in the middle of the road the long forefinger lay, white in the dusk, its red nail darkening to black.",
    "sources": [
