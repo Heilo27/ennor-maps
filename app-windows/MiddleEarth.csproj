@@ -8,10 +8,10 @@
     <UseWindowsForms>true</UseWindowsForms>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
-    <AssemblyName>Middle-earth</AssemblyName>
+    <AssemblyName>Ennor Maps</AssemblyName>
     <RootNamespace>MiddleEarth</RootNamespace>
-    <Product>Middle-earth</Product>
-    <AssemblyTitle>Middle-earth</AssemblyTitle>
+    <Product>Ennor Maps</Product>
+    <AssemblyTitle>Ennor Maps</AssemblyTitle>
     <Version>1.0.0</Version>
     <InvariantGlobalization>true</InvariantGlobalization>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>

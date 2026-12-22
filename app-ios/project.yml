@@ -23,14 +23,14 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.heiloprojects.middleearth
-        PRODUCT_NAME: Middle-earth
+        PRODUCT_NAME: "Ennor Maps"
         TARGETED_DEVICE_FAMILY: "2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: NO
     info:
       path: Resources/Info.plist
       properties:
-        CFBundleDisplayName: Middle-earth
+        CFBundleDisplayName: "Ennor Maps"
         LSRequiresIPhoneOS: true
         ITSAppUsesNonExemptEncryption: false
         UIUserInterfaceStyle: Light

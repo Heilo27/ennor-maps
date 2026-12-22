@@ -20,30 +20,30 @@ dotnet="$DOTNET_ROOT/dotnet"
 mkdir -p "$work/AppIcon.iconset" "$dist"
 swiftc -o "$work/make_icon" "$repo/app-macos/make_icon.swift"
 "$work/make_icon" "$work/AppIcon.iconset"
-python3 "$here/make_ico.py" "$work/AppIcon.iconset" "$work/Middle-earth.ico"
+python3 "$here/make_ico.py" "$work/AppIcon.iconset" "$work/Ennor Maps.ico"
 
 for rid in "${rids[@]}"; do
     arch="${rid#win-}"
     out="$work/publish/$rid"
-    stage="$work/stage/$rid/Middle-earth"
-    zip="$dist/Middle-earth-Windows-$arch.zip"
+    stage="$work/stage/$rid/Ennor Maps"
+    zip="$dist/Ennor-Maps-Windows-$arch.zip"
 
     "$dotnet" publish "$here/MiddleEarth.csproj" \
         -c Release -r "$rid" --self-contained true \
         -p:PublishSingleFile=true \
         -p:EnableCompressionInSingleFile=true \
-        -p:AppIcon="$work/Middle-earth.ico" \
+        -p:AppIcon="$work/Ennor Maps.ico" \
         -o "$out"
 
     mkdir -p "$stage"
-    cp "$out/Middle-earth.exe" "$stage/"
+    cp "$out/Ennor Maps.exe" "$stage/"
     for dll in "$out"/*.dll; do
         [ -e "$dll" ] && cp "$dll" "$stage/"
     done
     rsync -a --exclude .DS_Store "$web/" "$stage/web/"
 
     rm -f "$zip"
-    (cd "$work/stage/$rid" && zip -qr -X -9 "$zip" Middle-earth)
+    (cd "$work/stage/$rid" && zip -qr -X -9 "$zip" "Ennor Maps")
 done
 
-du -sh "$dist"/Middle-earth-Windows-*.zip
+du -sh "$dist"/Ennor-Maps-Windows-*.zip

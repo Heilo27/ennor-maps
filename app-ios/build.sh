@@ -44,7 +44,7 @@ case "$mode" in
       -destination 'generic/platform=iOS Simulator' \
       -derivedDataPath "$out/derived" \
       CODE_SIGNING_ALLOWED=NO build
-    echo "$out/derived/Build/Products/Debug-iphonesimulator/Middle-earth.app"
+    echo "$out/derived/Build/Products/Debug-iphonesimulator/Ennor Maps.app"
     ;;
   archive)
     generate

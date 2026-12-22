@@ -41,7 +41,7 @@ internal sealed class MainForm : Form
 
     public MainForm()
     {
-        Text = "Middle-earth";
+        Text = "Ennor Maps";
         AutoScaleMode = AutoScaleMode.Dpi;
         MinimumSize = new Size(640, 480);
         StartPosition = FormStartPosition.CenterScreen;
@@ -84,7 +84,7 @@ internal sealed class MainForm : Form
 
     private void Fail(string message)
     {
-        MessageBox.Show(this, message, "Middle-earth", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        MessageBox.Show(this, message, "Ennor Maps", MessageBoxButtons.OK, MessageBoxIcon.Error);
         Close();
     }
 
@@ -93,12 +93,12 @@ internal sealed class MainForm : Form
         var root = ResolveWebRoot();
         if (root is null)
         {
-            Fail("The map files were not found. Keep the \"web\" folder next to Middle-earth.exe.");
+            Fail("The map files were not found. Keep the \"web\" folder next to Ennor Maps.exe.");
             return;
         }
 
         var userData = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Middle-earth", "WebView2");
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Ennor Maps", "WebView2");
 
         try
         {
@@ -109,8 +109,8 @@ internal sealed class MainForm : Form
         {
             var answer = MessageBox.Show(
                 this,
-                "Middle-earth needs the Microsoft Edge WebView2 Runtime, which is not installed.\n\nOpen the download page?",
-                "Middle-earth",
+                "Ennor Maps needs the Microsoft Edge WebView2 Runtime, which is not installed.\n\nOpen the download page?",
+                "Ennor Maps",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Warning);
             if (answer == DialogResult.Yes) OpenExternal(new Uri(RuntimeDownloadUrl));

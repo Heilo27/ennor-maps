@@ -1,4 +1,6 @@
-# Middle-earth, Google Maps style
+# Ennor Maps
+
+Middle-earth, Google Maps style. Ennor is the Sindarin name for Middle-earth.
 
 An interactive map of Middle-earth. The base geometry comes from the ME-GIS dataset. Detail from Tolkien's texts sits on top: about 320 extra places, site plans (the seven walls of Minas Tirith, Isengard's ring, Helm's Deep, the Bree hedge, Lake-town on its piles), and 9 dated journeys.
 
@@ -17,8 +19,8 @@ After you edit a gazetteer file, run `python3.14 scripts/validate_gazetteer.py &
 A stand-alone macOS app wraps `web/` in a single WKWebView window. It serves the bundled files through a custom `middleearth://` scheme, so it needs no server and no network.
 
 ```sh
-app-macos/build.sh            # builds dist/Middle-earth.app and dist/Middle-earth.zip (needs Xcode command line tools)
-open dist/Middle-earth.app
+app-macos/build.sh            # builds "dist/Ennor Maps.app" and dist/Ennor-Maps-Mac.zip (needs Xcode command line tools)
+open "dist/Ennor Maps.app"
 ```
 
 The build copies the current `web/` folder, including `data/` and `tiles/`, into the app, so run `scripts/build_all.sh` first. `dist/` is gitignored because it bundles the derived base data (see the licensing note below). The app is ad-hoc signed; on another Mac, right-click and choose Open the first time.
@@ -29,14 +31,14 @@ A stand-alone Windows app wraps the same `web/` folder in an Edge WebView2 windo
 
 To run it:
 
-1. Unzip `Middle-earth-Windows-x64.zip` (most PCs) or `Middle-earth-Windows-arm64.zip` (Windows on Arm).
-2. Run `Middle-earth.exe` from the unzipped `Middle-earth` folder. Keep `WebView2Loader.dll` and the `web` folder next to it.
+1. Unzip `Ennor-Maps-Windows-x64.zip` (most PCs) or `Ennor-Maps-Windows-arm64.zip` (Windows on Arm).
+2. Run `Ennor Maps.exe` from the unzipped `Ennor Maps` folder. Keep `WebView2Loader.dll` and the `web` folder next to it.
 3. The exe is unsigned, so SmartScreen shows "Windows protected your PC". Choose More info, then Run anyway.
 
 The app needs the Microsoft Edge WebView2 Runtime. Current Windows 10 and Windows 11 include it; if it is missing the app offers the download page. The app keeps its browser data in `%LocalAppData%\Middle-earth\WebView2`. Setting `MEMAP_DEBUG=1` turns on developer tools and the context menu, and `MEMAP_WEB` points the app at another web folder.
 
 ```sh
-app-windows/build.sh   # builds dist/Middle-earth-Windows-x64.zip and dist/Middle-earth-Windows-arm64.zip
+app-windows/build.sh   # builds dist/Ennor-Maps-Windows-x64.zip and dist/Ennor-Maps-Windows-arm64.zip
 ./build-apps.sh         # the Mac app and both Windows zips from the same web/ folder
 ```
 
