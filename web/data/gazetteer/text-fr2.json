@@ -1,0 +1,2745 @@
+{
+ "region": "fr2",
+ "places": [
+  {
+   "id": "fr2-rivendell-porch",
+   "name": "Porch of the House of Elrond",
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.06586,
+    0.48974
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the porch looks east and the river runs loudly below. Placed just east of the house point.",
+   "summary": "A porch on the side of Elrond's house, facing east to the Misty Mountains. Frodo woke to find Gandalf there, and the Council was held there the next morning.",
+   "quote": "The noise of bubbling waters came up from the foaming river-bed",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  {
+   "id": "fr2-rivendell-terraces",
+   "name": "Terraces above the Bruinen",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.06629,
+    0.48755
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the terraces above the river bed, which lies south of the house. Placed 0.25 mile south of the house point.",
+   "summary": "Terraces of the house stand above the loud-flowing Bruinen, with a path and a seat cut in the stone at a turn.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  {
+   "id": "fr2-rivendell-high-garden",
+   "name": "High garden above the river",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.06629,
+    0.48799
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives the garden a steep bank over the river; Bilbo's room looks south over the ravine. Placed just south of the house.",
+   "summary": "A high garden above the steep bank of the river, reached by many passages and flights of steps.",
+   "quote": "a high garden above the steep bank of the river",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    }
+   ]
+  },
+  {
+   "id": "fr2-rivendell-stone-seat",
+   "name": "Seat cut in the stone",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.06761,
+    0.48799
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives only a turn in the terrace path. Placed on the terraces.",
+   "summary": "A seat cut in the stone beside a turn in the path on the terraces, where Frodo and Bilbo sat before the Council.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  {
+   "id": "fr2-rivendell-bruinen-ravine",
+   "name": "Ravine of the Bruinen at Rivendell",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -1.06629,
+    0.48624
+   ],
+   "positioning": "inferred",
+   "position_note": "Text places the ravine south of Bilbo's room and the garden. Placed south of the house.",
+   "summary": "The ravine of the Bruinen below the house. Bilbo's room looked south across it to stars above steep-climbing woods.",
+   "quote": "looked south across the ravine of the Bruinen",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    }
+   ]
+  },
+  {
+   "id": "fr2-rivendell-bridge",
+   "name": "Bridge out of Rivendell",
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    -1.07067,
+    0.4858
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says only that they crossed a bridge at dusk and then wound up steep paths. Placed southwest of the house, on the way to the Ford and the southward turn. Low confidence.",
+   "summary": "The bridge the Company crossed at dusk before climbing long steep paths out of the cloven vale.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-ford-hollow",
+   "name": "Hollow beside the Ford road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.18821,
+    0.39893
+   ],
+   "positioning": "inferred",
+   "position_note": "The text puts it beside the road near the Ford. Placed a little east of the existing ford point.",
+   "summary": "A small hollow beside the road near the Ford of Bruinen, screened by a few stunted trees, where the Company lit a fire after the flight from the Nazgul.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    }
+   ]
+  },
+  {
+   "id": "fr2-bruinen-rapids",
+   "name": "Rapids below the Ford of Bruinen",
+   "kind": "falls",
+   "rank": 8,
+   "coords": [
+    -1.18908,
+    0.39324
+   ],
+   "positioning": "inferred",
+   "position_note": "The text says the rapids lie below the Ford, downstream. Placed half a mile below.",
+   "summary": "Rocks below the Ford where five of the black horses were found drowned after the flood.",
+   "quote": "On the rocks of the rapids below it searchers discovered the bodies of five more",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-hollin-holly-ridge",
+   "name": "Holly ridge of Hollin",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    -1.74562,
+    -0.47919
+   ],
+   "positioning": "inferred",
+   "position_note": "Text names the ridge but no distance from Rivendell. Placed at the existing Hollin leg point of the Fellowship journey, which is the best map guess.",
+   "summary": "A low ridge crowned with ancient holly-trees whose grey-green trunks looked built of the stone of the hills. The Company reached it at dawn after a fortnight on the way.",
+   "quote": "The travellers reached a low ridge crowned with ancient holly-trees whose grey-green trunks seemed to have been built out of the very stone of the hills.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-hollin-holly-hollow",
+   "name": "Holly hollow camp in Hollin",
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -1.73861,
+    -0.48269
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the camp in a hollow in the holly country just beyond the ridge. Placed near the ridge.",
+   "summary": "A deep hollow shrouded by great holly bushes, where the Company camped on the brink of a dell, hidden from the crebain.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-hollin-folded-hills",
+   "name": "Bleak hills and torrent valleys south of Rivendell",
+   "kind": "region",
+   "rank": 7,
+   "coords": [
+    -1.17229,
+    0.09554
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives no coordinates. Placed on the line between Rivendell and Hollin, a few days south of the Ford.",
+   "summary": "South of Rivendell the mountains rise and bend westwards. At their feet lies a wide tumbled land of bleak hills and deep valleys of turbulent waters, with paths that end at sheer falls or treacherous swamps.",
+   "quote": "Paths were few and winding, and led them often only to the edge of some sheer fall, or down into treacherous swamps.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-hollin-road-ruins",
+   "name": "Worked stones of the old road to the pass",
+   "kind": "ruin",
+   "rank": 8,
+   "coords": [
+    -1.3937,
+    -0.4882
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the road runs from Hollin to the pass. Placed on the line from the dell towards the shelf.",
+   "summary": "Along the old broad road from Hollin to the mountain-pass many stones lay tumbled, looking as if worked by hands, in a bleak barren land.",
+   "quote": "a good path. It looked to Frodo like the remains of an ancient road, that had once been broad and well planned, from Hollin to the mountain-pass",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caradhras-cliff-path",
+   "name": "Path under the cliffs of Caradhras",
+   "kind": "pass",
+   "rank": 7,
+   "coords": [
+    -1.13767,
+    -0.55546
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says they climbed this by midnight after the flat shelf where snow first fell. The Redhorn Gate lay beyond and they never reached it. Placed between the shelf and the Gate.",
+   "summary": "A narrow path winding under a sheer wall of cliffs on the left, with a deep ravine on the right. The road had almost vanished and was blocked by fallen stones.",
+   "quote": "The narrow path now wound under a sheer wall of cliffs to the left",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caradhras-refuge",
+   "name": "Refuge under the leaning cliff",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.11008,
+    -0.55073
+   ],
+   "positioning": "inferred",
+   "position_note": "The text places it where the snow turned bad, near the head of the climb. Placed near the end of the cliff path.",
+   "summary": "A cliff facing south, leaning out a little near the bottom, where the Company huddled out of the north wind and falling stones. Snow then buried them.",
+   "quote": "It faced southwards, and near the bottom it leaned out a little",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caradhras-snow-drift",
+   "name": "The great drift",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.12847,
+    -0.55388
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts it on the way down from the refuge to the shelf, so between them. Placed at the midpoint of the cliff path.",
+   "summary": "A drift flung across the mountain path like a sheer wall, its crest more than twice the height of Boromir, with a passage beaten through. A fall of stones blocked the path behind the Company.",
+   "quote": "It was flung across the mountain-path like a sheer and sudden wall",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  {
+   "id": "fr2-wolf-hill",
+   "name": "Wolf-hill with the broken circle of stones",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -1.47056,
+    -0.65694
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives no distance. The Company then went only a few miles south to find the stream, then trudged many miles to the Stair. Placed about 12 miles west-northwest of the Doors. Low confidence.",
+   "summary": "A small hill crowned with old twisted trees and a broken circle of boulders, where the Company fought the wolves the night before they reached the Sirannon.",
+   "quote": "broken circle of boulder-stones",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sirannon-red-stones",
+   "name": "Barren country of red stones",
+   "kind": "region",
+   "rank": 8,
+   "coords": [
+    -1.4233,
+    -0.70508
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts it along the dry course of the Sirannon below the Stair. Placed a few miles west of the Stair.",
+   "summary": "A barren country of red stones between the Hollin road and the Sirannon, crossed by the dry stream-bed with ruined walls and paving-stones of an old highroad.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sirannon-ruined-walls",
+   "name": "Ruined walls beside the dry Sirannon",
+   "kind": "ruin",
+   "rank": 8,
+   "coords": [
+    -1.40578,
+    -0.7042
+   ],
+   "positioning": "inferred",
+   "position_note": "Text places them along the stream-bed on the way to the Stair. Placed three miles west of the Stair.",
+   "summary": "Beside the dry channel a broken path ran among ruined walls and the paving-stones of an ancient highroad, the only old road to Moria from the west.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sirannon-road-bend",
+   "name": "Bend of the old road above the channel",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.39264,
+    -0.70158
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed near the last mile before the Stair.",
+   "summary": "The road veers south between the brink of the channel and a steep fall on the left, then turns due east again towards the Stair.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sirannon-stair-cliff",
+   "name": "Low cliff of the Sirannon Stair",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.37994,
+    -0.7007
+   ],
+   "positioning": "inferred",
+   "position_note": "The cliff lies at the Stair. The Stair itself is the existing entry wild-stair-falls; this entry gives the cliff. Placed at the proposed corrected Stair position.",
+   "summary": "A low cliff of about five fathoms with a jagged top and a wide cleft cut by a former fall. A trickle ran over it and the stone steps climbed beside it to the lake.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-lake-north-creek",
+   "name": "Green creek at the north end of the lake",
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -1.37639,
+    -0.7003
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts it at the northernmost corner of the lake, which is a mile north of the holly trees. Placed one mile north of the Doors.",
+   "summary": "A narrow creek, green and stagnant, thrust out like a slimy arm towards the hills at the northernmost corner of the lake. Ankle-deep at the edge with weedy pools and greasy stones.",
+   "quote": "a narrow creek that barred their way",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-lake-shore-strip",
+   "name": "Dry strip between the lake and the cliff",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.37508,
+    -0.70512
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts it along the whole western foot of the cliff between the creek and the holly trees. Placed at the midpoint.",
+   "summary": "A narrow strip of dry land hugging the cliff, hardly a dozen yards across and cluttered with fallen rock, between the water and the cliffs.",
+   "quote": "hardly a dozen yards across",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-holly-stumps",
+   "name": "Stumps of the drowned hedge",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.37595,
+    -0.70775
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts them at the holly trees a mile south of the creek. Placed in the shallows just west of the Doors.",
+   "summary": "Stumps and dead boughs rotting in the shallows near the holly trees, the remains of old thickets or of a hedge that lined the road across the drowned valley.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-lake-watcher-end",
+   "name": "Southern end of Moria lake",
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -1.37683,
+    -0.72352
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says only that the Watcher sleeps at the lake southern end, beyond sight in the failing light. Placed about 1.5 miles south of the Doors; the text gives no length.",
+   "summary": "The southern end of the lake where the Watcher in the Water dwelt. Gandalf later said it slept there.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-door-emblems",
+   "name": "Emblems on the Doors of Durin",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.37411,
+    -0.70924
+   ],
+   "positioning": "inferred",
+   "position_note": "The emblems are on the existing Doors of Durin.",
+   "summary": "The doors bear an arch of interlacing Elvish letters, an anvil and hammer under a crown of seven stars, two trees with crescent moons, and one star of many rays that shines only in moonlight.",
+   "quote": "a single star with many rays",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-first-stair",
+   "name": "The great stair of two hundred steps",
+   "kind": "stair",
+   "rank": 7,
+   "coords": [
+    -1.37113,
+    -0.70889
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives only the step count. Placed just inside the Doors on the line to the Great Gates.",
+   "summary": "Behind the doors a shadowy stair climbed steeply. Gandalf and the Company counted two hundred broad shallow steps to a level arched passage.",
+   "quote": "Two hundred steps they counted, broad and shallow",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-pits-passage",
+   "name": "Passage of pitfalls and wells",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.3445,
+    -0.70394
+   ],
+   "positioning": "inferred",
+   "position_note": "Text sets this between the first stair and the three-way arch. Placed early on the line.",
+   "summary": "A twisting passage with side passages, arches, holes, pitfalls, dark wells and fissures with churning water far below. The air was hot.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-three-way-arch",
+   "name": "Wide arch of the three passages",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.31852,
+    -0.69908
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says it came several hours after nightfall. Placed at about a fifth of the way along the line from the Doors to the Great Gates.",
+   "summary": "A wide dark arch opening into three passages all running east: the left plunged down, the right climbed, the middle was level and narrow. Gandalf took the right.",
+   "quote": "a wide dark arch opening into three passages",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-chamber-of-the-well",
+   "name": "Chamber of the Well",
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    -1.31852,
+    -0.69777
+   ],
+   "positioning": "inferred",
+   "position_note": "Text places the door to the left of the arch, which is north when facing east. Placed a little north of the arch.",
+   "summary": "A guardroom for watching the three passages, behind a half-closed stone door left of the arch, with a well in the floor whose stone lid is broken. A stone thrown in by Pippin was heard far below.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-eight-hour-road",
+   "name": "Old road of the right-hand passage",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.24428,
+    -0.68517
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives only the march of eight hours. Placed midway between the arch and the Twenty-first Hall.",
+   "summary": "The right-hand passage ran upward for about eight hours, an old and important road with no side openings, to the great hall.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-hall-north-corridor",
+   "name": "Northern corridor of the Twenty-first Hall",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.16654,
+    -0.66909
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives the order: northern arch, corridor, doorway on the right. Placed just north-east of the existing hall point towards the Chamber of Mazarbul.",
+   "summary": "Under the northern arch of the hall a wide corridor led to a high flat-topped doorway with its stone door half open, and beyond to a large square chamber.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-mazarbul-shaft",
+   "name": "Light shaft of the Chamber of Mazarbul",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.1506,
+    -0.6678
+   ],
+   "positioning": "inferred",
+   "position_note": "The shaft is in the eastern wall of the Chamber, placed just east of the existing chamber point.",
+   "summary": "A wide shaft in the eastern wall of the chamber slanted up to the sky. Under it a smaller door led out on the other side.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-balins-tomb",
+   "name": "Tomb of Balin",
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -1.15148,
+    -0.66824
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the tomb at the centre of the chamber.",
+   "summary": "A two-foot-high oblong block in the middle of the chamber bearing a slab of white stone, the tomb of Balin lord of Moria.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-east-door-stair",
+   "name": "Eastern door and the stair down",
+   "kind": "stair",
+   "rank": 7,
+   "coords": [
+    -1.14929,
+    -0.66868
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the Company fled through the eastern door and went down seven flights. Placed east of the chamber.",
+   "summary": "The eastern door of the chamber opened on a passage that plunged straight down a long stair, with fifty steps or more in the first flight.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-first-deep",
+   "name": "Second Hall of Old Moria (the First Deep)",
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.03099,
+    -0.64278
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says it lies below the Gates level and that the Bridge is near its eastern end. Placed 1.5 miles west of the Bridge.",
+   "summary": "The level immediately below the Gates, reached after the stair down. A hall with a double line of towering pillars carved like tree boles, and a fissure across the floor lit by fire.",
+   "quote": "a double line of towering pillars",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-bridge-chasm",
+   "name": "The black chasm of the Bridge",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.01916,
+    -0.64278
+   ],
+   "positioning": "inferred",
+   "position_note": "The chasm lies just west of the existing Bridge point.",
+   "summary": "Near the east end of the hall the floor ends in a black chasm spanned by a slender stone bridge 50 feet long with no kerb or rail, which leads to the outer door.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-great-stair-east",
+   "name": "Great stair beyond the Bridge",
+   "kind": "stair",
+   "rank": 7,
+   "coords": [
+    -1.01435,
+    -0.64234
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives order only: bridge, door, stair, passage, hall, Gates. Placed east of the Bridge.",
+   "summary": "Beyond the outer door a great stair climbed up to a wide echoing passage with shafts piercing the roof.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-first-hall",
+   "name": "First Hall of Moria",
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.00607,
+    -0.64
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the Gates are a quarter-mile beyond the east end of the First Hall. Placed 0.4 mile before the Gates.",
+   "summary": "A hall with high windows in the east wall and huge broken doors, leading to the Great Gates about a quarter-mile beyond its east end.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-moria-gate-steps",
+   "name": "Worn steps of the Great Gates",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -1.00274,
+    -0.64
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the steps at the threshold of the Gates.",
+   "summary": "Huge age-worn steps form the threshold of the shattered Great Gates, which stand as an arch of light.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ]
+  },
+  {
+   "id": "fr2-dimrill-torrent",
+   "name": "Torrent at the head of Dimrill glen",
+   "kind": "falls",
+   "rank": 7,
+   "coords": [
+    -1.00015,
+    -0.58574
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says only that it is at the head of the glen between the two arms of the mountains. Placed just north of the existing Dimrill Stair foot, as the glen head.",
+   "summary": "At the head of the northern glen a torrent flows like white lace down an endless ladder of short falls, with mist hanging about the feet of the mountains. Seen from the Gates.",
+   "quote": "At the head of the glen a torrent flowed like a white lace over an endless ladder of short falls",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-dimrill-ruined-works",
+   "name": "Ruined works and green mounds beside the Dimrill road",
+   "kind": "ruin",
+   "rank": 8,
+   "coords": [
+    -0.97342,
+    -0.64212
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts them beside the path between the Gates and the bend by the mere. Placed midway along that stretch.",
+   "summary": "Along the broken road down from the Gates stand ruined works of stone and mounds of green topped with slender birches or sighing fir-trees, the remains of a once great paved way up to the Dwarf-kingdom.",
+   "quote": "In places there were ruined works of stone beside the path, and mounds of green topped with slender birches",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-dimrill-crystal-well",
+   "name": "Crystal well of the freshet",
+   "kind": "well",
+   "rank": 8,
+   "coords": [
+    -0.95163,
+    -0.67737
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says some way below the mere, where the road turns south. Placed just above the existing Springs of the Silverlode, which are the same water; see the edits proposal.",
+   "summary": "Some way below the mere the road reaches a deep well of water, clear as crystal. A freshet falls over its stone lip and runs down a steep rocky channel; this is the source of the Silverlode.",
+   "quote": "a deep well of water, clear as crystal, from which a freshet fell over a stone lip",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-dimrill-green-fall",
+   "name": "Green-stone fall above the athelas dell",
+   "kind": "falls",
+   "rank": 7,
+   "coords": [
+    -0.949,
+    -0.69664
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says nearly three hours after noon and only a few miles from the Gates. Placed 1.5 miles below the springs, which fits the few miles from the Gates only loosely, because the map puts the Gates about 8 miles from the mere.",
+   "summary": "A stream from the west joins the Silverlode and together they plunge over a fall of green-hued stone into a dell.",
+   "quote": "Together they plunged over a fall of green-hued stone, and foamed down into a dell.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-dimrill-athelas-dell",
+   "name": "Fir dell of the Silverlode",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -0.94856,
+    -0.70102
+   ],
+   "positioning": "inferred",
+   "position_note": "Directly below the green-stone fall. Distance from the Gates is under-fit, see the fall.",
+   "summary": "A steep-sided dell ringed with short bent fir-trees and clothed with harts-tongue and whortle-berry, with a level space at the bottom where the stream runs noisily over shining pebbles. The Company rested here and tended Sam.",
+   "quote": "About it stood fir-trees, short and bent, and its sides were steep and clothed with harts-tongue and shrubs of whortle-berry.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-silverlode-dim-pools",
+   "name": "Dim pools at the meeting of Nimrodel and Silverlode",
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -0.84893,
+    -0.84102
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says about a mile into the forest. The base map joins the two near the existing Nimrodel crossing; placed just downstream on the Silverlode.",
+   "summary": "Where the Nimrodel runs across the path it joins the Silverlode in a swirl of dim pools among the roots of trees.",
+   "quote": "joined the Silverlode in a swirl of dim pools among the roots of trees",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-nimrodel-broken-bridge",
+   "name": "Broken Bridge of Nimrodel",
+   "kind": "bridge",
+   "rank": 8,
+   "coords": [
+    -0.85331,
+    -0.83883
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says only that it is broken down. Placed at the old path crossing beside the existing Nimrodel crossing.",
+   "summary": "The old bridge over the Nimrodel on the road into Lorien is broken down, so the Company wades the deep-cloven stream.",
+   "quote": "All is dark now and the Bridge of Nimrodel is broken down.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-nimrodel-flet-south-opening",
+   "name": "South opening of the mallorn flet",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.85513,
+    -0.84611
+   ],
+   "positioning": "inferred",
+   "position_note": "Detail of the existing mallorn flet; same position.",
+   "summary": "The flet has a round hole in the centre for the rope ladder and an opening on the south side from which the whole valley of the Silverlode is seen like a sea of fallow gold.",
+   "quote": "Looking through an opening on the south side of the flet Frodo saw all the valley of the Silverlode lying like a sea of fallow gold",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-cerin-amroth-tree-crowns",
+   "name": "Double crown of trees on Cerin Amroth",
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -0.37078,
+    -0.58014
+   ],
+   "positioning": "inferred",
+   "position_note": "The base map and peaks agent give Cerin Amroth. Text says the Company passed it to the left on the road to the city; the mound is placed on the map position.",
+   "summary": "On the great green mound two circles of trees grow as a double crown: the outer white-barked and leafless, the inner mallorn trees in pale gold. In the central tree gleams a white flet.",
+   "quote": "upon it, as a double crown, grew two circles of trees",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-cerin-amroth-flowers",
+   "name": "Elanor and niphredil of Cerin Amroth",
+   "kind": "glade",
+   "rank": 8,
+   "coords": [
+    -0.37078,
+    -0.58277
+   ],
+   "positioning": "inferred",
+   "position_note": "Details of the mound of Cerin Amroth; placed at its foot.",
+   "summary": "Small golden star-flowers (elanor) and white and palest green nodding flowers (niphredil) stud the unfading grass at the feet of the trees and all about the green hillsides.",
+   "quote": "Here ever bloom the winter flowers in the unfading grass: the yellow elanor, and the pale niphredil.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-treeless-space",
+   "name": "Treeless space before the fosse",
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    -0.26268,
+    -0.70261
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the Company came out of the thickets onto a space running in a great circle, which sets it as a ring outside the fosse. Placed on the north-east side, where they arrived.",
+   "summary": "A wide treeless space runs round Caras Galadhon in a great circle, bending away on either hand, between the open country of the wood and the fosse.",
+   "quote": "There was a wide treeless space before them, running in a great circle and bending away on either hand.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-white-road",
+   "name": "Paved white road on the brink of the fosse",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.26991,
+    -0.71285
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed on a ring of 1.35 miles about the city, just outside the fosse at 1.25 miles. The Company arrived from the north-east, the nearest side to Cerin Amroth, and walked westward round to the gates at south-west.",
+   "summary": "A road paved with white stone runs on the outer brink of the fosse. The Company went along it westward with the city climbing up like a green cloud on their left, round to the south-west.",
+   "quote": "There was a road paved with white stone running on the outer brink of the fosse.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-white-bridge",
+   "name": "White bridge over the fosse",
+   "kind": "bridge",
+   "rank": 8,
+   "coords": [
+    -0.28325,
+    -0.71004
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed on the gate bearing of 225 degrees, between the wall ring of 1.1 miles and the road at 1.35 miles.",
+   "summary": "A white bridge crosses the fosse to the great gates of the city.",
+   "quote": "They came at last to a white bridge, and crossing found the great gates of the city",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-gate-lane",
+   "name": "Deep lane between the overlapping wall ends",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.2817,
+    -0.70849
+   ],
+   "positioning": "inferred",
+   "position_note": "The existing gate sits on the wall ring. The lane lies just inside it towards the city.",
+   "summary": "Inside the gates the Company passed through a deep lane between the overlapping ends of the wall before entering the City of the Trees.",
+   "quote": "They were in a deep lane between the ends of the wall, and passing quickly through it they entered the City of the Trees.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-fountain-lawn",
+   "name": "Fountain lawn of Caras Galadhon",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    -0.27582,
+    -0.69998
+   ],
+   "positioning": "inferred",
+   "position_note": "The text puts the mightiest tree on the south side of the lawn; the existing tree sits at the city centre, so the lawn lies 0.3 miles north of it on the hill top.",
+   "summary": "A wide lawn in the high places of the city, lit by silver lamps swung from the boughs, with a fountain falling into a basin of silver from which a white stream spills. It lies below the mightiest tree on its south side.",
+   "quote": "a fountain shimmering. It was lit by silver lamps that swung from the boughs of trees, and it fell into a basin of silver",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-fountain-basin",
+   "name": "Silver basin of the fountain",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.27582,
+    -0.69998
+   ],
+   "positioning": "inferred",
+   "position_note": "Centre of the fountain lawn.",
+   "summary": "The fountain falls into a silver basin from which a white stream spills and runs down the hill to the garden of the Mirror.",
+   "quote": "and it fell into a basin of silver, from which a white stream spilled",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-white-ladder",
+   "name": "Broad white ladder at the great mallorn",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.27582,
+    -0.70173
+   ],
+   "positioning": "inferred",
+   "position_note": "At the foot of the existing great mallorn, on the lawn side.",
+   "summary": "A broad white ladder stands beside the great smooth bole of the mightiest tree, with three Elf-wardens seated at its foot. The climb passes many flets set about the bole.",
+   "quote": "Beside it a broad white ladder stood, and at its foot three Elves were seated.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-talan-hall",
+   "name": "Hall on the great talan of Celeborn and Galadriel",
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -0.27582,
+    -0.70243
+   ],
+   "positioning": "inferred",
+   "position_note": "Built in the existing great mallorn, so placed at the city centre; the height is not on the map.",
+   "summary": "High up the great mallorn a wide talan like the deck of a great ship carries a house almost as large as a hall of Men. Its oval chamber has the trunk of the tree standing through the middle, green and silver walls and a golden roof; Celeborn and Galadriel sit on two chairs beneath the bole.",
+   "quote": "a wide talan, like the deck of a great ship. On it was built a house, so large that almost it would have served for a hall of Men",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-pavilion",
+   "name": "Pavilion by the fountain",
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -0.27451,
+    -0.69998
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says near the fountain among the trees; placed a little east of the fountain on the lawn.",
+   "summary": "The Elves spread a pavilion for the Company among the trees near the fountain, with soft couches; the Company slept on the ground there.",
+   "quote": "The Elves spread for them a pavilion among the trees near the fountain",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-mirror-hedge",
+   "name": "High green hedge of the Mirror garden",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.27688,
+    -0.70519
+   ],
+   "positioning": "inferred",
+   "position_note": "The existing Mirror lies at the bottom of the garden. The hedge lies on the north edge, up the slope towards the city.",
+   "summary": "A high green hedge on the southern slopes of the hill of Caras Galadhon, through which Galadriel led the travellers into an enclosed garden open to the sky and without trees.",
+   "quote": "passing through a high green hedge they came into an enclosed garden",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-mirror-steps",
+   "name": "Long flight of steps to the Mirror",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -0.27688,
+    -0.70695
+   ],
+   "positioning": "inferred",
+   "position_note": "Between the hedge and the Mirror, on the same south-facing slope.",
+   "summary": "A long flight of steps leads from the hedge down into the deep green hollow where the silver stream runs murmuring.",
+   "quote": "Down a long flight of steps the Lady went into the deep green hollow",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-mirror-pedestal",
+   "name": "Pedestal and ewer of the Mirror",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.27688,
+    -0.70826
+   ],
+   "positioning": "inferred",
+   "position_note": "Same as the existing Mirror of Galadriel; kept apart as the structure detail only.",
+   "summary": "At the bottom of the hollow a low pedestal carved like a branching tree bears a wide shallow silver basin; a silver ewer stands beside it. The basin is filled from the stream.",
+   "quote": "At the bottom, upon a low pedestal carved like a branching tree, stood a basin of silver, wide and shallow",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  {
+   "id": "fr2-caras-farewell-thicket",
+   "name": "Mallorn thicket of the southward path",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -0.26302,
+    -0.73636
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives direction only. Placed one third of the way from the gate to the hythe.",
+   "summary": "South of the city a path leaves the paved road and winds into a deep thicket of mallorn trees, then through rolling woodlands of silver shadow, always down southwards and eastwards towards the River.",
+   "quote": "took a path that went off into a deep thicket of mallorn-trees",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-tongue-green-wall",
+   "name": "High green wall at the Tongue",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -0.23797,
+    -0.77238
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says about ten miles from the gate. The map distance from the gate to the hythe is much less, so the wall is placed on the approach just before the hythe.",
+   "summary": "After about ten miles a high green wall with an opening stands before the lawn of the Tongue; the Company passed through it out of the trees.",
+   "quote": "They had gone some ten miles and noon was at hand when they came on a high green wall.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-tongue-lawn",
+   "name": "Elanor lawn of the Tongue",
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    -0.22859,
+    -0.77658
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed between the green wall and the existing Egladil at the point.",
+   "summary": "A long lawn of shining grass studded with golden elanor runs out into a narrow tongue between the Silverlode on the west and the Great River on the east.",
+   "quote": "Before them lay a long lawn of shining grass, studded with golden elanor that glinted in the sun.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-tongue-galadriel-point",
+   "name": "Point of the Tongue",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.21957,
+    -0.78044
+   ],
+   "positioning": "inferred",
+   "position_note": "Right at the existing Egladil, on the bank.",
+   "summary": "Galadriel stood alone on the green bank near the very point of the Tongue as the boats went out. The lawn here lies between bright margins of the two rivers.",
+   "quote": "On the green bank near to the very point of the Tongue the Lady Galadriel stood alone and silent.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-lorien-northern-fences",
+   "name": "Northern Fences of Lorien",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.84718,
+    -0.83138
+   ],
+   "positioning": "inferred",
+   "position_note": "The text gives no position, only that it is in the north. Placed just north of the Nimrodel on the Silverlode, where the Company entered the wood.",
+   "summary": "Haldir returns from the Northern Fences, the wardens guarding the northern borders of the land.",
+   "quote": "I have returned from the Northern Fences",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-lorien-bend",
+   "name": "Bend below Lorien where the banks rise",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -0.23009,
+    -0.80304
+   ],
+   "positioning": "inferred",
+   "position_note": "Text gives no distance. Placed a few miles below the hythe on the base-map Anduin.",
+   "summary": "A little below the hythe the Great River sweeps round a bend and the banks rise on either side, hiding the light of Lorien for ever from Frodo.",
+   "quote": "the River swept round a bend, and the banks rose upon either side",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-bare-western-woods",
+   "name": "Bare woods and tall grey-skinned trees on the west bank",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -0.23184,
+    -0.8994
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the camp is in the west-bank woods the first night after Lorien. Placed some fourteen miles down, roughly a day of drifting.",
+   "summary": "For the first days bare woods stalk along both banks. On the first night the Company sleeps well wrapped under tall grey-skinned trees in a quiet corner of the woodlands on the west bank, where Gimli lights a small fire.",
+   "quote": "under tall grey-skinned trees in a quiet corner of the woodlands on the west bank of the Great River",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-west-reed-forests",
+   "name": "Forests of great reeds on the west bank",
+   "kind": "marsh",
+   "rank": 7,
+   "coords": [
+    -0.23359,
+    -1.17096
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts them on the right bank during the days below the woods. Placed about a third of the way from Lorien to Sarn Gebir.",
+   "summary": "On the west bank flat green plains of grass with forests of great reeds, so tall that they shut out all view to the west; their dark withered plumes hiss in the cold air, and small fowl pipe in them.",
+   "quote": "forests of great reeds, so tall that they shut out all view to the west",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-east-stony-beaches",
+   "name": "Stony beaches and gravel-shoals on the east bank",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.73299,
+    -1.60124
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts this a day or two before the Emyn Muil. Placed a dozen miles above the Sarn Gebir bay.",
+   "summary": "The river broadens and grows shallow; long stony beaches lie on the east side and gravel-shoals in the water, so that careful steering is needed. The Brown Lands rise behind into bleak wolds and the west becomes rolling downs of withered grass.",
+   "quote": "long stony beaches lay upon the east, and there were gravel-shoals in the water",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-emyn-muil-brakes",
+   "name": "Thorn and sloe brakes below the first crags",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    0.73212,
+    -1.6538
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts this on the fifth day, the edge of the Emyn Muil. Placed a few miles above the night of the rocks.",
+   "summary": "Where the hilly rocky land begins, steep slopes on both shores are buried in deep brakes of thorn and sloe tangled with brambles. Behind rise low crumbling cliffs, chimneys of grey weathered stone dark with ivy, and ridges crowned with wind-writhen firs.",
+   "quote": "Behind them stood low crumbling cliffs, and chimneys of grey weathered stone dark with ivy",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-night-teeth-rocks",
+   "name": "Sharp rocks like a ridge of teeth",
+   "kind": "rock",
+   "rank": 7,
+   "coords": [
+    0.7308,
+    -1.6976
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the bay is a short way down from the rocks. Placed about a mile above the bay.",
+   "summary": "At the night passage above Sarn Gebir dark shapes loom in the stream; sharp rocks are thrust far out into the river like a ridge of teeth, and a swift current swings left toward the eastern shore where the channel is clear.",
+   "quote": "like a ridge of teeth",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-east-shingle-banks",
+   "name": "Shingle-banks under the eastern shore",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.73343,
+    -1.69848
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says east shore below the night rocks. Placed across the stream from the bay.",
+   "summary": "Long shingle-banks lie under the eastern shore opposite the Company, where Sam sees black Orc figures running to and fro.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-shallow-bay",
+   "name": "Small shallow bay above the rapids",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.72686,
+    -1.70198
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the bay is on the shore the boats were driven away from; taken as the west bank because the portage-way runs on the western shore. The text is ambiguous here, so this is a best guess.",
+   "summary": "The boats feel their way along the water edge to a small shallow bay with a few low trees and a steep rocky bank behind. Aragorn says the head of the rapids is about half a mile below it.",
+   "quote": "a small shallow bay",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-bank-top",
+   "name": "Level space on the bank top",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.72599,
+    -1.70373
+   ],
+   "positioning": "inferred",
+   "position_note": "Detail of the portage start. Placed just above the existing portage start.",
+   "summary": "The goods are brought up to the top of the bank, where there is a level space, and the light boats are carried up.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-boulder-waste",
+   "name": "Waste of limestone boulders and boggy pools",
+   "kind": "marsh",
+   "rank": 8,
+   "coords": [
+    0.74741,
+    -1.71517
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the ground beside the portage route. Placed a few tenths of a mile along the existing portage line.",
+   "summary": "The land slopes up from the river as a tumbled waste of grey limestone-boulders with hidden holes shrouded in weeds, brambles, sheer dells and boggy pools fed by trickles from terraces further inland.",
+   "quote": "a tumbled waste of grey limestone-boulders",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-crumbling-wall",
+   "name": "Crumbling rock-wall in the fog",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.76367,
+    -1.72595
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the wall on the side away from the river. Placed beside the portage line.",
+   "summary": "During the portage fog hangs in veils on a crumbling rock-wall on the landward side, while the rapids rush unseen on the left.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-south-pier",
+   "name": "Low pier of rock at the southern landing",
+   "kind": "rock",
+   "rank": 8,
+   "coords": [
+    0.80386,
+    -1.94302
+   ],
+   "positioning": "inferred",
+   "position_note": "Detail of the existing south landing. Same position.",
+   "summary": "The little pool at the end of the portage was scooped in the river-side by water swirling down from Sarn Gebir against a low pier of rock jutting into the stream.",
+   "quote": "a low pier of rock that jutted out some way into the stream",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-sarn-gebir-south-cliff",
+   "name": "Sheer grey cliff beyond the pool",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.80298,
+    -1.94652
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the cliff directly beyond the pool. Placed just south of the existing landing.",
+   "summary": "Beyond the pool the shore rises sheer into a grey cliff, and there is no further passage on foot; the Company spends the night beside the water.",
+   "quote": "Beyond it the shore rose sheer into a grey cliff",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-wide-ravine",
+   "name": "Wide ravine of the Emyn Muil",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    0.75567,
+    -2.04337
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the ravine between the landing and the pillars. Placed partway.",
+   "summary": "Below the low cliffs the river enters a wide ravine, its great rocky sides clinging with a few thrawn trees on shelves and in crevices. The channel narrows and the current quickens under a lane of pale-blue sky.",
+   "quote": "a wide ravine",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-anduin-argonath-chasm-end",
+   "name": "Northern mouth of the chasm of the Argonath",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.71696,
+    -2.11935
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed just north of the existing Argonath.",
+   "summary": "The dark chasm opens between sheer cliffs of unguessed height, its black waters roaring and echoing, with a wind screaming over them.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-nen-hithoel-tol-brandir-cliffs",
+   "name": "Cliffs and tree slopes of Tol Brandir",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.70391,
+    -2.27934
+   ],
+   "positioning": "inferred",
+   "position_note": "Base map and peaks agent hold the island itself. These are details of its flanks.",
+   "summary": "The island Tol Brandir rises sheer out of the running water. High above the tall cliffs steep slopes climb with trees, and above them grey faces of inaccessible rock crowned by a great spire of stone; the river flings pale shimmering arms about it.",
+   "quote": "High up above the tall cliffs were steep slopes upon which trees climbed",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  {
+   "id": "fr2-nen-hithoel-upland-lawn",
+   "name": "Little upland lawn with rowans",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    0.62872,
+    -2.29925
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says Frodo climbed to it up the hill, away from the River. Placed part way up the existing stair path.",
+   "summary": "A grassy space with rowan-trees and a wide flat stone, open to the east and filled with early sunlight, where Frodo sits alone before the choice.",
+   "quote": "The little upland lawn was open upon the East and was filled now with the early sunlight.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ]
+  },
+  {
+   "id": "fr2-amon-hen-crumbling-battlement",
+   "name": "Crumbling battlement of Amon Hen",
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    0.621,
+    -2.289
+   ],
+   "positioning": "inferred",
+   "position_note": "Detail of the existing Seat of Seeing. Same position.",
+   "summary": "The summit is a wide flat circle paved with mighty flags and ringed by a crumbling battlement; Frodo reaches it breathless and climbs the many steps to the seat.",
+   "quote": "a wide flat circle, paved with mighty flags, and surrounded with a crumbling battlement",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ]
+  },
+  {
+   "id": "fr2-amon-lhaw-south-landing",
+   "name": "Shelving shore on the southern slopes of Amon Lhaw",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.7284,
+    -2.28883
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says southern slopes of Amon Lhaw. Placed a mile south of the hill.",
+   "summary": "Frodo and Sam land on a shelving shore and drag their boat out high above the water, hiding it behind a great boulder before they set out over the Emyn Muil.",
+   "quote": "hid it as well as they could behind a great boulder",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ]
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-hollin-road",
+     "name": "Old road from Hollin to the pass",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The good path Aragorn found after the Hollin camp, which looked like an ancient broad road from Hollin to the mountain-pass. Drawn along the journey legs between Hollin, the dell and the shelf.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.3 The Ring Goes South"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74562,
+       -0.47919
+      ],
+      [
+       -1.6405,
+       -0.48795
+      ],
+      [
+       -1.52,
+       -0.45
+      ],
+      [
+       -1.3937,
+       -0.4882
+      ],
+      [
+       -1.15914,
+       -0.55914
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caradhras-cliff-path-line",
+     "name": "Cliff path of Caradhras",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Narrow path under a sheer cliff on the left with a ravine on the right. The line ends at the refuge, where the Company turned back.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.3 The Ring Goes South"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.15914,
+       -0.55914
+      ],
+      [
+       -1.13767,
+       -0.55546
+      ],
+      [
+       -1.12847,
+       -0.55388
+      ],
+      [
+       -1.11008,
+       -0.55073
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-sirannon-dry-bed",
+     "name": "Dry bed of the Sirannon",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The old Gate-stream whose bed ran dry when the Sirannon was dammed. The road followed it. Drawn from the lake dam west; the true route is not given.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.45834,
+       -0.70508
+      ],
+      [
+       -1.43206,
+       -0.69807
+      ],
+      [
+       -1.41454,
+       -0.70508
+      ],
+      [
+       -1.4014,
+       -0.7007
+      ],
+      [
+       -1.39264,
+       -0.70333
+      ],
+      [
+       -1.38038,
+       -0.7007
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-sirannon-old-road",
+     "name": "Old road of Moria from the west",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The only old road to Moria from the west, along the stream. Ruined walls and paving-stones survive beside the bed.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.45834,
+       -0.70639
+      ],
+      [
+       -1.43206,
+       -0.69938
+      ],
+      [
+       -1.41454,
+       -0.70639
+      ],
+      [
+       -1.4014,
+       -0.70201
+      ],
+      [
+       -1.39264,
+       -0.70464
+      ],
+      [
+       -1.38038,
+       -0.70201
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-sirannon-stair-cliff-line",
+     "name": "Cliff at the Stair",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "The low cliff of five fathoms with a jagged top, a wide cleft carved by a former fall and the stone steps climbing it.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.37994,
+       -0.69851
+      ],
+      [
+       -1.37994,
+       -0.70289
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-lake-extent",
+     "name": "Moria lake in the drowned valley",
+     "kind": "lake",
+     "positioning": "inferred",
+     "note": "The dammed Sirannon filling all the valley between stony ridges and the cliff. Two or three furlongs wide, its north end half a mile from the top of the Stair, its south end unseen.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ],
+     "place_id": "wild-moria-lake"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.37814,
+       -0.70074
+      ],
+      [
+       -1.37508,
+       -0.70074
+      ],
+      [
+       -1.37464,
+       -0.7095
+      ],
+      [
+       -1.37464,
+       -0.72352
+      ],
+      [
+       -1.37858,
+       -0.72352
+      ],
+      [
+       -1.37902,
+       -0.7095
+      ],
+      [
+       -1.37814,
+       -0.70074
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-lake-north-creek-line",
+     "name": "Creek at the northern corner",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The narrow green creek crossed ankle-deep at the lake north corner.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.37201,
+       -0.69986
+      ],
+      [
+       -1.37814,
+       -0.7003
+      ],
+      [
+       -1.38165,
+       -0.69943
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-lake-strip-line",
+     "name": "Dry strip along the cliff",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "The strip of dry land hugging the cliff from the creek south to the holly trees and the Doors.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.37639,
+       -0.70074
+      ],
+      [
+       -1.3749,
+       -0.70512
+      ],
+      [
+       -1.37464,
+       -0.70775
+      ],
+      [
+       -1.3742,
+       -0.7095
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-drowned-road",
+     "name": "Road across the drowned valley",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "A hedge or thicket once lined the road across the valley. Its stumps stand in the shallows. The road drowned with the valley.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.37946,
+       -0.70512
+      ],
+      [
+       -1.37683,
+       -0.70731
+      ],
+      [
+       -1.37508,
+       -0.70862
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-first-stair-line",
+     "name": "The two hundred steps",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "The wide stair of two hundred shallow steps from the Doors up to the level passage.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.3742,
+       -0.7095
+      ],
+      [
+       -1.37113,
+       -0.70889
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-eight-hour-road-line",
+     "name": "Old road to the great hall",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The right-hand passage, an old important road with no side openings, climbing for eight hours to the hall of pillars.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.31852,
+       -0.69908
+      ],
+      [
+       -1.24428,
+       -0.68517
+      ],
+      [
+       -1.17004,
+       -0.67128
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-stair-down-line",
+     "name": "Stair down from the chamber",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "The seven flights from the eastern door of the chamber down to the Second Hall.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.5 The Bridge of Khazad-dûm"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.14929,
+       -0.66868
+      ],
+      [
+       -1.03099,
+       -0.64278
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-moria-bridge-door-stair-line",
+     "name": "Bridge to Gates",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Gandalf's way: across the Bridge, up a broad stair, along a wide road, through the First Hall and out.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.5 The Bridge of Khazad-dûm"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.01785,
+       -0.64278
+      ],
+      [
+       -1.01435,
+       -0.64234
+      ],
+      [
+       -1.00607,
+       -0.64
+      ],
+      [
+       -1.003,
+       -0.64
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-silverlode-well-channel",
+     "name": "Freshet channel below the crystal well",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The freshet runs glistening down a steep rocky channel from the well.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.95163,
+       -0.67737
+      ],
+      [
+       -0.95163,
+       -0.6835
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-dimrill-road",
+     "name": "Paved road from the Gates down Dimrill Dale",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "A great paved way, now rough and broken, fading to a winding track between heather and whin; it bends east by the sward of the mere then turns south below it.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.003,
+       -0.64
+      ],
+      [
+       -0.97342,
+       -0.64212
+      ],
+      [
+       -0.94922,
+       -0.64385
+      ],
+      [
+       -0.94659,
+       -0.64823
+      ],
+      [
+       -0.95163,
+       -0.67737
+      ],
+      [
+       -0.949,
+       -0.69664
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-white-road-line",
+     "name": "Paved road round the fosse",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "A white paved road on the outer brink of the fosse, from the north-east side round the west to the bridge at the south-west.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.7 The Mirror of Galadriel"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.26417,
+       -0.70466
+      ],
+      [
+       -0.26613,
+       -0.70939
+      ],
+      [
+       -0.26991,
+       -0.71285
+      ],
+      [
+       -0.27479,
+       -0.71439
+      ],
+      [
+       -0.27986,
+       -0.71372
+      ],
+      [
+       -0.2826,
+       -0.7123
+      ],
+      [
+       -0.28418,
+       -0.71097
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-white-bridge-line",
+     "name": "White bridge across the fosse",
+     "kind": "bridge",
+     "positioning": "inferred",
+     "note": "Short bridge across the fosse on the gate bearing.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.7 The Mirror of Galadriel"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.28375,
+       -0.71054
+      ],
+      [
+       -0.28232,
+       -0.70911
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-treeless-ring",
+     "name": "Treeless ring about the fosse",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "The wide treeless space runs in a great circle about the fosse.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.7 The Mirror of Galadriel"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.26093,
+        -0.70261
+       ],
+       [
+        -0.26144,
+        -0.69876
+       ],
+       [
+        -0.26292,
+        -0.69516
+       ],
+       [
+        -0.26529,
+        -0.69208
+       ],
+       [
+        -0.26837,
+        -0.68971
+       ],
+       [
+        -0.27197,
+        -0.68823
+       ],
+       [
+        -0.27582,
+        -0.68772
+       ],
+       [
+        -0.27967,
+        -0.68823
+       ],
+       [
+        -0.28327,
+        -0.68971
+       ],
+       [
+        -0.28635,
+        -0.69208
+       ],
+       [
+        -0.28872,
+        -0.69516
+       ],
+       [
+        -0.2902,
+        -0.69876
+       ],
+       [
+        -0.29071,
+        -0.70261
+       ],
+       [
+        -0.2902,
+        -0.70646
+       ],
+       [
+        -0.28872,
+        -0.71006
+       ],
+       [
+        -0.28635,
+        -0.71314
+       ],
+       [
+        -0.28327,
+        -0.71551
+       ],
+       [
+        -0.27967,
+        -0.71699
+       ],
+       [
+        -0.27582,
+        -0.7175
+       ],
+       [
+        -0.27197,
+        -0.71699
+       ],
+       [
+        -0.26837,
+        -0.71551
+       ],
+       [
+        -0.26529,
+        -0.71314
+       ],
+       [
+        -0.26292,
+        -0.71006
+       ],
+       [
+        -0.26144,
+        -0.70646
+       ],
+       [
+        -0.26093,
+        -0.70261
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-fountain-stream",
+     "name": "White stream from the fountain to the Mirror",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The white stream spilled from the basin runs down the hill and through the hollow of the garden, murmuring.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.7 The Mirror of Galadriel"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.27582,
+       -0.69998
+      ],
+      [
+       -0.27538,
+       -0.70173
+      ],
+      [
+       -0.27644,
+       -0.70651
+      ],
+      [
+       -0.27688,
+       -0.70826
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-mirror-hollow",
+     "name": "Deep green hollow of the Mirror",
+     "kind": "garden",
+     "positioning": "inferred",
+     "note": "An enclosed garden with no trees, open to the sky, a deep green hollow on the southern slope behind a high hedge.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.7 The Mirror of Galadriel"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.2753,
+        -0.70826
+       ],
+       [
+        -0.27551,
+        -0.70747
+       ],
+       [
+        -0.27609,
+        -0.70689
+       ],
+       [
+        -0.27688,
+        -0.70668
+       ],
+       [
+        -0.27767,
+        -0.70689
+       ],
+       [
+        -0.27825,
+        -0.70747
+       ],
+       [
+        -0.27846,
+        -0.70826
+       ],
+       [
+        -0.27825,
+        -0.70905
+       ],
+       [
+        -0.27767,
+        -0.70963
+       ],
+       [
+        -0.27688,
+        -0.70984
+       ],
+       [
+        -0.27609,
+        -0.70963
+       ],
+       [
+        -0.27551,
+        -0.70905
+       ],
+       [
+        -0.2753,
+        -0.70826
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-caras-farewell-path",
+     "name": "Path from the gate through the mallorn thicket",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Path leaving the paved road south of the white bridge, going south and east through woodland to the high green wall.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.8 Farewell to Lórien"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.28264,
+       -0.70943
+      ],
+      [
+       -0.27283,
+       -0.7229
+      ],
+      [
+       -0.26302,
+       -0.73636
+      ],
+      [
+       -0.2483,
+       -0.75656
+      ],
+      [
+       -0.23797,
+       -0.77238
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-tongue-lawn-area",
+     "name": "Lawn of the Tongue",
+     "kind": "field",
+     "positioning": "inferred",
+     "note": "The long lawn narrowing to a tongue between the rivers.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.8 Farewell to Lórien"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.23797,
+        -0.77238
+       ],
+       [
+        -0.23271,
+        -0.77676
+       ],
+       [
+        -0.21922,
+        -0.78079
+       ],
+       [
+        -0.22097,
+        -0.77904
+       ],
+       [
+        -0.23797,
+        -0.77238
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-anduin-argonath-chasm",
+     "name": "Chasm of the Argonath",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "A long dark chasm between sheer cliffs, bent somewhat towards the west, running from the pillars to the head of Nen Hithoel.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.71696,
+       -2.12548
+      ],
+      [
+       0.71608,
+       -2.13862
+      ],
+      [
+       0.708,
+       -2.17
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-sarn-gebir-west-cliffs",
+     "name": "Low cliffs on the western side",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Low cliffs with their feet in the hurrying river line the western side below the portage, rising ever higher.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.72599,
+       -1.70373
+      ],
+      [
+       0.72511,
+       -1.73264
+      ],
+      [
+       0.79685,
+       -1.93864
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr2-amon-lhaw-crossing",
+     "name": "Crossing from Parth Galen to Amon Lhaw",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Frodo and Sam paddle down the western arm past the cliffs of Tol Brandir, then cross the current at the southward end of the island to land on Amon Lhaw.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.10 The Breaking of the Fellowship"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.64139,
+       -2.283
+      ],
+      [
+       0.65628,
+       -2.28738
+      ],
+      [
+       0.69165,
+       -2.28547
+      ],
+      [
+       0.70128,
+       -2.29335
+      ],
+      [
+       0.7284,
+       -2.28883
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}
