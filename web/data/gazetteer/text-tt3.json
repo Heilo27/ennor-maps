@@ -1,0 +1,7066 @@
+{
+ "region": "tt3",
+ "places": [
+  {
+   "id": "tt3-amon-hen-spring",
+   "name": "Spring on the Amon Hen path",
+   "alt_names": [
+    "Spring on Amon Hen"
+   ],
+   "kind": "spring",
+   "rank": 8,
+   "coords": [
+    0.62392,
+    -2.29325
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the spring near the top of the path up Amon Hen, not far below the summit. Placed 85 percent of the way up the existing Amon Hen stair line.",
+   "summary": "A spring crossed the path not far from the top of the way up Amon Hen. Frodo drank there.",
+   "quote": "not far from the top a spring crossed the path",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-amon-hen-flagstones",
+   "name": "Great flag-stones of Amon Hen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.62124,
+    -2.29056
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the path ran to the summit across great flag-stones and up the steps. Placed at the head of the stair line, just below the Seat of Seeing.",
+   "summary": "Great flag-stones paved the top of the hill and led to the steps of the Seat of Seeing.",
+   "quote": "ran to the summit, across the great flag-stones, and up the steps",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-parth-galen-rill-mouth",
+   "name": "Mouth of the rill at Parth Galen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.63701,
+    -2.28256
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the rill from the spring trickled out into the River where the hobbit prints were found in the water. Placed at the lawn's edge.",
+   "summary": "Where the spring's rill ran into the water near the lawn; Aragorn found hobbit prints there.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-boromir-bier-shore",
+   "name": "Water-side where Boromir's boat was launched",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.63387,
+    -2.27549
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the bier was carried only a short way from the glade to the shore, and Parth Galen was 'a mile or more' back. The glade is 1.0 mi from Parth Galen on the map, so the shore sits a short step beyond it, on the lake edge.",
+   "summary": "Aragorn, Legolas and Gimli bore Boromir's bier a short way to the water, and Legolas and Gimli walked back to Parth Galen for two boats.",
+   "quote": "At the water-side Aragorn remained, watching the bier",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-funeral-channel",
+   "name": "Swift channel past Parth Galen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.64139,
+    -2.28388
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the boats rowed along the shore and turned into the swift-running channel past the green sward of Parth Galen, going south toward Rauros. Placed just off the lawn's shore.",
+   "summary": "The swift current of Anduin off the shore of Parth Galen, where the three companions turned south with Boromir's boat in tow.",
+   "quote": "turning into the swift-running channel they passed the green sward of Parth Galen",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-boromir-boat-release",
+   "name": "Where Boromir's boat was cast loose",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.66211,
+    -2.28751
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they went south with the fume of Rauros rising before them, then cast loose the boat while holding their own back with paddles. Placed a short way above the falls on the lake's south reach, before the current takes over.",
+   "summary": "Boromir's boat was set adrift above the falls and the stream took it.",
+   "quote": "Sorrowfully they cast loose the funeral boat",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-parth-galen-hidden-boat",
+   "name": "Last boat drawn up among the trees",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    0.63657,
+    -2.283
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the last boat was carried to the trees and the spare goods hidden beneath it. Placed at the tree-line by the lawn, west of the shore.",
+   "summary": "The companions drew up the remaining boat among the trees at Parth Galen and left spare goods beneath it.",
+   "quote": "They drew up the last boat and carried it to the trees.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    }
+   ]
+  },
+  {
+   "id": "tt3-emyn-muil-slain-orcs",
+   "name": "Five slain Orcs in the stony valley",
+   "alt_names": [],
+   "kind": "battlefield",
+   "rank": 8,
+   "coords": [
+    0.54501,
+    -2.1114
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a mile or more north along the dale, five dead Orcs lie at the foot of the slope, before the fold with the little stream. Placed in the valley about 0.9 mi south of the fold.",
+   "summary": "Five dead Northern Orcs lay at the foot of the slope in the stony dale, left behind from the company that carried the hobbits.",
+   "quote": "Five dead Orcs lay there",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-emyn-muil-fold-stream",
+   "name": "Fold with the tiny stream",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    0.54413,
+    -2.10352
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a little further north a fold in the hillside, down which a tiny stream had cut a stony path, leads to the crest of the grey hill. Placed in line with the valley, just east of the crest.",
+   "summary": "A fold in the hills through which a tiny stream fell winding into the valley, bushes and grass at its sides; the path to the grey hill's crest.",
+   "quote": "a tiny stream, falling and winding, had cut a stony path down into the valley",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-east-wall-cleft",
+   "name": "Cleft in the East Wall",
+   "alt_names": [],
+   "kind": "pass",
+   "rank": 7,
+   "coords": [
+    0.53362,
+    -2.07022
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the trail leads north along the top of the escarpment to a deep cleft cut by a stream. Distance along the escarpment is not given; placed about 3.5 mi north of the crest.",
+   "summary": "A deep cleft carved in the rock by a stream that splashed noisily down; a rough path descended like a steep stair into the plain.",
+   "quote": "a deep cleft carved in the rock by a stream that splashed noisily down",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-cress-bed",
+   "name": "Cress beds at the foot of the East Wall",
+   "alt_names": [],
+   "kind": "marsh",
+   "rank": 8,
+   "coords": [
+    0.52486,
+    -2.07198
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the falling stream vanished into a deep growth of cresses and water-plants at the foot. Placed a mile west of the cleft foot.",
+   "summary": "The cleft stream sank into thick cresses and water-plants where the green plain met the Emyn Muil.",
+   "quote": "The falling stream vanished into a deep growth of cresses and water-plants",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-brooch-site",
+   "name": "Where Pippin's brooch was found",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.5196,
+    -2.06847
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Aragorn ran quickly to the right, away from the main trail, and found the brooch where small prints branched off and were lost. III.3 says the hobbits swerved a mile or so from the cliff into soft wet ground. Placed about a mile west of the cleft foot, a little north of the trail.",
+   "summary": "Aragorn found the leaf-shaped brooch, fair and strange in that treeless plain, where Pippin's small prints branched from the orc-track.",
+   "quote": "It looked like the new-opened leaf of a beech-tree, fair and strange in that treeless plain.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orc-cliff-halt",
+   "name": "Orcs' halt on the cliff edge over the mist",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    0.53274,
+    -2.06847
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at early night the Orcs sat on the edge of a cliff looking over a sea of pale mist, near falling water, and went down a narrow ravine. Identified with the East Wall cleft, the only ravine described there.",
+   "summary": "The Orcs rested on a cliff edge above a misty plain and then went down a narrow ravine; this is taken to be the East Wall cleft.",
+   "quote": "the edge of a cliff that seemed to look out over a sea of pale mist",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.3 The Uruk-hai"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fangorn-eaves-river-mouth",
+   "name": "Entwash where it comes out of the wood",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -0.82968,
+    -1.84415
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the mound stood not far from the river where it came streaming out from the edge of the wood; Grishnakh also went west to the river that flowed out of the forest. The map's Entwash passes 1.5 to 3 mi south, so the placement follows the text rather than the river line.",
+   "summary": "Where the Entwash flows swift and narrow out of the eaves of Fangorn, its banks deep-cloven.",
+   "quote": "where it came streaming out from the edge of the wood",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-riders-mound-fangorn",
+   "name": "Mound of the fallen Riders",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -0.82705,
+    -1.84371
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: further away than the pyre, not far from the river, a newly raised mound covered with fresh-cut turves with fifteen spears planted about it. Placed 0.7 mi west-southwest of the pyre, close to the river outflow.",
+   "summary": "A newly raised mound of raw earth, covered with fresh-cut turves, with fifteen spears planted about it.",
+   "quote": "It was newly raised: the raw earth was covered with fresh-cut turves: about it were planted fifteen spears.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fangorn-chestnut-camp",
+   "name": "Camp under the chestnut-like tree",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -0.8323,
+    -1.83846
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a little way beyond the battle-field they made their camp under a spreading tree like a chestnut. The party came from the east, so beyond means west of the battlefield.",
+   "summary": "The Three Hunters camped under a spreading tree that looked like a chestnut, a little way beyond the battlefield.",
+   "quote": "A little way beyond the battle-field they made their camp under a spreading tree",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "tt3-treebeards-hill-shelf",
+   "name": "Shelf under the cliff and the old stump",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.83426,
+    -1.82212
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: high up, almost level with the tree-tops, a shelf under a cliff, with a few grasses and an old stump with two bent branches, from which the hobbits looked east.",
+   "summary": "A shelf under a cliff on the hill's face, bare but for grasses and one old stump that looked like a gnarled old man; from it the hobbits saw the black smoke of the battlefield east of the forest.",
+   "quote": "High up, almost level with the tops of forest-trees, there was a shelf under a cliff.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-gate-trees",
+   "name": "The two great trees at the Wellinghall's entrance",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -1.45847,
+    -1.57
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: two great evergreen trees, one on either side, like living gate-posts with interwoven boughs. The hall opens eastward (Treebeard, leaving, turned right to go south, so he faced east).",
+   "summary": "Two evergreen trees with dark polished leaves, one each side of the opening, their boughs crossing as the only gate.",
+   "quote": "Two great trees stood there, one on either side, like living gate-posts",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-bay",
+   "name": "Arched bay of the Wellinghall",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    -1.45953,
+    -1.57
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at the far end the rock-wall is sheer; at the bottom hollowed back into a shallow bay with an arched roof, the hall's only roof but the trees. Placed at the west (inner) end.",
+   "summary": "The sheer inner wall was hollowed into a shallow arched bay with the great stone table, Treebeard's bed and the spring-curtain.",
+   "quote": "a shallow bay with an arched roof",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-spring-curtain",
+   "name": "Spring falling over the face of the bay",
+   "alt_names": [],
+   "kind": "spring",
+   "rank": 8,
+   "coords": [
+    -1.45951,
+    -1.57
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a little stream leaves the main water above and falls down the sheer wall like a fine curtain in front of the arched bay.",
+   "summary": "A little stream escaping from the springs above fell tinkling down the sheer wall in front of the bay, and was gathered in a stone basin.",
+   "quote": "fell tinkling down the sheer face of the wall, pouring in silver drops",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-basin",
+   "name": "Stone basin in the court floor",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -1.45939,
+    -1.57
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the water was gathered again into a stone basin in the floor between the trees, then spilled and flowed beside the open path.",
+   "summary": "A stone basin in the floor of the court, where Treebeard laved his feet and the hobbits bathed.",
+   "quote": "The water was gathered again into a stone basin in the floor between the trees",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-stone-table",
+   "name": "Great stone table in the bay",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.45948,
+    -1.57004
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a great stone table stands in the bay, no chairs. Treebeard sets his two vessels on it.",
+   "summary": "A great stone table in the arched bay; no chairs.",
+   "quote": "A great stone table stood there, but no chairs.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wellinghall-bed",
+   "name": "Treebeard's bed on the right side of the bay",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.45948,
+    -1.56989
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: on the right side of the bay a great low bed of dried grass and bracken. Right of one facing inward (west) is north.",
+   "summary": "A great bed on low legs, not more than a couple of feet high, covered deep in dried grass and bracken.",
+   "quote": "On the right side of the bay there was a great bed on low legs",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-treebeard-stream-valley",
+   "name": "Entwash leaping down from step to step",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 8,
+   "coords": [
+    -1.45681,
+    -1.57035
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at dusk the young Entwash leapt noisily from step to step down the hillside from its springs high above, to meet them at the mountains' roots. Placed in the final approach to the hall.",
+   "summary": "The young Entwash, rushing down in steps from its springs high above, at the green roots of the mountains below the Wellinghall.",
+   "quote": "Down the hillside the young Entwash, leaping from its springs high above, ran noisily from step to step to meet them.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-derndingle-entrance",
+   "name": "Narrow entrance to Derndingle",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.364,
+    -1.62725
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Treebeard turned left, skirting the hedge, and came in a few strides to a narrow entrance, where a worn path dived down a long steep slope. The party came from the north-west, so placed on the north rim.",
+   "summary": "A narrow gap in the evergreen hedge through which a worn path dived down a long steep slope into the dingle.",
+   "quote": "a narrow entrance",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-derndingle-silver-birches",
+   "name": "Three silver-birches at the bottom of Derndingle",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -1.364,
+    -1.629
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: no trees inside except three very tall silver-birches at the bottom of the bowl. Placed at the dingle's centre.",
+   "summary": "The only trees within the bowl: three very tall, beautiful silver-birches at its bottom.",
+   "quote": "three very tall and beautiful silver-birches that stood at the bottom of the bowl",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-derndingle-well",
+   "name": "Well of good water on the north bank",
+   "alt_names": [],
+   "kind": "well",
+   "rank": 8,
+   "coords": [
+    -1.364,
+    -1.62777
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a well of good water away in the north bank, a little glittering fountain that catches the sun on the northward side.",
+   "summary": "A little glittering fountain with clean, cold water on the north side of the dingle, by a mossy stone.",
+   "quote": "There they saw a little glittering fountain.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-derndingle-west-view",
+   "name": "Gap in the hedge on the west path",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.36619,
+    -1.62856
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: from the west path the hobbits looked through the opening in the hedge: tree-clad slopes, a white mountain beyond the furthest fir ridge, the forest falling away south to a glimmer of the plains of Rohan.",
+   "summary": "From the opening on the west path the forest falls away to the south into grey distance, with a pale green glimmer that Merry guessed to be the plains of Rohan.",
+   "quote": "Southwards to their left they could see the forest falling away down into the grey distance.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-bregalads-ent-house",
+   "name": "Quickbeam's ent-house",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -1.36488,
+    -1.63864
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a mossy stone under a green bank, ringed by rowan-trees, with a spring, in a dell where the Entmoot's voices were faint, and from which Bregalad looked north towards Derndingle. Placed about a mile south of the dingle.",
+   "summary": "Quickbeam's ent-house: a mossy stone set upon turves under a green bank, with rowan-trees in a circle and a spring bubbling from the bank.",
+   "quote": "nothing more than a mossy stone set upon turves under a green bank",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-gandalf-entwash-ford",
+   "name": "Gandalf's wading place over the Entwash",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -0.8253,
+    -1.84678
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Gandalf found a place where the banks were lower, waded the river, and led them due south into flat treeless land. Placed just downstream (east) of where the Entwash leaves the wood, on the plain-side bank the party had followed out of Fangorn; the exact spot is not given.",
+   "summary": "A place on the Entwash where the banks were lower, chosen by Gandalf, where the riders waded across before turning south.",
+   "quote": "waded the river, and then led them away due south into a flat land, treeless and wide",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.5 The White Rider"
+    }
+   ]
+  },
+  {
+   "id": "tt3-night-halt",
+   "name": "Gandalf's few-hours halt in the night",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -0.87526,
+    -2.15863
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they rode through sunset and dusk into night, halted a few hours, then rode on under the setting moon to dawn. No distance is given; placed halfway between the ford and Edoras.",
+   "summary": "The riders halted after the long ride from the Entwash; Gandalf allowed a few hours' rest, standing awake while the others slept.",
+   "quote": "Gandalf only allowed them a few hours’ rest.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-edoras-first-sight",
+   "name": "Where Shadowfax stood and neighed at dawn",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.90858,
+    -2.36665
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at dawn, with the Emyn Muil's black walls far on their left, Shadowfax stood still and Gandalf pointed ahead; Legolas could see the hall's gold. Placed about 12 miles north of Edoras on the line from the ford, as the elf's sight allows; no distance is stated.",
+   "summary": "From here the riders first saw Edoras: the white stream from the snows, the green hill with dike, wall and thorn fence, and a hall thatched with gold.",
+   "quote": "Suddenly Shadowfax stood still and neighed.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-snowbourn-ford",
+   "name": "Ford over the Snowbourn below Edoras",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -0.9232,
+    -2.46575
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: after a wide bend flowing east to the Entwash, the stream was crossed at a ford between low banks trampled by horses. The Snowbourn is north of Edoras on the gazetteer, matching the travellers' approach from the north; ford placed on its line north-east of the gate.",
+   "summary": "A ford between low banks much trampled by horses, on the stream below the green hill.",
+   "quote": "Over the stream there was a ford between low banks much trampled by the passage of horses.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-snowbourn-willows",
+   "name": "Willows in the wet meads by the Snowbourn",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -0.92495,
+    -2.46575
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: many willow-trees in the wet meads and along the grassy borders of the stream, already reddening at their tips. Placed beside the ford.",
+   "summary": "Many willow-trees in the wet meads along the stream, their tips already reddening with the coming spring.",
+   "quote": "in the wet meads and along the grassy borders of the stream grew many willow-trees",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-gate-guard-seats",
+   "name": "Guards at the gate of Edoras",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.9238,
+    -2.47073
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: men in bright mail sat at the gate, sprang up and barred the way with spears, and demanded the strangers' names and errand. Placed at the existing gate.",
+   "summary": "The gate watch: many men in bright mail who barred the way with spears until Háma admitted the travellers.",
+   "quote": "There sat many men in bright mail, who sprang at once to their feet and barred the way with spears.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-well",
+   "name": "Well at the foot of the terrace",
+   "alt_names": [],
+   "kind": "well",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.47047
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a guard went to the well at the foot of the terrace and drew water in his helm to wash the stones Wormtongue had spat on. Placed at the foot of the terrace below the stair.",
+   "summary": "The well at the foot of Meduseld's terrace, from which a guard drew water to cleanse the stones.",
+   "quote": "went to the well at the foot of the terrace",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-stair-seats",
+   "name": "Stone-hewn seats at the stair-head",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.4699
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: on either side of the topmost step were stone-hewn seats, where guards sat with drawn swords on their knees.",
+   "summary": "Two stone-hewn seats flank the top step; the guards sat there with drawn swords laid on their knees.",
+   "quote": "on either side of the topmost step were stone-hewn seats",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-doors",
+   "name": "Doors of Meduseld",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46933
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: great barred doors with golden posts, opened by guards swinging them inwards; the hall's far end faces north to them. Placed on the hall's north side at the head of the stair.",
+   "summary": "The golden-posted doors of the great hall, barred by heavy bars that the guards lifted before the travellers entered.",
+   "quote": "Golden, too, are the posts of its doors.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.5 The White Rider"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-threshold",
+   "name": "Threshold where weapons were left",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46928
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: weapons, even a staff, had to be left at the threshold with the doorwardens; Aragorn set Andúril upright against the wall, Legolas's weapons were laid by the wall. Placed at the doors.",
+   "summary": "Beside the doors, where the doorwardens kept the travellers' weapons against the wall.",
+   "quote": "Slowly Aragorn unbuckled his belt and himself set his sword upright against the wall.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-pillars",
+   "name": "Carved pillars of the hall",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46959
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: mighty carved pillars upheld the lofty roof, gleaming with gold and half-seen colours. Position stated only as within the hall.",
+   "summary": "Mighty pillars richly carved, gleaming dully with gold, upholding the lofty roof.",
+   "quote": "mighty pillars upheld its lofty roof",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-hearth",
+   "name": "Long hearth in the midst of the hall",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46959
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a clear wood-fire burned upon the long hearth in the midst of the hall; the smoke went out through a louver in the roof above.",
+   "summary": "The long hearth in the middle of the hall, its smoke thinly issuing through the louver in the roof.",
+   "quote": "the clear wood-fire burning upon the long hearth in the midst of the hall",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-louver",
+   "name": "Louver in the roof",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46959
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: through the louver in the roof, above the thin wisps of smoke, the sky showed pale and blue. Placed above the hearth.",
+   "summary": "The smoke-hole in the roof above the hearth, through which the sky was seen.",
+   "quote": "Through the louver in the roof, above the thin wisps of issuing smoke, the sky showed pale and blue.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-east-windows",
+   "name": "High windows under the eaves, east wall",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92508,
+    -2.46959
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: sunbeams fell in glimmering shafts from the eastern windows, high under the deep eaves; these windows darkened when Gandalf raised his staff. Placed on the hall's east wall.",
+   "summary": "High eastern windows under the deep eaves, through which the morning sun fell in shafts.",
+   "quote": "bright sunbeams fell in glimmering shafts from the eastern windows, high under the deep eaves",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-floor",
+   "name": "Floor of many-hued stones with runes",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.4695
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the floor was paved with stones of many hues, with branching runes and strange devices intertwined. Placed within the hall.",
+   "summary": "The hall floor, paved with many-coloured stones in branching runes and strange devices.",
+   "quote": "the floor was paved with stones of many hues",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-tapestries",
+   "name": "Woven cloths on the walls",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92534,
+    -2.46959
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: many woven cloths hung on the walls, with figures of ancient legend; one showed a young man on a white horse blowing a great horn (Eorl). Placed on the west wall as the sun fell from the east.",
+   "summary": "Hangings along the walls showing figures of ancient legend, among them the young man on the white horse.",
+   "quote": "Many woven cloths were hung upon the walls",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-dais",
+   "name": "Dais and gilded chair at the south end",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46981
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at the far end of the house, beyond the hearth and facing north towards the doors, a dais with three steps and a great gilded chair.",
+   "summary": "A dais of three steps at the far end of the hall with Théoden's great gilded chair, facing north to the doors.",
+   "quote": "a dais with three steps; and in the middle of the dais was a great gilded chair",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-porch",
+   "name": "Porch on the high terrace",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92521,
+    -2.46924
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: from the porch upon the top of the high terrace they saw beyond the stream Rohan's green fields fading to distant grey, the storm rolling south, and later looked east. The stream is the Snowbourn, north of the hill.",
+   "summary": "The porch above the stair, from which the king and his guests looked north over the stream and then east.",
+   "quote": "From the porch upon the top of the high terrace they could see beyond the stream the green fields of Rohan fading into distant grey",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meduseld-king-seat",
+   "name": "Stone seat on the terrace",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92512,
+    -2.46924
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Gandalf led Théoden to a stone seat and sat himself before him on the topmost stair; Théoden later sat on a seat before his doors to arm Éomund. Placed on the terrace by the doors.",
+   "summary": "A stone seat before the doors, where Théoden sat to hear Gandalf and to arm his lords.",
+   "quote": "Gandalf led Théoden to a stone seat",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-edoras-muster-ground",
+   "name": "Muster outside the gate of Edoras",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -0.92354,
+    -2.47073
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at the gate a great host of over a thousand riders was mustered in the saddle before the king rode forth into the west. Placed outside the existing gate.",
+   "summary": "Over a thousand riders mustered at the gate; heralds and war-horns called the men of the town and those dwelling near.",
+   "quote": "At the gate they found a great host of men, old and young, all ready in the saddle.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    }
+   ]
+  },
+  {
+   "id": "tt3-rohan-bivouac",
+   "name": "First night's bivouac of the host",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -1.17994,
+    -2.48061
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the host rode from Edoras with the sun westering and halted after some five hours, still far out on the western plain, with more than half the journey ahead. At about 6 miles an hour that is roughly 32 miles; placed that far along the host's route (the Edoras-to-Helm's Deep path in the journeys file).",
+   "summary": "The host's first camp: a great circle under the stars, no fires lit, a ring of mounted guards about them and scouts far ahead.",
+   "quote": "In a great circle, under the starry sky and the waxing moon, they now made their bivouac.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-rohan-foothill-fords",
+   "name": "Small swift streams crossed by many fords",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -1.02736,
+    -2.49495
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the beaten way north-westward along the foot-hills of the White Mountains was followed, up and down in a green country, crossing small swift streams by many fords. Streams and fords are not individually named or located; one marker is set early in the first day's ride.",
+   "summary": "The first day's way crossed small swift streams by many fords as it ran up and down the green country along the White Mountains' foot-hills.",
+   "quote": "crossing small swift streams by many fords",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-ceorl-meeting",
+   "name": "Where the lone rider Ceorl met the host",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.66199,
+    -2.20113
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: on the evening of the second day, as the sun went down blood-red, the host was now very near the hills; a man of Westfold named Ceorl met them with word that Saruman's Orcs and wolf-riders were abroad. Distance is not stated; placed about 17 miles before the Dike on the route.",
+   "summary": "At sunset of the second day a rider of Westfold met the king, and reported the enemy abroad in the Fords-of-Isen road.",
+   "quote": "Come, stand before me, Ceorl!",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-road-to-fords-turning",
+   "name": "Where the host left the road to the Fords of Isen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.69166,
+    -2.16941
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at night, the Thrihyrne still dim and some miles away, the host turned away from the road to the Fords of Isen and bent southward toward Helm's Deep. Placed about 12 miles before the Dike on the route; the text gives no figure.",
+   "summary": "The host turned south here from the road that runs on to the Fords of Isen, riding on into the night toward the coomb.",
+   "quote": "The host turned away now from the road to the Fords of Isen and bent their course southward.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-westfold-vale-bay",
+   "name": "The Westfold Vale as a bay of the mountains",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -1.70512,
+    -2.05401
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Westfold Vale is described as a great bay in the mountains, with the green coomb and the gorge of the Deep on its far side. Placed at the existing Westfold Vale point; the shape of the bay is not given.",
+   "summary": "The Westfold Vale lies as a great bay among the mountains; at its far side opens the green coomb that leads to the Deep.",
+   "quote": "a great bay in the mountains",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deep-crow-cliffs",
+   "name": "Crow-haunted cliffs of the Deep",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74774,
+    -2.0918
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Deep wound ever steeper and narrower inward under the shadow of Thrihyrne, until the cliffs rose like towers and shut out the light. Placed in the gorge a little way behind the wall.",
+   "summary": "Cliffs rising like mighty towers on either side of the Deep, crow-haunted and shutting out the light.",
+   "quote": "the crowhaunted cliffs rose like mighty towers on either side, shutting out the light",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornrock",
+   "name": "The Hornrock (heel of rock under the Hornburg)",
+   "alt_names": [
+    "Hornburg Rock",
+    "the Rock"
+   ],
+   "kind": "rock",
+   "rank": 7,
+   "coords": [
+    -1.74467,
+    -2.09092
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at Helm's Gate stood a heel of rock thrust outward by the northern cliff, and on its spur the Hornburg. The existing Hornburg lies west of the wall's centre; by the text it should stand at the wall's north end, so the Rock is placed just east of the north end of the existing wall.",
+   "summary": "The Hornrock: a spur of rock pushed out from the northern cliff, carrying the Hornburg's walls and tower; the stream winds about its feet.",
+   "quote": "there was a heel of rock thrust outward by the northern cliff",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-outer-court",
+   "name": "Outer court of the Hornburg",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74467,
+    -2.09096
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the outer court lay upon the Rock, with a door from which a stair ran down to the Deeping Wall, a postern on its west and the great gate on its outer side.",
+   "summary": "The outer court upon the Rock, where Éomer's company ran in from the wall and the mustering of Aragorn's sortie began.",
+   "quote": "passed into the outer court upon the Rock",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-tower",
+   "name": "Lofty tower of the Hornburg",
+   "alt_names": [
+    "The king's tower"
+   ],
+   "kind": "tower",
+   "rank": 7,
+   "coords": [
+    -1.74449,
+    -2.09079
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: within the high ancient walls stood a lofty tower, from which a trumpet sounded and echoed in the Deep behind. Also called the king's tower, where Aragorn found Théoden at a narrow window looking out over the vale; position within the fort is a guess.",
+   "summary": "The tower on the spur: from it a horn echoed in the Deep behind, and in a high chamber of it the king looked out through a narrow window over the vale.",
+   "quote": "There stood the king, dark against a narrow window, looking out upon the vale.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-high-chamber",
+   "name": "High chamber in the tower",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    -1.74449,
+    -2.09079
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: from the inner court Aragorn mounted to a high chamber in the tower, where the king stood at a narrow window looking out upon the vale. Placed in the tower.",
+   "summary": "A high chamber with a narrow window in the tower, where the king waited for the dawn.",
+   "quote": "Aragorn strode on through the inner court, and mounted to a high chamber in the tower.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-inner-court",
+   "name": "Inner court (where the king's horses stood)",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74476,
+    -2.09074
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the horses of the king's guard, Snowmane and Hasufel among them, were kept in the inner court within the citadel until the dawn charge. Placed behind the outer court toward the tower.",
+   "summary": "The inner court of the Hornburg held the king's horses until the sortie at dawn.",
+   "quote": "Snowmane and Hasufel and the horses of my guard are in the inner court",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-great-gate",
+   "name": "Great gate of the Hornburg",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.7441,
+    -2.09092
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the outer court is upon the Rock; its great gate faces the causeway and the ramp, which cross the stream toward the Dike. Gates were rammed with trees, then blasted open at dawn. Placed on the Rock's eastern face.",
+   "summary": "The gates of the Hornburg: reached by the ramp, rammed in the night, their archway blown up at dawn behind a barricade of beams and stones.",
+   "quote": "The archway of the gate above which he had stood a moment before crumbled and crashed in smoke and dust.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-postern",
+   "name": "Postern-door at the west angle of the burg-wall",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.74515,
+    -2.09092
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a small postern-door opened in an angle of the burg-wall on the west, where the cliff stretched out to meet it. Placed on the Rock's west face, beside the end of the Deeping Wall.",
+   "summary": "The small iron postern by which Éomer and Aragorn made their sortie; barred and piled inside with stones when they returned.",
+   "quote": "small postern-door that opened in an angle of the burg-wall on the west",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-causeway-dismount",
+   "name": "Where the riders dismounted before the causeway",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74244,
+    -2.09118
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the king and his Riders dismounted before the causeway that crossed the stream, led their horses in a long file up the ramp and passed within the gates. Placed on the outer side of the causeway.",
+   "summary": "The king's company left their horses before the causeway and led them up the ramp into the Hornburg.",
+   "quote": "Before the causeway that crossed the stream they dismounted.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deeping-wall-face",
+   "name": "Smooth overhanging face of the wall",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74464,
+    -2.09137
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the face toward the field was smooth, its stones so set that no foothold could be found, and at the top they hung over like a sea-delved cliff. The face is the outer (east) side.",
+   "summary": "The outward face of the wall was smooth and overhung at the top like a cliff worn by the sea.",
+   "quote": "at the top they hung over like a sea-delved cliff",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deeping-wall-dimensions",
+   "name": "Deeping Wall: height and breadth",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74468,
+    -2.09111
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: twenty feet high and thick enough for four men to walk abreast, sheltered by a parapet over which only a tall man could look.",
+   "summary": "The wall was twenty feet high and so thick that four men could walk abreast along the top.",
+   "quote": "twenty feet high, and so thick that four men could walk abreast along the top",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deeping-wall-tower",
+   "name": "Tower on the Deeping Wall",
+   "alt_names": [],
+   "kind": "tower",
+   "rank": 8,
+   "coords": [
+    -1.74442,
+    -2.09192
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a tower stood on the wall (and one behind it) where Aragorn and Éomer stood to watch the gate's danger. Placed on the wall toward its southern half; position is not given.",
+   "summary": "A tower upon the Deeping Wall, from which the leaders watched the assault on the gates.",
+   "quote": "Éomer and Aragorn stood together on the Deeping Wall.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deeping-wall-breach",
+   "name": "Breach blasted by the fire of Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74468,
+    -2.09172
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the stream poured out hissing when a gaping hole was blasted in the wall by the culvert, and the Orcs stormed in. Placed at the culvert.",
+   "summary": "The hole blown in the Deeping Wall by Orthanc's fire, beside the culvert where the Orcs had crept in.",
+   "quote": "a gaping hole was blasted in the wall",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deeping-culvert-inner-end",
+   "name": "Inner end of the culvert, blocked by Gimli",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74477,
+    -2.09172
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Orcs crept in at the culvert; the Westfold-men under Gimli blocked its inner end with boulders so that the stream spread in cold pools from cliff to cliff. Placed on the wall's inner (west) face at the culvert.",
+   "summary": "The inner mouth of the culvert, choked with boulders by the Westfold-men and the dwarf, so that the stream backed up behind it.",
+   "quote": "spread slowly in cold pools from cliff to cliff",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hornburg-rear-gate",
+   "name": "Rear-gate of the Hornburg",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.74511,
+    -2.09092
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the broad stairway from the Deep led up to the Rock and the rear-gate of the Hornburg; the last defenders passed up it toward the gate. Placed on the Rock's west side where the stair ends.",
+   "summary": "The gate at the head of the broad stairway at the back of the Hornburg, by which the retreating men reached the citadel.",
+   "quote": "A broad stairway climbed from the Deep up to the Rock and the rear-gate of the Hornburg.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deep-refuge-caves",
+   "name": "Refuge caves in the Deep",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    -1.74949,
+    -2.09267
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Deep held caves in which hundreds might lie hid and by which secret ways led up on to the hills; Westfold's old folk, women and children, with stores and beasts, were sheltered there. Placed at the inner end of the gorge; the Glittering Caves are a separate place.",
+   "summary": "Caves behind the Hornburg where three parts of the folk of Westfold, with their stores and beasts, were sheltered.",
+   "quote": "Behind us in the caves of the Deep are three parts of the folk of Westfold, old and young, children and women",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-deep-narrows",
+   "name": "Narrows of the gorge",
+   "alt_names": [],
+   "kind": "pass",
+   "rank": 8,
+   "coords": [
+    -1.74774,
+    -2.0918
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Orcs were hemmed in in the narrows of the gorge and slain or driven shrieking into the chasm of the Deep to fall before the guardians of the hidden caves.",
+   "summary": "The narrows above the wall where the men held back the enemy before the caves.",
+   "quote": "hemmed in in the narrows of the gorge",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-helms-gore-gully",
+   "name": "Gully of the Deeping-stream in the gore",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.7431,
+    -2.09172
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the stream flowed in a gully through the midst of the wide green gore. Placed on the line of the stream between the Rock and the Dike.",
+   "summary": "The stream ran in a gully through the middle of the gore from the Hornrock to the Dike.",
+   "quote": "flowed then in a gully through the midst of a wide green gore",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-dike-breach",
+   "name": "Breach in Helm's Dike",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.74315,
+    -2.09121
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: where the stream from above passed out of the Dike and the road beside it ran down from the Hornburg was a breach in the Dike. Placed on the stream's line at the existing Dike.",
+   "summary": "The gap in the Dike where the stream passed out and the road from the Hornburg ran through.",
+   "quote": "where the stream from above passed out, and the road beside it ran down from the Hornburg",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-dike-pit",
+   "name": "The dark pit before the rampart",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74333,
+    -2.09103
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the rampart loomed suddenly as a high shadow beyond a dark pit; the ditch lay on the west side toward Helm's Gate. Orcs later filled it.",
+   "summary": "A dark pit (the Dike's trench) lies before the rampart, which stands as a high shadow behind it.",
+   "quote": "a high shadow beyond a dark pit",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-erkenbrand-ridge",
+   "name": "Ridge from which Erkenbrand's host appeared",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74446,
+    -2.08972
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: at dawn a white-clad rider (Gandalf) appeared upon a ridge with a thousand men afoot behind him, hastening down the long slopes; they came from the west side of the coomb (upon the left); the east side was too sheer and stony. Placed on the north-west side of the gore.",
+   "summary": "A ridge on the western rim of the coomb where Gandalf and Erkenbrand appeared against the sunrise.",
+   "quote": "There suddenly upon a ridge appeared a rider, clad in white, shining in the rising sun.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-huorn-wood-eaves",
+   "name": "Eaves of the new forest two furlongs below the Dike",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -1.74096,
+    -2.09103
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: between the Dike and the eaves of that nameless wood only two open furlongs lay (a quarter mile); the Orcs cowered between. The existing huorn-wood point lies about 0.1 mile from the Dike; eaves placed 0.25 mile below it.",
+   "summary": "The edge of the forest that appeared in the night: two open furlongs below the Dike, where the Orcs were trapped.",
+   "quote": "Between the Dike and the eaves of that nameless wood only two open furlongs lay.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-coomb-orc-trap",
+   "name": "Where the Orcs were packed below the Dike",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -1.7421,
+    -2.09103
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: all above the Dike was empty of the Orcs, but below it they were packed like swarming flies between the Dike and the wood.",
+   "summary": "Between the Dike and the eaves of the wood the hosts of Saruman were packed like swarming flies.",
+   "quote": "below it they were packed like swarming flies",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "tt3-meeting-by-deeping-stream",
+   "name": "Meeting of Théoden and Gandalf on the green grass",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -1.74074,
+    -2.0905
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: in the morning after the battle the king and Gandalf met upon the green grass beside the Deeping-stream, with the host's eyes turned toward the wood. Placed on the existing Deeping-stream line east of the Hornburg.",
+   "summary": "On the morning after the battle the king met Gandalf the White Rider on the grass beside the Deeping-stream, all the Riders gazing at the wood.",
+   "quote": "met again upon the green grass beside the Deeping-stream",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-dales-mound",
+   "name": "Mound of the Riders of the East Dales",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -1.7438,
+    -2.09084
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: two mounds were raised in the midst of the field before the Hornburg, the East Dales men on one side and Westfold on the other. Which side is not stated; the East Dales mound is set on the north side, in the field between the Deeping Wall and the Dike.",
+   "summary": "One of the two mounds in the field before the Hornburg, under which the fallen Riders of the East Dales were laid.",
+   "quote": "In the midst of the field before the Hornburg two mounds were raised",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-westfold-mound",
+   "name": "Mound of the Riders of Westfold",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -1.7438,
+    -2.0926
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the second of the two mounds in the field before the Hornburg; Westfold lay on the other side from the East Dales men. Set on the south side of the field, matching the choice made for the East Dales mound.",
+   "summary": "The second mound in the field before the Hornburg, over the fallen of Westfold.",
+   "quote": "those of Westfold upon the other",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-hama-grave",
+   "name": "Grave of Háma, captain of the king's guard",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -1.74392,
+    -2.09092
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Háma lay in a grave alone under the shadow of the Hornburg, because he fell before the Gate. Placed just outside the Hornburg's great gate.",
+   "summary": "Háma's grave, alone and apart, beneath the Hornburg's walls where he fell at the Gate; the king cast the first earth on it.",
+   "quote": "In a grave alone under the shadow of the Hornburg lay Háma",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-dunlending-mound",
+   "name": "Mound of the men of Dunland",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 8,
+   "coords": [
+    -1.7421,
+    -2.09138
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the men of Dunland were set apart in a mound below the Dike. Below means down the coomb from the Dike, so placed a little east of the Dike line.",
+   "summary": "The Dunlendings who fell were laid apart from the Riders in a mound below the Dike.",
+   "quote": "the men of Dunland were set apart in a mound below the Dike",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orc-heaps",
+   "name": "Great heaps of slain Orcs near the wood",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    -1.74008,
+    -2.08928
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Orcs were piled in great heaps away from the mounds of Men, not far from the eaves of the forest, too many to bury or burn. Placed just beyond the wood's eaves, apart from the mounds in the field.",
+   "summary": "Heaps of carrion too great for burial or burning, piled beyond the mounds and near the wood's eaves; none would take an axe to the trees for firing.",
+   "quote": "The Orcs were piled in great heaps, away from the mounds of Men, not far from the eaves of the forest.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wood-arched-opening",
+   "name": "Arched opening in the wood where the Hornburg road enters",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.74096,
+    -2.09103
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: where the road from the Hornburg met the trees there was an opening like an arched gate under mighty boughs. The wood's eaves are placed 0.25 mile east of the Dike (tt3-huorn-wood-eaves); the opening is on the road at that point.",
+   "summary": "Where the road from the Hornburg met the trees an opening like an arched gate stood under mighty boughs, and through it Gandalf led the king.",
+   "quote": "an opening like an arched gate under mighty boughs",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wood-aisles",
+   "name": "Dusky aisles of the wood on either side of the road",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -1.72754,
+    -2.08487
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: on either side of the lit road the great aisles of the wood were wrapped in dusk and stretched into impenetrable shadows, with creaking and groaning of boughs. Placed mid-way along the road through the wood.",
+   "summary": "The sky open above the road but the wood to both sides in dusk, with the sound of boughs creaking and groaning and far-off voices.",
+   "quote": "the great aisles of the wood were already wrapped in dusk",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-coomb-fork",
+   "name": "Fork of the roads at the bottom of the Coomb",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.71411,
+    -2.07871
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the company came out of the trees to the bottom of the Coomb, where the road from Helm's Deep branched, one way east to Edoras and the other north to the Fords of Isen. Placed at the existing Deeping-coomb point, which is 15.2 miles from the Fords, matching Gandalf's five leagues from the coomb's mouth.",
+   "summary": "Where the road from Helm's Deep divides: east to Edoras and north to the Fords of Isen. The wood lies behind and Legolas looked back at it with regret.",
+   "quote": "where the road from Helm’s Deep branched, going one way east to Edoras, and the other north to the Fords of Isen",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-ents-at-wood-edge",
+   "name": "Ents seen at the wood's edge",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.7163,
+    -2.07783
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: as the company left the wood three Ents, then many more, came striding from the north through the grass, called with horn-like calls, and entered the wood. Placed at the wood's eastern edge beside the fork.",
+   "summary": "Three Ents, tall as trolls, appeared at the wood's edge and sent calls northward; many more answered, striding from the North like wading herons, and went into the wood.",
+   "quote": "walking like wading herons in their gait, but not in their speed",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fords-slopes",
+   "name": "Long slopes down to the Fords",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75957,
+    -1.95607
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: as the riders drew near, long slopes ran swiftly down to where the river spread in stony shoals between high grassy terraces. The slopes lay on the approach side of the river; as the road came from the Coomb in the south-east, they are placed east of the crossing.",
+   "summary": "Long slopes run down to the river, which spreads in stony shoals between high grassy terraces.",
+   "quote": "Long slopes ran swiftly down to where the river spread in stony shoals between high grassy terraces",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fords-silent-shingles",
+   "name": "Silent shingles and sand of the Fords",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.7657,
+    -1.95388
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Fords had ever been full of the rush and chatter of water on stones, but that night the beds were almost dry, a bare waste of shingles and grey sand; wolves howled and glittering eyes watched from the shadows of the banks.",
+   "summary": "The Isen at the Fords lay silent and nearly dry, with wolves howling on the banks as the riders crossed.",
+   "quote": "a bare waste of shingles and grey sand",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isen-night-halt",
+   "name": "Midnight halt beside the dry bed of the Isen",
+   "alt_names": [
+    "Camp beside the Isen"
+   ],
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    -1.73663,
+    -1.83773
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: by midnight the Fords were nearly five leagues (15 miles) behind and the king halted at the feet of the Misty Mountains, where the arms of Nan Curunír reached down; they camped beside the dry bed of the Isen. Placed 15 miles along the highway from the Fords, which is also about 16 miles from the gates, consistent with the text's 'sixteen miles or more' from the valley's mouth.",
+   "summary": "The king's last camp before Isengard: beside the silent, empty bed of the Isen, with a spire of smoke rising from the dark dale ahead. In the night the Huorns passed along both sides of the river in a darkness and the Isen's voice woke and fell silent again.",
+   "quote": "they were in a narrow lane between moving towers of shadow",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-nan-curunir-mouth",
+   "name": "Mouth of Nan Curunír",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.73531,
+    -1.82617
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Isengard's gates stand in the west of the valley sixteen miles or more from its mouth. Placed 16 miles back along the highway from the gate, which falls close to the night halt.",
+   "summary": "The mouth of the Wizard's Vale, where the long arms of the Misty Mountains reach down to the plain; the vale is sheltered and open only to the south.",
+   "quote": "sixteen miles or more from its mouth",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-wizards-vale-wilderness",
+   "name": "Wilderness of weeds, thorns and burnt stumps",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -1.73578,
+    -1.76717
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: most of the valley had become a wilderness of weeds and thorns, with brambles forming shaggy caves where small beasts housed, and the burned and axe-hewn stumps of ancient groves among the rank grass; smokes and steams lay in the hollows. Placed along the highway between the vale's mouth and the paved street.",
+   "summary": "The once fair green vale, fed by springs and lesser streams, now choked with brambles and thorn, with stumps of ancient groves and sullen steam in the hollows.",
+   "quote": "a wilderness of weeds and thorns",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-paved-street-start",
+   "name": "Where the highway becomes a paved street",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.73684,
+    -1.75847
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: after some miles of riding from the camp the highway became a wide street paved with great flat stones, squared and laid with skill, with deep gutters of trickling water on either side. Distance is not given; placed 8 miles before the gate.",
+   "summary": "The highway here changes into a wide street of great squared flagstones, without a blade of grass in any joint, with deep gutters filled with trickling water either side.",
+   "quote": "a wide street, paved with great flat stones, squared and laid with skill",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-doors-halt",
+   "name": "Where the mist cleared before the doors of Isengard",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.6898
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Gandalf halted and beckoned; beyond him the mists had cleared and a pale sunlight shone, the hour of noon past; they had come to the doors of Isengard. Placed just south of the arch.",
+   "summary": "The place before the arch where the mist cleared and the company saw the ruined doors.",
+   "quote": "The hour of noon had passed.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-outer-doors",
+   "name": "Outer iron doors of the gate tunnel",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68901
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the gate tunnel was closed at either end with mighty iron doors on steel posts driven into the living rock, which could be moved with a light thrust of the arms, noiselessly. After the flood the doors lay hurled and twisted on the ground. Placed at the south mouth of the tunnel line.",
+   "summary": "Mighty iron doors on posts of steel set in the living rock, which swung noiselessly at a light thrust; after the flood they lay hurled and twisted.",
+   "quote": "the doors lay hurled and twisted on the ground",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-inner-doors",
+   "name": "Inner iron doors of the gate tunnel",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68849
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the tunnel through the black rock was closed at either end by iron doors. Placed at the inner (north) end of the existing tunnel line.",
+   "summary": "The second set of iron doors at the north end of the tunnel opening into the ring.",
+   "quote": "closed at either end with mighty doors of iron",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-wall-breach-west",
+   "name": "Breach in the ring-wall west of the arch",
+   "alt_names": [],
+   "kind": "ruin",
+   "rank": 8,
+   "coords": [
+    -1.74423,
+    -1.68875
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: after the flood, great rents and breaches had been torn through the cliff-like walls on either side of the arch and their towers beaten into dust. Placed west of the arch; exact positions not given.",
+   "summary": "A great rent torn in the ring-wall; towers beaten into dust.",
+   "quote": "great rents and breaches had been torn",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-wall-breach-east",
+   "name": "Breach in the ring-wall east of the arch",
+   "alt_names": [],
+   "kind": "ruin",
+   "rank": 8,
+   "coords": [
+    -1.74161,
+    -1.68875
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: great rents and breaches were torn through the cliff-like walls on either side of the arch. Placed east of the arch; exact positions not given.",
+   "summary": "A second great breach in the wall, east of the roofless arch.",
+   "quote": "through the cliff-like walls on either side great rents and breaches had been torn",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-rubble-heap",
+   "name": "Rubble-heap where Merry and Pippin sat",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74248,
+    -1.68893
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: close beside the company, near the archway and ruined gates, lay a great rubble-heap on which two small grey-clad figures rested among bottles, bowls and platters. Placed just south-east of the arch.",
+   "summary": "The great rubble-heap by the ruined arch on which the two hobbits lay at ease and smoked.",
+   "quote": "close beside them a great rubble-heap",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-wolf-dens",
+   "name": "Deep dens of the wolves beneath the wall",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    -1.74073,
+    -1.687
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: wolves were fed and stabled in deep dens beneath the dwellings. No position is given; placed under the south-east of the ring.",
+   "summary": "Wolves fed and stabled in deep dens beneath the chambers.",
+   "quote": "wolves were fed and stabled in deep dens beneath",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-shaft-domes",
+   "name": "Domes and low mounds over the shafts",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74467,
+    -1.68656
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: shafts driven deep into the plain had their upper ends covered by low mounds and domes of stone, so that by moonlight the Ring looked like a graveyard of unquiet dead. Placed in the south-west of the plain; no position is given.",
+   "summary": "The plain bored and delved: shafts with low domes of stone, from which at night plumes of vapour steamed, lit red, blue or venomous green.",
+   "quote": "looked like a graveyard of unquiet dead",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-underworks",
+   "name": "Caverns far under the Ring",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    -1.74161,
+    -1.68262
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the shafts ran down by slopes and spiral stairs to caverns far under, where Saruman had treasuries, store-houses, armouries, smithies and great furnaces, with iron wheels and hammers sounding endlessly. Placed under the north-east of the plain.",
+   "summary": "Treasuries, storehouses, armouries, smithies and furnaces under the Ring, reached by shafts with slopes and spiral stairs.",
+   "quote": "Iron wheels revolved there endlessly, and hammers thudded",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-old-lake",
+   "name": "Lake of the old Ring",
+   "alt_names": [],
+   "kind": "lake",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68218
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: once the Ring was green and watered by streams that flowed from the mountains to a lake. Placed on the north side, nearer the mountain-side that shelters the ring.",
+   "summary": "The lake into which, before Saruman's labour, the mountain streams flowed through avenues and groves.",
+   "quote": "watered by streams that flowed from the mountains to a lake",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-summit",
+   "name": "Summit floor of Orthanc between the horns",
+   "alt_names": [
+    "Mount Fang",
+    "Cunning Mind"
+   ],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: four mighty piers of many-sided stone welded into one, opening near the summit into gaping horns with pinnacles sharp as spears; between them a narrow space with a floor of polished stone written with strange signs, five hundred feet above the plain. Orthanc stands at the centre of the Ring.",
+   "summary": "Orthanc: four piers fused into one black, gleaming tower that splits near its top into horns; between them a polished floor with strange signs.",
+   "quote": "a man might stand five hundred feet above the plain",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-flood-wreckage",
+   "name": "Wreckage afloat in the flooded Ring",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74204,
+    -1.68568
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Ring beyond the arch was a steaming cauldron in which floated beams and spars, chests and casks and broken gear, while twisted and leaning pillars reared above the flood and all the roads were drowned. Placed south-east of Orthanc.",
+   "summary": "Beams, spars, chests and casks float in the steaming water, with the splintered stems of the pillars above it.",
+   "quote": "the roads were drowned",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-white-hand-pillar-stone",
+   "name": "Black pillar and carved stone of the White Hand",
+   "alt_names": [],
+   "kind": "stone",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.70627
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a tall black pillar loomed up with a great stone set on it, carved and painted as a long White Hand, finger pointing north. When Gandalf passed it the Hand was stained as with dried blood and its nails were red. Placed on the existing White Hand pillar.",
+   "summary": "A black pillar crowned with a great stone carved as a white hand pointing north; afterward the Hand looked stained red and its nails were red.",
+   "quote": "a tall pillar loomed up before them. It was black",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fords-eyot-mound-ring",
+   "name": "Stone ring and spears of the mound on the eyot",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 8,
+   "coords": [
+    -1.7657,
+    -1.95607
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: in the midst of the eyot a mound was piled, ringed with stones and set about with many spears. Placed at the existing eyot; the mound entry is rohan-riders-mound.",
+   "summary": "The mound of the fallen Men of the Mark: piled in the midst of the eyot, ringed with stones and set about with many spears.",
+   "quote": "a mound was piled, ringed with stones, and set about with many spears",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-smoke-spire",
+   "name": "Spire of smoke and vapour over the vale",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: from the night halt a vast spire of smoke and vapour rose out of the deep shadow of the dale, catching the rays of the sinking moon and spreading in shimmering billows over the stars. It stood over Isengard itself.",
+   "summary": "From the halt the Riders saw a vast spire of smoke and vapour rising out of the dark vale of Isengard, lit by the setting moon.",
+   "quote": "a vast spire of smoke and vapour",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-guardroom",
+   "name": "Saruman's guard-house under the arch",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.74331,
+    -1.68875
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they passed under the arch and came to a wide door upon the left, at the top of a stair, opening straight into a large chamber hewn out of the stone, windows looking only into the tunnel, broken roof, a hearth and chimney at one side, smaller doors at the far end. Entering northward, left is west, so the chamber lies in the thickness of the wall west of the tunnel. Size guessed.",
+   "summary": "A large rock-hewn chamber off the gate tunnel, once dark, now lit through the broken roof; Merry and Pippin kept house there with a fire on the hearth and a long table.",
+   "details": "Door on the left at the top of a stair, smaller doors at the far end, hearth and chimney at one side, windows looking only into the tunnel. Saruman's Men, favoured guards, were housed here.",
+   "quote": "The chamber was hewn out of the stone",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-guardroom-hearth",
+   "name": "Hearth and chimney of the guard-room",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74353,
+    -1.68871
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a hearth and chimney at one side; wood was burning on the hearth. Side not stated; placed on the far west wall.",
+   "summary": "A hearth and chimney in one side of the chamber, with wood burning in it when the Company came.",
+   "quote": "On the hearth wood was burning.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-guardroom-long-table",
+   "name": "Long table of the guard-room",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74331,
+    -1.68866
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Aragorn and his companions sat at one end of a long table. Placed mid-room.",
+   "summary": "A long table where Aragorn, Gimli and Legolas sat to Merry and Pippin's meal.",
+   "quote": "sat themselves down at one end of a long table",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-arch-top",
+   "name": "Top of the gate arch",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68866
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the winding stair brought them out on top of the arch, where they sat high above the floods and later spent the night. Placed over the tunnel.",
+   "summary": "The rooftop of the arch above the gate tunnel, from which Merry and Pippin watched the drowning of Isengard.",
+   "quote": "brought us out on top of the arch",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-gate-piled-stones",
+   "name": "Piled stones before the gateway",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68928
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they went out and seated themselves upon the piled stones before the gateway, from which they could see far down into the valley. Same ruin as the rubble-heap of III.8.",
+   "summary": "Heaped stones at the gateway where the Company sat to smoke and hear the tale, looking out over the valley.",
+   "quote": "upon the piled stones before the gateway",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-guard-road-watch",
+   "name": "Road watched from the gateway",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.69225
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Pippin says they had to picnic outside to keep an eye on the road. The road is the highway to the Fords.",
+   "summary": "The highway south from the arch, watched by the hobbits from the doorway.",
+   "quote": "keep an eye on the road",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-east-bridge",
+   "name": "Bridge over the deep channel east of Isengard",
+   "alt_names": [],
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    -1.73416,
+    -1.69138
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a bridge built down there, about a mile away, where the river runs in a very deep channel; the army that turned eastward crossed it. Merry points down from the gateway. Direction east and distance one mile are in the text; the exact river line is not known here, so this is a guess.",
+   "summary": "A bridge built by Saruman about a mile from the gate, where the river runs in a very deep channel; part of his host marched east over it.",
+   "quote": "A bridge has been built down there, about a mile away, where the river runs in a very deep channel.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-great-gates-ent-watch",
+   "name": "Where Treebeard watched the great gates",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.69094
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Treebeard and a few Ents crept round to within sight of the great gates, Merry and Pippin on his shoulders. Round the Ring from the north, so on the south side; distance guessed.",
+   "summary": "The hiding place on the south side from which the Ents watched Saruman's army march out.",
+   "quote": "crept on, right round to within sight of the great gates",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-ent-assault-gate",
+   "name": "Gates broken by the Ents",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68875
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: Treebeard hammered on the doors and called for Saruman; the Ents tore the huge gates to ruin in five minutes and began to eat into the walls. Same place as the existing gate.",
+   "summary": "The great gates, torn down by the Ents.",
+   "quote": "in five minutes they had these huge gates just lying in ruin",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-south-wall-ruin",
+   "name": "Southern walls reduced to rubbish",
+   "alt_names": [],
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68875
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: the Ents reduced a large part of the southern walls to rubbish. On the ring wall south of the centre.",
+   "summary": "A large part of the southern ring-wall was broken to rubble by the Ents.",
+   "quote": "reduced a large part of the southern walls to rubbish",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-tower-stairs",
+   "name": "Stairs to the tower-door",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 7,
+   "coords": [
+    -1.74257,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Saruman had nearly reached the stairs to the tower-door when he slipped in. III.10 puts the one door and its stair on the eastern side of the rock, so the foot of the stair is placed there.",
+   "summary": "The stair up to the door of Orthanc, which Saruman gained with Quickbeam a step behind.",
+   "quote": "the stairs to the tower-door",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-vents-and-shafts",
+   "name": "Vents and shafts all over the plain",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74161,
+    -1.68349
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: fires and foul fumes came up; the vents and shafts all over the plain began to spout and belch. Exact positions unknown; see shaft-domes entry.",
+   "summary": "Vents and shafts scattered over the floor of the Ring that belched fire and fumes when the Ents came and later boiled with the flood.",
+   "quote": "the vents and shafts all over the plain",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-orthanc-rock-circuit",
+   "name": "Ring about the rock of Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: the Ents went round and round the rock of Orthanc, breaking pillars and hurling boulders down the shafts; the rock itself was very smooth and hard.",
+   "summary": "The ground round the base of Orthanc where the Ents raged; the rock itself defeated them.",
+   "quote": "Round and round the rock of Orthanc",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-ent-lookout-west",
+   "name": "Treebeard stands in the Ring",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68656
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Treebeard went out into the ring and shouted; a shrill laugh came from a high window. Placed on the plain south of Orthanc.",
+   "summary": "The plain inside the Ring where Treebeard called his Ents to silence.",
+   "quote": "So Treebeard went out into the ring and shouted.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-north-wall-gap",
+   "name": "Gap in the northern wall for the flood",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.67999
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: about midnight the Ents broke the dams and poured the gathered waters through a gap in the northern wall down into Isengard. Placed at the north point of the ring wall.",
+   "summary": "The gap in the north wall through which the Ents loosed the dammed waters into the Ring.",
+   "quote": "through a gap in the northern wall",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-huorn-vale-south",
+   "name": "Shadow of Huorns far down the valley",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.71066
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Huorns moved south after the gates were shut; by morning a shadow lay far down the valley that one could not see through. Distance guessed.",
+   "summary": "A shadow of trees far down the valley in the morning, where the Huorns had gone south toward Rohan.",
+   "quote": "a shadow there that one couldn’t see through",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-flood-night-pile",
+   "name": "Pile of stone where the hobbits lay the night of the battle",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74274,
+    -1.68919
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the night Gandalf rode off they lay on top of a pile of stone and could see nothing beyond it, mist and shadow blotting out everything. Same ruins as the piled stones before the gateway.",
+   "summary": "A heap of stone near the gate where Merry and Pippin lay through the night of the battle.",
+   "quote": "We lay on top of a pile of stone",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-flood-fog",
+   "name": "Cloud rising over the flooded Ring",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: the flood boiled until Isengard looked like a huge flat saucepan; steam wound round Orthanc like a tall peak of cloud; by morning a dense fog; later a huge umbrella of cloud a mile high.",
+   "summary": "The steam and fog over the flooded Ring.",
+   "quote": "a huge flat saucepan, all steaming and bubbling",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-flood-tunnel-overflow",
+   "name": "Flood overflowing through the old tunnel",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68875
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: the lake began to overflow and pour out through the old tunnel, the water rapidly rising up the steps to the guard-room door. The floods ran out to the south.",
+   "summary": "Where the lake of the Ring spilled out through the gate tunnel and climbed the guard-room steps.",
+   "quote": "the water was rapidly rising up the steps",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.9 Flotsam and Jetsam"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-rock-faces",
+   "name": "Black rock of Orthanc with its sharp-edged faces",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "canon-map",
+   "position_note": "Text: at the foot Orthanc was black and the rock gleamed as if wet; the many faces of the stone had sharp edges as if newly chiselled; only a few scorings and flake-like splinters near the base showed the fury of the Ents. Same place as the existing tower.",
+   "summary": "The tower's black rock, its many faces still sharp-edged, scarcely marked by the Ents.",
+   "quote": "It was black, and the rock gleamed as if it were wet.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-east-door",
+   "name": "Great door of Orthanc, high above the ground",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.74266,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: on the eastern side, in the angle of two piers, a great door high above the ground, the only entrance to the tower. Placed on the east face of the rock; the exact base radius of the rock is not given and is guessed at about 0.03 mi.",
+   "summary": "The one entrance to Orthanc: a great door set high on the east face, in the angle of two piers, reached by a flight of stairs.",
+   "quote": "in the angle of two piers, there was a great door, high above the ground",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-stair-quote",
+   "name": "Stair of twenty-seven broad steps",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -1.74253,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a flight of twenty-seven broad stairs of the same black stone; later the stair cracked and splintered when the palantir struck it, and the rail snapped. Same stair as the feature.",
+   "summary": "Black stone stair of twenty-seven broad steps to the door; cracked by the thrown globe.",
+   "quote": "a flight of twenty-seven broad stairs",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-door-balcony",
+   "name": "Iron-railed balcony over the door of Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74266,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: over the door a shuttered window opening on a balcony hedged with iron bars; Saruman spoke from it, and the iron rail rang and snapped under the thrown palantir. Placed over the door.",
+   "summary": "The balcony above the door, railed with iron, where Saruman spoke to Theoden and Gandalf.",
+   "quote": "opening upon a balcony hedged with iron bars",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-shuttered-window",
+   "name": "Shuttered window over the door",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74266,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: over the door a shuttered window; unbarred at Gandalf's knocking. Placed over the door.",
+   "summary": "The shuttered window above the door, from which Saruman and later the voice answered.",
+   "quote": "a shuttered window",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-embrasure-windows",
+   "name": "Tall embrasured windows of Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.7431,
+    -1.68428
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: many tall windows were cut with deep embrasures in the climbing walls, far up like little eyes in the sheer faces of the horns. Placed on the west side of the rock for want of a text side.",
+   "summary": "The many tall windows far up the rock, cut in deep embrasures.",
+   "quote": "many tall windows were cut with deep embrasures in the climbing walls",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-stair-foot-halt",
+   "name": "Foot of the stair where the Riders waited",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74231,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Gandalf and the king dismounted at the foot of the stairs; the Riders sat on their horses on either side of the stair; Merry and Pippin on the bottom step. Placed at the foot of the east stair.",
+   "summary": "The ground at the foot of the east stair where the king's company waited on horseback.",
+   "quote": "Merry and Pippin sat on the bottom step",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-orthanc-rock-shadow-halt",
+   "name": "Where the Riders halted under the shadow of the rock",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74204,
+    -1.68419
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the Riders, seeing Gandalf's party approach, halted under the shadow of the rock and waited. They had come from the north side across the waste. Placed near the east stair.",
+   "summary": "Where Theoden's escort stopped beneath Orthanc after crossing the ruined plain from the north.",
+   "quote": "halted under the shadow of the rock and waited for them",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-ruined-tunnel-heap",
+   "name": "Heap of stones beyond the ruined tunnel",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.68805
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they passed through the ruined tunnel and stood upon a heap of stones, gazing at Orthanc. Placed at the north mouth of the tunnel.",
+   "summary": "The stones heaped at the inner end of the ruined tunnel, from which the Company first saw the whole drained plain.",
+   "quote": "stood upon a heap of stones, gazing at the dark rock of Orthanc",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-slime-wilderness",
+   "name": "Wilderness of slime and tumbled rock",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74423,
+    -1.68612
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the waters nearly all subsided; most of the wide circle bare again, a wilderness of slime and tumbled rock, pitted with blackened holes. Placed over the plain between the gate and the rock.",
+   "summary": "The drained floor of the Ring: slime, tumbled rock and blackened pits.",
+   "quote": "a wilderness of slime and tumbled rock, pitted with blackened holes",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-scum-pools",
+   "name": "Gloomy pools covered with scum and wreckage",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -1.74511,
+    -1.68349
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: here and there gloomy pools remained, covered with scum and wreckage; one lay near the stair, toward which the crystal rolled. The one near the stair is a separate entry.",
+   "summary": "Pools left after the flood, scummed over and strewn with wreckage.",
+   "quote": "Here and there gloomy pools remained, covered with scum and wreckage",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-stair-pool",
+   "name": "Pool beside the stair of Orthanc",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    -1.74218,
+    -1.68463
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the palantir bounded away down the steps toward a pool, and Pippin ran after it. Placed near the foot of the east stair.",
+   "summary": "A pool near the foot of the stair, toward which the globe of crystal rolled.",
+   "quote": "towards a pool",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-leaning-posts",
+   "name": "Posts and pillars leaning drunkenly",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74117,
+    -1.68656
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the plain was dotted with posts and pillars leaning drunkenly this way and that. Cf. the pillars and chains of the pre-flood Ring; positions guessed.",
+   "summary": "Posts and pillars left leaning across the drained plain.",
+   "quote": "dotted with posts and pillars leaning drunkenly this way and that",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-valley-view-north",
+   "name": "Green tangled valley running up to the long ravine",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.65808
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: beyond the mounds the green and tangled valley ran up into the long ravine between the dark arms of the mountains, seen northward from the heap at the tunnel. Placed along the axis of the vale; matches the ravine feature of III.9.",
+   "summary": "Seen from the gate: the valley beyond the rim, green and tangled, running to the long ravine between dark mountain arms.",
+   "quote": "the green and tangled valley ran up into the long ravine",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-road-flagstones",
+   "name": "Cracked and slimed flagstones of the road to Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74274,
+    -1.68612
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they followed what was left of the road from the gates to Orthanc, going slowly, for the flag-stones were cracked and slimed. Same road as the existing road entry.",
+   "summary": "The paved road from the gates to Orthanc, flagstones cracked and slimed after the flood.",
+   "quote": "the flag-stones were cracked and slimed",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-gate-to-stair-distance",
+   "name": "Half a mile from stair to gate",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.687
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Pippin says it is half a sticky mile from the stair to the gate. This agrees with the 0.5 mi radius of the ring; entry marks the midpoint of the road.",
+   "summary": "Pippin reckons half a mile from the foot of the stair back to the gate.",
+   "quote": "Half a sticky mile from here to the gate!",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.10 The Voice of Saruman"
+    }
+   ]
+  },
+  {
+   "id": "tt3-isengard-pillar-hand-finger",
+   "name": "Broken finger of the White Hand on the road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.75884
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: leaving Isengard the party came to the pillar of the White Hand; the pillar still stood but the graven hand was broken into small pieces, and the long forefinger lay in the middle of the road, its red nail darkening to black. Placed at the existing pillar-stone entry, 8 mi south of the gate per III.8.",
+   "summary": "The pillar still stands; the hand is thrown down and its forefinger lies in the road.",
+   "quote": "Right in the middle of the road the long forefinger lay, white in the dusk, its red nail darkening to black.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-valley-road-winding",
+   "name": "Winding road down the valley, Isen in its stony bed",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74204,
+    -1.73256
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the road passed slowly winding down the valley; now further, now nearer, Isen flowed in its stony bed. Placed mid-way down the vale.",
+   "summary": "The road runs down the vale, the Isen sometimes close and sometimes far in its stony bed.",
+   "quote": "Now further, and now nearer Isen flowed in its stony bed.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-valley-bare-hills",
+   "name": "Mountain shoulders sloping to bare hills at the vale's end",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75606,
+    -1.77637
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the shoulders of the mountain to their right sloped down to bare hills; the wide plains opened grey before them. Riding south, the right hand is west. Placed west of the road near the camp.",
+   "summary": "West of the road the mountain shoulders sink to bare hills as the vale ends and the plain begins.",
+   "quote": "The shoulders of the mountain to their right sloped down to bare hills.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-highway-leave-turn-off",
+   "name": "Where the party left the highway for the upland turf",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.78513
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they halted, turned aside, leaving the highway for the sweet upland turf, and going westward a mile or so came to a dale. Gandalf had proposed riding a few hours to the end of the valley; the king left at sunset and camp was two hours before midnight, so about 11 mi at an easy pace. Distance is a guess.",
+   "summary": "The point where the riders left the highway to the west.",
+   "quote": "leaving the highway and taking to the sweet upland turf again",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-dale",
+   "name": "Dale of the night camp below Dol Baran",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -1.75168,
+    -1.78513
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: a mile or so west of the highway, a dale opening southward, leaning back into the slope of round Dol Baran, the last hill of the northern ranges. Placed 1 mi west of the highway turn-off; the dale mouth faces south, the hill lies north of it.",
+   "summary": "A glen opening south against the slope of Dol Baran, bracken-shaggy, thorn-grown on its low banks.",
+   "quote": "It opened southward, leaning back into the slope of round Dol Baran",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-thorn-banks",
+   "name": "Thornbush banks of the dale",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75168,
+    -1.78469
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: thornbushes grew thick upon the low banks, and under them they made their camp. Placed along the dale sides.",
+   "summary": "Thorn-covered low banks sheltering the camp.",
+   "quote": "Thornbushes grew thick upon the low banks, and under them they made their camp",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-hawthorn-hollow",
+   "name": "Great hawthorn and fire-hollow",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -1.75168,
+    -1.78513
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: they lit a fire in a hollow, down among the roots of a spreading hawthorn, tall as a tree, writhen with age. Placed within the dale.",
+   "summary": "The camp fire in a hollow among the roots of an ancient hawthorn.",
+   "quote": "a spreading hawthorn, tall as a tree, writhen with age",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-bracken-slope",
+   "name": "Bracken slopes of the glen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75168,
+    -1.78443
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the sides of the glen were shaggy with last year's bracken, among which the tight-curled fronds of spring were thrusting. Placed on the glen sides.",
+   "summary": "Slopes of old bracken with new fronds coming through.",
+   "quote": "shaggy with last year’s bracken",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-green-hillock",
+   "name": "Green hillock near Pippin's bed",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75142,
+    -1.78487
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Pippin sat down on a green hillock not far from his bed, the moon looking in over the edge of the dell, and there looked in the Orthanc-stone. Placed east side of the dale for want of a text side.",
+   "summary": "Where Pippin sat to look into the stone.",
+   "quote": "He stole away, and sat down on a green hillock not far from his bed.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-camp-guard-hill",
+   "name": "Bank where the guards watched",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.75168,
+    -1.78425
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the two guards were not in view: up on the hill perhaps, or hidden in the bracken; at Pippin's cry they leapt down from the banks. Placed on the northern slope.",
+   "summary": "The slope from which the two guards leapt down.",
+   "quote": "The guards leapt down from the banks.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-fords-crossed-by-shadowfax",
+   "name": "Fords of Isen crossed by Shadowfax at night",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -1.7657,
+    -1.95607
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: less than an hour after leaving camp Gandalf and Pippin reached the Fords and crossed; the Mound of the Riders lay grey behind them. Same ford as III.8 entry.",
+   "summary": "Gandalf and Pippin cross the Fords and leave the Mound grey behind them.",
+   "quote": "they had reached the Fords of Isen and crossed them",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-ride-plain-rising-broken",
+   "name": "Rising, more broken land south of the Isen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.7657,
+    -2.00864
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the land is rising a little and is more broken than it was beyond the river; White Mountains drawing near, Thrihyrne like black spears, branching roads ahead. Placed six miles south of the fords as a guess.",
+   "summary": "South of the river the plain climbs and breaks toward the Deeping-coomb.",
+   "quote": "The land is rising a little here, and is more broken than it was beyond the river.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-ride-westfold-dales-opening",
+   "name": "Westfold dales opening beside the road",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -1.74916,
+    -2.07433
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: Gandalf says the Westfold dales are opening before them, they come back to the eastward road, and the dark shadow yonder is the mouth of the Deeping-coomb. Placed about 4 mi west of the coomb fork, on the road.",
+   "summary": "The Westfold dales open; the dark mouth of the Deeping-coomb lies off the road.",
+   "quote": "The Westfold dales are opening before us.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  },
+  {
+   "id": "tt3-ride-coomb-mouth-shadow",
+   "name": "Dark mouth of the Deeping-coomb seen from the road",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -1.71411,
+    -2.07871
+   ],
+   "positioning": "inferred",
+   "position_note": "Text: the dark shadow yonder is the mouth of the Deeping-coomb; that way lies Aglarond and the Glittering Caves. Seen at night from the road; placed at the coomb fork (tt3-coomb-fork).",
+   "summary": "The coomb mouth seen as a dark shadow, the way to Aglarond.",
+   "quote": "The dark shadow yonder is the mouth of the Deeping-coomb.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.11 The Palantír"
+    }
+   ]
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-parth-galen-rill",
+     "name": "Rill from the spring to the lake shore",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The rill from the spring trickled out into the River at the lawn where Frodo's prints were found. Drawn from the spring down the hill slope to the Parth Galen shore.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.1 The Departure of Boromir"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.62392,
+       -2.29325
+      ],
+      [
+       0.63412,
+       -2.30688
+      ],
+      [
+       0.63701,
+       -2.28256
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-emyn-muil-east-ridge",
+     "name": "First ridge of the Emyn Muil (eastern, tallest)",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "Text: the highlands run north to south in two long tumbled ridges and the first, tallest, is climbed first from the river side. Drawn about 2.5 mi east of the western crest as a guess; no distance is given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.5564,
+       -2.12718
+      ],
+      [
+       0.55465,
+       -2.10089
+      ],
+      [
+       0.55552,
+       -2.04832
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-emyn-muil-west-ridge",
+     "name": "Second ridge of the Emyn Muil (the grey hill, crest above the East Wall)",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "Text: two N-S ridges, the western side steep. The second ridge ends in the sheer drop of the East Wall; its crest is the existing West-cliff entry.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ],
+     "place_id": "rohan-emyn-muil-west-cliff"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.53362,
+       -2.12718
+      ],
+      [
+       0.53362,
+       -2.10089
+      ],
+      [
+       0.53362,
+       -2.04832
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-emyn-muil-stony-valley",
+     "name": "Deep winding valley between the ridges",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "Text: after crossing the first ridge they enter a deep winding valley, a stony trough between ridged hills with a trickling stream among boulders. Drawn between the two ridge lines.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.54764,
+       -2.11666
+      ],
+      [
+       0.54501,
+       -2.09651
+      ],
+      [
+       0.54413,
+       -2.08337
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-emyn-muil-fold-brook",
+     "name": "Tiny stream in the fold",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Stream runs down the fold into the stony valley.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.53625,
+       -2.10264
+      ],
+      [
+       0.54063,
+       -2.10352
+      ],
+      [
+       0.54413,
+       -2.10352
+      ],
+      [
+       0.54501,
+       -2.1079
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-east-wall-shelf",
+     "name": "Rugged shelf above the East Wall",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "Text: a wide and rugged shelf which ended suddenly in the brink of a sheer cliff. Strip drawn from the crest eastward; the extent along the edge is guessed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        0.53362,
+        -2.11841
+       ],
+       [
+        0.54151,
+        -2.11841
+       ],
+       [
+        0.54151,
+        -2.0527
+       ],
+       [
+        0.53362,
+        -2.0527
+       ],
+       [
+        0.53362,
+        -2.11841
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-east-wall-cliff",
+     "name": "East Wall of Rohan (cliff)",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Text: a sheer cliff, twenty fathoms below the crest, that runs north along the top of the escarpment. Drawn along the crest line.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.53362,
+       -2.11841
+      ],
+      [
+       0.53362,
+       -2.10089
+      ],
+      [
+       0.53274,
+       -2.07022
+      ],
+      [
+       0.53362,
+       -2.0527
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-east-wall-cleft-stair",
+     "name": "Rough path like a steep stair down the cleft",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: a rough path descended like a steep stair into the plain.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.5345,
+       -2.07022
+      ],
+      [
+       0.53099,
+       -2.06934
+      ],
+      [
+       0.52836,
+       -2.0711
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-east-wall-cleft-stream",
+     "name": "Falling stream of the cleft",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Stream comes down the cleft and flows to the cress bed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.54063,
+       -2.06759
+      ],
+      [
+       0.5345,
+       -2.07022
+      ],
+      [
+       0.52836,
+       -2.0711
+      ],
+      [
+       0.52486,
+       -2.07198
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-cleft-stream-green-tunnels",
+     "name": "Stream through green tunnels toward the Entwash fens",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Text: it goes tinkling away in green tunnels down long gentle slopes toward the fens of Entwash Vale. Direction guessed WSW; length guessed five miles.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.52486,
+       -2.07198
+      ],
+      [
+       0.51663,
+       -2.07498
+      ],
+      [
+       0.50839,
+       -2.07797
+      ],
+      [
+       0.50016,
+       -2.08097
+      ],
+      [
+       0.49193,
+       -2.08397
+      ],
+      [
+       0.48369,
+       -2.08696
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-orc-swath",
+     "name": "Broad swath of the marching Orcs",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Text: nearly due west the broad swath of the marching Orcs tramped its ugly slot. Straight west of the cleft foot; later it bends north along the downs.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.52836,
+       -2.0711
+      ],
+      [
+       0.51522,
+       -2.07022
+      ],
+      [
+       0.49331,
+       -2.0711
+      ],
+      [
+       0.45827,
+       -2.0711
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-brooch-wet-hollow",
+     "name": "Soft wet hollow where Pippin swerved",
+     "kind": "marsh",
+     "positioning": "inferred",
+     "note": "Text (III.3): a mile or so from the cliff the land sloped into a wide shallow depression of soft wet ground, where Pippin swerved into the mist.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.3 The Uruk-hai"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        0.5196,
+        -2.0676
+       ],
+       [
+        0.52094,
+        -2.06786
+       ],
+       [
+        0.52208,
+        -2.06862
+       ],
+       [
+        0.52284,
+        -2.06976
+       ],
+       [
+        0.5231,
+        -2.0711
+       ],
+       [
+        0.52284,
+        -2.07244
+       ],
+       [
+        0.52208,
+        -2.07358
+       ],
+       [
+        0.52094,
+        -2.07434
+       ],
+       [
+        0.5196,
+        -2.0746
+       ],
+       [
+        0.51826,
+        -2.07434
+       ],
+       [
+        0.51712,
+        -2.07358
+       ],
+       [
+        0.51636,
+        -2.07244
+       ],
+       [
+        0.5161,
+        -2.0711
+       ],
+       [
+        0.51636,
+        -2.06976
+       ],
+       [
+        0.51712,
+        -2.06862
+       ],
+       [
+        0.51826,
+        -2.06786
+       ],
+       [
+        0.5196,
+        -2.0676
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-rohan-downs",
+     "name": "The Downs of Rohan",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "Text: green slopes rising to bare ridges that ran in a line straight towards the north; they run eight leagues or more, ending in a round bare hill, the most northerly. Drawn from the existing northern hill south for 24 mi.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.54101,
+       -2.01432
+      ],
+      [
+       -0.54101,
+       -1.94423
+      ],
+      [
+       -0.54013,
+       -1.87413
+      ],
+      [
+       -0.55934,
+       -1.80484
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-downs-trampled-ring",
+     "name": "Ring of torn and trampled turf",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: just to the West of the southernmost slope was a great ring of turf torn by many trampling feet, where the Orcs gathered. Placed west of the downs' southern end.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.54627,
+        -2.00731
+       ],
+       [
+        -0.54526,
+        -2.00751
+       ],
+       [
+        -0.54441,
+        -2.00808
+       ],
+       [
+        -0.54384,
+        -2.00893
+       ],
+       [
+        -0.54364,
+        -2.00994
+       ],
+       [
+        -0.54384,
+        -2.01095
+       ],
+       [
+        -0.54441,
+        -2.0118
+       ],
+       [
+        -0.54526,
+        -2.01237
+       ],
+       [
+        -0.54627,
+        -2.01257
+       ],
+       [
+        -0.54728,
+        -2.01237
+       ],
+       [
+        -0.54813,
+        -2.0118
+       ],
+       [
+        -0.5487,
+        -2.01095
+       ],
+       [
+        -0.5489,
+        -2.00994
+       ],
+       [
+        -0.5487,
+        -2.00893
+       ],
+       [
+        -0.54813,
+        -2.00808
+       ],
+       [
+        -0.54728,
+        -2.00751
+       ],
+       [
+        -0.54627,
+        -2.00731
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-downs-sunken-strip",
+     "name": "Sunken land between the downs and the Great River",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "Text: a long strip of sunken land some ten miles wide lay between the downs and the river, with thickets of reed and rush. Drawn as a ten-mile band east of the downs.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.2 The Riders of Rohan"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.53663,
+        -2.03184
+       ],
+       [
+        -0.44901,
+        -2.03184
+       ],
+       [
+        -0.44901,
+        -1.83908
+       ],
+       [
+        -0.53663,
+        -1.83908
+       ],
+       [
+        -0.53663,
+        -2.03184
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-battlefield-watchfire-ring",
+     "name": "Ring of watch-fires round the knoll",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text (III.3): a complete ring of watch-fires within a long bowshot round the hillock. Radius about 0.15 mi (a long bowshot is roughly 300 yards).",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.3 The Uruk-hai"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.81604,
+        -1.84202
+       ],
+       [
+        -0.81554,
+        -1.84212
+       ],
+       [
+        -0.81511,
+        -1.8424
+       ],
+       [
+        -0.81483,
+        -1.84283
+       ],
+       [
+        -0.81473,
+        -1.84333
+       ],
+       [
+        -0.81483,
+        -1.84383
+       ],
+       [
+        -0.81511,
+        -1.84426
+       ],
+       [
+        -0.81554,
+        -1.84454
+       ],
+       [
+        -0.81604,
+        -1.84464
+       ],
+       [
+        -0.81654,
+        -1.84454
+       ],
+       [
+        -0.81697,
+        -1.84426
+       ],
+       [
+        -0.81725,
+        -1.84383
+       ],
+       [
+        -0.81735,
+        -1.84333
+       ],
+       [
+        -0.81725,
+        -1.84283
+       ],
+       [
+        -0.81697,
+        -1.8424
+       ],
+       [
+        -0.81654,
+        -1.84212
+       ],
+       [
+        -0.81604,
+        -1.84202
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-treebeards-hill-rock-wall",
+     "name": "Rock-wall of Treebeard's hill",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Text: a rock-wall that is the side of a hill or the end of a long root thrust out by the mountains, bare of trees, catching the full sun. The hobbits stood on its shelf with their backs to the hill looking east, so the face is drawn N-S, facing east. Anchored to the existing Treebeard's Hill entry, which itself is probably too near the battlefield (see tt3-edits).",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ],
+     "place_id": "rohan-treebeards-hill"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.83426,
+       -1.82396
+      ],
+      [
+       -0.83426,
+       -1.82221
+      ],
+      [
+       -0.83426,
+       -1.82046
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-treebeards-hill-stair",
+     "name": "Natural stair in the rock-wall",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: in the face of the stony wall something like a stair, rough and uneven, made for bigger feet than a hobbit's, leading to the shelf.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.834,
+       -1.82247
+      ],
+      [
+       -0.83426,
+       -1.82221
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-wellinghall-court",
+     "name": "Court of the Wellinghall",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: a wide level space like the floor of a great hall cut in the hillside, walls fifty feet high or more, an aisle of trees along each wall. No size is given; drawn about 0.12 mi long, 0.05 mi wide.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ],
+     "place_id": "rohan-wellinghall"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.45847,
+        -1.56978
+       ],
+       [
+        -1.45953,
+        -1.56978
+       ],
+       [
+        -1.45953,
+        -1.57022
+       ],
+       [
+        -1.45847,
+        -1.57022
+       ],
+       [
+        -1.45847,
+        -1.56978
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-wellinghall-outflow",
+     "name": "Stream flowing out beside the open path",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Text: the water spilled and flowed away beside the open path out to rejoin the Entwash. Treebeard on leaving stepped over it at the entrance. Drawn to the east along the Entwash line.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.45939,
+       -1.57
+      ],
+      [
+       -1.459,
+       -1.56991
+      ],
+      [
+       -1.45839,
+       -1.56982
+      ],
+      [
+       -1.4555,
+       -1.57
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-wellinghall-grass-slope",
+     "name": "Long grassy slope on the right of the young Entwash",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "Text: on the right of the stream a long slope clad with grass, treeless, open to the sky, up which Treebeard strode to the hall. Drawn on the north (right-hand) side as the party went upstream westward; extent guessed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.45812,
+        -1.56974
+       ],
+       [
+        -1.45111,
+        -1.56956
+       ],
+       [
+        -1.45111,
+        -1.56781
+       ],
+       [
+        -1.45812,
+        -1.56781
+       ],
+       [
+        -1.45812,
+        -1.56974
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-derndingle-hedge",
+     "name": "Huge evergreen hedge round Derndingle",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "Text: an impenetrable wall of dark evergreens like thornless holly, crowning the rim of a bowl-shaped dingle. Radius guessed at 0.2 mi; the dingle is only described as very wide and deep.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ],
+     "place_id": "rohan-derndingle"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.364,
+       -1.62725
+      ],
+      [
+       -1.36355,
+       -1.62731
+      ],
+      [
+       -1.36312,
+       -1.62748
+      ],
+      [
+       -1.36276,
+       -1.62776
+      ],
+      [
+       -1.36248,
+       -1.62812
+      ],
+      [
+       -1.36231,
+       -1.62855
+      ],
+      [
+       -1.36225,
+       -1.629
+      ],
+      [
+       -1.36231,
+       -1.62945
+      ],
+      [
+       -1.36248,
+       -1.62988
+      ],
+      [
+       -1.36276,
+       -1.63024
+      ],
+      [
+       -1.36312,
+       -1.63052
+      ],
+      [
+       -1.36355,
+       -1.63069
+      ],
+      [
+       -1.364,
+       -1.63075
+      ],
+      [
+       -1.36445,
+       -1.63069
+      ],
+      [
+       -1.36488,
+       -1.63052
+      ],
+      [
+       -1.36524,
+       -1.63024
+      ],
+      [
+       -1.36552,
+       -1.62988
+      ],
+      [
+       -1.36569,
+       -1.62945
+      ],
+      [
+       -1.36575,
+       -1.629
+      ],
+      [
+       -1.36569,
+       -1.62855
+      ],
+      [
+       -1.36552,
+       -1.62812
+      ],
+      [
+       -1.36524,
+       -1.62776
+      ],
+      [
+       -1.36488,
+       -1.62748
+      ],
+      [
+       -1.36445,
+       -1.62731
+      ],
+      [
+       -1.364,
+       -1.62725
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-derndingle-west-path",
+     "name": "Path into Derndingle from the west",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: two other paths led down into the dingle, from the west and from the east. Length guessed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.36838,
+       -1.62725
+      ],
+      [
+       -1.36575,
+       -1.629
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-derndingle-east-path",
+     "name": "Path into Derndingle from the east",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: two other paths led down into the dingle, from the west and from the east. Length guessed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.4 Treebeard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.35962,
+       -1.62812
+      ],
+      [
+       -1.36225,
+       -1.629
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-south-plain-meads",
+     "name": "Flat treeless meads and sedge-bogs south of the Entwash",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "Text: due south of the ford a flat land, treeless and wide: meads and riverlands, hidden pools, sedge-bogs, grass knee-high. Drawn as a 4-mile-wide strip 20 miles long; neither width nor length is given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.5 The White Rider"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.84282,
+        -1.84678
+       ],
+       [
+        -0.80778,
+        -1.84678
+       ],
+       [
+        -0.80778,
+        -2.02202
+       ],
+       [
+        -0.84282,
+        -2.02202
+       ],
+       [
+        -0.84282,
+        -1.84678
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-edoras-approach-track",
+     "name": "Wide rutted track from the ford to the hill",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Text: beyond the ford a wide rutted track led towards the uplands; at the foot of the walled hill it ran under the many mounds, then up the green shoulders of the hills to the gates. Drawn ford to gate; the mounds sit west of the town in the gazetteer, so the true approach may bend.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.9232,
+       -2.46575
+      ],
+      [
+       -0.92189,
+       -2.4675
+      ],
+      [
+       -0.9231,
+       -2.46985
+      ],
+      [
+       -0.92398,
+       -2.47073
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-edoras-street-stream",
+     "name": "Stream in a stone channel beside the street",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Text: beside the way a stream of clear water ran in a stone channel, fed by the spill from the basin at the horse's head, and it fed the falling stream. Drawn along the existing street.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.92521,
+       -2.47039
+      ],
+      [
+       -0.92451,
+       -2.47029
+      ],
+      [
+       -0.92389,
+       -2.47064
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-edoras-street-steps",
+     "name": "Short flights of steps in the paved street",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: the broad path was paved with hewn stones, winding upward and climbing in short flights of well-laid steps. Drawn along the existing street; no count of flights is given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.92416,
+       -2.47055
+      ],
+      [
+       -0.9246,
+       -2.47029
+      ],
+      [
+       -0.92521,
+       -2.47047
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-edoras-houses",
+     "name": "Wooden houses along the street",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: many houses built of wood and many dark doors beside the way up. Drawn as a band along the street.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.92442,
+       -2.47055
+      ],
+      [
+       -0.92486,
+       -2.47029
+      ],
+      [
+       -0.92556,
+       -2.4703
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-meduseld-stair",
+     "name": "Broad stone stair up the green terrace",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: up the green terrace went a stair of stone, high and broad, and from its head the paved terrace led to the doors. The hall's doors face north (the dais is at the far end 'facing north towards the doors'), so the stair is drawn on the hall's north side.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ],
+     "place_id": "rohan-edoras-terrace"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.92521,
+       -2.4703
+      ],
+      [
+       -0.92521,
+       -2.46986
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-meduseld-hall",
+     "name": "Golden Hall (Meduseld) building",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Text: a long, wide hall of Men thatched with gold, long axis north-south (doors at the north end, dais at the south end). Size not given; drawn 0.06 by 0.03 mile around the Meduseld point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ],
+     "place_id": "rohan-edoras-meduseld"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.92508,
+        -2.46933
+       ],
+       [
+        -0.92534,
+        -2.46933
+       ],
+       [
+        -0.92534,
+        -2.46985
+       ],
+       [
+        -0.92508,
+        -2.46985
+       ],
+       [
+        -0.92508,
+        -2.46933
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-edoras-thorn-fence",
+     "name": "Thorny fence of Edoras",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "Text: a dike and mighty wall and thorny fence encircle the hill. The existing dike and wall are the outer rings; the fence is drawn just inside the wall at 0.9 of its radius.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.6 The King of the Golden Hall"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.92521,
+       -2.46929
+      ],
+      [
+       -0.9249,
+       -2.46933
+      ],
+      [
+       -0.92462,
+       -2.46945
+      ],
+      [
+       -0.92438,
+       -2.46964
+      ],
+      [
+       -0.92419,
+       -2.46988
+      ],
+      [
+       -0.92407,
+       -2.47016
+      ],
+      [
+       -0.92403,
+       -2.47047
+      ],
+      [
+       -0.92407,
+       -2.47078
+      ],
+      [
+       -0.92419,
+       -2.47106
+      ],
+      [
+       -0.92438,
+       -2.4713
+      ],
+      [
+       -0.92462,
+       -2.47149
+      ],
+      [
+       -0.9249,
+       -2.47161
+      ],
+      [
+       -0.92521,
+       -2.47165
+      ],
+      [
+       -0.92552,
+       -2.47161
+      ],
+      [
+       -0.9258,
+       -2.47149
+      ],
+      [
+       -0.92604,
+       -2.4713
+      ],
+      [
+       -0.92623,
+       -2.47106
+      ],
+      [
+       -0.92635,
+       -2.47078
+      ],
+      [
+       -0.92639,
+       -2.47047
+      ],
+      [
+       -0.92635,
+       -2.47016
+      ],
+      [
+       -0.92623,
+       -2.46988
+      ],
+      [
+       -0.92604,
+       -2.46964
+      ],
+      [
+       -0.9258,
+       -2.46945
+      ],
+      [
+       -0.92552,
+       -2.46933
+      ],
+      [
+       -0.92521,
+       -2.46929
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-rohan-bivouac-ring",
+     "name": "Circle of the bivouac and its guard-ring",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: a great circle with a ring of mounted guards about it. Radius is a guess: a few thousand riders needs a circle of a few tenths of a mile.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.17994,
+        -2.47711
+       ],
+       [
+        -1.17885,
+        -2.47728
+       ],
+       [
+        -1.17788,
+        -2.47777
+       ],
+       [
+        -1.1771,
+        -2.47855
+       ],
+       [
+        -1.1766,
+        -2.47953
+       ],
+       [
+        -1.17643,
+        -2.48061
+       ],
+       [
+        -1.1766,
+        -2.48169
+       ],
+       [
+        -1.1771,
+        -2.48267
+       ],
+       [
+        -1.17788,
+        -2.48345
+       ],
+       [
+        -1.17885,
+        -2.48394
+       ],
+       [
+        -1.17994,
+        -2.48411
+       ],
+       [
+        -1.18102,
+        -2.48394
+       ],
+       [
+        -1.182,
+        -2.48345
+       ],
+       [
+        -1.18277,
+        -2.48267
+       ],
+       [
+        -1.18327,
+        -2.48169
+       ],
+       [
+        -1.18344,
+        -2.48061
+       ],
+       [
+        -1.18327,
+        -2.47953
+       ],
+       [
+        -1.18277,
+        -2.47855
+       ],
+       [
+        -1.182,
+        -2.47777
+       ],
+       [
+        -1.18102,
+        -2.47728
+       ],
+       [
+        -1.17994,
+        -2.47711
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deep-north-cliff",
+     "name": "Northern cliff of the Deep",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Text: ever steeper and narrower the gorge wound inward under Thrihyrne, the crow-haunted cliffs rising like mighty towers on either side. The Hornburg's spur is thrust out by the northern cliff; line drawn from the Hornburg end of the wall inward (west), length a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74511,
+       -2.09092
+      ],
+      [
+       -1.74686,
+       -2.09048
+      ],
+      [
+       -1.74905,
+       -2.08961
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deep-south-cliff",
+     "name": "Southern cliff of the Deep",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Text: the wall barred the gorge from the Hornburg to the southern cliff; the cliffs rose like mighty towers on either side. Line drawn from the south end of the existing wall inward (west), length a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74442,
+       -2.09253
+      ],
+      [
+       -1.74617,
+       -2.09297
+      ],
+      [
+       -1.74836,
+       -2.09384
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-hornrock-outline",
+     "name": "The Rock under the Hornburg",
+     "kind": "earthwork",
+     "positioning": "inferred",
+     "note": "Text: the Rock thrusts out from the northern cliff with a sheer brink on its outer sides. Footprint 0.12 by 0.08 mile is a guess scaled to a fortress of towered walls and an outer court.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ],
+     "place_id": "tt3-hornrock"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74511,
+        -2.09057
+       ],
+       [
+        -1.74414,
+        -2.09057
+       ],
+       [
+        -1.74406,
+        -2.09127
+       ],
+       [
+        -1.74511,
+        -2.09127
+       ],
+       [
+        -1.74511,
+        -2.09057
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-hornburg-postern-path",
+     "name": "Narrow path round the Rock to the great gate",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: on the west a narrow path ran round towards the great gate, between the wall and the sheer brink of the Rock. Drawn around the north side (outer side) of the Rock; the text does not say which side, but the south side is the Deeping Wall's line and the stream.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.7452,
+       -2.09092
+      ],
+      [
+       -1.7452,
+       -2.09053
+      ],
+      [
+       -1.74467,
+       -2.09044
+      ],
+      [
+       -1.74414,
+       -2.09057
+      ],
+      [
+       -1.7441,
+       -2.09083
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-hornburg-ramp",
+     "name": "Ramp up to the Hornburg gates",
+     "kind": "embankment",
+     "positioning": "inferred",
+     "note": "Text: a ramp led up to the Hornburg gates beyond the causeway; riders led their horses up it. Placed from the causeway's inner end to the gate.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74305,
+       -2.09118
+      ],
+      [
+       -1.74349,
+       -2.09105
+      ],
+      [
+       -1.7441,
+       -2.09092
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-helms-causeway",
+     "name": "Causeway over the Deeping-stream",
+     "kind": "causeway",
+     "positioning": "inferred",
+     "note": "Text: the causeway crossed the stream before the ramp; the hosts mustered beyond the stream. Stream lies south-east of the Rock in the existing data; short span drawn across it.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74261,
+       -2.09118
+      ],
+      [
+       -1.74305,
+       -2.09118
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deeping-wall-parapet",
+     "name": "Parapet and clefts of the Deeping Wall",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "Text: the Deeping Wall had a parapet with clefts for shooting, the battlement thick enough for four men abreast. Drawn along the existing wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ],
+     "place_id": "rohan-deeping-wall"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74511,
+       -2.09101
+      ],
+      [
+       -1.74468,
+       -2.09172
+      ],
+      [
+       -1.74442,
+       -2.09244
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deeping-wall-stair-from-court",
+     "name": "Stair from the outer court down to the wall",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: the wall could be reached by a stair running down from a door in the outer court of the Hornburg. Drawn from the court's west side to the wall's north end.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74502,
+       -2.09101
+      ],
+      [
+       -1.74507,
+       -2.09101
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deeping-wall-steps-from-deep",
+     "name": "Three flights of steps up to the wall from the Deep",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: three flights of steps led also up on to the wall from the Deep behind. Placed on the west (inner) face near the middle; position along the wall is not given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74494,
+       -2.09172
+      ],
+      [
+       -1.74468,
+       -2.09172
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deep-culvert-pools",
+     "name": "Cold pools behind the wall",
+     "kind": "pool",
+     "positioning": "inferred",
+     "note": "Text: the choked stream spread slowly in cold pools from cliff to cliff. Footprint drawn immediately inside the wall, filling the gorge's width; width and length are guesses.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74477,
+        -2.09128
+       ],
+       [
+        -1.74538,
+        -2.09128
+       ],
+       [
+        -1.74538,
+        -2.09216
+       ],
+       [
+        -1.74477,
+        -2.09216
+       ],
+       [
+        -1.74477,
+        -2.09128
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-deep-rear-stair",
+     "name": "Broad stairway from the Deep up to the Rock",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: a broad stairway climbed from the Deep up to the Rock and the rear-gate of the Hornburg; Aragorn stood at its foot and Legolas on the upper steps. Drawn from the Deep to the Rock's west side; the postern on the same side is separate.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74572,
+       -2.0911
+      ],
+      [
+       -1.74511,
+       -2.09092
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-hornrock-stream-bend",
+     "name": "Stream winding about the feet of the Hornrock",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Text: from the culvert the stream about the feet of the Hornrock wound, and flowed then in a gully through the middle of the green gore. Path drawn a short bend round the south and east of the Rock; the existing stream line runs straight north-east.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ],
+     "place_id": "rohan-deeping-stream"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74468,
+       -2.09172
+      ],
+      [
+       -1.74433,
+       -2.09159
+      ],
+      [
+       -1.74432,
+       -2.09118
+      ],
+      [
+       -1.74379,
+       -2.09092
+      ],
+      [
+       -1.74336,
+       -2.09092
+      ],
+      [
+       -1.74205,
+       -2.09181
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-helms-gore",
+     "name": "Wide green gore below Helm's Gate",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "Text: a wide green gore sloping gently down from Helm's Gate to Helm's Dike, with the stream in a gully through its middle. The Dike is two furlongs (a quarter mile) below the Gate; the gore is drawn as that triangle widening toward the Dike, which lies about 0.3 mile from the wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.7438,
+        -2.09004
+       ],
+       [
+        -1.74161,
+        -2.08987
+       ],
+       [
+        -1.74092,
+        -2.09341
+       ],
+       [
+        -1.74311,
+        -2.09306
+       ],
+       [
+        -1.7438,
+        -2.09004
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-helms-road",
+     "name": "Road from the Hornburg to the Dike breach",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the road ran down from the Hornburg beside the stream to the breach in the Dike. Drawn from the great gate across the causeway to the breach.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.7 Helm's Deep"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.7441,
+       -2.09092
+      ],
+      [
+       -1.74305,
+       -2.09118
+      ],
+      [
+       -1.74315,
+       -2.09121
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-wood-road-through",
+     "name": "Road and Deeping-stream through the wood",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: within the trees the road ran on with the Deeping-stream beside it, the sky open and golden above, and great aisles of the wood wrapped in dusk on either side. Drawn straight from the eaves to the foot of the Coomb, as no bends are described.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74096,
+       -2.09103
+      ],
+      [
+       -1.7329050000000001,
+       -2.087334
+      ],
+      [
+       -1.7235075,
+       -2.083022
+      ],
+      [
+       -1.71411,
+       -2.07871
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-coomb-road-to-fords",
+     "name": "Road from the Coomb fork to the Fords of Isen",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the north branch of the fork leads to the Fords of Isen, about five leagues (15 miles); the company rode four hours at an easy pace. Drawn straight; no turns are described.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.71411,
+       -2.07871
+      ],
+      [
+       -1.739905,
+       -2.01748
+      ],
+      [
+       -1.7657,
+       -1.95625
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-coomb-road-to-edoras",
+     "name": "Road from the Coomb fork east to Edoras",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the east branch of the fork leads to Edoras. Only the first stretch is drawn, bearing east, since the journey path is not described.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.71411,
+       -2.07871
+      ],
+      [
+       -1.70102,
+       -2.07986
+      ],
+      [
+       -1.68822,
+       -2.08327
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-trampled-valley",
+     "name": "Trampled grass in the valley of the Deep",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: next morning the grass far down into the valley of the Deep was crushed and trampled brown as if giant herdsmen had pastured great droves there. Drawn from the old eaves down the Coomb; the width is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74096,
+        -2.09015
+       ],
+       [
+        -1.71761,
+        -2.0774
+       ],
+       [
+        -1.71761,
+        -2.08002
+       ],
+       [
+        -1.74096,
+        -2.09191
+       ],
+       [
+        -1.74096,
+        -2.09015
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-east-terrace",
+     "name": "East terrace above the Fords",
+     "kind": "embankment",
+     "positioning": "inferred",
+     "note": "Text: high grassy terraces stand on either side of the shoals. Orientation assumes the river runs north to south at the crossing, as the base river line does here; distance from the stream is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76263,
+       -1.95081
+      ],
+      [
+       -1.76263,
+       -1.95607
+      ],
+      [
+       -1.76263,
+       -1.96133
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-west-terrace",
+     "name": "West terrace above the Fords",
+     "kind": "embankment",
+     "positioning": "inferred",
+     "note": "Text: high grassy terraces stand on either side of the shoals, so one is drawn on each bank. Distance from the stream is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76877,
+       -1.95081
+      ],
+      [
+       -1.76877,
+       -1.95607
+      ],
+      [
+       -1.76877,
+       -1.96133
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-road-cutting",
+     "name": "Road cut between turf-banks to the Fords",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the road dipped between rising turf-banks, carving its way through the terraces to the river's edge, and up again on the further side. Drawn east to west across the existing Fords point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.75694,
+       -1.95607
+      ],
+      [
+       -1.76263,
+       -1.95607
+      ],
+      [
+       -1.7657,
+       -1.95607
+      ],
+      [
+       -1.76877,
+       -1.95607
+      ],
+      [
+       -1.77446,
+       -1.95607
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-stepping-stones-north",
+     "name": "Line of stepping-stones (north)",
+     "kind": "ford",
+     "positioning": "inferred",
+     "note": "Text: three lines of flat stepping-stones crossed the stream, with fords for horses between them leading from either brink to a bare eyot in the midst. Lines are drawn parallel, each 0.2 mile across; spacing is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76658,
+       -1.95581
+      ],
+      [
+       -1.76482,
+       -1.95581
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-stepping-stones-middle",
+     "name": "Line of stepping-stones (middle)",
+     "kind": "ford",
+     "positioning": "inferred",
+     "note": "Text: three lines of flat stepping-stones crossed the stream, with fords for horses between them leading from either brink to a bare eyot in the midst. Lines are drawn parallel, each 0.2 mile across; spacing is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76658,
+       -1.95607
+      ],
+      [
+       -1.76482,
+       -1.95607
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-stepping-stones-south",
+     "name": "Line of stepping-stones (south)",
+     "kind": "ford",
+     "positioning": "inferred",
+     "note": "Text: three lines of flat stepping-stones crossed the stream, with fords for horses between them leading from either brink to a bare eyot in the midst. Lines are drawn parallel, each 0.2 mile across; spacing is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76658,
+       -1.95633
+      ],
+      [
+       -1.76482,
+       -1.95633
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-horse-ford-east",
+     "name": "Horse-ford from the east brink to the eyot",
+     "kind": "ford",
+     "positioning": "inferred",
+     "note": "Text: fords for horses went from either brink to a bare eyot in the midst. This one runs from the east brink to the eyot.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76482,
+       -1.95607
+      ],
+      [
+       -1.7657,
+       -1.95607
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-horse-ford-west",
+     "name": "Horse-ford from the eyot to the west brink",
+     "kind": "ford",
+     "positioning": "inferred",
+     "note": "Text: fords for horses went from either brink to a bare eyot in the midst. This one runs from the eyot to the west brink.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.7657,
+       -1.95607
+      ],
+      [
+       -1.76658,
+       -1.95607
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-fords-dry-bed",
+     "name": "Dry bed of the Isen at the Fords",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: the beds of the stream were almost dry, a bare waste of shingles and grey sand, and the Fords silent. The footprint is a guess around the existing eyot.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.76658,
+        -1.95169
+       ],
+       [
+        -1.76482,
+        -1.95169
+       ],
+       [
+        -1.76482,
+        -1.96045
+       ],
+       [
+        -1.76658,
+        -1.96045
+       ],
+       [
+        -1.76658,
+        -1.95169
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-highway",
+     "name": "Ancient highway from the Fords of Isen to Isengard",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: an ancient highway ran down from Isengard to the crossings, for some way beside the river bending east then north, then at last turned away straight to the gates under the mountain-side in the west of the valley. Drawn on the west bank along the base river line, then straight to the gate; Gandalf gives about 30 miles from the Fords to the gates.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76877,
+       -1.95607
+      ],
+      [
+       -1.7695,
+       -1.9559
+      ],
+      [
+       -1.7699,
+       -1.9389
+      ],
+      [
+       -1.7656,
+       -1.9263
+      ],
+      [
+       -1.7656,
+       -1.9226
+      ],
+      [
+       -1.7684,
+       -1.9122
+      ],
+      [
+       -1.7684,
+       -1.897
+      ],
+      [
+       -1.7688000000000001,
+       -1.8923
+      ],
+      [
+       -1.7678,
+       -1.8884
+      ],
+      [
+       -1.7624,
+       -1.8829
+      ],
+      [
+       -1.7551,
+       -1.8651
+      ],
+      [
+       -1.7474,
+       -1.8573
+      ],
+      [
+       -1.7392,
+       -1.8511
+      ],
+      [
+       -1.7373,
+       -1.8462
+      ],
+      [
+       -1.7367000000000001,
+       -1.838
+      ],
+      [
+       -1.7343,
+       -1.8292
+      ],
+      [
+       -1.7359,
+       -1.8244
+      ],
+      [
+       -1.733,
+       -1.8184
+      ],
+      [
+       -1.7293,
+       -1.8095
+      ],
+      [
+       -1.7315,
+       -1.8055
+      ],
+      [
+       -1.7314,
+       -1.803
+      ],
+      [
+       -1.73716,
+       -1.755875
+      ],
+      [
+       -1.74292,
+       -1.70875
+      ],
+      [
+       -1.74292,
+       -1.68875
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-tilled-acres",
+     "name": "Acres tilled by the slaves of Saruman",
+     "kind": "field",
+     "positioning": "inferred",
+     "note": "Text: beneath the walls of Isengard there still were acres tilled by the slaves of Saruman. Placed south of the wall, beside the highway; extent is a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74993,
+        -1.6905
+       ],
+       [
+        -1.73591,
+        -1.6905
+       ],
+       [
+        -1.73591,
+        -1.69926
+       ],
+       [
+        -1.74993,
+        -1.69926
+       ],
+       [
+        -1.74993,
+        -1.6905
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-paved-street",
+     "name": "Paved street to Isengard",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the paved street runs on to the gates of Isengard, passing the pillar of the White Hand not far short of them.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.7368422793801117,
+       -1.7584744069812908
+      ],
+      [
+       -1.741094391637972,
+       -1.723686075357739
+      ],
+      [
+       -1.74292,
+       -1.706799324516309
+      ],
+      [
+       -1.74292,
+       -1.68875
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-flood-pools",
+     "name": "Pools and rills beside the road",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: past the pillar wide pools of water lay beside the road, filling the hollows, with rills trickling down among the stones, as after a sudden flood. Drawn along the last two miles of the road.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74423,
+        -1.6905
+       ],
+       [
+        -1.74161,
+        -1.6905
+       ],
+       [
+        -1.74161,
+        -1.70627
+       ],
+       [
+        -1.74423,
+        -1.70627
+       ],
+       [
+        -1.74423,
+        -1.6905
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-plain-bowl",
+     "name": "Hollowed plain of the Ring",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Text: within the tunnel one comes out upon a plain, a great circle somewhat hollowed like a vast shallow bowl, a mile across from rim to rim. Radius 0.45 mile is taken so as to lie just inside the ring wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74292,
+        -1.68043
+       ],
+       [
+        -1.74204,
+        -1.68053
+       ],
+       [
+        -1.74121,
+        -1.68082
+       ],
+       [
+        -1.74046,
+        -1.68129
+       ],
+       [
+        -1.73984,
+        -1.68191
+       ],
+       [
+        -1.73937,
+        -1.68266
+       ],
+       [
+        -1.73908,
+        -1.68349
+       ],
+       [
+        -1.73898,
+        -1.68437
+       ],
+       [
+        -1.73908,
+        -1.68525
+       ],
+       [
+        -1.73937,
+        -1.68608
+       ],
+       [
+        -1.73984,
+        -1.68683
+       ],
+       [
+        -1.74046,
+        -1.68745
+       ],
+       [
+        -1.74121,
+        -1.68792
+       ],
+       [
+        -1.74204,
+        -1.68821
+       ],
+       [
+        -1.74292,
+        -1.68831
+       ],
+       [
+        -1.7438,
+        -1.68821
+       ],
+       [
+        -1.74463,
+        -1.68792
+       ],
+       [
+        -1.74538,
+        -1.68745
+       ],
+       [
+        -1.746,
+        -1.68683
+       ],
+       [
+        -1.74647,
+        -1.68608
+       ],
+       [
+        -1.74676,
+        -1.68525
+       ],
+       [
+        -1.74686,
+        -1.68437
+       ],
+       [
+        -1.74676,
+        -1.68349
+       ],
+       [
+        -1.74647,
+        -1.68266
+       ],
+       [
+        -1.746,
+        -1.68191
+       ],
+       [
+        -1.74538,
+        -1.68129
+       ],
+       [
+        -1.74463,
+        -1.68082
+       ],
+       [
+        -1.7438,
+        -1.68053
+       ],
+       [
+        -1.74292,
+        -1.68043
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-inner-dwellings",
+     "name": "Chambers and halls cut into the inner face of the wall",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Text: many houses, chambers, halls and passages were cut and tunnelled back into the walls on their inner side, overlooked by countless windows and dark doors; thousands could dwell there. Drawn as a continuous band around the inner face of the wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68034
+      ],
+      [
+       -1.74202,
+       -1.68044
+      ],
+      [
+       -1.74117,
+       -1.68074
+      ],
+      [
+       -1.74041,
+       -1.68122
+      ],
+      [
+       -1.73977,
+       -1.68186
+      ],
+      [
+       -1.73929,
+       -1.68262
+      ],
+      [
+       -1.73899,
+       -1.68347
+      ],
+      [
+       -1.73889,
+       -1.68437
+      ],
+      [
+       -1.73899,
+       -1.68527
+      ],
+      [
+       -1.73929,
+       -1.68612
+      ],
+      [
+       -1.73977,
+       -1.68688
+      ],
+      [
+       -1.74041,
+       -1.68752
+      ],
+      [
+       -1.74117,
+       -1.688
+      ],
+      [
+       -1.74202,
+       -1.6883
+      ],
+      [
+       -1.74292,
+       -1.6884
+      ],
+      [
+       -1.74382,
+       -1.6883
+      ],
+      [
+       -1.74467,
+       -1.688
+      ],
+      [
+       -1.74543,
+       -1.68752
+      ],
+      [
+       -1.74607,
+       -1.68688
+      ],
+      [
+       -1.74655,
+       -1.68612
+      ],
+      [
+       -1.74685,
+       -1.68527
+      ],
+      [
+       -1.74695,
+       -1.68437
+      ],
+      [
+       -1.74685,
+       -1.68347
+      ],
+      [
+       -1.74655,
+       -1.68262
+      ],
+      [
+       -1.74607,
+       -1.68186
+      ],
+      [
+       -1.74543,
+       -1.68122
+      ],
+      [
+       -1.74467,
+       -1.68074
+      ],
+      [
+       -1.74382,
+       -1.68044
+      ],
+      [
+       -1.74292,
+       -1.68034
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-pillars-and-chains",
+     "name": "Lines of pillars joined by chains along the roads",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "Text: beside the paved roads instead of trees marched long lines of pillars, some of marble, some of copper and iron, joined by heavy chains; to the centre all the roads ran between their chains. Drawn along the one road known, the way from the gate to the tower.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.7431,
+       -1.68875
+      ],
+      [
+       -1.7431,
+       -1.68437
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-guardroom-hall",
+     "name": "Guard-room chamber",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Footprint of the chamber west of the tunnel; the text gives no dimensions and calls it large. Drawn within the wall thickness of about 0.06 mi.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ],
+     "place_id": "tt3-isengard-guardroom"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74358,
+        -1.68888
+       ],
+       [
+        -1.7431,
+        -1.68888
+       ],
+       [
+        -1.7431,
+        -1.68849
+       ],
+       [
+        -1.74358,
+        -1.68849
+       ],
+       [
+        -1.74358,
+        -1.68888
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-guardroom-stair",
+     "name": "Stair to the guard-room door",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: a wide door upon the left, at the top of a stair. The same steps are those the flood later climbed from the tunnel.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74303,
+       -1.68893
+      ],
+      [
+       -1.74303,
+       -1.68875
+      ],
+      [
+       -1.7431,
+       -1.68875
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-guardroom-store-room",
+     "name": "Store-room behind the guard-room",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Text: a store-room through one of the inner doors at the far end, above the floods; a winding stair at its back led to the top of the arch. Placed beyond the far (west) end of the chamber.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74397,
+        -1.68875
+       ],
+       [
+        -1.74362,
+        -1.68875
+       ],
+       [
+        -1.74362,
+        -1.68849
+       ],
+       [
+        -1.74397,
+        -1.68849
+       ],
+       [
+        -1.74397,
+        -1.68875
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-arch-winding-stair",
+     "name": "Winding stair from the store-room to the top of the arch",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: a winding stair at the back of the store-room brought them out on top of the arch; the passages were cracked and half blocked with fallen stone near the top.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74393,
+       -1.68862
+      ],
+      [
+       -1.74353,
+       -1.68836
+      ],
+      [
+       -1.7431,
+       -1.6884
+      ],
+      [
+       -1.74292,
+       -1.68866
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-east-road",
+     "name": "Road east from the gate to the bridge",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: some of Saruman's army went down the highway to the Fords, and some turned away and went eastward, over the bridge a mile off.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68919
+      ],
+      [
+       -1.73854,
+       -1.6905
+      ],
+      [
+       -1.73416,
+       -1.69138
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-inner-gate-path",
+     "name": "Path from the inner gate to Orthanc stair",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: Quickbeam leapt down the path from the inner gate; a pale figure ran in and out of the shadows of the pillars almost to the stairs of the tower-door. The road from the gate runs to Orthanc, so the path is drawn along it.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68787
+      ],
+      [
+       -1.74292,
+       -1.68568
+      ],
+      [
+       -1.74253,
+       -1.68463
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-north-dams",
+     "name": "Dams of the Ents north of the Ring",
+     "kind": "dam",
+     "positioning": "inferred",
+     "note": "Text: Ents and Huorns dug great pits and trenches and made great pools and dams, gathering all the waters of the Isen and every other spring and stream; at midnight the dams were broken and the water poured through a gap in the northern wall. Dam line placed just north of that wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74686,
+       -1.6778
+      ],
+      [
+       -1.74467,
+       -1.67692
+      ],
+      [
+       -1.74117,
+       -1.67692
+      ],
+      [
+       -1.73898,
+       -1.6778
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-north-pools",
+     "name": "Pools gathered behind the dams",
+     "kind": "pool",
+     "positioning": "inferred",
+     "note": "Text: great pools and dams gathering all the waters of the Isen and every other spring and stream. Footprint guessed behind the dam line.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74774,
+        -1.67692
+       ],
+       [
+        -1.7381,
+        -1.67692
+       ],
+       [
+        -1.7381,
+        -1.67123
+       ],
+       [
+        -1.74774,
+        -1.67123
+       ],
+       [
+        -1.74774,
+        -1.67692
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-north-trenches",
+     "name": "Pits and trenches dug by the Ents",
+     "kind": "earthwork",
+     "positioning": "inferred",
+     "note": "Text: Ents and Huorns digging great pits and trenches, gathering the waters. One feeder trench drawn toward the pools; positions guessed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.75343,
+       -1.67298
+      ],
+      [
+       -1.74905,
+       -1.67561
+      ],
+      [
+       -1.74774,
+       -1.67692
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-north-huorn-wood",
+     "name": "Wood of Huorns round the northern wall",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "Text: a great shadowy wood of Huorns round the northern wall, within which the Ents worked at dams and pools; and at midnight a tall wood stood on the north side of Isengard.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74993,
+        -1.67955
+       ],
+       [
+        -1.73591,
+        -1.67955
+       ],
+       [
+        -1.73591,
+        -1.6686
+       ],
+       [
+        -1.74993,
+        -1.6686
+       ],
+       [
+        -1.74993,
+        -1.67955
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-valley-head-huorn-wood",
+     "name": "Wood of Huorns at the head of the valley",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "Text: a great shadowy wood of Huorns at the head of the valley, upper end of the Wizard's Vale, the north end toward Nan Curunir. Placed in the vale at about 8 miles north of the Ring.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.75168,
+        -1.61954
+       ],
+       [
+        -1.73416,
+        -1.61954
+       ],
+       [
+        -1.73416,
+        -1.60902
+       ],
+       [
+        -1.75168,
+        -1.60902
+       ],
+       [
+        -1.75168,
+        -1.61954
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-entmoot-ravine",
+     "name": "Long ravine down into the upper Wizard's Vale",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "Text: in the early night the Ents crept down a long ravine into the upper end of the Wizard's Vale, the Huorns behind them. Fangorn lies to the north-west; the route is drawn from there to the wall.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.9 Flotsam and Jetsam"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.76044,
+       -1.6318
+      ],
+      [
+       -1.75343,
+       -1.6537
+      ],
+      [
+       -1.74818,
+       -1.67035
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-orthanc-east-stair",
+     "name": "Flight of twenty-seven stairs to the door of Orthanc",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: up to the threshold of the door mounted a flight of twenty-seven broad stairs, hewn by some unknown art of the same black stone; Gandalf and the king dismounted at the foot. Length of run guessed from 27 broad steps; the stair rises from east toward the door.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.10 The Voice of Saruman"
+      }
+     ],
+     "place_id": "tt3-orthanc-east-door"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74253,
+       -1.68437
+      ],
+      [
+       -1.74266,
+       -1.68437
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-king-circuit",
+     "name": "Route of the king's company round the ruined walls",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: Gandalf and the king rode eastward to make the circuit of the ruined walls (III.9), and came in from the north side across the waste (III.10). Drawn round the eastern half of the ring and in by the northern gap.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.10 The Voice of Saruman"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68919
+      ],
+      [
+       -1.73942,
+       -1.68875
+      ],
+      [
+       -1.73679,
+       -1.68612
+      ],
+      [
+       -1.73679,
+       -1.68174
+      ],
+      [
+       -1.73942,
+       -1.67911
+      ],
+      [
+       -1.74292,
+       -1.67955
+      ],
+      [
+       -1.74248,
+       -1.68262
+      ],
+      [
+       -1.74204,
+       -1.68419
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt3-isengard-rim-mounds",
+     "name": "Vast mounds and slopes at the rim of the bowl",
+     "kind": "earthwork",
+     "positioning": "inferred",
+     "note": "Text: at the rim of the shattered bowl vast mounds and slopes lay like shingles cast up by a great storm. Drawn as a ring just inside the wall; the band width is not given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "III.10 The Voice of Saruman"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68025
+      ],
+      [
+       -1.74185,
+       -1.68039
+      ],
+      [
+       -1.74086,
+       -1.6808
+      ],
+      [
+       -1.74001,
+       -1.68146
+      ],
+      [
+       -1.73935,
+       -1.68231
+      ],
+      [
+       -1.73894,
+       -1.6833
+      ],
+      [
+       -1.7388,
+       -1.68437
+      ],
+      [
+       -1.73894,
+       -1.68544
+      ],
+      [
+       -1.73935,
+       -1.68643
+      ],
+      [
+       -1.74001,
+       -1.68728
+      ],
+      [
+       -1.74086,
+       -1.68794
+      ],
+      [
+       -1.74185,
+       -1.68835
+      ],
+      [
+       -1.74292,
+       -1.68849
+      ],
+      [
+       -1.74399,
+       -1.68835
+      ],
+      [
+       -1.74498,
+       -1.68794
+      ],
+      [
+       -1.74583,
+       -1.68728
+      ],
+      [
+       -1.74649,
+       -1.68643
+      ],
+      [
+       -1.7469,
+       -1.68544
+      ],
+      [
+       -1.74704,
+       -1.68437
+      ],
+      [
+       -1.7469,
+       -1.6833
+      ],
+      [
+       -1.74649,
+       -1.68231
+      ],
+      [
+       -1.74583,
+       -1.68146
+      ],
+      [
+       -1.74498,
+       -1.6808
+      ],
+      [
+       -1.74399,
+       -1.68039
+      ],
+      [
+       -1.74292,
+       -1.68025
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}
