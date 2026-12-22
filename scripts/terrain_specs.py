@@ -46,9 +46,14 @@ SUMMITS = [
     dict(name="Erebor", pt=(2.32974, 1.66052), h=3300.0, r=7.0, p=1.2),
     dict(name="Erebor south spur west", pt=(2.30, 1.58), h=1900.0, r=5.0, p=1.2),
     dict(name="Erebor south spur east", pt=(2.36, 1.58), h=1900.0, r=5.0, p=1.2),
-    dict(name="Caradhras", pt=(-1.146, -0.546), h=4650.0, r=7.5, p=1.4, pin=0.95),
-    dict(name="Fanuidhol", pt=(-1.1535, -0.603), h=4450.0, r=6.5, p=1.4, pin=0.95),
-    dict(name="Celebdil", pt=(-1.161, -0.660), h=4700.0, r=8.0, p=1.4, pin=0.95),
+    dict(name="Caradhras", pt=(-1.146, -0.546), h=4650.0, r=7.5, p=1.4, pin=1.0,
+         snow=dict(r=5.0, floor=4000.0, soft=300.0, flat=0.0, cliff=1.0, gain=1.0),
+         tint=dict(r=5.0, amount=0.6, color="rock_red")),
+    dict(name="Fanuidhol", pt=(-1.1535, -0.603), h=4450.0, r=6.5, p=1.4, pin=0.95,
+         snow=dict(r=5.0, floor=4150.0, soft=250.0, flat=0.0, cliff=1.0, gain=0.7),
+         tint=dict(r=5.0, amount=0.7, color="rock_grey")),
+    dict(name="Celebdil", pt=(-1.161, -0.660), h=4700.0, r=8.0, p=1.4, pin=0.966,
+         snow=dict(r=7.0, floor=2700.0, soft=500.0, flat=0.92, cliff=0.15, gain=1.0)),
     dict(name="Methedras", pt=(-1.709, -1.542), h=4300.0, r=7.0, p=1.4, pin=0.95),
     dict(name="Tol Brandir", pt=(0.704, -2.277), h=700.0, r=2.5, p=1.1),
     dict(name="Hill of Narchost", pt=(1.6281, -2.4799), h=2000.0, r=2.0, p=1.2, pin=0.9),
@@ -108,3 +113,8 @@ WALL = dict(
 )
 
 ISLANDS = [(0.704, -2.277, 1.5)]
+
+EASE = [
+    dict(pt=(-1.366, -1.030), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=4000.0),
+    dict(pt=(-0.878, -0.320), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=4000.0),
+]

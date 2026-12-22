@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
-from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
 
@@ -43,6 +43,8 @@ DEM_ZMIN = 4
 ERODE = dict(iters=150, kd=0.03, uplift=1.5, eps=1.0, jitter=0.3, amax=2500.0, dif=0.15, kvar=0.4, noise_amp=300.0, noise_wl=60.0, halo=48, seed=7)
 HALF = 0.17
 SHAPE_SEED = 31
+SNOW_BASE_PX = 41
+SNOW_REL_STEP = 8.0
 
 P_F = ctypes.POINTER(ctypes.c_float)
 P_D = ctypes.POINTER(ctypes.c_double)
@@ -309,6 +311,27 @@ def relax_massifs(b, spec):
     np.copyto(sub, (np.minimum(moved, spec["knee"]) + rounded * gate + excess * (1.0 - gate)).astype(np.float32), where=land)
 
 
+def apply_ease(b, spec):
+    cx, cy = px_of(*spec["pt"])
+    cx -= X0
+    cy -= Y0
+    r_in = spec["r_in_km"] * 1000.0 / MPX
+    r_out = spec["r_out_km"] * 1000.0 / MPX
+    xa, xb, ya, yb = int(cx - r_out - 2), int(cx + r_out + 3), int(cy - r_out - 2), int(cy + r_out + 3)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    d = np.hypot(xx + 0.5 - cx, yy + 0.5 - cy)
+    w = 1.0 - smooth(d, r_in, r_out)
+    sub = b[ya:yb, xa:xb]
+    knee = spec["knee"]
+    peak = float(sub[d <= r_in].max())
+    g0 = (spec["top_h"] - knee) / max(peak - knee, 1.0)
+    if g0 >= 1.0:
+        return
+    gain = 1.0 - (1.0 - g0) * w
+    eased = knee + (sub - knee) * gain
+    np.copyto(sub, eased.astype(np.float32), where=sub > knee)
+
+
 def apply_summit(b, spec, seed):
     cx, cy = px_of(*spec["pt"])
     cx -= X0
@@ -434,6 +457,8 @@ def shape_base(raw):
         apply_dale(b, spec, SHAPE_SEED + 401 + k)
     for lon, lat, r_km, floor in GAPS:
         apply_gap(b, lon, lat, r_km, floor)
+    for spec in EASE:
+        apply_ease(b, spec)
     for k, spec in enumerate(SUMMITS):
         apply_summit(b, spec, SHAPE_SEED + 201 + k)
     apply_volcano(b, VOLCANO)
@@ -444,7 +469,7 @@ def shape_digest():
     h = hashlib.sha1()
     with open(os.path.join(HERE, "terrain_specs.py"), "rb") as f:
         h.update(f.read())
-    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_summit, apply_volcano, px_array, Guide):
+    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, px_array, Guide):
         h.update(inspect.getsource(fn).encode())
     return h.hexdigest()
 
@@ -555,6 +580,8 @@ def build_landcover(base):
     lc["river_raw"] = line_mask(rivers, {"river", "major"})
     lc["stream_raw"] = line_mask(rivers, {"stream"})
     land = (base > 0).astype(np.uint8) * 255
+    local_base = cv2.GaussianBlur(cv2.erode(base, np.ones((SNOW_BASE_PX, SNOW_BASE_PX), np.uint8)), (0, 0), SNOW_BASE_PX / 4.0)
+    lc["relief"] = np.clip((base - local_base) / SNOW_REL_STEP, 0, 255).astype(np.uint8)
     lc["land"] = land
     lc["landblur"] = soft(land, 6.0)
     lc["landnear"] = cv2.dilate(land, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (49, 49)))
@@ -897,7 +924,7 @@ C = dict(
     grass_lush=col(88, 116, 52), grass_mid=col(132, 128, 72), steppe=col(156, 138, 88), desert=col(196, 166, 112),
     tundra=col(122, 114, 86), forest=col(54, 86, 42), forest_dry=col(62, 74, 38), marsh=col(76, 92, 60),
     marsh_pool=col(52, 70, 68), stone=col(142, 134, 120), rock=col(108, 98, 88), rock_hi=col(150, 138, 122),
-    rock_dry=col(138, 108, 84), snow=col(238, 242, 250), ash=col(50, 46, 44), tuff=col(84, 78, 72),
+    rock_dry=col(138, 108, 84), snow=col(238, 242, 250), rock_red=col(150, 76, 58), rock_grey=col(122, 122, 128), ash=col(50, 46, 44), tuff=col(84, 78, 72),
     cinder=col(104, 60, 40), sand=col(218, 202, 154), lake_deep=col(24, 52, 72), lake_shallow=col(58, 98, 106),
     river=col(56, 96, 108), sea_deep=col(10, 30, 54), sea_shallow=col(34, 92, 112),
 )
@@ -906,6 +933,12 @@ SEA_DEEP_BGR = (54, 30, 10)
 
 def n3(a):
     return a[..., None]
+
+
+def summit_proximity(spec, xs, ys, r_km):
+    cx, cy = px_of(*spec["pt"])
+    d = np.hypot(xs[None, :] - cx, ys[:, None] - cy) * (MPX / 1000.0)
+    return 1.0 - smooth(d / r_km, 0.45, 1.0)
 
 
 def render_tile(tx, ty):
@@ -963,6 +996,11 @@ def render_tile(tx, ty):
     rock_c = lerp(C["rock"], C["rock_hi"], n3(np.clip(0.5 + 0.35 * mid, 0, 1)))
     rock_c = lerp(rock_c, C["rock_dry"], n3(aridity * 0.8))
     ground = lerp(ground, rock_c, n3(rockf))
+    for spec in SUMMITS:
+        tint = spec.get("tint")
+        if tint:
+            near = summit_proximity(spec, xs, ys, tint["r"])
+            ground = lerp(ground, C[tint["color"]], n3(near * tint["amount"] * rockf * smooth(e, 2400.0, 3400.0) * np.clip(0.8 + 0.5 * mid, 0.3, 1.2)))
 
     def lcm(key):
         return up(LC[key]) / 255.0
@@ -1003,7 +1041,17 @@ def render_tile(tx, ty):
     color = ground * n3(shade)
 
     sline = 2550.0 + 300.0 * (fbm(S, S, X0w, Y0w, 160.0, 3, 0, 48) / HALF) - 200.0 * np.clip(gy / (np.hypot(gx, gy) + 1e-6), -1, 1)
-    snow = smooth(e - sline, -120.0, 260.0) * (1.0 - smooth(slope, 40.0, 60.0) * 0.85)
+    rel = up(LC["relief"]) * SNOW_REL_STEP
+    steep = np.clip(smooth(slope, 15.0, 30.0) + 0.45 * smooth(rel, 800.0, 1500.0), 0.0, 1.0)
+    snow = smooth(e - sline, -120.0, 260.0) * steep * (1.0 - smooth(slope, 40.0, 60.0) * 0.85)
+    for spec in SUMMITS:
+        local = spec.get("snow")
+        if local:
+            near = summit_proximity(spec, xs, ys, local["r"])
+            lsteep = lerp(steep, 1.0, local["flat"])
+            lsnow = local["gain"] * smooth(e - local["floor"], -0.5 * local["soft"], local["soft"]) * lsteep
+            lsnow *= 1.0 - smooth(slope, 40.0, 60.0) * 0.85 * local["cliff"]
+            snow = lerp(snow, lsnow, near)
     snow *= (1.0 - cone) * (1.0 - 0.6 * volc)
     snow_c = C["snow"] * n3(np.clip(0.42 + 0.7 * shade, 0.3, 1.08)) * n3(1.0 + 0.03 * speck)
     color = lerp(color, snow_c, n3(snow))
