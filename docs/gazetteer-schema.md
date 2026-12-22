@@ -33,6 +33,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 | summary | string | 1–2 sentences, paraphrased |
 | details | string | optional longer paraphrase: what the texts say it looks like, who lives there, what happened there |
 | quote | string | optional, 30 words or fewer, one per place |
+| state | enum | optional; the condition the map shows for a place the text describes in two conditions: `ruined`, `standing`, `breached`, `razed`, `rebuilt`. The details field must describe the other condition. |
 | events | {date, text}[] | optional; dates as in Appendix B, for example `"TA 3018 Sep 23"` or `"SR 1341"` |
 | sources | {work, ref, checked?}[] | work in `H, FR, TT, RK, App, UT, Silm, Letters, Maps`; ref as `"I.3 Three is Company"` (book.chapter title) or `"App A"`. `checked: false` marks a source not verified against the book's text (from a secondary source or recall); the place card says so. UT and Letters sources must carry `checked: false` until those books are available to check. |
 
@@ -40,7 +41,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 
 Lines and polygons for site-scale detail: lanes, walls, hedges, stairs, buildings, fields, small streams, cliffs. Kind `land` is a polygon of dry ground drawn over water, such as a rock promontory or an islet; other area kinds draw under lakes.
 
-Properties: `id`, `name` (nullable), `kind` (see `FEATURE_KINDS`), `positioning`, `note`, `sources`, `place_id` (optional link to a Place).
+Properties: `id`, `name` (nullable), `kind` (see `FEATURE_KINDS`), `positioning`, `note`, `sources`, `place_id` (optional link to a Place). Optional rendering properties: `sub` (a style sub-layer name; every ruin remain uses a name starting `ruin`, which the ruin layers in `web/js/ruins.js` draw flat in Map mode and extruded in Earth mode), `h` (extrusion height in metres, a number from 0 to 60), and `state` (as for a Place).
 
 ## Route
 

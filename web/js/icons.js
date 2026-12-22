@@ -91,10 +91,18 @@ const GLYPHS = {
     ctx.fill();
   },
   ruin(ctx, bg) {
-    path(ctx, (c) => { c.moveTo(5, 20); c.lineTo(5, 8); c.lineTo(8.5, 5.5); c.lineTo(10, 9); c.lineTo(12, 7); c.lineTo(12, 20); c.closePath(); });
+    path(ctx, (c) => {
+      c.moveTo(3.5, 20); c.lineTo(3.5, 9); c.lineTo(6, 6.5); c.lineTo(7.5, 10); c.lineTo(9, 8.5); c.lineTo(9, 20); c.closePath();
+    });
     ctx.fill();
-    ctx.fillRect(14.5, 12, 4.5, 8);
-    ctx.fillRect(14, 10.5, 5.5, 2);
+    path(ctx, (c) => {
+      c.moveTo(15, 20); c.lineTo(15, 12); c.lineTo(16.5, 10); c.lineTo(17.5, 12.5); c.lineTo(19, 5.5); c.lineTo(20.5, 8); c.lineTo(20.5, 20); c.closePath();
+    });
+    ctx.fill();
+    ctx.fillRect(10.5, 17, 2, 3);
+    ctx.fillRect(12.5, 18.5, 1.5, 1.5);
+    path(ctx, (c) => { c.moveTo(9, 11); c.quadraticCurveTo(10.5, 8.5, 12, 8.5); c.lineTo(11, 11.5); c.closePath(); });
+    ctx.fill();
   },
   tomb(ctx, bg) {
     ctx.fillRect(10.5, 4, 3, 16);

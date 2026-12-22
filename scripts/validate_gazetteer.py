@@ -18,6 +18,7 @@ FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dik
                  "bridge", "ford", "field", "wood", "marsh", "lake", "pool", "cliff", "cave", "ruin", "area", "garden",
                  "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower", "land"}
 POSITIONING = {"canon-map", "text-derived", "inferred"}
+STATES = {"ruined", "standing", "breached", "razed", "rebuilt"}
 UNCHECKABLE_WORKS = {"UT", "Letters"}
 LEG_TERRAINS = {"road", "off-road", "river", "lake", "beside-road"}
 LEG_TERRAINS_NEEDING_NOTE = {"off-road", "river", "lake", "beside-road"}
@@ -78,6 +79,20 @@ def check_text(errors, where, obj):
             err(errors, where, f"{key} must be a string")
 
 
+def check_state(errors, where, obj):
+    if "state" in obj and obj["state"] not in STATES:
+        err(errors, where, f"state must be one of {sorted(STATES)}")
+
+
+def check_render(errors, where, props):
+    if "sub" in props and not (isinstance(props["sub"], str) and props["sub"]):
+        err(errors, where, "sub must be a non-empty string")
+    if "h" in props:
+        h = props["h"]
+        if isinstance(h, bool) or not isinstance(h, (int, float)) or not 0 <= h <= 60:
+            err(errors, where, "h must be a number of metres from 0 to 60")
+
+
 def load_land():
     feats = json.load(open(DATA / "land.geojson"))["features"]
     return [shape(f["geometry"]) for f in feats]
@@ -114,6 +129,7 @@ def validate_file(path, land, all_ids):
         all_ids[p.get("id")] = path.name
         check_sources(errors, where, p.get("sources"))
         check_text(errors, where, p)
+        check_state(errors, where, p)
     fc = doc.get("features", {"type": "FeatureCollection", "features": []})
     for i, f in enumerate(fc.get("features", [])):
         pr = f.get("properties", {})
@@ -129,6 +145,8 @@ def validate_file(path, land, all_ids):
         if pr.get("positioning") not in POSITIONING:
             err(errors, where, f"positioning must be one of {sorted(POSITIONING)}")
         check_sources(errors, where, pr.get("sources"))
+        check_state(errors, where, pr)
+        check_render(errors, where, pr)
     for i, r in enumerate(doc.get("routes", [])):
         where = f"{path.name} route[{i}] {r.get('id')}"
         missing = ROUTE_KEYS - set(r)

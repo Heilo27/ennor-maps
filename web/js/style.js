@@ -1,3 +1,5 @@
+import { ruinLayers, NOT_RUIN } from "./ruins.js";
+
 export const COLORS = {
   water: "#9fd3f5",
   waterLabel: "#3b7db6",
@@ -24,7 +26,7 @@ export const KIND_GROUP = {
   city: "settlement", town: "settlement", village: "settlement", hamlet: "settlement",
   house: "lodging", inn: "lodging", farm: "lodging", mill: "lodging", hall: "lodging", harbour: "water",
   fortress: "military", tower: "military", gate: "military", battlefield: "military", camp: "military",
-  ruin: "heritage", tomb: "heritage", stone: "heritage", landmark: "heritage", well: "heritage",
+  ruin: "ruin", tomb: "heritage", stone: "heritage", landmark: "heritage", well: "heritage",
   peak: "nature", hill: "nature", rock: "nature", tree: "nature", glade: "nature", wood: "nature", valley: "nature",
   field: "nature", cave: "nature", island: "nature", region: "nature", marsh: "nature", mine: "heritage",
   falls: "water", spring: "water", pool: "water", lake: "water", ford: "water", ferry: "water", bridge: "water",
@@ -32,7 +34,7 @@ export const KIND_GROUP = {
 };
 
 export const GROUP_COLOR = {
-  settlement: "#5f6368", lodging: "#e8710a", military: "#c5221f", heritage: "#8d6e63", nature: "#1e8e3e",
+  settlement: "#5f6368", lodging: "#e8710a", military: "#c5221f", heritage: "#8d6e63", ruin: "#7a4e3a", nature: "#1e8e3e",
   water: "#1a73e8", route: "#9334e6", beacon: "#f29900",
 };
 
@@ -117,7 +119,7 @@ export function buildStyle(base) {
       { id: "detail-lane", type: "line", source: "detail", filter: ["all", PLAIN, ["in", ["get", "kind"], ["literal", ["road", "lane", "causeway", "bridge"]]]], minzoom: 9,
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": ["match", ["get", "kind"], "road", COLORS.road, COLORS.lane], "line-width": ["interpolate", ["exponential", 1.5], ["zoom"], 9, 1, 13, 5, 16, 14] } },
-      { id: "detail-path", type: "line", source: "detail", filter: ["in", ["get", "kind"], ["literal", ["path", "track", "stair", "tunnel"]]], minzoom: 9,
+      { id: "detail-path", type: "line", source: "detail", filter: ["all", PLAIN, ["in", ["get", "kind"], ["literal", ["path", "track", "stair", "tunnel"]]]], minzoom: 9,
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": ["match", ["get", "kind"], "tunnel", "#7a6a5a", "stair", "#8d6e63", "#9a8f80"],
           "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1, 15, 3], "line-dasharray": [2, 1.5] } },
@@ -131,6 +133,7 @@ export function buildStyle(base) {
         layout: { "line-join": "round" },
         paint: { "line-color": "#7d7468", "line-width": ["interpolate", ["exponential", 1.4], ["zoom"], 9.5, 0.8, 13, 2.5, 17, 7] } },
       ...mtLineLayers(),
+      ...ruinLayers(),
       { id: "route-case", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 4, 5, 12, 11] } },
       { id: "route-line", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" },
@@ -162,10 +165,10 @@ export function buildStyle(base) {
       { id: "road-labels", type: "symbol", source: "roads", minzoom: 7, filter: ["has", "name"],
         layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": FONT, "text-size": 11, "symbol-spacing": 500 },
         paint: { "text-color": "#6b5a2a", "text-halo-color": COLORS.halo, "text-halo-width": 1.5 } },
-      { id: "detail-labels", type: "symbol", source: "detail", minzoom: 11.5, filter: ["all", ["has", "name"], ["==", ["geometry-type"], "LineString"]],
+      { id: "detail-labels", type: "symbol", source: "detail", minzoom: 11.5, filter: ["all", ["has", "name"], NOT_RUIN, ["==", ["geometry-type"], "LineString"]],
         layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": FONT, "text-size": 11, "symbol-spacing": 300 },
         paint: { "text-color": ["match", ["get", "kind"], ["stream", "river", "lake", "pool"], COLORS.waterLabel, "#5f5a52"], "text-halo-color": COLORS.halo, "text-halo-width": 1.4 } },
-      { id: "detail-labels-pt", type: "symbol", source: "detail", minzoom: 11.5, filter: ["all", ["has", "name"], ["!=", ["geometry-type"], "LineString"]],
+      { id: "detail-labels-pt", type: "symbol", source: "detail", minzoom: 11.5, filter: ["all", ["has", "name"], NOT_RUIN, ["!=", ["geometry-type"], "LineString"]],
         layout: { "text-field": ["get", "name"], "text-font": FONT, "text-size": 11, "text-anchor": "top", "text-offset": [0, 0.6] },
         paint: { "text-color": ["match", ["get", "kind"], ["stream", "river", "lake", "pool"], COLORS.waterLabel, "#5f5a52"], "text-halo-color": COLORS.halo, "text-halo-width": 1.4 } },
       { id: "route-stop-labels", type: "symbol", source: "routeStops", minzoom: 6,
@@ -307,7 +310,7 @@ function poiLayer(rank) {
       "icon-image": ["concat", "poi-", ["get", "kind"]],
       "icon-size": rank <= 3 ? 0.55 : 0.5,
       "text-field": ["get", "name"],
-      "text-font": rank <= 3 ? FONT_MED : FONT,
+      "text-font": ["case", ["==", ["get", "kind"], "ruin"], ["literal", FONT_IT], rank <= 3 ? ["literal", FONT_MED] : ["literal", FONT]],
       "text-size": [0, 15, 14, 13, 12.5, 12, 12, 11.5, 11, 11, 10.5][rank],
       "text-variable-anchor": ["left", "right", "top", "bottom"],
       "text-radial-offset": 0.9,
@@ -316,7 +319,7 @@ function poiLayer(rank) {
       "text-optional": true,
     },
     paint: {
-      "text-color": ["case", ["boolean", ["feature-state", "selected"], false], "#c5221f", COLORS.label],
+      "text-color": ["case", ["boolean", ["feature-state", "selected"], false], "#c5221f", ["==", ["get", "kind"], "ruin"], "#6b4430", COLORS.label],
       "text-halo-color": COLORS.halo, "text-halo-width": 1.5,
     },
   };
