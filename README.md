@@ -1,0 +1,25 @@
+# Middle-earth, Google Maps style
+
+An interactive map of Middle-earth. The base geometry comes from the ME-GIS dataset. Detail from Tolkien's texts sits on top: about 290 extra places, site plans (the seven walls of Minas Tirith, Isengard's ring, Helm's Deep, the Bree hedge), and 9 dated journeys.
+
+## Run
+
+```sh
+scripts/build_all.sh          # first time: clones ME-GIS, builds layers, relief tiles, index (~2 min)
+python3 -m http.server -d web 8765
+open http://localhost:8765
+```
+
+After you edit a gazetteer file, run `python3.14 scripts/validate_gazetteer.py && python3.14 scripts/build_index.py`.
+
+## Features
+
+Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map and Terrain modes, and a scale bar in miles and leagues.
+
+## Data and honesty rules
+
+- Base: [ME-GIS](https://github.com/andrewheiss/ME-GIS) (ME-DEM project). Its README asks users to request permission for use and approves most personal and educational uses. This repo does not commit the derived base data.
+- Names invented for MERP (the role-playing game) are filtered out. Terrain geometry from MERP is kept.
+- Every text-derived place has a positioning level: `canon-map`, `text-derived` or `inferred`, with a note. Schema: `docs/gazetteer-schema.md`.
+- Scale: the ME-GIS frame is about 1.65 times smaller than the distances Tolkien states. `scripts/geo.py` holds this factor, and the app reads it from `meta.json`. Pelargir to the Harlond by river measures 125 mi against the text's 42 leagues (126 mi).
+- The relief is modelled from the mountain crest contours plus synthesized texture. It is not a survey.

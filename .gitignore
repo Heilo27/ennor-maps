@@ -1,0 +1,7 @@
+build/
+web/tiles/
+web/data/*.geojson
+web/data/*.json
+!web/data/gazetteer/
+__pycache__/
+.DS_Store

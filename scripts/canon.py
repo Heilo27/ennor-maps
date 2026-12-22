@@ -1,0 +1,160 @@
+RENAME = {
+    "Bay of Balfalas": "Bay of Belfalas",
+    "Gulf of Lhun": "Gulf of Lhûn",
+    "Hûb Forochel": "Ice Bay of Forochel",
+    "Sea of Rhun": "Sea of Rhûn",
+    "Sea of Nurn": "Sea of Núrnen",
+    "Himring": "Himling",
+    "Emyn Beriad": "Emyn Beraid (Tower Hills)",
+    "Emyn Uiel": "Emyn Uial (Hills of Evendim)",
+    "Barrow Downs": "Barrow-downs",
+    "Henneth Arnen": "Henneth Annûn",
+    "Trollsahws": "Trollshaws",
+    "Withered H": "Withered Heath",
+    "Fanouidhol": "Fanuidhol",
+    "Mt Doom": "Mount Doom (Orodruin)",
+    "Khazad Dûm": "Moria (Khazad-dûm)",
+    "Khazad-dûm": "Moria (Khazad-dûm)",
+    "Fornost Erain": "Fornost",
+    "Gundabad": "Mount Gundabad",
+    "Minas Ithil": "Minas Morgul",
+    "Goblin Gate": "Goblin-town",
+    "Goblin Town": "Goblin-town",
+    "Halls of the Elven King": "Elvenking's Halls",
+    "Thranduil's Caverns": "Elvenking's Halls",
+    "Mithlond": "Mithlond (Grey Havens)",
+    "Morannon Gate": "Morannon (Black Gate)",
+    "Morannon": "Morannon (Black Gate)",
+    "Carach Angren": "Isenmouthe (Carach Angren)",
+    "Amon Sûl": "Weathertop (Amon Sûl)",
+    "Weathertop": "Weathertop (Amon Sûl)",
+    "BrackenBorings": "Brockenborings",
+    "Brockenborings": "Brockenborings",
+    "NeedleHole": "Needlehole",
+    "Tighfield": "Tighfield",
+    "Nenuial": "Lake Evendim (Nenuial)",
+    "Lake Evendim": "Lake Evendim (Nenuial)",
+    "Lórien": "Lothlórien",
+    "Lothlorien": "Lothlórien",
+    "Esgaroth": "Lake-town (Esgaroth)",
+    "Lake-town": "Lake-town (Esgaroth)",
+    "Parth Celebrant": "Field of Celebrant",
+    "Dimrill Dale": "Dimrill Dale (Azanulbizar)",
+    "Nan Curunír": "Nan Curunír (Wizard's Vale)",
+    "Nanduhirion": "Nanduhirion",
+    "Tarlang": "Tarlang's Neck",
+    "Bridge Fields": "Bridgefields",
+    "Ered Muil": "Emyn Muil",
+    "Grey Havens": "Grey Havens",
+    "Rhun": "Rhûn",
+    "Haudh-in-Gwanûr": "Haudh-in-Gwanûr",
+    "Eithel Morgoth": None,
+    "Mindolhendi": None,
+}
+
+CANON = {
+    "SeaNames": {"Belegaer": 1, "Bay of Belfalas": 2, "Bay of Umbar": 3, "Ethir Anduin": 3, "Gulf of Lhûn": 2,
+                 "Ice Bay of Forochel": 2, "Sea of Rhûn": 2, "Sea of Núrnen": 3, "Lond Daer": 4},
+    "IslandNames": {"Cair Andros": 4, "Carrock": 4, "Himling": 4, "Tol Brandir": 4, "Tol Fuin": 3, "Tolfalas": 3},
+    "RuinNames": {"Annúminas": 3, "Ost-in-Edhil": 3, "Erech": 4},
+    "WetlandNames": {"Dead Marshes": 3, "Gladden Fields": 3, "Midgewater Marshes": 3, "Nindalf": 3,
+                     "Overbourne Marshes": 4, "Rushock Bog": 5, "The Marish": 4},
+    "ForestNames": {"Chetwood": 4, "Eryn Vorn": 3, "Fangorn": 2, "Firien Wood": 4, "Lothlórien": 2, "Mirkwood": 1,
+                    "Old Forest": 3},
+    "GeographicAreaNames": {"Andrast": 3, "Anfalas": 3, "Angmar": 2, "Anórien": 3, "Argonath": 4, "Arthedain": 2,
+                            "Belfalas": 3, "Cardolan": 2, "Dagorlad": 3, "Derndingle": 5, "Dimrill Dale (Azanulbizar)": 4,
+                            "Dor-en-Ernil": 4, "Dorwinion": 3, "Drúwaith Iaur": 3, "Dunland": 3, "Enedwaith": 2,
+                            "Eregion": 2, "Eriador": 1, "Far Harad": 2, "Forlindon": 3, "Gorgoroth": 3, "Grey Havens": 4,
+                            "Harlindon": 3, "Harondor": 3, "Haradwaith": 2, "Henneth Annûn": 5, "Iron Hills": 3,
+                            "Khand": 2, "Lamedon": 4, "Lebennin": 3, "Lossarnach": 4, "Minhiriath": 2, "Mordor": 1,
+                            "Nan Curunír (Wizard's Vale)": 4, "Nanduhirion": 4, "Nurn": 3, "Rauros": 4, "Rhovanion": 1,
+                            "Rhudaur": 2, "Rhûn": 1, "Rohan": 1, "Sarn Gebir": 4, "Shire": 2, "Trollshaws": 4,
+                            "Udûn": 4, "Wellinghall": 5, "Withered Heath": 3, "The Hill": 6, "Girdley Island": 6,
+                            "Bridgefields": 6, "Tarlang's Neck": 5, "Lindon": 2},
+    "BeaconNames": {"Amon Dîn": 5, "Calenhad": 5, "Eilenach": 5, "Erelas": 5, "Halifirien": 5, "Min-Rimmon": 5,
+                    "Nardol": 5},
+    "BurialSiteNames": {"Haudh-in-Gwanûr": 5},
+    "CitadelNames": {"Barad-dûr": 2, "Cerin Amroth": 5, "Cirith Ungol": 4, "Dale": 3, "Durthang": 4,
+                     "Elvenking's Halls": 3, "Morannon (Black Gate)": 3, "Isenmouthe (Carach Angren)": 4},
+    "TownNames": {"Bree": 3, "Calembel": 4, "Edhellond": 4, "Lake-town (Esgaroth)": 3, "Ethring": 4, "Hobbiton": 3,
+                  "Linhir": 4, "Michel Delving": 4, "Greenfields": 6},
+    "CityNames": {"Caras Galadhon": 3, "Carn Dûm": 3, "Dol Amroth": 2, "Dol Guldur": 3, "Edoras": 2, "Forlond": 3,
+                  "Fornost": 3, "Mount Gundabad": 3, "Harlond": 3, "Helm's Deep": 3, "Isengard": 2,
+                  "Moria (Khazad-dûm)": 2, "Minas Morgul": 3, "Minas Tirith": 1, "Mithlond (Grey Havens)": 2,
+                  "Osgiliath": 3, "Pelargir": 2, "Rivendell": 2, "Tharbad": 3, "Umbar": 2, "Goblin-town": 4},
+    "ManorHouseNames": {"Rhosgobel": 4},
+    "TowersandKeepsNames": {"Weathertop (Amon Sûl)": 3},
+    "VillageNames": {"Archet": 5, "Brockenborings": 5, "Bucklebury": 4, "Bywater": 5, "Combe": 5, "Frogmorton": 5,
+                     "Gamwich": 6, "Greenholm": 6, "Hardbottle": 6, "Haysend": 6, "Little Delving": 6,
+                     "Long Cleeve": 6, "Longbottom": 6, "Needlehole": 6, "Newbury": 6, "Nobottle": 6, "Oatbarton": 6,
+                     "Overhill": 6, "Pincup": 6, "Rushey": 6, "Scary": 6, "Staddle": 5, "Stock": 5, "Tighfield": 6,
+                     "Tookbank": 6, "Tuckborough": 5, "Waymeet": 5, "Whitfurrows": 6, "Whitwell": 6,
+                     "Willowbottom": 6, "Woodmen-town": 4},
+    "FordsandCrossingsNames": {"Fords of Isen": 4},
+    "VulcanismNames": {"Mount Doom (Orodruin)": 3},
+    "MountainNames": {"Caradhras": 4, "Celebdil": 4, "Erebor": 2, "Ered Lithui": 2, "Ered Luin": 2, "Ered Mithrin": 2,
+                      "Ered Nimrais": 2, "Methedras": 4, "Misty Mountains": 1, "Ephel Duath": 2, "Fanuidhol": 4,
+                      "Emyn Muil": 3},
+    "HillsNames": {"Barrow-downs": 4, "Coldfells": 4, "Emyn Arnen": 4, "Emyn Beraid (Tower Hills)": 4,
+                   "Emyn Muil": 3, "North Downs": 3, "Pinnath Gelin": 3, "South Downs": 4, "Weather Hills": 4,
+                   "Emyn Uial (Hills of Evendim)": 3},
+    "MoorsNames": {"Ettenmoors": 3},
+    "PlainsNames": {"Field of Celebrant": 4},
+    "LakeNames": {"Long Lake": 3, "Mirrormere": 5, "Nen Hithoel": 4, "Lake Evendim (Nenuial)": 3},
+    "PassNames": {"Dimrill Stair": 5, "High Pass": 4},
+}
+
+KIND = {
+    "SeaNames": "sea", "IslandNames": "island", "RuinNames": "ruin", "WetlandNames": "marsh", "ForestNames": "forest",
+    "GeographicAreaNames": "region", "BeaconNames": "beacon", "BurialSiteNames": "tomb", "CitadelNames": "fortress",
+    "TownNames": "town", "CityNames": "city", "ManorHouseNames": "house", "TowersandKeepsNames": "tower",
+    "VillageNames": "village", "FordsandCrossingsNames": "ford", "VulcanismNames": "peak", "MountainNames": "mountains",
+    "HillsNames": "hills", "MoorsNames": "region", "PlainsNames": "region", "LakeNames": "lake", "PassNames": "pass",
+}
+
+POINT_KINDS = {"city", "town", "village", "fortress", "tower", "ruin", "beacon", "tomb", "house", "ford", "pass", "peak"}
+
+RIVERS = {
+    "Adorn": "Adorn", "Anduin": "Anduin (Great River)", "Baranduin": "Brandywine (Baranduin)",
+    "Bruinen": "Bruinen (Loudwater)", "Carnen": "Carnen (Redwater)", "Celduin": "Celduin (River Running)",
+    "Celebrant": "Celebrant (Silverlode)", "Celos": "Celos", "Ciril": "Ciril", "Entwash": "Entwash (Onodló)",
+    "Erui": "Erui", "Forest River": "Forest River", "Gilrain": "Gilrain", "Gladden River": "Gladden River",
+    "Glanduin": "Glanduin", "Greylin": "Greylin", "Gwathló": "Gwathló (Greyflood)", "Harnen": "Harnen",
+    "Isen": "Isen (Angren)", "Langwell": "Langwell", "Lefnui": "Lefnui", "Limlight": "Limlight",
+    "Lune": "Lhûn (Lune)", "Little Lune": "Little Lune", "Mitheithel": "Mitheithel (Hoarwell)",
+    "Morgulduin": "Morgulduin", "Morthond": "Morthond (Blackroot)", "Nimrodel": "Nimrodel", "Poros": "Poros",
+    "Ringló": "Ringló", "Serni": "Serni", "Sirannon": "Sirannon (Gate-stream)", "Sirith": "Sirith",
+    "Snowbourn": "Snowbourn", "River Shirebourn": "Shirebourn", "River Withywindle": "Withywindle",
+    "The Water": "The Water", "The Stockbrook": "Stock-brook", "Thistle Brook": "Thistle Brook",
+    "Mering Stream": "Mering Stream", "Enchanted River": "Enchanted River", "Isen ": "Isen (Angren)",
+}
+
+MAJOR_RIVERS = {"Anduin (Great River)", "Brandywine (Baranduin)", "Gwathló (Greyflood)", "Isen (Angren)",
+                "Lhûn (Lune)", "Celduin (River Running)", "Carnen (Redwater)", "Entwash (Onodló)",
+                "Mitheithel (Hoarwell)", "Bruinen (Loudwater)", "Harnen", "Poros", "Morthond (Blackroot)",
+                "Forest River", "Celebrant (Silverlode)", "Limlight", "Gilrain", "Lefnui", "Adorn", "Glanduin"}
+
+ROADS = {"Great East Road": ("Great East Road", "primary"), "Greenway": ("Greenway (North-South Road)", "primary"),
+         "Old Forest Road": ("Old Forest Road", "primary"), "Old South Road": ("Old South Road", "primary"),
+         "Sauron's Road": ("Sauron's Road", "primary"), "South Road": ("Harad Road", "primary"),
+         None: (None, "primary")}
+
+FOREST_NAMES = {"Bindbole Wood": "Bindbole Wood", "Chetwood": "Chetwood", "Drúadan Forest": "Drúadan Forest",
+                "Eryn Vorn": "Eryn Vorn", "Fangorn": "Fangorn Forest", "Firien Wood": "Firien Wood",
+                "Grey Wood": "Grey Wood", "Lothlorien": "Lothlórien", "Mirkwood": "Mirkwood",
+                "Old Forest": "Old Forest", "Woody End": "Woody End"}
+
+
+def canon_name(raw):
+    if raw is None:
+        return None
+    raw = raw.strip()
+    if raw in RENAME:
+        return RENAME[raw]
+    return raw
+
+POSITION_FIX = {
+    "Mount Doom (Orodruin)": (2.110, -3.032),
+    "Fords of Isen": (-1.8235, -2.0725),
+    "Osgiliath": (1.211, -3.3286),
+}

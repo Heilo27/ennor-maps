@@ -1,0 +1,1261 @@
+{
+ "region": "mordor",
+ "places": [
+  {
+   "id": "mordor-black-gate",
+   "name": "Black Gate",
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    1.63078,
+    -2.48687
+   ],
+   "positioning": "canon-map",
+   "summary": "The great gate closing Cirith Gorgor, the only entrance to Mordor from the north-west. Its dark iron doors stood between two fortified towers.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "RK",
+     "ref": "V.10 The Black Gate Opens"
+    }
+   ],
+   "alt_names": [
+    "Morannon",
+    "Mouth of Mordor"
+   ],
+   "details": "Frodo and Sam saw it from the slag-hills to the west and found it shut and guarded; it was the way Gollum said they could never pass. Sauron's heralds and the Mouth of Sauron came out of it to parley with the Captains of the West. At the end it opened and the host of Mordor poured out.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "The Captains of the West stand before the Gate and the Battle of the Morannon is fought; the Ring is destroyed and the host of Mordor is thrown into ruin."
+    }
+   ]
+  },
+  {
+   "id": "mordor-narchost",
+   "name": "Narchost",
+   "kind": "tower",
+   "rank": 6,
+   "coords": [
+    1.63078,
+    -2.47986
+   ],
+   "positioning": "inferred",
+   "summary": "One of the Towers of the Teeth, the fortified towers flanking the Black Gate.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "App",
+     "ref": "App A (Gondor and the Heirs of Anárion)"
+    }
+   ],
+   "position_note": "The texts place the two towers on either side of the Gate but do not say which is north or south, nor their spacing; placed 0.8 mi north of the Gate as an arbitrary pairing with Carchost."
+  },
+  {
+   "id": "mordor-carchost",
+   "name": "Carchost",
+   "kind": "tower",
+   "rank": 6,
+   "coords": [
+    1.63078,
+    -2.49388
+   ],
+   "positioning": "inferred",
+   "summary": "The other Tower of the Teeth, standing on the opposite side of the Gate from Narchost.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "App",
+     "ref": "App A (Gondor and the Heirs of Anárion)"
+    }
+   ],
+   "position_note": "Same basis as Narchost: opposite flank of the Gate, 0.8 mi south; which tower is which is not stated in the text.",
+   "details": "Both towers had been built by Gondor in the days of Atanatar Alcarin (App A) and were later reoccupied and strengthened by Sauron."
+  },
+  {
+   "id": "mordor-cirith-gorgor",
+   "name": "Cirith Gorgor",
+   "kind": "pass",
+   "rank": 4,
+   "coords": [
+    1.64392,
+    -2.48687
+   ],
+   "positioning": "inferred",
+   "summary": "The Haunted Pass between the Ered Lithui and the Ephel Dúath, closed at its western mouth by the Black Gate.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "alt_names": [
+    "Haunted Pass"
+   ],
+   "position_note": "Named on Tolkien's map as the pass behind the Morannon; position taken as the pass floor 1.5 mi east of the Gate along the base road."
+  },
+  {
+   "id": "mordor-captains-mounds",
+   "name": "The Slag-mounds",
+   "kind": "hill",
+   "rank": 6,
+   "coords": [
+    1.6115,
+    -2.48337
+   ],
+   "positioning": "inferred",
+   "summary": "Two great heaps of ash and slag piled before the Gate, on which the Captains of the West drew up their host.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.10 The Black Gate Opens"
+    }
+   ],
+   "position_note": "Text puts the hills in front of the Gate on the western approach, within sight of the Gate; 2.2 mi west is a judgment call.",
+   "details": "Aragorn arrayed the army on two hills of the desolation. Gandalf and the captains went forward from them to meet the Mouth of Sauron."
+  },
+  {
+   "id": "mordor-morannon-battlefield",
+   "name": "Battle of the Morannon",
+   "kind": "battlefield",
+   "rank": 5,
+   "coords": [
+    1.62027,
+    -2.48687
+   ],
+   "positioning": "inferred",
+   "summary": "The ground before the Black Gate where the last host of the West stood against Sauron's armies.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.10 The Black Gate Opens"
+    }
+   ],
+   "position_note": "Between the slag-mounds and the Gate on the road; exact extent not given.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "The host of the West is hard pressed when Sauron's attention is lost and the Ring is unmade; the Nazgûl are drawn off and the armies of Mordor collapse."
+    }
+   ]
+  },
+  {
+   "id": "mordor-hobbits-hollow-gate",
+   "name": null,
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.60011,
+    -2.51754
+   ],
+   "positioning": "inferred",
+   "summary": "A rocky hollow where Frodo and Sam lay hidden while watching the Black Gate and deciding what to do.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    }
+   ],
+   "position_note": "Text puts their hiding place among stony hills and gullies to the south-west of the Gate, within a morning's view; distance not stated. Placed about 5 mi from the Gate."
+  },
+  {
+   "id": "mordor-desolation-morannon",
+   "name": "Desolation of the Morannon",
+   "kind": "region",
+   "rank": 5,
+   "coords": [
+    1.60449,
+    -2.48687
+   ],
+   "positioning": "inferred",
+   "summary": "The barren plain of ash, slag and poisoned earth lying before the Black Gate.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    }
+   ],
+   "position_note": "Text describes the wasted land immediately in front of the Gate; extent not stated."
+  },
+  {
+   "id": "mordor-morgul-bridge",
+   "name": "Bridge over the Morgulduin",
+   "kind": "bridge",
+   "rank": 6,
+   "coords": [
+    1.4985,
+    -3.2565
+   ],
+   "positioning": "inferred",
+   "summary": "The bridge by which the Morgul road crosses the Morgulduin before climbing to the city gate. White flowers with a corpse-like glow grew by the stream.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Placed at the base river's Morgulduin course where the base Morgul road passes the stream west of Minas Morgul; the text puts the bridge at the foot of the vale below the city.",
+   "details": "The hobbits and Gollum crept over it. The white flowers were luminous and smelled of decay."
+  },
+  {
+   "id": "mordor-minas-morgul-city",
+   "name": "Minas Morgul",
+   "kind": "city",
+   "rank": 3,
+   "coords": [
+    1.52476,
+    -3.25705
+   ],
+   "positioning": "canon-map",
+   "summary": "Once Minas Ithil, taken by the Nazgûl in TA 2002 and renamed. Its pale walls gave off a faint sickly light.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    },
+    {
+     "work": "App",
+     "ref": "App B"
+    }
+   ],
+   "alt_names": [
+    "Tower of Sorcery",
+    "Minas Ithil"
+   ],
+   "details": "The city stood in a high vale of the Ephel Dúath with a tall tower whose top turned slowly. Its gate was a great opening shaped like a mouth. The Witch-king's host went out of it on the Dawnless Day.",
+   "events": [
+    {
+     "date": "TA 2002",
+     "text": "Minas Ithil falls to the Nazgûl and becomes Minas Morgul."
+    },
+    {
+     "date": "TA 3019 Mar 10",
+     "text": "The Witch-king leads the host out of Minas Morgul under the Darkness."
+    }
+   ]
+  },
+  {
+   "id": "mordor-morgul-gate",
+   "name": "Gate of Minas Morgul",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    1.51775,
+    -3.25705
+   ],
+   "positioning": "inferred",
+   "summary": "The city's gate, shaped like an open mouth with teeth, on the road side of the city.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "The Morgul road reaches the city from the west; gate placed 0.8 mi west of the city centre on that road."
+  },
+  {
+   "id": "mordor-morgul-tower",
+   "name": "Tower of Minas Morgul",
+   "kind": "tower",
+   "rank": 7,
+   "coords": [
+    1.52739,
+    -3.25617
+   ],
+   "positioning": "inferred",
+   "summary": "The city's high tower, whose top turned slowly to the left and right.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Placed at the city centre; text puts the tower inside the walls."
+  },
+  {
+   "id": "mordor-morgul-vale",
+   "name": "Morgul Vale",
+   "kind": "valley",
+   "rank": 4,
+   "coords": [
+    1.49847,
+    -3.25705
+   ],
+   "positioning": "inferred",
+   "summary": "The long vale of the Morgulduin running from Minas Morgul down to the Anduin, with the Morgul road in it.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Placed along the base Morgulduin and Morgul road west of the city."
+  },
+  {
+   "id": "mordor-straight-stair",
+   "name": "Straight Stair",
+   "kind": "stair",
+   "rank": 6,
+   "coords": [
+    1.6186,
+    -3.22818
+   ],
+   "positioning": "inferred",
+   "summary": "The long, steep first flight of the Stairs of Cirith Ungol, climbing the cliff east of Minas Morgul.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Text puts the stairs' foot in the upper vale east of the city; foot placed 6.5 mi west of base Cirith Ungol point, climbing east."
+  },
+  {
+   "id": "mordor-winding-stair",
+   "name": "Winding Stair",
+   "kind": "stair",
+   "rank": 6,
+   "coords": [
+    1.64488,
+    -3.22818
+   ],
+   "positioning": "inferred",
+   "summary": "The narrow second stair which turns back on itself above the Straight Stair, leading to the Cleft.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Between the Straight Stair top and the Cleft; placed midway between them."
+  },
+  {
+   "id": "mordor-cleft-pass",
+   "name": "The Cleft",
+   "kind": "pass",
+   "rank": 6,
+   "coords": [
+    1.65978,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "The notch in the ridge at the head of the stairs, leading to Shelob's lair.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ],
+   "position_note": "Directly west of the Tower on the line of the stairs."
+  },
+  {
+   "id": "mordor-torech-ungol",
+   "name": "Torech Ungol",
+   "kind": "cave",
+   "rank": 6,
+   "coords": [
+    1.66241,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "Shelob's lair, the 'Spider's Lair', a foul tunnel entrance in the cliff face.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ],
+   "alt_names": [
+    "Shelob's Lair"
+   ],
+   "position_note": "At the head of the stairs, west of the Tower.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 13",
+     "text": "Shelob attacks Frodo; Sam fights her off."
+    },
+    {
+     "date": "TA 3019 Mar 14",
+     "text": "Sam finds Frodo and rescues him from the Tower."
+    }
+   ]
+  },
+  {
+   "id": "mordor-shelobs-tunnel",
+   "name": "Shelob's tunnels",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.66942,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "Webbed passages that the hobbits crawled through, ending in a gap blocked by Shelob's web.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ],
+   "position_note": "Inside the ridge between lair entrance and the Tower; no distance given."
+  },
+  {
+   "id": "mordor-cirith-ungol-tower",
+   "name": "Tower of Cirith Ungol",
+   "kind": "tower",
+   "rank": 5,
+   "coords": [
+    1.67555,
+    -3.22906
+   ],
+   "positioning": "canon-map",
+   "summary": "Orc-guarded tower at the head of the pass, built by Men of Gondor and now held by Sauron.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ],
+   "alt_names": [
+    "Cirith Ungol"
+   ],
+   "details": "The tower had three tiers stepping back and a great horn. Frodo was held in a turret room."
+  },
+  {
+   "id": "mordor-watchers-gate",
+   "name": "Gate of the Two Watchers",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    1.67205,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "The tower gate flanked by two hooded seated figures that watch intruders.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ],
+   "position_note": "West side of the tower, facing the approach; offset 0.4 mi west."
+  },
+  {
+   "id": "mordor-under-gate",
+   "name": "Under-gate",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.67905,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "The tower's lower gate through which the orcs came and went.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ],
+   "position_note": "East side facing Mordor; text names it but not its orientation; placed on the opposite side from the Watchers."
+  },
+  {
+   "id": "mordor-frodos-turret",
+   "name": "The Turret Room",
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22862
+   ],
+   "positioning": "inferred",
+   "summary": "The topmost chamber in the tower where Frodo was imprisoned.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ],
+   "position_note": "Top of the tower; same coordinates as the tower."
+  },
+  {
+   "id": "mordor-morgai",
+   "name": "The Morgai",
+   "kind": "region",
+   "rank": 5,
+   "coords": [
+    1.7106,
+    -3.2203
+   ],
+   "positioning": "inferred",
+   "summary": "The inner ridge of Mordor, a sharp barrier beyond the Ephel Dúath with a dark trench between the two.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "Text places it inside the outer ridge, running parallel to it; Tolkien's maps name it but position here is a judgment from the Tower, 4 mi east and 1 mi north."
+  },
+  {
+   "id": "mordor-dry-gully",
+   "name": null,
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    1.70184,
+    -3.23344
+   ],
+   "positioning": "inferred",
+   "summary": "A dry rocky gully where the hobbits sheltered and Sam found a cistern of stale water, drinkable but foul.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "Text puts it after the descent from the pass; placed a few miles east of the Tower."
+  },
+  {
+   "id": "mordor-cistern",
+   "name": null,
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    1.70359,
+    -3.23256
+   ],
+   "positioning": "inferred",
+   "summary": "A pool of water Sam found beneath a rock in the gully.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "Same gully as above; position approximate."
+  },
+  {
+   "id": "mordor-udun",
+   "name": "Udûn",
+   "kind": "valley",
+   "rank": 4,
+   "coords": [
+    1.64948,
+    -2.66511
+   ],
+   "positioning": "canon-map",
+   "summary": "The deep valley behind the Black Gate, a pit of ash-beds and a camp of orcs.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "alt_names": [
+    "Udûn Vale"
+   ]
+  },
+  {
+   "id": "mordor-durthang",
+   "name": "Durthang",
+   "kind": "fortress",
+   "rank": 6,
+   "coords": [
+    1.49243,
+    -2.67456
+   ],
+   "positioning": "canon-map",
+   "summary": "An orc-hold in the northern Ephel Dúath, once a Gondorian stronghold.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "App A"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ]
+  },
+  {
+   "id": "mordor-isenmouthe",
+   "name": "Isenmouthe",
+   "kind": "fortress",
+   "rank": 5,
+   "coords": [
+    1.76227,
+    -2.73977
+   ],
+   "positioning": "canon-map",
+   "summary": "The fortified pass at the mouth of Carach Angren, a rampart across the pass with orc garrisons. Its fence, trench and gate barred passage between Udûn and the plateau.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "alt_names": [
+    "Carach Angren"
+   ]
+  },
+  {
+   "id": "mordor-orc-march-camp",
+   "name": null,
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    1.75351,
+    -2.74853
+   ],
+   "positioning": "inferred",
+   "summary": "The area where the hobbits joined the orc column south of the Isenmouthe.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "The text puts the camp near the road but gives no distance; placed 1 mi SW of the Isenmouthe on the base road."
+  },
+  {
+   "id": "mordor-gorgoroth",
+   "name": "Gorgoroth",
+   "kind": "region",
+   "rank": 3,
+   "coords": [
+    2.30873,
+    -3.15162
+   ],
+   "positioning": "canon-map",
+   "summary": "The great plateau of Mordor, a land of pits, ash and slag.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "alt_names": [
+    "Plateau of Gorgoroth"
+   ]
+  },
+  {
+   "id": "mordor-gorgoroth-pits",
+   "name": null,
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.26492,
+    -3.12533
+   ],
+   "positioning": "inferred",
+   "summary": "Pits and fume-filled hollows dug across the plain.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "position_note": "Text says the plain was pitted; position is a representative point."
+  },
+  {
+   "id": "mordor-barad-dur",
+   "name": "Barad-dûr",
+   "kind": "fortress",
+   "rank": 2,
+   "coords": [
+    2.27514,
+    -2.95392
+   ],
+   "positioning": "canon-map",
+   "summary": "Sauron's Dark Tower, built on a spur of the Ered Lithui.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    },
+    {
+     "work": "App",
+     "ref": "App A"
+    }
+   ],
+   "alt_names": [
+    "Lugburz"
+   ]
+  },
+  {
+   "id": "mordor-orodruin",
+   "name": "Orodruin",
+   "kind": "peak",
+   "rank": 2,
+   "coords": [
+    2.11,
+    -3.032
+   ],
+   "positioning": "canon-map",
+   "summary": "The volcanic mountain of Mordor, standing in Gorgoroth.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "alt_names": [
+    "Mount Doom"
+   ],
+   "position_note": "Placed at the volcano cone polygon of the base map. The base place point 'Mount Doom' lies about 7 mi NW of the cone."
+  },
+  {
+   "id": "mordor-sammath-naur",
+   "name": "Sammath Naur",
+   "kind": "cave",
+   "rank": 4,
+   "coords": [
+    2.11175,
+    -3.032
+   ],
+   "positioning": "inferred",
+   "summary": "The Chambers of Fire, a door on the mountain side leading to the Crack of Doom.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "position_note": "Text puts it high on the mountain; side not stated; placed on the cone."
+  },
+  {
+   "id": "mordor-crack-of-doom",
+   "name": "Crack of Doom",
+   "kind": "cave",
+   "rank": 3,
+   "coords": [
+    2.11175,
+    -3.032
+   ],
+   "positioning": "inferred",
+   "summary": "The fiery chasm where the Ring was cast and unmade.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "position_note": "Inside Sammath Naur; same position.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "The Ring is destroyed."
+    }
+   ]
+  },
+  {
+   "id": "mordor-ash-mound",
+   "name": null,
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    2.12314,
+    -3.032
+   ],
+   "positioning": "inferred",
+   "summary": "A little hill of ash where Frodo and Sam waited for rescue.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "position_note": "Text puts it on the lower slopes; direction not stated."
+  },
+  {
+   "id": "mordor-lithlad",
+   "name": "Lithlad",
+   "kind": "region",
+   "rank": 5,
+   "coords": [
+    2.30873,
+    -3.18667
+   ],
+   "positioning": "inferred",
+   "summary": "The plain of ash south of Gorgoroth.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "position_note": "Named on the map as a plain in Mordor; position approximate."
+  },
+  {
+   "id": "mordor-nurn",
+   "name": "Nurn",
+   "kind": "region",
+   "rank": 4,
+   "coords": [
+    2.60066,
+    -4.08498
+   ],
+   "positioning": "canon-map",
+   "summary": "The southern, fertile province of Mordor.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-sea-nurnen",
+   "name": "Sea of Núrnen",
+   "kind": "lake",
+   "rank": 4,
+   "coords": [
+    3.59689,
+    -4.0701
+   ],
+   "positioning": "canon-map",
+   "summary": "The inland sea in Nurn.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "alt_names": [
+    "Núrnen"
+   ]
+  },
+  {
+   "id": "mordor-cirith-ungol-pass",
+   "name": "Cirith Ungol",
+   "kind": "pass",
+   "rank": 5,
+   "coords": [
+    1.66679,
+    -3.22906
+   ],
+   "positioning": "inferred",
+   "summary": "The high pass above the Stairs, whose name is usually glossed as the Pass of the Spider, closed at its head by the orc tower.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "alt_names": [
+    "Pass of the Spider"
+   ],
+   "position_note": "Placed between the Cleft and the Tower; the base map's Cirith Ungol point is the tower."
+  },
+  {
+   "id": "mordor-isenmouthe-gate",
+   "name": null,
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    1.76227,
+    -2.73977
+   ],
+   "positioning": "inferred",
+   "summary": "A gate in the Isenmouthe rampart through which the road ran into the plateau.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "Text names a gate in the barrier; placed at the Isenmouthe point."
+  },
+  {
+   "id": "mordor-morgai-trench",
+   "name": null,
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    1.69745,
+    -3.22643
+   ],
+   "positioning": "inferred",
+   "summary": "The dark trench between the Ephel Dúath and the Morgai that the hobbits descended into.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ],
+   "position_note": "Text gives no distance; between the outer ridge and the Morgai."
+  },
+  {
+   "id": "mordor-morgul-road-junction",
+   "name": null,
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.798,
+    -3.202
+   ],
+   "positioning": "inferred",
+   "summary": "Where the Morgul road meets the roads leading on toward the Isenmouthe and Gorgoroth.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth (RK)"
+    }
+   ],
+   "position_note": "Position taken from the junction in the base road network; not marked as such on Tolkien's map."
+  },
+  {
+   "id": "mordor-orodruin-foot",
+   "name": null,
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.13629,
+    -3.032
+   ],
+   "positioning": "inferred",
+   "summary": "The foot of the mountain where Sauron's Road ended and the climbing path began.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ],
+   "position_note": "Judgment placement 3 mi east of the cone."
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-morgul-road",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Approximates the base Morgul road west of the city.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-minas-morgul-city"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.49847,
+       -3.25705
+      ],
+      [
+       1.51162,
+       -3.25705
+      ],
+      [
+       1.51775,
+       -3.25705
+      ],
+      [
+       1.52476,
+       -3.25705
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-stairs",
+     "name": null,
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Stairs from the vale to the Cleft; sketch only.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-straight-stair"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6186,
+       -3.22818
+      ],
+      [
+       1.64488,
+       -3.22818
+      ],
+      [
+       1.65978,
+       -3.22906
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-tower-tiers",
+     "name": null,
+     "kind": "tower",
+     "positioning": "inferred",
+     "note": "Three tiers stepping back; simple footprint polygon.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.1 The Tower of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-cirith-ungol-tower"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.6738,
+        -3.23081
+       ],
+       [
+        1.6773,
+        -3.23081
+       ],
+       [
+        1.6773,
+        -3.22731
+       ],
+       [
+        1.6738,
+        -3.22731
+       ],
+       [
+        1.6738,
+        -3.23081
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-morgai-path",
+     "name": null,
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Route east then north along the Morgai; text gives no distances.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.10 The Choices of Master Samwise"
+      },
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "place_id": "mordor-morgai"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.67993,
+       -3.23081
+      ],
+      [
+       1.70184,
+       -3.23344
+      ],
+      [
+       1.7106,
+       -3.2203
+      ],
+      [
+       1.73598,
+       -2.75291
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-orc-road-north",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Road from the Isenmouthe north to Udûn.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "place_id": "mordor-isenmouthe"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.75351,
+       -2.74853
+      ],
+      [
+       1.76227,
+       -2.73977
+      ],
+      [
+       1.64948,
+       -2.66511
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-isenmouthe-fence",
+     "name": null,
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "A rampart and trench across the pass.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "place_id": "mordor-isenmouthe"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.75789,
+       -2.73714
+      ],
+      [
+       1.76665,
+       -2.73714
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-sauron-road",
+     "name": null,
+     "kind": "causeway",
+     "positioning": "inferred",
+     "note": "Road from Barad-dûr to the mountain; the second leg is an inferred straight link.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
+      }
+     ],
+     "place_id": "mordor-orodruin"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.27514,
+       -2.95392
+      ],
+      [
+       2.23133,
+       -2.96268
+      ],
+      [
+       2.11,
+       -3.032
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "mordor-orodruin-path",
+     "name": null,
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Winding path up the cone; sketch.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
+      }
+     ],
+     "place_id": "mordor-orodruin"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.12752,
+       -3.032
+      ],
+      [
+       2.11876,
+       -3.02937
+      ],
+      [
+       2.11175,
+       -3.032
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}

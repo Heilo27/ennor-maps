@@ -1,0 +1,2581 @@
+{
+ "region": "wilderland",
+ "places": [
+  {
+   "id": "wild-high-pass-cave",
+   "name": "The cave on the High Pass",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    -0.09014,
+    0.868
+   ],
+   "positioning": "inferred",
+   "summary": "A dry cave beside the High Pass where Thorin's company sheltered from a thunder-storm and were seized by goblins that came through a crack in the back wall.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    }
+   ],
+   "position_note": "Text puts the cave close to the pass summit on the climb up from Rivendell; placed 1.5 mi west of the High Pass point on the approach side. Exact spot is not given.",
+   "details": "Bilbo dreamed of a crack in the back of the cave; the goblins swept out, captured the company and drove them down into Goblin-town. Gandalf alone slipped away and Bilbo later fell from the tunnels."
+  },
+  {
+   "id": "wild-goblin-gate",
+   "name": "Goblin-gate",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 6,
+   "coords": [
+    -0.19239,
+    0.9328
+   ],
+   "positioning": "inferred",
+   "summary": "The front door of the goblin dwellings, an entrance on the western side of the mountains reached by the pass, from which captives were taken down into the tunnels.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    }
+   ],
+   "position_note": "The Wilderland map labels the Goblin Gate near the High Pass; no distance is stated in the text. Placed about 3 mi west-north-west of the Goblin-town point as an estimate."
+  },
+  {
+   "id": "wild-great-goblins-hall",
+   "name": "Great Goblin's hall",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -0.167,
+    0.92688
+   ],
+   "positioning": "inferred",
+   "summary": "A great cavern deep in Goblin-town, red-lit by torches, where the Great Goblin judged the captured dwarves and was killed by Gandalf's sword Glamdring.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    }
+   ],
+   "position_note": "Site-scale feature inside the base Goblin-town; the text gives no direction within the mountain."
+  },
+  {
+   "id": "wild-gollums-lake",
+   "name": "Gollum's lake",
+   "alt_names": [],
+   "kind": "lake",
+   "rank": 7,
+   "coords": [
+    -0.1635,
+    0.92074
+   ],
+   "positioning": "inferred",
+   "summary": "A cold underground lake at the bottom of the goblin tunnels where Gollum lived on an island and Bilbo found the ring and won the riddle-game.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "5 Riddles in the Dark"
+    }
+   ],
+   "position_note": "Lies deep under the mountain, far below the goblin passages; placed under the Goblin-town area."
+  },
+  {
+   "id": "wild-goblin-back-door",
+   "name": "The goblins' back door",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -0.11899,
+    0.9218
+   ],
+   "positioning": "inferred",
+   "summary": "The small eastern exit from the goblin tunnels, guarded by goblins, from which Bilbo escaped by slipping through while invisible; the dwarves and Gandalf left by it after him.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "6 Out of the Frying-Pan into the Fire"
+    }
+   ],
+   "position_note": "Bilbo emerged on the east slope of the mountains; the text gives no distance from Goblin-town. Placed 5.5 mi east of the Goblin-town point."
+  },
+  {
+   "id": "wild-burning-fir-glade",
+   "name": "Glade of the burning fir-trees",
+   "alt_names": [],
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    -0.08934,
+    0.91231
+   ],
+   "positioning": "inferred",
+   "summary": "A glade in the trees at the foot of the mountains where the wolves surrounded the company, who climbed fir-trees that were set alight before the eagles carried them off.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "6 Out of the Frying-Pan into the Fire"
+    }
+   ],
+   "position_note": "They had gone down some miles from the back door when the wolves came; placed 9 mi east of Goblin-town."
+  },
+  {
+   "id": "wild-eagles-eyrie",
+   "name": "Eagles' Eyrie",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    -0.06377,
+    0.87786
+   ],
+   "positioning": "inferred",
+   "summary": "A high rock-pinnacle where the Lord of the Eagles brought the company and gave them food; from it the eagles bore them east at dawn.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "6 Out of the Frying-Pan into the Fire"
+    }
+   ],
+   "position_note": "Shown on the Wilderland map in the south-eastern foothills; coordinates estimated, 13 mi east-south-east of Goblin-town."
+  },
+  {
+   "id": "wild-carrock-steps",
+   "name": "Carrock steps and ford",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 7,
+   "coords": [
+    0.34463,
+    0.786
+   ],
+   "positioning": "inferred",
+   "summary": "A flight of rough steps cut in the Carrock leads down to a ford over the Great River, which Gandalf used when guiding the company to Beorn.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    }
+   ],
+   "position_note": "Steps and ford are at the foot of the Carrock; placed at the base Carrock point to the east."
+  },
+  {
+   "id": "wild-old-ford",
+   "name": "Old Ford",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 5,
+   "coords": [
+    0.37605,
+    0.665
+   ],
+   "positioning": "canon-map",
+   "summary": "The ford where the Old Forest Road crossed the Great River east of the mountains.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    },
+    {
+     "work": "Maps",
+     "ref": "Wilderland map"
+    }
+   ]
+  },
+  {
+   "id": "wild-beorns-house",
+   "name": "Beorn's house",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 5,
+   "coords": [
+    0.44714,
+    0.81229
+   ],
+   "positioning": "inferred",
+   "summary": "The wooden hall and farm of Beorn, the skin-changer, east of the river between the Carrock and the Old Forest Road, where Gandalf and the company were hosted and furnished.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    },
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    }
+   ],
+   "position_note": "Shown on the Wilderland map east of the Great River, north of the Old Forest Road. The text says it is a day's journey or so from the Carrock; 12 mi east and 3 mi north is an estimate."
+  },
+  {
+   "id": "wild-beorns-pastures",
+   "name": "Beorn's pastures and bee-pastures",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    0.42962,
+    0.8079
+   ],
+   "positioning": "inferred",
+   "summary": "Fields of clover and meadow around Beorn's house where his bees were kept and his horses and cattle roamed.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    }
+   ],
+   "position_note": "Surround the house; centred slightly west of it."
+  },
+  {
+   "id": "wild-beorns-oak-wood",
+   "name": "Beorn's oak-wood",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    0.46028,
+    0.82105
+   ],
+   "positioning": "inferred",
+   "summary": "An oak-wood standing about the hall on its farther side; Beorn came and went through it.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    }
+   ],
+   "position_note": "Placed to the north-east of the house as an estimate; text gives only 'round the house'."
+  },
+  {
+   "id": "wild-forest-gate",
+   "name": "The Forest Gate",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    0.79761,
+    0.76848
+   ],
+   "positioning": "inferred",
+   "summary": "The place where the Elf-path from Beorn's land entered Mirkwood under the arch of dark trees at the eastern end of the Old Forest Road.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    },
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    }
+   ],
+   "position_note": "Beorn sent the company on ponies to the forest's edge, a couple of days' ride from his house; placed about 52 mi east of the Carrock (about 40 mi beyond the house). Not drawn at a stated distance in the text."
+  },
+  {
+   "id": "wild-enchanted-river-crossing",
+   "name": "The Enchanted River crossing",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 6,
+   "coords": [
+    1.72515,
+    0.77592
+   ],
+   "positioning": "inferred",
+   "summary": "A black river in the forest which the company crossed by boat, where Bombur fell into the water and slept. Beorn warned that its water causes forgetting.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    }
+   ],
+   "position_note": "The base Enchanted River passes through the forest between the path's edge and the Forest River; near its southern end where the Old Forest Road region lies; the text gives no location along the river."
+  },
+  {
+   "id": "wild-spiders-place",
+   "name": "The spiders' haunt",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 6,
+   "coords": [
+    1.7602,
+    0.9862
+   ],
+   "positioning": "inferred",
+   "summary": "A dark part of Mirkwood beyond the Enchanted River where the company left the path and giant spiders bound the dwarves in webs until Bilbo freed them with his sword.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    },
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    }
+   ],
+   "position_note": "They went astray for days beyond the river; the text gives no distance. Placed mid-way between the crossing and the Elvenking's halls."
+  },
+  {
+   "id": "wild-elvenking-bridge-gate",
+   "name": "The bridge gate of the Elvenking's halls",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    2.04944,
+    1.371
+   ],
+   "positioning": "inferred",
+   "summary": "A stone bridge over a stream led to the great doors of the Elvenking's halls, hollowed into a hillside in the forest.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    },
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    }
+   ],
+   "position_note": "Site feature beside the base Elvenking's Halls point."
+  },
+  {
+   "id": "wild-elvenking-cellars",
+   "name": "The Elvenking's cellars and cell",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    2.04812,
+    1.37056
+   ],
+   "positioning": "inferred",
+   "summary": "Deep cellars under the halls where the king's wine was stored and where the dwarves were imprisoned; barrels were pushed through a trapdoor into the river.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    }
+   ],
+   "position_note": "Inside the base halls point; no direction given in the text."
+  },
+  {
+   "id": "wild-elvenking-trapdoor",
+   "name": "The trapdoor to the Forest River",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    2.0503,
+    1.36897
+   ],
+   "positioning": "inferred",
+   "summary": "A trapdoor in the cellars let barrels drop into the stream that flows out into the Forest River; the dwarves escaped to Lake-town in them.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    }
+   ],
+   "position_note": "Snapped from the halls to the nearest point of the base Forest River; the text says the river ran under the halls."
+  },
+  {
+   "id": "wild-forest-river-landing",
+   "name": "The Forest River at Lake-town",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    2.44091,
+    1.15534
+   ],
+   "positioning": "inferred",
+   "summary": "Where the Forest River flowed out of Mirkwood and joined the lake by Esgaroth; the barrels were collected here.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    },
+    {
+     "work": "Maps",
+     "ref": "Wilderland map"
+    }
+   ],
+   "position_note": "End of the base Forest River line."
+  },
+  {
+   "id": "wild-lake-town-bridge",
+   "name": "The bridge of Lake-town",
+   "alt_names": [],
+   "kind": "bridge",
+   "rank": 6,
+   "coords": [
+    2.43949,
+    1.16175
+   ],
+   "positioning": "inferred",
+   "summary": "A long wooden bridge ran from the shore out to the town, which stood on wooden piles in the lake and could be cut off by breaking the bridge.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "10 A Warm Welcome"
+    },
+    {
+     "work": "Maps",
+     "ref": "Wilderland map"
+    }
+   ],
+   "position_note": "Drawn as joining the town to the nearer shore; direction to the west is an estimate from the lake outline."
+  },
+  {
+   "id": "wild-lake-town-market",
+   "name": "The market-pool of Lake-town",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 7,
+   "coords": [
+    2.45088,
+    1.16
+   ],
+   "positioning": "inferred",
+   "summary": "A great open space among the houses of the town, a pool in which people did their trade.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "10 A Warm Welcome"
+    }
+   ],
+   "position_note": "Inside the town; the text gives it as the centre of the market."
+  },
+  {
+   "id": "wild-lake-town-masters-house",
+   "name": "The Master's hall",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    2.45131,
+    1.16088
+   ],
+   "positioning": "inferred",
+   "summary": "The Master's great hall, where the dwarves were feasted and where the town's council sat.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "10 A Warm Welcome"
+    }
+   ],
+   "position_note": "Placed within the town outline."
+  },
+  {
+   "id": "wild-dale-ruins",
+   "name": "Ruins of Dale",
+   "alt_names": [],
+   "kind": "ruin",
+   "rank": 5,
+   "coords": [
+    2.31926,
+    1.6215
+   ],
+   "positioning": "text-derived",
+   "summary": "The broken town between the spurs of Erebor, destroyed by Smaug and later rebuilt after the Battle of Five Armies.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "12 Inside Information"
+    },
+    {
+     "work": "H",
+     "ref": "18 The Return Journey"
+    }
+   ],
+   "position_note": "Placed within the base Dale point; Bard rebuilt it after TA 2941.",
+   "events": [
+    {
+     "date": "TA 2770",
+     "text": "Smaug takes Erebor and destroys Dale."
+    }
+   ]
+  },
+  {
+   "id": "wild-front-gate",
+   "name": "The Front Gate of Erebor",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    2.32516,
+    1.61868
+   ],
+   "positioning": "canon-map",
+   "summary": "The great gate of the Lonely Mountain, from which the River Running flowed, closed by Smaug's coming.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "11 On the Doorstep"
+    },
+    {
+     "work": "Maps",
+     "ref": "Thror's Map"
+    }
+   ]
+  },
+  {
+   "id": "wild-ravenhill",
+   "name": "Ravenhill",
+   "alt_names": [],
+   "kind": "hill",
+   "rank": 5,
+   "coords": [
+    2.32516,
+    1.58801
+   ],
+   "positioning": "inferred",
+   "summary": "A spur of the mountain south of the gate, an old guard-post of the dwarves where ravens kept watch; the dwarves used it as a refuge.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "11 On the Doorstep"
+    },
+    {
+     "work": "H",
+     "ref": "16 A Thief in the Night"
+    }
+   ],
+   "position_note": "The text and Thror's map put it on a spur south of the gate; the offset is estimated."
+  },
+  {
+   "id": "wild-hidden-door",
+   "name": "The hidden door",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    2.27743,
+    1.66976
+   ],
+   "positioning": "inferred",
+   "summary": "A concealed door in the western side of the mountain, found when the last light of the sun on Durin's Day shone on the keyhole; a ledge led up from a little bay in the spurs.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "3 A Short Rest"
+    },
+    {
+     "work": "H",
+     "ref": "11 On the Doorstep"
+    }
+   ],
+   "position_note": "Thror's map shows the door on the west side of the mountain; placed 6 mi west of the base mountain point.",
+   "events": [
+    {
+     "date": "TA 2941",
+     "text": "The door is opened on Durin's Day, in the late autumn of the quest year."
+    }
+   ]
+  },
+  {
+   "id": "wild-erebor-bay",
+   "name": "The bay beneath the hidden door",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.27305,
+    1.66626
+   ],
+   "positioning": "inferred",
+   "summary": "A small enclosed valley between two spurs where the company camped while seeking the door.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "11 On the Doorstep"
+    }
+   ],
+   "position_note": "West of the hidden door in the hollow of the spurs."
+  },
+  {
+   "id": "wild-battle-five-armies",
+   "name": "Battlefield of the Five Armies",
+   "alt_names": [],
+   "kind": "battlefield",
+   "rank": 5,
+   "coords": [
+    2.32714,
+    1.6031
+   ],
+   "positioning": "inferred",
+   "summary": "The ground between the spurs of Erebor, in front of the Front Gate, where Elves, men, dwarves, goblins and wargs fought; Beorn and the eagles turned the battle.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "17 The Clouds Burst"
+    }
+   ],
+   "position_note": "The text places the fighting at the mountain's southern spurs and Dale. Placed south-east of Dale.",
+   "events": [
+    {
+     "date": "TA 2941",
+     "text": "Battle of Five Armies."
+    }
+   ]
+  },
+  {
+   "id": "wild-gladden-mouth",
+   "name": "Mouth of the Gladden",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    0.259,
+    0.274
+   ],
+   "positioning": "canon-map",
+   "summary": "Where the Gladden River joins the Great River, amid the reeds and marshes of the Gladden Fields.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "The Disaster of the Gladden Fields"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  {
+   "id": "wild-isildurs-death",
+   "name": "Isildur's death",
+   "alt_names": [],
+   "kind": "battlefield",
+   "rank": 6,
+   "coords": [
+    0.25199,
+    0.27663
+   ],
+   "positioning": "inferred",
+   "summary": "Where Isildur's company was ambushed by orcs; he swam into the river, the Ring betrayed him, and he was shot.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "The Disaster of the Gladden Fields"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ],
+   "position_note": "The texts say the fight was beside the Great River near the Gladden's mouth; no exact spot.",
+   "events": [
+    {
+     "date": "TA 2",
+     "text": "Isildur is killed by orcs at the Gladden Fields."
+    }
+   ]
+  },
+  {
+   "id": "wild-deagols-find",
+   "name": "Where Déagol found the Ring",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.26426,
+    0.2705
+   ],
+   "positioning": "inferred",
+   "summary": "Déagol, fishing from a boat, was dragged into the water and found the Ring on the river-bed; his friend Sméagol killed him for it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    }
+   ],
+   "position_note": "The Stoors' land lay by the Gladden Fields on the Great River; placed near the mouth.",
+   "events": [
+    {
+     "date": "TA 2463",
+     "text": "Déagol finds the One Ring and is murdered by Sméagol."
+    }
+   ]
+  },
+  {
+   "id": "wild-field-of-celebrant-battle",
+   "name": "Field of Celebrant battle",
+   "alt_names": [],
+   "kind": "battlefield",
+   "rank": 5,
+   "coords": [
+    -0.08,
+    -1.099
+   ],
+   "positioning": "text-derived",
+   "summary": "The wide land south of Lórien where Eorl the Young rode with the Éothéod to rescue Gondor from orcs and Easterlings.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A (II) Eorl the Young"
+    },
+    {
+     "work": "RK",
+     "ref": "App A"
+    }
+   ],
+   "position_note": "Same position as the base Field of Celebrant region. Tolkien's map puts it between the Limlight and the Great River.",
+   "events": [
+    {
+     "date": "TA 2510",
+     "text": "Battle of the Field of Celebrant; Eorl the Young brings the Éothéod south."
+    }
+   ]
+  },
+  {
+   "id": "wild-nimrodel-falls",
+   "name": "The Falls of Nimrodel",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 6,
+   "coords": [
+    -0.90545,
+    -0.91306
+   ],
+   "positioning": "inferred",
+   "summary": "Clear water falling in a cascade over stones into a pool, where the company paused and Legolas sang of the elf-maid Nimrodel.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ],
+   "position_note": "Snapped onto the base Nimrodel line a quarter of its length from the source; the text gives no distance."
+  },
+  {
+   "id": "wild-nimrodel-crossing",
+   "name": "The crossing of Nimrodel",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 6,
+   "coords": [
+    -0.85966,
+    -0.85379
+   ],
+   "positioning": "inferred",
+   "summary": "The company waded the stream, in which Frodo felt strength and refreshment, and then rested under a tall mallorn on the western bank.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ],
+   "position_note": "Snapped to the lower end of the base Nimrodel near its meeting with the Celebrant."
+  },
+  {
+   "id": "wild-mallorn-flet",
+   "name": "The flet in the mallorn",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -0.85708,
+    -0.84853
+   ],
+   "positioning": "inferred",
+   "summary": "A high platform in a great mallorn where the company slept their first night under the Nimrodel; Haldir of the Galadhrim found them there.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ],
+   "position_note": "Same area as the crossing; position to the west of the stream."
+  },
+  {
+   "id": "wild-silverlode-hythe",
+   "name": "The hythe on the Silverlode",
+   "alt_names": [],
+   "kind": "harbour",
+   "rank": 6,
+   "coords": [
+    -0.20471,
+    -0.79372
+   ],
+   "positioning": "inferred",
+   "summary": "The landing of the Galadhrim near where the Silverlode meets the Great River; the Company took boats here and set out south.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ],
+   "position_note": "Snapped from the end of the base Celebrant line onto the Anduin."
+  },
+  {
+   "id": "wild-naith",
+   "name": "The Naith of Lórien (Egladil)",
+   "alt_names": [],
+   "kind": "region",
+   "rank": 5,
+   "coords": [
+    -0.24,
+    -0.75
+   ],
+   "positioning": "text-derived",
+   "summary": "The tongue of land between the Silverlode and the Great River, the angle where the Galadhrim kept watch.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.8 Farewell to Lórien"
+    }
+   ],
+   "position_note": "Lies between the Celebrant and Anduin near their meeting, south of Caras Galadhon."
+  },
+  {
+   "id": "wild-caras-gate",
+   "name": "The gate of Caras Galadhon",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 6,
+   "coords": [
+    -0.276,
+    -0.71264
+   ],
+   "positioning": "inferred",
+   "summary": "A gap in the green wall on the south side of the City of the Trees, where the white road led in through shining lamps.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ],
+   "position_note": "The text puts the gate on the southern side; placed on the wall about 1.1 mi south of the city point."
+  },
+  {
+   "id": "wild-caras-mallorn",
+   "name": "The great mallorn of Celeborn and Galadriel",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -0.276,
+    -0.70169
+   ],
+   "positioning": "inferred",
+   "summary": "The tallest tree, with a flet reached by a long ladder, where the Lord and the Lady lived.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ],
+   "position_note": "Placed at the centre of the city."
+  },
+  {
+   "id": "wild-galadriels-mirror",
+   "name": "Galadriel's Mirror (Dell)",
+   "alt_names": [],
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    -0.27688,
+    -0.70826
+   ],
+   "positioning": "inferred",
+   "summary": "A garden hollow under the hill where Galadriel showed Frodo and Sam visions in a basin of water.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ],
+   "position_note": "Described as at the bottom of a stair below the city; placed south of centre."
+  },
+  {
+   "id": "wild-brown-lands",
+   "name": "Brown Lands",
+   "alt_names": [],
+   "kind": "region",
+   "rank": 4,
+   "coords": [
+    0.11531,
+    -1.21854
+   ],
+   "positioning": "inferred",
+   "summary": "The dismal, treeless lands on the east side of the river south of Lórien, where the company passed after leaving the Galadhrim.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ],
+   "position_note": "About 85 map-mi down the river from the Silverlode, on the east bank."
+  },
+  {
+   "id": "wild-sarn-gebir",
+   "name": "Sarn Gebir",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 5,
+   "coords": [
+    0.72949,
+    -1.70636
+   ],
+   "positioning": "inferred",
+   "summary": "The rapids north of the Emyn Muil where the Great River breaks among jagged rocks and the boats must be portaged.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ],
+   "position_note": "Base data puts Sarn Gebir 3 mi from the Argonath, but the text has two days of travel between them; placed about 60 mi up the river from the Argonath.",
+   "events": [
+    {
+     "date": "TA 3019 Feb 23",
+     "text": "The boats are attacked at night near Sarn Gebir."
+    }
+   ]
+  },
+  {
+   "id": "wild-argonath",
+   "name": "Argonath",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 4,
+   "coords": [
+    0.71696,
+    -2.12548
+   ],
+   "positioning": "canon-map",
+   "summary": "Two huge statues of Isildur and Anárion with raised hands guard the northern entrance to Nen Hithoel.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth"
+    }
+   ],
+   "events": [
+    {
+     "date": "TA 3019 Feb 25",
+     "text": "The company passes the Argonath and camps at Parth Galen."
+    }
+   ]
+  },
+  {
+   "id": "wild-amon-hen",
+   "name": "Amon Hen",
+   "alt_names": [],
+   "kind": "hill",
+   "rank": 5,
+   "coords": [
+    0.614,
+    -2.192
+   ],
+   "positioning": "text-derived",
+   "summary": "The Hill of Sight on the west of Nen Hithoel, with a high seat on its crown from which Frodo saw far across the lands.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ],
+   "position_note": "West shore of the base Nen Hithoel polygon."
+  },
+  {
+   "id": "wild-seat-of-seeing",
+   "name": "Seat of Seeing",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    0.605,
+    -2.198
+   ],
+   "positioning": "inferred",
+   "summary": "A great stone seat on the summit of Amon Hen, set on four pillars, with a stair of stone leading up.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ],
+   "position_note": "Near the crown of the hill; position within the hill is not drawn."
+  },
+  {
+   "id": "wild-amon-lhaw",
+   "name": "Amon Lhaw",
+   "alt_names": [],
+   "kind": "hill",
+   "rank": 5,
+   "coords": [
+    0.779,
+    -2.223
+   ],
+   "positioning": "text-derived",
+   "summary": "The Hill of Hearing on the east side of Nen Hithoel, facing Amon Hen across the lake.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ],
+   "position_note": "East shore of the base Nen Hithoel polygon."
+  },
+  {
+   "id": "wild-parth-galen",
+   "name": "Parth Galen",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 5,
+   "coords": [
+    0.632,
+    -2.258
+   ],
+   "positioning": "inferred",
+   "summary": "A green lawn with trees sloping to the water at the foot of Amon Hen, where the Fellowship camped and broke up.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    },
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ],
+   "position_note": "The text puts it at the lake's western shore close to Rauros and the portage way.",
+   "events": [
+    {
+     "date": "TA 3019 Feb 26",
+     "text": "Boromir is slain; the Fellowship breaks."
+    }
+   ]
+  },
+  {
+   "id": "wild-rauros",
+   "name": "Rauros",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 4,
+   "coords": [
+    0.67,
+    -2.2954
+   ],
+   "positioning": "canon-map",
+   "summary": "The great falls of the Anduin at the southern end of Nen Hithoel; the portage way avoided them.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth"
+    }
+   ]
+  },
+  {
+   "id": "wild-redhorn-gate",
+   "name": "Redhorn Gate",
+   "alt_names": [],
+   "kind": "pass",
+   "rank": 5,
+   "coords": [
+    -1.09781,
+    -0.54863
+   ],
+   "positioning": "inferred",
+   "summary": "The pass beneath Caradhras that the company tried to cross, but snow and the mountain's malice drove them back.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ],
+   "position_note": "The Gate lies by the Red Peak on the road to the Dimrill Stair; placed 5.5 mi east of the base Caradhras point.",
+   "events": [
+    {
+     "date": "TA 3019 mid-January",
+     "text": "The company is turned back by snow on Caradhras."
+    }
+   ]
+  },
+  {
+   "id": "wild-caradhras-shelf",
+   "name": "Caradhras shelf",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.15914,
+    -0.55914
+   ],
+   "positioning": "inferred",
+   "summary": "A flat ledge on the mountain-side where the company halted in deep snow before turning back.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ],
+   "position_note": "Part-way up the western approach; text gives no distance."
+  },
+  {
+   "id": "wild-doors-of-durin",
+   "name": "Doors of Durin (West-gate of Moria)",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    -1.3742,
+    -0.7095
+   ],
+   "positioning": "canon-map",
+   "summary": "The hidden West-gate of Moria, revealed in starlight by the moon-silver of the ithildin; Gandalf spoke 'mellon' to open them.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    },
+    {
+     "work": "Maps",
+     "ref": "Map of Middle-earth"
+    }
+   ]
+  },
+  {
+   "id": "wild-moria-lake",
+   "name": "The dammed lake before the doors",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 6,
+   "coords": [
+    -1.37683,
+    -0.71038
+   ],
+   "positioning": "inferred",
+   "summary": "The Sirannon's waters had been held back into a dark lake that lies against the cliff, in which the Watcher in the Water lived.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ],
+   "position_note": "West of the doors, as the base Lake of Moria polygon is."
+  },
+  {
+   "id": "wild-holly-trees",
+   "name": "Holly trees at the doors",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -1.38296,
+    -0.70862
+   ],
+   "positioning": "inferred",
+   "summary": "Holly trees grew on the shore, rooted remnants of the old gateway of Hollin and the Elves.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ],
+   "position_note": "West of the lake; text gives no exact spot."
+  },
+  {
+   "id": "wild-stair-falls",
+   "name": "Stair Falls",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 7,
+   "coords": [
+    -1.38209,
+    -0.713
+   ],
+   "positioning": "inferred",
+   "summary": "The Sirannon dropped from the lake in a series of steps, down which the dwarves' road once ran beside it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ],
+   "position_note": "South-west of the lake in the Gate-stream."
+  },
+  {
+   "id": "wild-moria-twenty-first-hall",
+   "name": "The Twenty-first Hall",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.17004,
+    -0.67128
+   ],
+   "positioning": "inferred",
+   "summary": "A great chamber on the seventh level where Gandalf, after days in the dark, found his bearings.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    },
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ],
+   "position_note": "Position along the 40-mile path through Moria is inferred; no map shows interior positions."
+  },
+  {
+   "id": "wild-chamber-mazarbul",
+   "name": "Chamber of Mazarbul",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -1.15148,
+    -0.6678
+   ],
+   "positioning": "inferred",
+   "summary": "The chamber of records near the Twenty-first Hall where Balin's tomb stood and the Book of Mazarbul was found.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ],
+   "position_note": "Close to the Twenty-first Hall and the stairs on the way east.",
+   "events": [
+    {
+     "date": "TA 3019 Jan 15",
+     "text": "The company is attacked by orcs and a troll in the chamber."
+    }
+   ]
+  },
+  {
+   "id": "wild-khazad-dum-bridge",
+   "name": "Bridge of Khazad-dûm",
+   "alt_names": [],
+   "kind": "bridge",
+   "rank": 5,
+   "coords": [
+    -1.01785,
+    -0.64278
+   ],
+   "positioning": "inferred",
+   "summary": "A narrow, rail-less stone bridge over a deep chasm which Gandalf held against the Balrog while the others escaped; he fell with it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ],
+   "position_note": "Near the east end, shortly before the Great Gates; placed about 1.6 mi west of them.",
+   "events": [
+    {
+     "date": "TA 3019 Jan 15",
+     "text": "Gandalf falls from the Bridge of Khazad-dûm."
+    }
+   ]
+  },
+  {
+   "id": "wild-moria-great-gates",
+   "name": "Great Gates (East-gate)",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 5,
+   "coords": [
+    -1.003,
+    -0.64
+   ],
+   "positioning": "inferred",
+   "summary": "The mighty eastern doors of Moria, broken open, from which the Silverlode runs out down Dimrill Dale.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.5 The Bridge of Khazad-dûm"
+    }
+   ],
+   "position_note": "At the head of Dimrill Dale near the Mirrormere; the 40-mile length of Moria matches the span to the West-gate."
+  },
+  {
+   "id": "wild-dimrill-stair-foot",
+   "name": "Foot of the Dimrill Stair",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 6,
+   "coords": [
+    -0.99825,
+    -0.59875
+   ],
+   "positioning": "inferred",
+   "summary": "The company's route from the dale leading up the steep side of the mountains to the pass.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    }
+   ],
+   "position_note": "Placed beside the base Dimrill Stair point."
+  },
+  {
+   "id": "wild-durins-stone",
+   "name": "Durin's Stone",
+   "alt_names": [],
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    -0.985,
+    -0.64912
+   ],
+   "positioning": "inferred",
+   "summary": "A pillar-stone near the shore of the Mirrormere where Durin looked in the water and saw a crown of stars.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    },
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ],
+   "position_note": "Close to the lake; Gimli described it standing near the water's edge."
+  },
+  {
+   "id": "wild-silverlode-springs",
+   "name": "Springs of the Silverlode (Kibil-nâla)",
+   "alt_names": [],
+   "kind": "spring",
+   "rank": 6,
+   "coords": [
+    -0.95163,
+    -0.6835
+   ],
+   "positioning": "inferred",
+   "summary": "The Silverlode rises from the Mirrormere and runs out down the east of the dale.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    },
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ],
+   "position_note": "Starts at the lake outlet on the south; flows to the base Celebrant."
+  },
+  {
+   "id": "wild-beorns-bee-pastures",
+   "name": "Beorn's bee-pastures",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    0.44188,
+    0.81667
+   ],
+   "positioning": "inferred",
+   "summary": "Wide clover fields with great bees beside Beorn's house, tended for honey; the dwarves were first brought there by Gandalf's tale.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    }
+   ],
+   "position_note": "Near Beorn's house; no distance stated."
+  },
+  {
+   "id": "wild-elves-feast-glade",
+   "name": "Wood-elves' feasting glade",
+   "alt_names": [],
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    1.04294,
+    0.75972
+   ],
+   "positioning": "inferred",
+   "summary": "A glade in Mirkwood where the dwarves saw the wood-elves feasting by firelight; the lights vanished when they approached.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    }
+   ],
+   "position_note": "Off the Elf-path between the Forest Gate and the Enchanted River; placed about 28 mi east of the Gate, as the text gives no distance."
+  },
+  {
+   "id": "wild-smaugs-fall",
+   "name": "Where Smaug fell",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    2.44299,
+    1.15825
+   ],
+   "positioning": "inferred",
+   "summary": "Bard's black arrow struck the dragon in the hollow of his breast as he flew over Lake-town and he fell into the Long Lake, wrecking the town.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "14 Fire and Water"
+    }
+   ],
+   "position_note": "Over the water beside Lake-town; the text places him falling above the town.",
+   "events": [
+    {
+     "date": "TA 2941",
+     "text": "Smaug is slain by Bard and Lake-town is destroyed."
+    }
+   ]
+  },
+  {
+   "id": "wild-boromirs-last-stand",
+   "name": "Where Boromir fell",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    0.62149,
+    -2.24048
+   ],
+   "positioning": "inferred",
+   "summary": "Boromir was slain defending Merry and Pippin from Uruk-hai in the woods beneath Amon Hen, where Aragorn found him; he was laid in a boat and sent over Rauros.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.1 The Departure of Boromir"
+    },
+    {
+     "work": "FR",
+     "ref": "II.10 The Breaking of the Fellowship"
+    }
+   ],
+   "position_note": "In the woods on the slope west of Parth Galen toward Amon Hen; no distance in text.",
+   "events": [
+    {
+     "date": "TA 3019 Feb 26",
+     "text": "Boromir dies in the woods below Amon Hen."
+    }
+   ]
+  },
+  {
+   "id": "wild-smaugs-lair",
+   "name": "Smaug's lair under the Mountain",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 6,
+   "coords": [
+    2.31202,
+    1.61605
+   ],
+   "positioning": "inferred",
+   "summary": "Deep inside Erebor, Bilbo crept down the long tunnel from the hidden door to the great hall where the dragon lay upon the heaped treasure.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "12 Inside Information"
+    }
+   ],
+   "position_note": "Roughly between the front gate and the hidden door; the text gives no distances."
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-elf-path",
+     "name": "The Elf-path",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "The enchanted Elf-path through Mirkwood from the Forest Gate to the black river; the company strayed from it beyond the river.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "8 Flies and Spiders"
+      }
+     ],
+     "place_id": "wild-forest-gate"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.79761,
+       0.76848
+      ],
+      [
+       0.90276,
+       0.7641
+      ],
+      [
+       1.65506,
+       0.77154
+      ],
+      [
+       1.72515,
+       0.77592
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-erebor-spur-east",
+     "name": "East spur of Erebor",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "One of the two long spurs on the south side of the mountain that embrace Dale.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "11 On the Doorstep"
+      },
+      {
+       "work": "Maps",
+       "ref": "Thror's Map"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.3335,
+       1.6575
+      ],
+      [
+       2.36067,
+       1.62157
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-erebor-spur-west",
+     "name": "West spur of Erebor",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "The western long spur, with the little bay that holds the hidden door.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "11 On the Doorstep"
+      },
+      {
+       "work": "Maps",
+       "ref": "Thror's Map"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.32474,
+       1.6575
+      ],
+      [
+       2.29495,
+       1.63033
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-lake-town-outline",
+     "name": "Lake-town",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Footprint of the town on piles in the Long Lake; size is an estimate.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "10 A Warm Welcome"
+      }
+     ],
+     "place_id": "wild-lake-town-market"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        2.4465,
+        1.16263
+       ],
+       [
+        2.4535,
+        1.16263
+       ],
+       [
+        2.4535,
+        1.15737
+       ],
+       [
+        2.4465,
+        1.15737
+       ],
+       [
+        2.4465,
+        1.16263
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-lake-town-bridge",
+     "name": "Bridge of Esgaroth",
+     "kind": "bridge",
+     "positioning": "inferred",
+     "note": "The long bridge between the town and the shore.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "10 A Warm Welcome"
+      }
+     ],
+     "place_id": "wild-lake-town-bridge"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.4465,
+       1.16088
+      ],
+      [
+       2.42897,
+       1.16175
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-caras-wall",
+     "name": "Green wall of Caras Galadhon",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "The city is encircled by a wall of earth with a green rampart; the radius is an estimate.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
+      }
+     ],
+     "place_id": "wild-caras-gate"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.26636,
+        -0.703
+       ],
+       [
+        -0.26694,
+        -0.6997
+       ],
+       [
+        -0.26862,
+        -0.6968
+       ],
+       [
+        -0.27118,
+        -0.69465
+       ],
+       [
+        -0.27433,
+        -0.69351
+       ],
+       [
+        -0.27767,
+        -0.69351
+       ],
+       [
+        -0.28082,
+        -0.69465
+       ],
+       [
+        -0.28338,
+        -0.6968
+       ],
+       [
+        -0.28506,
+        -0.6997
+       ],
+       [
+        -0.28564,
+        -0.703
+       ],
+       [
+        -0.28506,
+        -0.7063
+       ],
+       [
+        -0.28338,
+        -0.7092
+       ],
+       [
+        -0.28082,
+        -0.71135
+       ],
+       [
+        -0.27767,
+        -0.71249
+       ],
+       [
+        -0.27433,
+        -0.71249
+       ],
+       [
+        -0.27118,
+        -0.71135
+       ],
+       [
+        -0.26862,
+        -0.7092
+       ],
+       [
+        -0.26694,
+        -0.7063
+       ],
+       [
+        -0.26636,
+        -0.703
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-caras-fosse",
+     "name": "Fosse of Caras Galadhon",
+     "kind": "dike",
+     "positioning": "inferred",
+     "note": "A deep ditch around the city wall, crossed at the gate.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
+      }
+     ],
+     "place_id": "wild-caras-gate"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -0.26505,
+        -0.703
+       ],
+       [
+        -0.26571,
+        -0.69925
+       ],
+       [
+        -0.26761,
+        -0.69596
+       ],
+       [
+        -0.27052,
+        -0.69352
+       ],
+       [
+        -0.2741,
+        -0.69221
+       ],
+       [
+        -0.2779,
+        -0.69221
+       ],
+       [
+        -0.28148,
+        -0.69352
+       ],
+       [
+        -0.28439,
+        -0.69596
+       ],
+       [
+        -0.28629,
+        -0.69925
+       ],
+       [
+        -0.28695,
+        -0.703
+       ],
+       [
+        -0.28629,
+        -0.70675
+       ],
+       [
+        -0.28439,
+        -0.71004
+       ],
+       [
+        -0.28148,
+        -0.71248
+       ],
+       [
+        -0.2779,
+        -0.71379
+       ],
+       [
+        -0.2741,
+        -0.71379
+       ],
+       [
+        -0.27052,
+        -0.71248
+       ],
+       [
+        -0.26761,
+        -0.71004
+       ],
+       [
+        -0.26571,
+        -0.70675
+       ],
+       [
+        -0.26505,
+        -0.703
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-sarn-gebir-rapids",
+     "name": "Sarn Gebir rapids",
+     "kind": "river",
+     "positioning": "inferred",
+     "note": "Reef-bound rapids in the river where the boats were attacked at night by orcs and had to be carried.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      }
+     ],
+     "place_id": "wild-sarn-gebir"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.72949,
+       -1.70636
+      ],
+      [
+       0.7365,
+       -1.71338
+      ],
+      [
+       0.7383,
+       -1.71338
+      ],
+      [
+       0.7401,
+       -1.71517
+      ],
+      [
+       0.75267,
+       -1.71517
+      ],
+      [
+       0.75447,
+       -1.71338
+      ],
+      [
+       0.75986,
+       -1.71338
+      ],
+      [
+       0.77243,
+       -1.72595
+      ],
+      [
+       0.77243,
+       -1.73134
+      ],
+      [
+       0.77423,
+       -1.73314
+      ],
+      [
+       0.77423,
+       -1.74391
+      ],
+      [
+       0.77782,
+       -1.74751
+      ],
+      [
+       0.77782,
+       -1.7511
+      ],
+      [
+       0.77962,
+       -1.7529
+      ],
+      [
+       0.77962,
+       -1.76008
+      ],
+      [
+       0.77782,
+       -1.76188
+      ],
+      [
+       0.77782,
+       -1.77805
+      ],
+      [
+       0.77603,
+       -1.77984
+      ],
+      [
+       0.77603,
+       -1.78523
+      ],
+      [
+       0.77423,
+       -1.78703
+      ],
+      [
+       0.77423,
+       -1.80859
+      ],
+      [
+       0.77603,
+       -1.81038
+      ],
+      [
+       0.77603,
+       -1.81218
+      ],
+      [
+       0.77782,
+       -1.81398
+      ],
+      [
+       0.77782,
+       -1.81577
+      ],
+      [
+       0.77962,
+       -1.81757
+      ],
+      [
+       0.77962,
+       -1.82116
+      ],
+      [
+       0.79579,
+       -1.83733
+      ],
+      [
+       0.79579,
+       -1.83913
+      ],
+      [
+       0.80118,
+       -1.84452
+      ],
+      [
+       0.80118,
+       -1.86787
+      ],
+      [
+       0.79938,
+       -1.86967
+      ],
+      [
+       0.79938,
+       -1.87685
+      ],
+      [
+       0.79758,
+       -1.87865
+      ],
+      [
+       0.79758,
+       -1.88404
+      ],
+      [
+       0.79579,
+       -1.88584
+      ],
+      [
+       0.79579,
+       -1.89122
+      ],
+      [
+       0.79399,
+       -1.89302
+      ],
+      [
+       0.79399,
+       -1.89841
+      ],
+      [
+       0.79219,
+       -1.90021
+      ],
+      [
+       0.79219,
+       -1.9038
+      ],
+      [
+       0.79399,
+       -1.9056
+      ],
+      [
+       0.79399,
+       -1.90739
+      ],
+      [
+       0.79579,
+       -1.90919
+      ],
+      [
+       0.79579,
+       -1.91099
+      ],
+      [
+       0.80477,
+       -1.91997
+      ],
+      [
+       0.80477,
+       -1.92176
+      ],
+      [
+       0.81016,
+       -1.92715
+      ],
+      [
+       0.81016,
+       -1.93254
+      ],
+      [
+       0.80836,
+       -1.93434
+      ],
+      [
+       0.80838,
+       -1.94202
+      ],
+      [
+       0.80824,
+       -1.94302
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-sarn-gebir-portage",
+     "name": "Portage path at Sarn Gebir",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Path along the west bank by which the company carried the boats around the rapids.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      }
+     ],
+     "place_id": "wild-sarn-gebir"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.72423,
+       -1.70636
+      ],
+      [
+       0.73124,
+       -1.71338
+      ],
+      [
+       0.73304,
+       -1.71338
+      ],
+      [
+       0.73484,
+       -1.71517
+      ],
+      [
+       0.74741,
+       -1.71517
+      ],
+      [
+       0.74921,
+       -1.71338
+      ],
+      [
+       0.7546,
+       -1.71338
+      ],
+      [
+       0.76717,
+       -1.72595
+      ],
+      [
+       0.76717,
+       -1.73134
+      ],
+      [
+       0.76897,
+       -1.73314
+      ],
+      [
+       0.76897,
+       -1.74391
+      ],
+      [
+       0.77256,
+       -1.74751
+      ],
+      [
+       0.77256,
+       -1.7511
+      ],
+      [
+       0.77436,
+       -1.7529
+      ],
+      [
+       0.77436,
+       -1.76008
+      ],
+      [
+       0.77256,
+       -1.76188
+      ],
+      [
+       0.77256,
+       -1.77805
+      ],
+      [
+       0.77077,
+       -1.77984
+      ],
+      [
+       0.77077,
+       -1.78523
+      ],
+      [
+       0.76897,
+       -1.78703
+      ],
+      [
+       0.76897,
+       -1.80859
+      ],
+      [
+       0.77077,
+       -1.81038
+      ],
+      [
+       0.77077,
+       -1.81218
+      ],
+      [
+       0.77256,
+       -1.81398
+      ],
+      [
+       0.77256,
+       -1.81577
+      ],
+      [
+       0.77436,
+       -1.81757
+      ],
+      [
+       0.77436,
+       -1.82116
+      ],
+      [
+       0.79053,
+       -1.83733
+      ],
+      [
+       0.79053,
+       -1.83913
+      ],
+      [
+       0.79592,
+       -1.84452
+      ],
+      [
+       0.79592,
+       -1.86787
+      ],
+      [
+       0.79412,
+       -1.86967
+      ],
+      [
+       0.79412,
+       -1.87685
+      ],
+      [
+       0.79232,
+       -1.87865
+      ],
+      [
+       0.79232,
+       -1.88404
+      ],
+      [
+       0.79053,
+       -1.88584
+      ],
+      [
+       0.79053,
+       -1.89122
+      ],
+      [
+       0.78873,
+       -1.89302
+      ],
+      [
+       0.78873,
+       -1.89841
+      ],
+      [
+       0.78693,
+       -1.90021
+      ],
+      [
+       0.78693,
+       -1.9038
+      ],
+      [
+       0.78873,
+       -1.9056
+      ],
+      [
+       0.78873,
+       -1.90739
+      ],
+      [
+       0.79053,
+       -1.90919
+      ],
+      [
+       0.79053,
+       -1.91099
+      ],
+      [
+       0.79951,
+       -1.91997
+      ],
+      [
+       0.79951,
+       -1.92176
+      ],
+      [
+       0.8049,
+       -1.92715
+      ],
+      [
+       0.8049,
+       -1.93254
+      ],
+      [
+       0.8031,
+       -1.93434
+      ],
+      [
+       0.80312,
+       -1.94202
+      ],
+      [
+       0.80298,
+       -1.94302
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-rauros-portage",
+     "name": "Rauros portage way",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "A track along the west shore past the falls, intended for the boats of the company.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      }
+     ],
+     "place_id": "wild-parth-galen"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.632,
+       -2.258
+      ],
+      [
+       0.628,
+       -2.285
+      ],
+      [
+       0.64,
+       -2.33
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-amon-hen-stair",
+     "name": "Stair of Amon Hen",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Steps of stone leading up the hill to the Seat of Seeing.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.10 The Breaking of the Fellowship"
+      }
+     ],
+     "place_id": "wild-seat-of-seeing"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       0.619,
+       -2.215
+      ],
+      [
+       0.607,
+       -2.2
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-redhorn-track",
+     "name": "Redhorn pass track",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Line of the path the company took up and over the Redhorn Gate toward the Stair.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.3 The Ring Goes South"
+      }
+     ],
+     "place_id": "wild-redhorn-gate"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.21609,
+       -0.55651
+      ],
+      [
+       -1.15914,
+       -0.55914
+      ],
+      [
+       -1.14074,
+       -0.55301
+      ],
+      [
+       -1.09781,
+       -0.54863
+      ],
+      [
+       -1.0,
+       -0.597
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-moria-halls-line",
+     "name": "Path through Moria",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "Straight-line schematic of the dwarf-road through Moria between the West-gate and the Great Gates; the route is not drawn on any map.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.4 A Journey in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.3742,
+       -0.7095
+      ],
+      [
+       -1.26284,
+       -0.68865
+      ],
+      [
+       -1.17004,
+       -0.67128
+      ],
+      [
+       -1.0958,
+       -0.65738
+      ],
+      [
+       -1.01785,
+       -0.64278
+      ],
+      [
+       -1.003,
+       -0.64
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-khazad-dum-bridge-line",
+     "name": "Bridge of Khazad-dûm",
+     "kind": "bridge",
+     "positioning": "inferred",
+     "note": "The span, seen at map scale.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.5 The Bridge of Khazad-dûm"
+      }
+     ],
+     "place_id": "wild-khazad-dum-bridge"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.01829,
+       -0.64278
+      ],
+      [
+       -1.01741,
+       -0.64278
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-kibil-nala",
+     "name": "Kibil-nâla",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The stream that carries water from the springs to the Celebrant.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "II.6 Lothlórien"
+      }
+     ],
+     "place_id": "wild-silverlode-springs"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -0.95163,
+       -0.6835
+      ],
+      [
+       -0.88,
+       -0.769
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "wild-hidden-tunnel",
+     "name": "Tunnel from the hidden door",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "Schematic line of the passage Bilbo followed down into the hall; the real course is not given.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "12 Inside Information"
+      }
+     ],
+     "place_id": "wild-smaugs-lair"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.27743,
+       1.66976
+      ],
+      [
+       2.28619,
+       1.66626
+      ],
+      [
+       2.31202,
+       1.61605
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}

@@ -1,0 +1,138 @@
+import json
+import sys
+from pathlib import Path
+
+from shapely.geometry import shape, Point
+
+sys.path.insert(0, str(Path(__file__).parent))
+from geo import miles
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "web" / "data"
+WORKS = {"H", "FR", "TT", "RK", "App", "UT", "Silm", "Letters", "Maps"}
+PLACE_KINDS = {"city", "town", "village", "hamlet", "house", "inn", "farm", "mill", "fortress", "tower", "gate", "ruin",
+               "beacon", "tomb", "bridge", "ford", "ferry", "pass", "stair", "cave", "mine", "peak", "hill", "rock",
+               "falls", "spring", "pool", "lake", "island", "wood", "glade", "field", "marsh", "valley", "camp",
+               "battlefield", "landmark", "region", "stone", "tree", "harbour", "hall", "well"}
+FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dike", "building", "river", "stream",
+                 "bridge", "ford", "field", "wood", "marsh", "lake", "pool", "cliff", "cave", "ruin", "area", "garden",
+                 "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower"}
+POSITIONING = {"canon-map", "text-derived", "inferred"}
+ROUTE_KEYS = {"id", "name", "travellers", "color", "summary", "sources", "legs"}
+
+
+def err(errors, where, msg):
+    errors.append(f"{where}: {msg}")
+
+
+def check_sources(errors, where, sources):
+    if not isinstance(sources, list) or not sources:
+        err(errors, where, "needs at least one source")
+        return
+    for s in sources:
+        if s.get("work") not in WORKS:
+            err(errors, where, f"unknown work {s.get('work')!r}; use one of {sorted(WORKS)}")
+        if not s.get("ref"):
+            err(errors, where, "source needs a ref (book.chapter and chapter title)")
+
+
+def check_text(errors, where, obj):
+    q = obj.get("quote")
+    if q and len(q.split()) > 30:
+        err(errors, where, f"quote is {len(q.split())} words; keep quotes to 30 words or fewer")
+    for key in ("summary", "details"):
+        if key in obj and not isinstance(obj[key], str):
+            err(errors, where, f"{key} must be a string")
+
+
+def load_land():
+    feats = json.load(open(DATA / "land.geojson"))["features"]
+    return [shape(f["geometry"]) for f in feats]
+
+
+def on_land(land, lonlat):
+    p = Point(lonlat)
+    return any(g.contains(p) or g.distance(p) < 0.01 for g in land)
+
+
+def validate_file(path, land, all_ids):
+    errors, warnings = [], []
+    doc = json.load(open(path))
+    for i, p in enumerate(doc.get("places", [])):
+        where = f"{path.name} place[{i}] {p.get('id')}"
+        for key in ("id", "name", "kind", "rank", "coords", "positioning", "summary", "sources"):
+            if key not in p:
+                err(errors, where, f"missing {key}")
+        if p.get("kind") not in PLACE_KINDS:
+            err(errors, where, f"kind {p.get('kind')!r} not in {sorted(PLACE_KINDS)}")
+        if p.get("positioning") not in POSITIONING:
+            err(errors, where, f"positioning must be one of {sorted(POSITIONING)}")
+        if p.get("positioning") != "canon-map" and not p.get("position_note"):
+            err(errors, where, "non canon-map positions need a position_note explaining the derivation")
+        if not isinstance(p.get("rank"), int) or not 1 <= p.get("rank", 0) <= 8:
+            err(errors, where, "rank must be an int 1..8")
+        c = p.get("coords")
+        if not (isinstance(c, list) and len(c) == 2 and all(isinstance(v, (int, float)) for v in c)):
+            err(errors, where, "coords must be [lon, lat]")
+        elif p.get("kind") not in {"island", "lake", "pool", "harbour"} and not on_land(land, c):
+            warnings.append(f"{where}: coords {c} are not on land")
+        if p.get("id") in all_ids:
+            err(errors, where, f"duplicate id {p.get('id')} (also in {all_ids[p.get('id')]})")
+        all_ids[p.get("id")] = path.name
+        check_sources(errors, where, p.get("sources"))
+        check_text(errors, where, p)
+    fc = doc.get("features", {"type": "FeatureCollection", "features": []})
+    for i, f in enumerate(fc.get("features", [])):
+        pr = f.get("properties", {})
+        where = f"{path.name} feature[{i}] {pr.get('id') or pr.get('name')}"
+        try:
+            g = shape(f["geometry"])
+            if not g.is_valid:
+                err(errors, where, "invalid geometry")
+        except Exception as e:
+            err(errors, where, f"bad geometry: {e}")
+        if pr.get("kind") not in FEATURE_KINDS:
+            err(errors, where, f"kind {pr.get('kind')!r} not in {sorted(FEATURE_KINDS)}")
+        if pr.get("positioning") not in POSITIONING:
+            err(errors, where, f"positioning must be one of {sorted(POSITIONING)}")
+        check_sources(errors, where, pr.get("sources"))
+    for i, r in enumerate(doc.get("routes", [])):
+        where = f"{path.name} route[{i}] {r.get('id')}"
+        missing = ROUTE_KEYS - set(r)
+        if missing:
+            err(errors, where, f"missing {sorted(missing)}")
+        check_sources(errors, where, r.get("sources"))
+        for j, leg in enumerate(r.get("legs", [])):
+            lw = f"{where} leg[{j}]"
+            for key in ("date", "to", "path", "summary"):
+                if key not in leg:
+                    err(errors, lw, f"missing {key}")
+            pts = leg.get("path", [])
+            if len(pts) < 2:
+                err(errors, lw, "path needs at least 2 [lon, lat] points")
+            else:
+                d = sum(miles(pts[k], pts[k + 1]) for k in range(len(pts) - 1))
+                if d > 600:
+                    warnings.append(f"{lw}: leg is {d:.0f} miles; split long legs by day or stage")
+    return errors, warnings
+
+
+def main():
+    files = [Path(a) for a in sys.argv[1:]] or sorted((DATA / "gazetteer").glob("*.json"))
+    land = load_land()
+    ids = {}
+    total_e = 0
+    for f in files:
+        e, w = validate_file(f, land, ids)
+        total_e += len(e)
+        doc = json.load(open(f))
+        print(f"{f.name}: {len(doc.get('places', []))} places, "
+              f"{len(doc.get('features', {}).get('features', []))} features, {len(doc.get('routes', []))} routes, "
+              f"{len(e)} errors, {len(w)} warnings")
+        for line in e + w:
+            print("  " + line)
+    sys.exit(1 if total_e else 0)
+
+
+if __name__ == "__main__":
+    main()
