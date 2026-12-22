@@ -143,7 +143,7 @@
     }
    ],
    "position_note": "Text puts the hills in front of the Gate on the western approach, within sight of the Gate; 2.2 mi west is a judgment call.",
-   "details": "Aragorn arrayed the army on two hills of the desolation, approaching from the north-west, even as Frodo had done. A mire like a moat lay before them. Gandalf and the captains went forward from them to meet the Mouth of Sauron. Appendix B calls them the slag-hills."
+   "details": "Aragorn arrayed the army on two hills of the desolation, approaching from the north-west, even as Frodo had done. A mire like a moat lay before them. Gandalf and the captains went forward from them to meet the Mouth of Sauron. Appendix B calls them the slag-hills. The hills were \"of blasted stone and earth that orcs had piled in years of labour\"; the banner of the Tree and Stars stood on one, and on the other, \"hard by\", the banners of Rohan and Dol Amroth."
   },
   {
    "id": "mordor-morannon-battlefield",
@@ -403,7 +403,8 @@
      "ref": "IV.10 The Choices of Master Samwise"
     }
    ],
-   "position_note": "TT IV.10: \"The tunnel was some way behind; the Cleft a couple of hundred yards ahead, or less.\" RK VI.1: the tower's \"topmost horn was now right above him, on the left hand of the Cleft.\" Placed 0.2 mi south-west of the tower; the tunnel exit is 0.1 mi before it."
+   "position_note": "TT IV.10: \"The tunnel was some way behind; the Cleft a couple of hundred yards ahead, or less.\" RK VI.1: the tower's \"topmost horn was now right above him, on the left hand of the Cleft.\" Placed 0.2 mi south-west of the tower; the tunnel exit is 0.1 mi before it.",
+   "details": "Below the Cleft the path runs up a long trough with cliffs on either side, then \"a long flight of broad shallow steps\"; the orc-tower frowns directly above the top of the steps, so that Sam is hidden in its dark shadow before he reaches the Cleft."
   },
   {
    "id": "mordor-torech-ungol",
@@ -462,7 +463,8 @@
      "ref": "VI.1 The Tower of Cirith Ungol"
     }
    ],
-   "position_note": "TT IV.9: the tunnel \"going ever up at the same stiff slope\". Placed midway between the cave mouth and the tunnel exit; length not stated."
+   "position_note": "TT IV.9: the tunnel \"going ever up at the same stiff slope\". Placed midway between the cave mouth and the tunnel exit; length not stated.",
+   "details": "The orcs use it often, \"as the swiftest way from the Dead City over the mountains\", and have delved many byways on either side of it."
   },
   {
    "id": "mordor-cirith-ungol-tower",
@@ -514,7 +516,8 @@
    "position_note": "RK VI.1: \"Its gate, upon the near south-eastern side, opened on a broad road\". Placed 0.25 mi south-east of the tower point, on its south-eastern side facing the road.",
    "alt_names": [
     "Silent Watchers"
-   ]
+   ],
+   "details": "When Frodo and Sam passed through, the will of the Watchers broke, and \"The keystone of the arch crashed almost on their heels, and the wall above crumbled, and fell in ruin\"; a bell clanged and the Watchers wailed (RK VI.1)."
   },
   {
    "id": "mordor-under-gate",
@@ -538,7 +541,7 @@
     }
    ],
    "position_note": "RK VI.1: Sam stands \"in the deep dark outside the under-gate of the orcs' stronghold; its brazen doors were shut\", reached by orc-passages from Shelob's tunnel; the tower's back is to a great cliff on the west. Placed 0.18 mi north-west of the tower, on the mountain side.",
-   "details": "The inner side lies at the end of the long passage from the main door. The orcs went back to it through a side-passage."
+   "details": "The inner side lies at the end of the long passage from the main door. The orcs went back to it through a side-passage. The great double doors are of brazen plates barred with iron on the inside, at the end of a straight incline, and are reached by a winding orc-passage from a stone door in the blocked left opening of the tunnel; the block is \"shaped like a heavy door\", less than twice Sam's height."
   },
   {
    "id": "mordor-frodos-turret",
@@ -961,7 +964,8 @@
    "alt_names": [
     "Núrnen",
     "Sea of Núrnen"
-   ]
+   ],
+   "details": "After his crowning Aragorn released the slaves of Mordor and gave them \"all the lands about Lake Núrnen to be their own\" (RK VI.5)."
   },
   {
    "id": "mordor-cirith-ungol-pass",
@@ -969,8 +973,8 @@
    "kind": "pass",
    "rank": 5,
    "coords": [
-    1.622,
-    -3.23521
+    1.6685,
+    -3.2338
    ],
    "positioning": "inferred",
    "summary": "The high pass above the Stairs, whose name is usually glossed as the Pass of the Spider, closed at its head by the orc tower.",
@@ -988,7 +992,7 @@
     "Pass of the Spider",
     "Spider's Pass"
    ],
-   "position_note": "TT IV.8: the path \"followed its own perilous course at the bottom of a lesser cleft among the higher regions of the Ephel Dúath\". Placed in the lesser cleft between the Winding Stair and the grey wall; the base Cirith Ungol point, at the tower, is replaced."
+   "position_note": "RK VI.1: Sam stands in the cleft where he put on the Ring and looks down on the tower, whose lowest tier is \"two hundred feet below where Sam now stood\", with the narrow upper way running by stair and steep path to the tower-gate; so the Cleft lies a short way west of the tower, on the mountain side, not 6 miles away. Placed 0.8 mi west of the tower and just east of Torech Ungol; the earlier point is superseded."
   },
   {
    "id": "mordor-isenmouthe-gate",
@@ -1015,8 +1019,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    1.69745,
-    -3.22643
+    1.6776,
+    -3.21
    ],
    "positioning": "inferred",
    "summary": "The black trough or great ravine between the Ephel Dúath and the Morgai that the hobbits descended into, sloping up gently northward, with a dry stream-bed along its bottom.",
@@ -1026,7 +1030,7 @@
      "ref": "VI.2 The Land of Shadow"
     }
    ],
-   "position_note": "Text gives no distance; between the outer ridge and the Morgai."
+   "position_note": "RK VI.2: the trough lies below the tower with a dry stream-bed along its bottom; placed on the stream-bed line drawn in text-rk6 (rk6-trough-stream-bed). The text gives no distance."
   },
   {
    "id": "mordor-morgul-road-junction",

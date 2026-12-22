@@ -190,8 +190,8 @@
       "kind": "hill",
       "rank": 6,
       "coords": [
-        -0.83426,
-        -1.82221
+        -0.85912,
+        -1.83547
       ],
       "positioning": "inferred",
       "summary": "The steep end of Treebeard's Hill, a rock-wall with rough steps up to a high shelf facing south and east, where Treebeard met Merry and Pippin and where Gandalf the White met the three Hunters.",
@@ -205,7 +205,7 @@
           "ref": "III.5 The White Rider"
         }
       ],
-      "position_note": "“They came at length to the steep abrupt end of Treebeard’s Hill, and looked up at the rock-wall with its rough steps leading to the high shelf.” (TT III.5 The White Rider). The Hunters entered at the eastern eaves and followed the stream: placed 3 mi inside the base Fangorn edge on the line from the eaves.",
+      "position_note": "TT III.4: from the forest fringe, where the pyre smoke was visible, they had come only “some three or four miles into the forest”; placed 3.5 mi west-north-west of the mouth of the Entwash at the fringe.",
       "events": [
         {
           "date": "TA 3019 Mar 1",
@@ -291,7 +291,7 @@
           "ref": "III.10 The Voice of Saruman"
         }
       ],
-      "details": "The Ring is a wall of living rock like towering cliffs, pierced on the south side by a single great arch and a long tunnel closed at either end by iron doors. Inside lay a great shallow bowl a mile from rim to rim, once green with avenues and fruit groves, which Saruman filled with stone-flagged roads between long lines of pillars of marble, copper and iron joined by heavy chains, houses cut into the inner wall, and shafts under low mounds and domes that led down to smithies and furnaces and breathed vapour from vents at night. In the afternoon before the flood the Ents and Huorns dug pools and dams, gathering the waters of the Isen and every other stream they could find; at about midnight they broke the dams and poured the waters through a gap in the northern wall into the bowl.",
+      "details": "The Ring is a wall of living rock like towering cliffs, pierced on the south side by a single great arch and a long tunnel closed at either end by iron doors. Inside lay a great shallow bowl a mile from rim to rim, once green with avenues and fruit groves, which Saruman filled with stone-flagged roads between long lines of pillars of marble, copper and iron joined by heavy chains, houses cut into the inner wall, and shafts under low mounds and domes that led down to smithies and furnaces and breathed vapour from vents at night. In the afternoon before the flood the Ents and Huorns dug pools and dams, gathering the waters of the Isen and every other stream they could find; at about midnight they broke the dams and poured the waters through a gap in the northern wall into the bowl. After the war Treebeard welcomed the travellers to \"the Treegarth of Orthanc\" (RK VI.6); Orthanc was locked and its keys given to Aragorn, and the valley was left to the Ents.",
       "events": [
         {
           "date": "TA 3019 Mar 2",
@@ -434,7 +434,7 @@
         -1.7657,
         -1.95625
       ],
-      "positioning": "canon-map",
+      "positioning": "text-derived",
       "summary": "The crossings of the River Isen, where three lines of flat stepping-stones and horse fords run from either brink to a bare eyot in the midst, and an ancient highway runs on to Isengard.",
       "sources": [
         {
@@ -465,7 +465,8 @@
           "date": "TA 3019 Mar 2",
           "text": "Second Battle of the Fords of Isen; Erkenbrand is defeated."
         }
-      ]
+      ],
+      "position_note": "TT III.8: Gandalf gives about ten leagues from the Fords to Isengard and five leagues from the coomb to the Fords, 30 and 15 miles; this point fits both and the base-map point does not. A gazetteer name match replaces the base point."
     },
     {
       "id": "rohan-riders-mound",
@@ -632,10 +633,10 @@
       "kind": "fortress",
       "rank": 4,
       "coords": [
-        -1.74597,
-        -2.09224
+        -1.74467,
+        -2.09092
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "The walled fastness with a lofty tower on a spur of rock thrust out from the northern cliff before the mouth of the Deep.",
       "sources": [
         {
@@ -643,7 +644,7 @@
           "ref": "III.7 Helm's Deep"
         }
       ],
-      "position_note": "On a rock spur beside the Deep; offset 0.25 mi along the coomb direction of the base stream."
+      "position_note": "TT III.7 puts the Hornburg on the rock thrust out from the northern cliff at the north end of the Deeping Wall, the Hornrock; moved from the south-west end of the wall to the Hornrock at tt3-hornrock."
     },
     {
       "id": "rohan-helms-gate",
@@ -795,7 +796,8 @@
           "ref": "III.8 The Road to Isengard"
         }
       ],
-      "position_note": "Behind the Deep, deeper in the mountain; distance not stated."
+      "position_note": "Behind the Deep, deeper in the mountain; distance not stated.",
+      "details": "After Théoden's funeral Legolas and Gimli rested two days at Helm's Deep, then Legolas went with Gimli to the Glittering Caves (RK VI.6). Appendix B says Gimli later became Lord of the Glittering Caves and brought south part of the Dwarf-folk of Erebor."
     },
     {
       "id": "rohan-huorn-wood",
@@ -974,7 +976,8 @@
           "ref": "III.6 The King of the Golden Hall"
         }
       ],
-      "position_note": "At the foot of the walled hill beside the road, seven mounds on the left and nine on the right; the grass is white on their western sides."
+      "position_note": "At the foot of the walled hill beside the road, seven mounds on the left and nine on the right; the grass is white on their western sides.",
+      "details": "Théoden was laid in a house of stone with his arms, and over him was raised \"a great mound, covered with green turves of grass and of white evermind\"; with it there were \"eight mounds on the east-side of the Barrowfield\" (RK VI.6)."
     },
     {
       "id": "rohan-snowbourn",
@@ -1210,6 +1213,7 @@
       "id": "rohan-firien-wood",
       "name": "Firien Wood",
       "alt_names": [
+        "Firienwood",
         "Firienholt",
         "Eryn Fuir"
       ],
@@ -1220,11 +1224,15 @@
         -2.841
       ],
       "positioning": "canon-map",
-      "summary": "The great oakwoods that climbed the skirts of the hills under Halifirien, passed by the host on the ride east.",
+      "summary": "The Firienwood: great oakwoods that climbed the skirts of the hills under dark Halifirien, passed by the host on the ride east after the Fenmarch; the riders had the oakwoods on their right and the mists on the marshes to their left.",
       "sources": [
         {
           "work": "RK",
           "ref": "V.3 The Muster of Rohan"
+        },
+        {
+          "work": "RK",
+          "ref": "Index"
         },
         {
           "work": "App",
@@ -1236,44 +1244,8 @@
           "checked": false
         }
       ],
-      "details": "Unfinished Tales names it the Firienholt, and says the Mering Stream, the old boundary between Rohan and Gondor, rose in the dale beneath Halifirien and ran through the wood."
-    },
-    {
-      "id": "rohan-halifirien",
-      "name": "Halifirien",
-      "alt_names": [
-        "Amon Anwar"
-      ],
-      "kind": "peak",
-      "rank": 5,
-      "coords": [
-        0.02434,
-        -2.88265
-      ],
-      "positioning": "canon-map",
-      "summary": "The beacon hill on the borders of Rohan and Gondor.",
-      "sources": [
-        {
-          "work": "RK",
-          "ref": "V.1 Minas Tirith"
-        },
-        {
-          "work": "RK",
-          "ref": "V.3 The Muster of Rohan"
-        },
-        {
-          "work": "UT",
-          "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
-          "checked": false
-        }
-      ],
-      "details": "Unfinished Tales gives the hill an older Gondorian name, Amon Anwar; Halifirien is the Rohirric name and means holy mountain. Elendil's tomb lay on the hill, and there Cirion, Steward of Gondor, and Eorl swore the oath of lasting friendship between Gondor and Rohan after the Field of Celebrant.",
-      "events": [
-        {
-          "date": "TA 2510",
-          "text": "Cirion grants Calenardhon to Eorl and the oath of friendship between Gondor and Rohan is sworn at the tomb of Elendil on Halifirien."
-        }
-      ]
+      "details": "Unfinished Tales names it the Firienholt, and says the Mering Stream, the old boundary between Rohan and Gondor, rose in the dale beneath Halifirien and ran through the wood.",
+      "quote": "great oakwoods climbed on the skirts of the hills under the shades of dark Halifirien"
     },
     {
       "id": "rohan-entwade",
@@ -1563,7 +1535,8 @@
           "work": "TT",
           "ref": "III.8 The Road to Isengard"
         }
-      ]
+      ],
+      "details": "When the travellers returned, \"The pillar was still standing, but the graven hand had been thrown down and broken into small pieces\"; the long forefinger lay in the middle of the road, its red nail darkening to black (TT III.11)."
     },
     {
       "id": "rohan-mering-stream",
@@ -1882,7 +1855,7 @@
           "name": "Orthanc",
           "kind": "building",
           "positioning": "text-derived",
-          "note": "Summit floor five hundred feet above the plain; footprint inferred.",
+          "note": "Summit floor five hundred feet above the plain; footprint inferred. The only entrance is a great door on the eastern side, in the angle of two piers, reached by a flight of twenty-seven broad stairs of the same black stone, with a shuttered window and an iron-barred balcony above it (TT III.10).",
           "sources": [
             {
               "work": "TT",
@@ -2169,7 +2142,7 @@
           "id": "rohan-hornburg-outline",
           "name": "Hornburg",
           "kind": "building",
-          "positioning": "inferred",
+          "positioning": "text-derived",
           "note": "Outline inferred.",
           "sources": [
             {
@@ -2184,48 +2157,48 @@
           "coordinates": [
             [
               [
-                -1.74554,
-                -2.09224
+                -1.74424,
+                -2.09092
               ],
               [
-                -1.74562,
-                -2.09198
+                -1.74432,
+                -2.09066
               ],
               [
-                -1.74584,
-                -2.09182
+                -1.74454,
+                -2.0905
               ],
               [
-                -1.74611,
-                -2.09182
+                -1.74481,
+                -2.0905
               ],
               [
-                -1.74633,
-                -2.09198
+                -1.74503,
+                -2.09066
               ],
               [
-                -1.74641,
-                -2.09224
+                -1.74511,
+                -2.09092
               ],
               [
-                -1.74633,
-                -2.09249
+                -1.74503,
+                -2.09117
               ],
               [
-                -1.74611,
-                -2.09265
+                -1.74481,
+                -2.09133
               ],
               [
-                -1.74584,
-                -2.09265
+                -1.74454,
+                -2.09133
               ],
               [
-                -1.74562,
-                -2.09249
+                -1.74432,
+                -2.09117
               ],
               [
-                -1.74554,
-                -2.09224
+                -1.74424,
+                -2.09092
               ]
             ]
           ]

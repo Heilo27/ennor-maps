@@ -7,8 +7,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    1.12,
-    -2.07
+    1.04,
+    -1.87
    ],
    "positioning": "inferred",
    "position_note": "Tied at the stump nearest the brink at the head of the gully; the existing gazetteer puts the rope cliff at gondor-emyn-muil-cliff, so the stump sits at that point.",
@@ -28,8 +28,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.12018,
-    -2.07
+    1.04018,
+    -1.87
    ],
    "positioning": "inferred",
    "position_note": "The text puts it on the face of the same cliff, somewhere below the brink; placed beside the stump.",
@@ -49,8 +49,8 @@
    "kind": "rock",
    "rank": 8,
    "coords": [
-    1.12053,
-    -2.07018
+    1.04053,
+    -1.87018
    ],
    "positioning": "inferred",
    "position_note": "\"under the lee of a boulder lying not far from the foot of the precipice\"; the cliff is about eighteen fathoms, so a few hundred feet east of the brink.",
@@ -415,7 +415,7 @@
    "positioning": "inferred",
    "position_note": "The fight came down the slope from the road above the glade, with men running down toward the hobbits' bay-trees; the Mûmak crashed through bay-trees and thicket. Placed west of the cutting, between road and lake.",
    "summary": "The wooded slope below the road where the Rangers fell on the Haradrim regiment and Sam saw a Mûmak crash through the trees.",
-   "details": "The man in scarlet fell over the rim of the bank beside the hobbits. The Mûmak bore down on them and veered aside a few yards away.",
+   "details": "The man in scarlet fell over the rim of the bank beside the hobbits. The Mûmak bore down on them and veered aside a few yards away. The same road-cutting was the place where \"a strong force of Orcs and Easterlings\" tried to ambush the army of the West in RK V.10, and the ambush was itself trapped by horsemen who went wide westward.",
    "sources": [
     {
      "work": "TT",
@@ -1007,7 +1007,8 @@
      "work": "TT",
      "ref": "IV.7 Journey to the Cross-roads"
     }
-   ]
+   ],
+   "details": "In the later war the orc-head set upon the carven figure was cast down and broken in pieces, and the old king's head was set back in its place, \"still crowned with white and golden flowers\" (RK V.10)."
   },
   {
    "id": "tt4-statue-seat",
@@ -1803,20 +1804,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.11562,
-       -2.06895
+       1.03562,
+       -1.86895
       ],
       [
-       1.11737,
-       -2.06956
+       1.03737,
+       -1.86956
       ],
       [
-       1.11912,
-       -2.06991
+       1.03912,
+       -1.86991
       ],
       [
-       1.12,
-       -2.07
+       1.04,
+       -1.87
       ]
      ]
     }
@@ -1842,24 +1843,24 @@
      "coordinates": [
       [
        [
-        1.11474,
-        -2.06562
+        1.03474,
+        -1.86562
        ],
        [
-        1.11912,
-        -2.06562
+        1.03912,
+        -1.86562
        ],
        [
-        1.11912,
-        -2.07263
+        1.03912,
+        -1.87263
        ],
        [
-        1.11474,
-        -2.07263
+        1.03474,
+        -1.87263
        ],
        [
-        1.11474,
-        -2.06562
+        1.03474,
+        -1.86562
        ]
       ]
      ]
@@ -1886,24 +1887,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.12,
-       -2.06606
+       1.04,
+       -1.86606
       ],
       [
-       1.12018,
-       -2.06869
+       1.04018,
+       -1.86869
       ],
       [
-       1.12,
-       -2.07
+       1.04,
+       -1.87
       ],
       [
-       1.12018,
-       -2.07175
+       1.04018,
+       -1.87175
       ],
       [
-       1.12,
-       -2.07394
+       1.04,
+       -1.87394
       ]
      ]
     }
@@ -1928,24 +1929,24 @@
      "coordinates": [
       [
        [
-        1.12018,
-        -2.06737
+        1.04018,
+        -1.86737
        ],
        [
-        1.12175,
-        -2.06737
+        1.04175,
+        -1.86737
        ],
        [
-        1.12175,
-        -2.07263
+        1.04175,
+        -1.87263
        ],
        [
-        1.12018,
-        -2.07263
+        1.04018,
+        -1.87263
        ],
        [
-        1.12018,
-        -2.06737
+        1.04018,
+        -1.86737
        ]
       ]
      ]
@@ -1971,12 +1972,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.1235,
-       -2.07526
+       1.0435,
+       -1.87526
       ],
       [
-       1.13314,
-       -2.08752
+       1.05314,
+       -1.88752
       ],
       [
        1.23626,

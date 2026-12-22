@@ -345,8 +345,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.83426,
-    -1.82212
+    -0.85912,
+    -1.83538
    ],
    "positioning": "inferred",
    "position_note": "Text: high up, almost level with the tree-tops, a shelf under a cliff, with a few grasses and an old stump with two bent branches, from which the hobbits looked east.",
@@ -4076,7 +4076,7 @@
      "name": "Rock-wall of Treebeard's hill",
      "kind": "cliff",
      "positioning": "inferred",
-     "note": "Text: a rock-wall that is the side of a hill or the end of a long root thrust out by the mountains, bare of trees, catching the full sun. The hobbits stood on its shelf with their backs to the hill looking east, so the face is drawn N-S, facing east. Anchored to the existing Treebeard's Hill entry, which itself is probably too near the battlefield (see tt3-edits).",
+     "note": "Text: a rock-wall that is the side of a hill or the end of a long root thrust out by the mountains, bare of trees, catching the full sun. The hobbits stood on its shelf with their backs to the hill looking east, so the face is drawn N-S, facing east. Anchored to the existing Treebeard's Hill entry.",
      "sources": [
       {
        "work": "TT",
@@ -4089,16 +4089,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.83426,
-       -1.82396
+       -0.85912,
+       -1.83722
       ],
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ],
       [
-       -0.83426,
-       -1.82046
+       -0.85912,
+       -1.83372
       ]
      ]
     }
@@ -4122,12 +4122,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.834,
-       -1.82247
+       -0.85886,
+       -1.83573
       ],
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ]
      ]
     }
