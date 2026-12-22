@@ -789,11 +789,11 @@
    "kind": "ruin",
    "rank": 8,
    "coords": [
-    -0.97342,
-    -0.64212
+    -0.9985,
+    -0.644
    ],
    "positioning": "inferred",
-   "position_note": "Text puts them beside the path between the Gates and the bend by the mere. Placed midway along that stretch.",
+   "position_note": "Text: ruined works and green mounds stand beside the path on the way down from the Gates to the bend by the mere. Placed on the short stretch between the Gates and the west shore of the lake, not east of the lake.",
    "summary": "Along the broken road down from the Gates stand ruined works of stone and mounds of green topped with slender birches or sighing fir-trees, the remains of a once great paved way up to the Dwarf-kingdom.",
    "quote": "In places there were ruined works of stone beside the path, and mounds of green topped with slender birches",
    "sources": [
@@ -809,11 +809,11 @@
    "kind": "well",
    "rank": 8,
    "coords": [
-    -0.95163,
-    -0.67737
+    -0.9855,
+    -0.6915
    ],
    "positioning": "inferred",
-   "position_note": "Text says some way below the mere, where the road turns south. Placed just above the existing Springs of the Silverlode, which are the same water; see the edits proposal.",
+   "position_note": "Text: some way below the mere, where the road turns south. Same water as the Springs of the Silverlode and placed at the same point, just south of the lake's south end.",
    "summary": "Some way below the mere the road reaches a deep well of water, clear as crystal. A freshet falls over its stone lip and runs down a steep rocky channel; this is the source of the Silverlode.",
    "quote": "a deep well of water, clear as crystal, from which a freshet fell over a stone lip",
    "sources": [
@@ -829,11 +829,11 @@
    "kind": "falls",
    "rank": 7,
    "coords": [
-    -0.949,
-    -0.69664
+    -0.9835,
+    -0.6985
    ],
    "positioning": "inferred",
-   "position_note": "Text says nearly three hours after noon and only a few miles from the Gates. Placed 1.5 miles below the springs, which fits the few miles from the Gates only loosely, because the map puts the Gates about 8 miles from the mere.",
+   "position_note": "Text: nearly three hours after noon, and only a few miles from the Gates. Placed 0.8 mile below the well. The base lake's length puts it about 7.0 miles from the Gates, as close as the base lake allows.",
    "summary": "A stream from the west joins the Silverlode and together they plunge over a fall of green-hued stone into a dell.",
    "quote": "Together they plunged over a fall of green-hued stone, and foamed down into a dell.",
    "sources": [
@@ -849,11 +849,11 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -0.94856,
-    -0.70102
+    -0.9825,
+    -0.7015
    ],
    "positioning": "inferred",
-   "position_note": "Directly below the green-stone fall. Distance from the Gates is under-fit, see the fall.",
+   "position_note": "Directly below the green-stone fall. The text says only a few miles from the Gates; the base lake's length puts it about 7 miles from them.",
    "summary": "A steep-sided dell ringed with short bent fir-trees and clothed with harts-tongue and whortle-berry, with a level space at the bottom where the stream runs noisily over shining pebbles. The Company rested here and tended Sam.",
    "quote": "About it stood fir-trees, short and bent, and its sides were steep and clothed with harts-tongue and shrubs of whortle-berry.",
    "sources": [
@@ -2180,12 +2180,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.95163,
-       -0.67737
+       -0.9855,
+       -0.6915
       ],
       [
-       -0.95163,
-       -0.6835
+       -0.9835,
+       -0.6985
       ]
      ]
     }
@@ -2197,7 +2197,7 @@
      "name": "Paved road from the Gates down Dimrill Dale",
      "kind": "road",
      "positioning": "inferred",
-     "note": "A great paved way, now rough and broken, fading to a winding track between heather and whin; it bends east by the sward of the mere then turns south below it.",
+     "note": "A great paved way, now rough and broken, fading to a winding track between heather and whin; it runs down along the west shore of the mere and turns south below it.",
      "sources": [
       {
        "work": "FR",
@@ -2213,24 +2213,28 @@
        -0.64
       ],
       [
-       -0.97342,
-       -0.64212
+       -0.9985,
+       -0.644
       ],
       [
-       -0.94922,
-       -0.64385
+       -0.9975,
+       -0.652
       ],
       [
-       -0.94659,
-       -0.64823
+       -0.9975,
+       -0.667
       ],
       [
-       -0.95163,
-       -0.67737
+       -0.9965,
+       -0.683
       ],
       [
-       -0.949,
-       -0.69664
+       -0.9855,
+       -0.6915
+      ],
+      [
+       -0.9835,
+       -0.6985
       ]
      ]
     }

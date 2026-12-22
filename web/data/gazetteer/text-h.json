@@ -1466,11 +1466,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.34358,
+    0.39628,
     0.78626
    ],
    "positioning": "inferred",
-   "position_note": "Text: the eagles set the party down on top of the great rock, which has a flat space and a well-worn path with many steps down to the river. Placed on the rock, west of the existing steps.",
+   "position_note": "Text: the eagles set the party down on top of the great rock, which has a flat space and a well-worn path with many steps down to the river. Placed on the rock in the Great River.",
    "summary": "The flat space on the top of the Carrock, a great rock almost a hill of stone, like an outpost of the mountains cropping out in the path of the looping river; the eagles set their passengers down here.",
    "quote": "There was a flat space on the top of the hill of stone",
    "sources": [
@@ -1487,11 +1487,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.34989,
+    0.40259,
     0.78688
    ],
    "positioning": "inferred",
-   "position_note": "Text: from the eagles' descent Bilbo saw oaks and elms, wide grass lands and a river running through, with the great rock in the path of the stream which looped itself about it. Placed on the east bank.",
+   "position_note": "Text: from the eagles' descent Bilbo saw oaks and elms, wide grass lands and a river running through, with the great rock in the path of the stream which looped itself about it. Placed on the east bank. Shifted 5.3 mi east with the Carrock onto the Great River.",
    "summary": "Wide grass-land with oaks and elms and a river looped about the Carrock, seen from the eagles' spiral down.",
    "quote": "below them were trees that looked like oaks and elms, and wide grass lands",
    "sources": [
@@ -1508,11 +1508,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.347,
+    0.3997,
     0.78631
    ],
    "positioning": "inferred",
-   "position_note": "Text: the party stripped and bathed in the river, shallow, clear and stony at the ford, and dried in the sun. Placed at the middle of the ford.",
+   "position_note": "Text: the party stripped and bathed in the river, shallow, clear and stony at the ford, and dried in the sun. Placed at the middle of the ford. Shifted 5.3 mi east with the Carrock onto the Great River.",
    "summary": "The river at the ford, shallow and clear and stony, where Thorin's company bathed before crossing, carrying the hobbit.",
    "quote": "bathed in the river, which was shallow and clear and stony at the ford",
    "sources": [
@@ -1529,11 +1529,11 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    0.41297,
+    0.45797,
     0.81404
    ],
    "positioning": "inferred",
-   "position_note": "Text: from the middle of the afternoon great patches of flowers, all the same kind together as if planted, with clover cockscomb, purple and short white; bees buzzed everywhere. Placed on the western edge of the existing pastures.",
+   "position_note": "Text: from the middle of the afternoon great patches of flowers, all the same kind together as if planted, with clover cockscomb, purple and short white; bees buzzed everywhere. Placed on the western edge of the existing pastures. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "Great patches of cockscomb, purple and short white honey-smelling clover, with huge bees droning everywhere: the edge of Beorn's bee-pastures.",
    "quote": "great patches of flowers had begun to spring up, all the same kinds growing together as if they had been planted",
    "sources": [
@@ -1550,11 +1550,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.44539,
+    0.49039,
     0.81229
    ],
    "positioning": "inferred",
-   "position_note": "Text: beyond the gate a wide track led down to the house; the courtyard had three walls formed by the wooden house and its two long wings, with a great oak-trunk and lopped branches in the middle. Placed in front of the house on the gate side.",
+   "position_note": "Text: beyond the gate a wide track led down to the house; the courtyard had three walls formed by the wooden house and its two long wings, with a great oak-trunk and lopped branches in the middle. Placed in front of the house on the gate side. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A courtyard whose three walls are the wooden house and its two long wings, with a great oak-trunk lying in the middle where Beorn stood leaning on an axe.",
    "quote": "a courtyard, three walls of which were formed by the wooden house and its two long wings",
    "sources": [
@@ -1571,11 +1571,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44407,
+    0.48907,
     0.8101
    ],
    "positioning": "inferred",
-   "position_note": "Text: inside the gate Bilbo saw gardens and a cluster of low wooden buildings, some thatched and of unshaped logs: barns, stables, sheds and a long low wooden house. Placed beside the track, south-west of the house.",
+   "position_note": "Text: inside the gate Bilbo saw gardens and a cluster of low wooden buildings, some thatched and of unshaped logs: barns, stables, sheds and a long low wooden house. Placed beside the track, south-west of the house. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A cluster of low wooden buildings, some thatched and made of unshaped logs: barns, stables, sheds, and the long low wooden house.",
    "quote": "a cluster of low wooden buildings, some thatched and made of unshaped logs",
    "sources": [
@@ -1592,11 +1592,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.4559,
+    0.5009,
     0.81974
    ],
    "positioning": "inferred",
-   "position_note": "Text: inside, on the southward side of the great hedge, were rows and rows of hives with bell-shaped tops of straw, with giant bees flying in and out. Placed just south of the hedge's north side.",
+   "position_note": "Text: inside, on the southward side of the great hedge, were rows and rows of hives with bell-shaped tops of straw, with giant bees flying in and out. Placed just south of the hedge's north side. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "Rows and rows of hives with bell-shaped tops of straw inside the hedge, loud with the giant bees.",
    "quote": "rows and rows of hives with bell-shaped tops made of straw",
    "sources": [
@@ -1613,11 +1613,11 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    0.44626,
+    0.49126,
     0.81229
    ],
    "positioning": "inferred",
-   "position_note": "Text: Beorn led them through a dark door that opened out of the courtyard into the house; later at night the great door creaked and slammed when he left, and an animal scuffled at it. Placed on the courtyard side of the existing hall.",
+   "position_note": "Text: Beorn led them through a dark door that opened out of the courtyard into the house; later at night the great door creaked and slammed when he left, and an animal scuffled at it. Placed on the courtyard side of the existing hall. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "The dark door opening from the courtyard into the hall; the great door that creaked and slammed when Beorn went out at night and at which something scuffled and growled.",
    "quote": "through a dark door that opened out of the courtyard into the house",
    "sources": [
@@ -1634,11 +1634,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44714,
+    0.49214,
     0.81229
    ],
    "positioning": "text-derived",
-   "position_note": "Text: the wide hall has a fire-place in the middle, burning even in summer, its smoke rising to blackened rafters and out through an opening in the roof; torches were set in low brackets on the pillars about it.",
+   "position_note": "Text: the wide hall has a fire-place in the middle, burning even in summer, its smoke rising to blackened rafters and out through an opening in the roof; torches were set in low brackets on the pillars about it. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "The fire-place in the middle of the wide hall, with smoke rising to the blackened rafters and out through an opening in the roof; torches burned in low brackets on the pillars round the hearth.",
    "quote": "a wide hall with a fire-place in the middle",
    "sources": [
@@ -1655,11 +1655,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44688,
+    0.49188,
     0.81247
    ],
    "positioning": "inferred",
-   "position_note": "Text: tall pillars stand round the central hearth, dark at the top like trees of the forest; beds were laid on a raised platform between the pillars and the outer wall. Placed beside the hearth.",
+   "position_note": "Text: tall pillars stand round the central hearth, dark at the top like trees of the forest; beds were laid on a raised platform between the pillars and the outer wall. Placed beside the hearth. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "Tall pillars standing round the central hearth, dark at the top like trees of the forest, where Bilbo imagined wind in branches and the hoot of owls.",
    "quote": "the pillars of the house standing tall behind them, and dark at the top like trees of the forest",
    "sources": [
@@ -1676,11 +1676,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44784,
+    0.49284,
     0.81273
    ],
    "positioning": "inferred",
-   "position_note": "Text: Bilbo found that beds had been laid at the side of the hall, on a sort of raised platform between the pillars and the outer wall. The side is not stated.",
+   "position_note": "Text: Bilbo found that beds had been laid at the side of the hall, on a sort of raised platform between the pillars and the outer wall. The side is not stated. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A raised platform at the side of the hall between the pillars and the outer wall, where Bilbo had a straw mattress and woollen blankets.",
    "quote": "on a sort of raised platform between the pillars and the outer wall",
    "sources": [
@@ -1697,11 +1697,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44714,
+    0.49214,
     0.81124
    ],
    "positioning": "inferred",
-   "position_note": "Text: through a smaller door beyond the hall they came to a sort of veranda propped on wooden posts made of single tree-trunks; it faced south and was warm with the light of the westering sun. Placed south of the hall.",
+   "position_note": "Text: through a smaller door beyond the hall they came to a sort of veranda propped on wooden posts made of single tree-trunks; it faced south and was warm with the light of the westering sun. Placed south of the hall. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A veranda propped on wooden posts made of single tree-trunks, facing south, with wooden benches; here Gandalf told his tale and the company took breakfast.",
    "quote": "a sort of veranda propped on wooden posts made of single tree-trunks",
    "sources": [
@@ -1718,11 +1718,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44583,
+    0.49083,
     0.81317
    ],
    "positioning": "inferred",
-   "position_note": "Text: Gandalf found tracks of bears of every size dancing outside from dark to nearly dawn, coming from every direction except west over the river, from which only one set of tracks came. Placed in the courtyard where Bilbo dreamed the dance.",
+   "position_note": "Text: Gandalf found tracks of bears of every size dancing outside from dark to nearly dawn, coming from every direction except west over the river, from which only one set of tracks came. Placed in the courtyard where Bilbo dreamed the dance. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "Where many bears had danced outside the house all night, their tracks coming from every direction but the west across the river, where one set only came.",
    "quote": "all dancing outside from dark to nearly dawn",
    "sources": [
@@ -1739,11 +1739,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.44241,
+    0.48741,
     0.81255
    ],
    "positioning": "inferred",
-   "position_note": "Text: Beorn showed them a goblin's head stuck outside the gate and a warg-skin nailed to a tree just beyond.",
+   "position_note": "Text: Beorn showed them a goblin's head stuck outside the gate and a warg-skin nailed to a tree just beyond. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A goblin's head stuck outside the gate and a warg-skin nailed to a tree beyond, the sign of Beorn's night raid on the pursuers.",
    "quote": "A goblin’s head was stuck outside the gate",
    "sources": [
@@ -1760,11 +1760,11 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    0.44101,
+    0.48601,
     0.81273
    ],
    "positioning": "inferred",
-   "position_note": "Text: a warg-skin was nailed to a tree just beyond the gate. Placed just outside it.",
+   "position_note": "Text: a warg-skin was nailed to a tree just beyond the gate. Placed just outside it. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "A tree outside the gate on which Beorn nailed a warg-skin.",
    "quote": "a warg-skin was nailed to a tree just beyond",
    "sources": [
@@ -1781,11 +1781,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.3454,
-    1.66686
+    0.3995,
+    1.57186
    ],
    "positioning": "inferred",
-   "position_note": "Text: as soon as it was light they could see the forest coming as it were to meet them, like a black and frowning wall; the land began to slope up and up and a silence drew in upon them. Placed on the approach south of the forest-gate.",
+   "position_note": "Text: as soon as it was light they could see the forest coming as it were to meet them, like a black and frowning wall; the land began to slope up and up and a silence drew in upon them. Placed on the approach south of the forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
    "summary": "The forest seen as a black and frowning wall before them, with the land sloping up, birds fewer and no more deer.",
    "quote": "waiting for them like a black and frowning wall before them",
    "sources": [
@@ -1802,11 +1802,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.34453,
-    1.67825
+    0.39863,
+    1.58325
    ],
    "positioning": "inferred",
-   "position_note": "Text: by afternoon they had reached the eaves of Mirkwood and rested almost beneath the great overhanging boughs; the next morning the ponies were sent back and the water-skins filled at a clear spring close to the forest-gate. Placed just outside the forest-gate.",
+   "position_note": "Text: by afternoon they had reached the eaves of Mirkwood and rested almost beneath the great overhanging boughs; the next morning the ponies were sent back and the water-skins filled at a clear spring close to the forest-gate. Placed just outside the forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
    "summary": "The eaves of Mirkwood, where the company rested beneath overhanging boughs, unpacked the ponies and sent them back to Beorn.",
    "quote": "By the afternoon they had reached the eaves of Mirkwood",
    "sources": [
@@ -1844,11 +1844,11 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    0.34295,
-    1.68
+    0.39705,
+    1.585
    ],
    "positioning": "inferred",
-   "position_note": "Text: the entrance to the path is an arch leading into a gloomy tunnel made by two great trees leaning together, old and strangled with ivy; the light at the gate is soon a little bright hole far behind. Placed just inside the existing forest-gate.",
+   "position_note": "Text: the entrance to the path is an arch leading into a gloomy tunnel made by two great trees leaning together, old and strangled with ivy; the light at the gate is soon a little bright hole far behind. Placed just inside the existing forest-gate. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
    "summary": "The mouth of the forest path: an arch like a gloomy tunnel under two great ivy-strangled trees that lean together, after which the path winds narrow among the trunks.",
    "quote": "a sort of arch leading into a gloomy tunnel made by two great trees that leant together",
    "sources": [
@@ -1865,11 +1865,11 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    0.36819,
-    1.68
+    0.42229,
+    1.585
    ],
    "positioning": "inferred",
-   "position_note": "Text: soon after the gate the party saw only a darkened green glimmer, slender beams of sun that soon ceased, and black squirrels whisking off the path. Placed a few miles inside the gate; exact distance not given.",
+   "position_note": "Text: soon after the gate the party saw only a darkened green glimmer, slender beams of sun that soon ceased, and black squirrels whisking off the path. Placed a few miles inside the gate; exact distance not given. Shifted 6.2 mi east and 10.9 mi south with the forest gate; see wild-forest-gate.",
    "summary": "The early wood: a darkened green glimmer with rare thin beams of sun, black squirrels scuttling behind the trunks, and unseen things grunting in the leaf-litter.",
    "quote": "There were black squirrels in the wood",
    "sources": [
@@ -4532,11 +4532,11 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    0.44714,
+    0.49214,
     0.81229
    ],
    "positioning": "text-derived",
-   "position_note": "Text: by midwinter they came all the way back to the doors of Beorn's house and stayed there; Yule-tide was warm and merry, and men came from far and wide to feast at Beorn's bidding.",
+   "position_note": "Text: by midwinter they came all the way back to the doors of Beorn's house and stayed there; Yule-tide was warm and merry, and men came from far and wide to feast at Beorn's bidding. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
    "summary": "Yule-tide at Beorn's house, with men coming from far and wide to feast.",
    "quote": "to the doors of Beorn’s house",
    "sources": [
@@ -5563,15 +5563,15 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.34512,
+       0.39782,
        0.78631
       ],
       [
-       0.347,
+       0.3997,
        0.78631
       ],
       [
-       0.34888,
+       0.40158,
        0.78631
       ]
      ]
@@ -5597,23 +5597,23 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.34888,
+       0.40158,
        0.78631
       ],
       [
-       0.37078,
-       0.78981
+       0.42,
+       0.7885
       ],
       [
-       0.39269,
-       0.78456
+       0.43,
+       0.8
       ],
       [
-       0.39895,
-       0.81492
+       0.445,
+       0.81
       ],
       [
-       0.41647,
+       0.4615,
        0.81229
       ]
      ]
@@ -5640,87 +5640,87 @@
      "coordinates": [
       [
        [
-        0.41647,
+        0.46147,
         0.82631
        ],
        [
-        0.4208,
+        0.4658,
         0.82562
        ],
        [
-        0.42471,
+        0.46971,
         0.82363
        ],
        [
-        0.42781,
+        0.47281,
         0.82053
        ],
        [
-        0.4298,
+        0.4748,
         0.81662
        ],
        [
-        0.43049,
+        0.47549,
         0.81229
        ],
        [
-        0.4298,
+        0.4748,
         0.80796
        ],
        [
-        0.42781,
+        0.47281,
         0.80405
        ],
        [
-        0.42471,
+        0.46971,
         0.80095
        ],
        [
-        0.4208,
+        0.4658,
         0.79896
        ],
        [
-        0.41647,
+        0.46147,
         0.79827
        ],
        [
-        0.41214,
+        0.45714,
         0.79896
        ],
        [
-        0.40823,
+        0.45323,
         0.80095
        ],
        [
-        0.40513,
+        0.45013,
         0.80405
        ],
        [
-        0.40314,
+        0.44814,
         0.80796
        ],
        [
-        0.40245,
+        0.44745,
         0.81229
        ],
        [
-        0.40314,
+        0.44814,
         0.81662
        ],
        [
-        0.40513,
+        0.45013,
         0.82053
        ],
        [
-        0.40823,
+        0.45323,
         0.82363
        ],
        [
-        0.41214,
+        0.45714,
         0.82562
        ],
        [
-        0.41647,
+        0.46147,
         0.82631
        ]
       ]
@@ -5747,23 +5747,23 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.44276,
+       0.48776,
        0.82105
       ],
       [
-       0.46466,
+       0.50966,
        0.82105
       ],
       [
-       0.46466,
+       0.50966,
        0.80353
       ],
       [
-       0.44276,
+       0.48776,
        0.80353
       ],
       [
-       0.44276,
+       0.48776,
        0.82105
       ]
      ]
@@ -5789,15 +5789,15 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.44276,
+       0.48776,
        0.81229
       ],
       [
-       0.443855,
+       0.48885,
        0.81229
       ],
       [
-       0.44495,
+       0.48995,
        0.81229
       ]
      ]
@@ -5824,71 +5824,71 @@
      "coordinates": [
       [
        [
-        0.44714,
+        0.49214,
         0.81098
        ],
        [
-        0.44798,
+        0.49298,
         0.81081
        ],
        [
-        0.44869,
+        0.49369,
         0.81034
        ],
        [
-        0.44916,
+        0.49416,
         0.80963
        ],
        [
-        0.44933,
+        0.49433,
         0.80879
        ],
        [
-        0.44916,
+        0.49416,
         0.80795
        ],
        [
-        0.44869,
+        0.49369,
         0.80724
        ],
        [
-        0.44798,
+        0.49298,
         0.80677
        ],
        [
-        0.44714,
+        0.49214,
         0.8066
        ],
        [
-        0.4463,
+        0.4913,
         0.80677
        ],
        [
-        0.44559,
+        0.49059,
         0.80724
        ],
        [
-        0.44512,
+        0.49012,
         0.80795
        ],
        [
-        0.44495,
+        0.48995,
         0.80879
        ],
        [
-        0.44512,
+        0.49012,
         0.80963
        ],
        [
-        0.44559,
+        0.49059,
         0.81034
        ],
        [
-        0.4463,
+        0.4913,
         0.81081
        ],
        [
-        0.44714,
+        0.49214,
         0.81098
        ]
       ]
@@ -5914,28 +5914,28 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.44714,
+       0.49214,
        0.81229
       ],
       [
-       0.45941,
+       0.50441,
        0.81667
       ],
       [
-       0.46992,
+       0.51492,
        0.83858
       ],
       [
-       0.38,
-       1.4
+       0.4,
+       1.3
       ],
       [
-       0.36,
-       1.55
+       0.398,
+       1.45
       ],
       [
-       0.3419,
-       1.68
+       0.396,
+       1.585
       ]
      ]
     }

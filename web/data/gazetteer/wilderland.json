@@ -48,7 +48,8 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "The Wilderland map labels the Goblin Gate near the High Pass; no distance is stated in the text. Placed about 3 mi west-north-west of the Goblin-town point as an estimate."
+      "position_note": "The Wilderland map labels the Goblin Gate near the High Pass; no distance is stated in the text. Placed about 3 mi west-north-west of the Goblin-town point as an estimate.",
+      "quote": "We found them sheltering in our Front Porch."
     },
     {
       "id": "wild-great-goblins-hall",
@@ -88,7 +89,8 @@
           "ref": "5 Riddles in the Dark"
         }
       ],
-      "position_note": "Lies deep under the mountain, far below the goblin passages; placed under the Goblin-town area."
+      "position_note": "Lies deep under the mountain, far below the goblin passages; placed under the Goblin-town area.",
+      "quote": "Gollum lived on a slimy island of rock in the middle of the lake"
     },
     {
       "id": "wild-goblin-back-door",
@@ -112,7 +114,8 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "Bilbo came out by steps into a narrow valley between tall mountains, and the sun then sank westwards behind the mountains, so the door is on the east side of the range; Gandalf says they had come they went right down through the heart of the mountains. The text gives no distance. Placed about 4 mi east of the High Pass cave, on the east side of the crest. The earlier point lay west of the cave."
+      "position_note": "Bilbo came out by steps into a narrow valley between tall mountains, and the sun then sank westwards behind the mountains, so the door is on the east side of the range; Gandalf says they had come they went right down through the heart of the mountains. The text gives no distance. Placed about 4 mi east of the High Pass cave, on the east side of the crest. The earlier point lay west of the cave.",
+      "quote": "a leak of sunshine in through a doorway, where a great door, a stone door, was left standing open"
     },
     {
       "id": "wild-burning-fir-glade",
@@ -152,7 +155,8 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "“a lonely pinnacle of rock at the eastern edge of the mountains” (H 6 Out of the Frying-Pan into the Fire). Moved from the crest to the eastern foot of the range at this latitude, where the base elevation grid falls away to the plain; 19 mi from the Carrock, which fits “a good many miles”. h-great-shelf and h-eyrie-first-platform are the shelf and platform of this same eyrie."
+      "position_note": "“a lonely pinnacle of rock at the eastern edge of the mountains” (H 6 Out of the Frying-Pan into the Fire). Moved from the crest to the eastern foot of the range at this latitude, where the base elevation grid falls away to the plain; 19 mi from the Carrock, which fits “a good many miles”. h-great-shelf and h-eyrie-first-platform are the shelf and platform of this same eyrie.",
+      "quote": "a wide shelf of rock on the mountain-side"
     },
     {
       "id": "wild-carrock-steps",
@@ -161,7 +165,7 @@
       "kind": "stair",
       "rank": 7,
       "coords": [
-        0.34463,
+        0.39733,
         0.786
       ],
       "positioning": "inferred",
@@ -172,7 +176,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "Steps, cave and ford are at the foot of the Carrock; placed at the base Carrock point."
+      "position_note": "Text: a well-worn path with many steps leads from the flat top down to the river, and a ford of huge flat stones crosses to the grass-land beyond. Placed on the east foot of the rock, which now stands on the Great River."
     },
     {
       "id": "wild-old-ford",
@@ -184,18 +188,20 @@
         0.37605,
         0.665
       ],
-      "positioning": "canon-map",
+      "positioning": "inferred",
       "summary": "Beorn's advice described a deep ford where a stream from the mountain pass joined the great river miles south of the Carrock; beyond it a track led to the skirts of the wood and the entrance of the old forest road. The name Old Ford is from the Wilderland map.",
       "sources": [
         {
           "work": "H",
-          "ref": "7 Queer Lodgings"
+          "ref": "VII Queer Lodgings"
         },
         {
           "work": "Maps",
           "ref": "Wilderland map"
         }
-      ]
+      ],
+      "position_note": "H VII: the stream from the pass joined the great river 'miles south of the Carrock' and there 'was a deep ford'. The point is on the Anduin 13.8 mi south of the moved Carrock; the text gives no distance, so the position is inferred and the name Old Ford is from the Wilderland map.",
+      "quote": "a stream from the mountains that joined the great river miles south of the Carrock"
     },
     {
       "id": "wild-beorns-house",
@@ -204,7 +210,7 @@
       "kind": "house",
       "rank": 5,
       "coords": [
-        0.44714,
+        0.49214,
         0.81229
       ],
       "positioning": "inferred",
@@ -215,7 +221,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "“Beorn had said that they should reach the forest-gate early on the fourth-day” (H 7). The forest-gate is 100 mi from the house on the map, about three and a half days at a good riding pace. The house lies east of the Carrock ford past the bee-pastures, oak belt and thorn-hedge; the text gives no mileage. Coordinate unchanged."
+      "position_note": "Text: after bathing at the Carrock ford the company marched through grass, oaks and elms, hot and hungry, past clover patches \"the middle of the afternoon\" to Beorn's oak belt and hedge, and reached his garden at sunset, the sun gone behind the Misty Mountains; \"a long way to walk\" says the text without a distance. Placed about 11 mi east of the Carrock ford, 10 mi beyond the river, five to six hours' tired walking. The forest-gate is about 100 mi north-north-west (\"a few days' ride due north of the Carrock\"). The base Carrock point had put the house 5 mi from the ford; the Carrock is now on the river and the house moved with its grounds."
     },
     {
       "id": "wild-beorns-pastures",
@@ -224,7 +230,7 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        0.41647,
+        0.46147,
         0.81229
       ],
       "positioning": "inferred",
@@ -235,7 +241,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "“We are on the edge of his bee-pastures” (H 7 Queer Lodgings). The clover fields begin before the oak belt and the hedge, on the approach from the Carrock ford; placed 3.5 mi west of the house, since the text gives no distance."
+      "position_note": "“We are on the edge of his bee-pastures” (H 7 Queer Lodgings). The clover fields begin before the oak belt and the hedge, on the approach from the Carrock ford; placed 3.5 mi west of the house, since the text gives no distance. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis."
     },
     {
       "id": "wild-beorns-oak-wood",
@@ -244,7 +250,7 @@
       "kind": "wood",
       "rank": 7,
       "coords": [
-        0.434,
+        0.479,
         0.81229
       ],
       "positioning": "inferred",
@@ -255,7 +261,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "“a belt of tall and very ancient oaks, and beyond these to a high thorn-hedge” (H 7 Queer Lodgings). The oaks come before the hedge on the approach from the Carrock, so the belt is placed 1.5 mi west of the house; the text gives no distance."
+      "position_note": "“a belt of tall and very ancient oaks, and beyond these to a high thorn-hedge” (H 7 Queer Lodgings). The oaks come before the hedge on the approach from the Carrock, so the belt is placed 1.5 mi west of the house; the text gives no distance. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis."
     },
     {
       "id": "wild-forest-gate",
@@ -264,8 +270,8 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        0.3419,
-        1.68
+        0.396,
+        1.585
       ],
       "positioning": "text-derived",
       "summary": "The gate of a little-known path through Mirkwood toward the Lonely Mountain, a few days' ride due north of the Carrock; the path begins under an arch made by two great trees that lean together.",
@@ -279,7 +285,7 @@
           "ref": "8 Flies and Spiders"
         }
       ],
-      "position_note": "“at a place a few days’ ride due north of the Carrock was the gate of a little-known pathway through Mirkwood” (H 7 Queer Lodgings). Placed on the meridian of the base Carrock point, 102 mi north (lookup.py dist) where the base Mirkwood edge comes within about 3 mi of that line; the text gives no mileage, only days of riding (Beorn’s party left after midday and reached the gate early on the fourth day)."
+      "position_note": "“at a place a few days’ ride due north of the Carrock was the gate of a little-known pathway through Mirkwood” (H 7 Queer Lodgings). Placed on the meridian of the base Carrock point, 102 mi north (lookup.py dist) where the base Mirkwood edge comes within about 3 mi of that line; the text gives no mileage, only days of riding (Beorn’s party left after midday and reached the gate early on the fourth day). Moved with the Carrock (now in the river, see peaks-carrock): the text puts the gate due north of the Carrock, so the forest-gate cluster sits on the Carrock's meridian (lon 0.396) at the south-west edge of the Mirkwood polygon, about 91 mi north."
     },
     {
       "id": "wild-enchanted-river-crossing",
@@ -347,7 +353,8 @@
           "ref": "9 Barrels Out of Bond"
         }
       ],
-      "position_note": "Site feature beside the base Elvenking's Halls point."
+      "position_note": "Site feature beside the base Elvenking's Halls point.",
+      "quote": "Across the bridge the elves thrust their prisoners"
     },
     {
       "id": "wild-elvenking-cellars",
@@ -387,7 +394,8 @@
           "ref": "9 Barrels Out of Bond"
         }
       ],
-      "position_note": "“joined the Forest River some way further to the east, beyond the steep slope out of which the main mouth opened” (H 9 Barrels out of Bond). Placed on the base Forest River 3.6 mi east of the main gates, downstream of them; the text gives no distance."
+      "position_note": "“joined the Forest River some way further to the east, beyond the steep slope out of which the main mouth opened” (H 9 Barrels out of Bond). Placed on the base Forest River 3.6 mi east of the main gates, downstream of them; the text gives no distance.",
+      "quote": "joined the Forest River some way further to the east, beyond the steep slope out of which the main mouth opened"
     },
     {
       "id": "wild-forest-river-landing",
@@ -412,7 +420,8 @@
         }
       ],
       "position_note": "“a place far down the river where the bank jutted out, near to the very eastern edge of Mirkwood” (H 9 Barrels out of Bond). The raft was made up on the grey morning after the barrels landed and reached the lake after sunset. Placed on the base Forest River about 53 river-miles above the lake, 4 mi from the base forest edge and a day’s rafting from Lake-town; the text gives no mileage.",
-      "details": "The bay lay on the north bank with a shingle shore and a jutting rock cape; the dwarves went on the barrel raft to Lake-town."
+      "details": "The bay lay on the north bank with a shingle shore and a jutting rock cape; the dwarves went on the barrel raft to Lake-town.",
+      "quote": "a wide mouth with stony clifflike gates at either side whose feet were piled with shingles"
     },
     {
       "id": "wild-lake-town-bridge",
@@ -436,7 +445,8 @@
           "ref": "14 Fire and Water"
         }
       ],
-      "position_note": "Midpoint of the great bridge from the western shore of the base Long Lake to the town; the text gives no length."
+      "position_note": "Midpoint of the great bridge from the western shore of the base Long Lake to the town; the text gives no length.",
+      "quote": "A great bridge made of wood ran out to where on huge piles made of forest trees was built a busy wooden town"
     },
     {
       "id": "wild-lake-town-market",
@@ -456,7 +466,8 @@
           "ref": "10 A Warm Welcome"
         }
       ],
-      "position_note": "Centre of the town, which stands out on the lake in the calm bay north of the Forest River's mouth ('Not far from the mouth of the Forest River', H 10)."
+      "position_note": "Centre of the town, which stands out on the lake in the calm bay north of the Forest River's mouth ('Not far from the mouth of the Forest River', H 10).",
+      "quote": "a wide circle of quiet water surrounded by the tall piles"
     },
     {
       "id": "wild-lake-town-masters-house",
@@ -539,7 +550,8 @@
           "work": "Maps",
           "ref": "Thror's Map"
         }
-      ]
+      ],
+      "quote": "a dark cavernous opening in a great cliff-wall"
     },
     {
       "id": "wild-ravenhill",
@@ -567,7 +579,7 @@
           "ref": "17 The Clouds Burst"
         }
       ],
-      "position_note": "“the great southern spur, which ended in a height called Ravenhill” (H 11 On the Doorstep); Balin calls it “the old look-out post at the South-West corner of the Mountain” (H 13). Placed 5.2 mi south-west of the Front Gate, on the right (west) bank at the western bend of the base River Running, where the text has the river turn “from the Mountain on its road to the Lake”."
+      "position_note": "“the great southern spur, which ended in a height called Ravenhill” (H 11 On the Doorstep); Balin calls it “the old look-out post at the South-West corner of the Mountain” (H 13). Placed 5.2 mi south-west of the Front Gate, on the right (west) bank at the western bend of the base River Running, where the text has the river turn “from the Mountain on its road to the Lake”. Route check (wild2): Balin's 'Five hours march' goes from the Gate down the left bank to the old bridge (5.3 mi to h-old-dale-bridge), up the steps on the right bank and along the road to Ravenhill (5.6 mi), about 10.9 mi in all, or 2.2 mi an hour over broken ground, against 5.2 mi in a straight line; the placement fits the text's route."
     },
     {
       "id": "wild-hidden-door",
@@ -1532,8 +1544,8 @@
       "kind": "stone",
       "rank": 8,
       "coords": [
-        -0.985,
-        -0.64912
+        -0.9972,
+        -0.6525
       ],
       "positioning": "inferred",
       "summary": "A cracked, weather-worn standing stone, a single column broken at the top, beside the road above the Mirrormere, marking where Durin first looked in the water and saw a crown of stars.",
@@ -1543,7 +1555,7 @@
           "ref": "II.6 Lothlórien"
         }
       ],
-      "position_note": "Close to the lake, a short way down the green slope from the road."
+      "position_note": "Text: the road runs down by the Mirrormere and Durin's Stone stands on the green sward beside it, on the shore, where Gimli looked into the water. Moved out of the lake polygon to the west shore, beside the road, a little below the Gates (the text puts the mere less than a mile from the Gates and a little below them)."
     },
     {
       "id": "wild-silverlode-springs",
@@ -1552,8 +1564,8 @@
       "kind": "spring",
       "rank": 6,
       "coords": [
-        -0.95163,
-        -0.6835
+        -0.9855,
+        -0.6915
       ],
       "positioning": "inferred",
       "summary": "Some way below the mere the road passes a deep well of clear water, from which a freshet falls over a stone lip down a steep rocky channel; Gimli names it the spring from which the Silverlode rises, and the Dwarvish name Kibil-nâla is given to the springs.",
@@ -1567,7 +1579,7 @@
           "ref": "II.6 Lothlórien"
         }
       ],
-      "position_note": "Some way below the mere on the road south, not at the lake itself."
+      "position_note": "Text: the road turns south and some way below the mere reaches the well of the freshet. Placed just south of the base lake's south end, about 6 miles from the East-gate; the base lake is longer than the text implies, so this is as near as the lake allows."
     },
     {
       "id": "wild-elves-feast-glade",
@@ -1682,11 +1694,11 @@
       "kind": "spring",
       "rank": 7,
       "coords": [
-        0.3384,
-        1.68
+        0.3925,
+        1.585
       ],
       "positioning": "inferred",
-      "position_note": "“fill their water-skins at a clear spring they found close to the forest-gate” (H 7 Queer Lodgings). Placed 0.4 mi west of the forest-gate on the approach side; the text gives no distance.",
+      "position_note": "“fill their water-skins at a clear spring they found close to the forest-gate” (H 7 Queer Lodgings). Placed 0.4 mi west of the forest-gate on the approach side; the text gives no distance. Moved with the Carrock (now in the river, see peaks-carrock): the text puts the gate due north of the Carrock, so the forest-gate cluster sits on the Carrock's meridian (lon 0.396) at the south-west edge of the Mirkwood polygon, about 91 mi north.",
       "summary": "Close to the forest-gate the company found a clear spring and filled their water-skins there before unpacking the ponies and sending them back.",
       "sources": [
         {
@@ -1702,11 +1714,11 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        0.44276,
+        0.48776,
         0.81229
       ],
       "positioning": "inferred",
-      "position_note": "“a high thorn-hedge through which you could neither see nor scramble” (H 7 Queer Lodgings). The hedge lies beyond the oak belt on the approach, and a high wooden gate stands somewhere along it; placed 0.5 mi west of the house.",
+      "position_note": "“a high thorn-hedge through which you could neither see nor scramble” (H 7 Queer Lodgings). The hedge lies beyond the oak belt on the approach, and a high wooden gate stands somewhere along it; placed 0.5 mi west of the house. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
       "summary": "A high thorn-hedge surrounds Beorn’s fenced lands, with a heavy wooden gate through which a wide track runs to the house; the hives stand inside it on the southward side. The company left by the hedge on the east side.",
       "sources": [
         {
@@ -1722,11 +1734,11 @@
       "kind": "hall",
       "rank": 8,
       "coords": [
-        0.44758,
+        0.49258,
         0.81229
       ],
       "positioning": "inferred",
-      "position_note": "“Following him they found themselves in a wide hall with a fire-place in the middle.” (H 7 Queer Lodgings). It lies inside the long wooden house, past the courtyard; placed beside the house point.",
+      "position_note": "“Following him they found themselves in a wide hall with a fire-place in the middle.” (H 7 Queer Lodgings). It lies inside the long wooden house, past the courtyard; placed beside the house point. Shifted 5.0 mi east with Beorn's house; see wild-beorns-house for the basis.",
       "summary": "A wide hall in the middle of Beorn’s long wooden house, with a central hearth, smoke escaping through a roof opening, tall pillars like forest trees and low tables and logs for seats. A smaller door leads to a south-facing veranda over the garden.",
       "sources": [
         {
@@ -1742,11 +1754,11 @@
       "kind": "cave",
       "rank": 7,
       "coords": [
-        0.34494,
+        0.39764,
         0.78631
       ],
       "positioning": "inferred",
-      "position_note": "“There was a little cave (a wholesome one with a pebbly floor) at the foot of the steps and near the end of the stony ford.” (H 7 Queer Lodgings). Placed beside the steps and ford point.",
+      "position_note": "“There was a little cave (a wholesome one with a pebbly floor) at the foot of the steps and near the end of the stony ford.” (H 7 Queer Lodgings). Placed beside the steps and near the east end of the ford, with the Carrock moved onto the Great River.",
       "summary": "A wholesome little cave with a pebbly floor at the foot of the Carrock steps, near the end of the stony ford, where the party gathered and Gandalf explained his plan to leave them.",
       "sources": [
         {
@@ -1879,7 +1891,8 @@
           "work": "H",
           "ref": "10 A Warm Welcome"
         }
-      ]
+      ],
+      "quote": "led them over the bridge through the gates and into the market-place of the town"
     },
     {
       "id": "wild-lake-town-new",
@@ -1952,12 +1965,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.3419,
-              1.68
+              0.396,
+              1.585
             ],
             [
-              1.11086,
-              1.54065
+              1.1379,
+              1.49316
             ],
             [
               1.87981,
@@ -2501,12 +2514,20 @@
           "type": "LineString",
           "coordinates": [
             [
-              -0.95163,
-              -0.6835
+              -0.9855,
+              -0.6915
             ],
             [
-              -0.88,
-              -0.769
+              -0.9825,
+              -0.7015
+            ],
+            [
+              -0.93,
+              -0.74
+            ],
+            [
+              -0.8797,
+              -0.7686
             ]
           ]
         }
