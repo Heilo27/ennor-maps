@@ -2,6 +2,10 @@ const FLAT_LAYERS = [
   "land", "hills", "volcanic", "stonefields", "forests", "clearings", "wetlands", "wetlands-hatch",
   "detail-area", "detail-wood", "detail-marsh", "relief", "lakes", "detail-water", "detail-land",
 ];
+const EARTH_FILLS = {
+  "detail-ruin-water": { "fill-color": "#6f9fae" },
+  "detail-ruin-ground": { "fill-color": "#a39a7c", "fill-opacity": 0.55 },
+};
 const WATER_LINES = { streams: 0, rivers: 0.45, "rivers-major": 0.6 };
 const TILT_PITCH = 62;
 const MAX_PITCH = 80;
@@ -24,6 +28,7 @@ export function createEarth(map, base) {
   const seaColor = () => map.getPaintProperty("sea", "background-color");
   let flatSea = null;
   const flatLines = {};
+  const flatFills = {};
 
   const ready = loadMeta(base).then((m) => {
     meta = m;
@@ -72,6 +77,12 @@ export function createEarth(map, base) {
       flatLines[id] = map.getPaintProperty(id, "line-opacity") ?? 1;
       map.setPaintProperty(id, "line-opacity", opacity);
     }
+    for (const [id, paint] of Object.entries(EARTH_FILLS)) {
+      for (const [prop, value] of Object.entries(paint)) {
+        flatFills[id + "|" + prop] = map.getPaintProperty(id, prop);
+        map.setPaintProperty(id, prop, value);
+      }
+    }
     map.setMaxPitch(MAX_PITCH);
     map.dragRotate.enable();
     map.touchZoomRotate.enableRotation();
@@ -95,6 +106,7 @@ export function createEarth(map, base) {
     setVisible("earth-hillshade", false);
     map.setPaintProperty("sea", "background-color", flatSea);
     for (const [id, opacity] of Object.entries(flatLines)) map.setPaintProperty(id, "line-opacity", opacity);
+    for (const [key, value] of Object.entries(flatFills)) map.setPaintProperty(...key.split("|"), value);
     map.dragRotate.disable();
     map.touchZoomRotate.disableRotation();
     map.setMaxPitch(0);

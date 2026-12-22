@@ -1261,7 +1261,7 @@
       "name": "Bridges thrown across the Anduin",
       "alt_names": [],
       "kind": "bridge",
-      "rank": 7,
+      "rank": 8,
       "coords": [
         1.30525,
         -3.29666
@@ -1282,7 +1282,7 @@
       "name": "Siege-towers built in Osgiliath",
       "alt_names": [],
       "kind": "landmark",
-      "rank": 8,
+      "rank": 9,
       "coords": [
         1.30213,
         -3.30071
@@ -1784,7 +1784,7 @@
       "name": "Muster at Osgiliath for the sack of the City",
       "alt_names": [],
       "kind": "camp",
-      "rank": 7,
+      "rank": 9,
       "coords": [
         1.30128,
         -3.30062
@@ -2274,7 +2274,7 @@
       "name": "Ferries and boat-bridges at Osgiliath, mended for the march",
       "alt_names": [],
       "kind": "bridge",
-      "rank": 7,
+      "rank": 9,
       "coords": [
         1.30289,
         -3.30165
@@ -2295,7 +2295,7 @@
       "name": "Hasty works of defence on the eastern bank at Osgiliath",
       "alt_names": [],
       "kind": "landmark",
-      "rank": 8,
+      "rank": 9,
       "coords": [
         1.3066,
         -3.29986
