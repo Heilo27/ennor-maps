@@ -1,0 +1,3367 @@
+{
+  "region": "rk5",
+  "places": [
+    {
+      "id": "rk5-minas-tirith-gate-2",
+      "name": "Gate of the Second Circle",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08752,
+        -3.4266
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-2 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
+      "summary": "Gate in the wall of the second circle of Minas Tirith. The paved way turns back across the hill face here, alternately south and north of the Great Gate line.",
+      "details": "Not in line with the Great Gate; the paved way climbing to the Citadel turned first this way and then that across the face of the hill.",
+      "quote": "the next faced half south, and the third half north, and so to and fro upwards",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-gate-3",
+      "name": "Gate of the Third Circle",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08703,
+        -3.42127
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-3 wall at bearing 45 (half-way between east and north), on the north of the east axis.",
+      "summary": "Gate in the wall of the third circle of Minas Tirith. The paved way turns back across the hill face here, alternately south and north of the Great Gate line.",
+      "details": "Not in line with the Great Gate; the paved way climbing to the Citadel turned first this way and then that across the face of the hill.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-gate-4",
+      "name": "Gate of the Fourth Circle",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08653,
+        -3.42561
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-4 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
+      "summary": "Gate in the wall of the fourth circle of Minas Tirith. The paved way turns back across the hill face here, alternately south and north of the Great Gate line.",
+      "details": "Not in line with the Great Gate; the paved way climbing to the Citadel turned first this way and then that across the face of the hill.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-gate-5",
+      "name": "Gate of the Fifth Circle",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08603,
+        -3.42227
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-5 wall at bearing 45 (half-way between east and north), on the north of the east axis.",
+      "summary": "Gate in the wall of the fifth circle of Minas Tirith. The paved way turns back across the hill face here, alternately south and north of the Great Gate line.",
+      "details": "Not in line with the Great Gate; the paved way climbing to the Citadel turned first this way and then that across the face of the hill.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-gate-6",
+      "name": "Gate of the Sixth Circle",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08554,
+        -3.42462
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: each wall has a gate, none in line; the Great Gate is at the east point, the next faces half south, the third half north, alternating up the hill. Placed on the circle-6 wall at bearing 135 (half-way between east and south), on the south of the east axis.",
+      "summary": "Gate in the wall of the sixth circle of Minas Tirith. The paved way turns back across the hill face here, alternately south and north of the Great Gate line.",
+      "details": "Not in line with the Great Gate; the paved way climbing to the Citadel turned first this way and then that across the face of the hill.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-rock-pier",
+      "name": "Great pier of rock (the keel)",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.08724,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: from the rear of the wide court behind the Gate a towering bastion rose to the topmost circle, its edge sharp as a ship-keel facing east. Placed on the east axis midway up the circles; the existing schematic keel feature lies on the same axis.",
+      "summary": "A towering bastion of stone stood up at the rear of the court behind the Great Gate, dividing every circle but the first, its edge sharp as a ship-keel facing east. It was crowned by a battlement seven hundred feet above the Gate.",
+      "details": "Partly the primeval shaping of the hill, partly the craft of old. The Citadel could look from its peak sheer down upon the Gate seven hundred feet below, like mariners in a mountainous ship.",
+      "quote": "a towering bastion of stone, its edge sharp as a ship-keel facing east",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-wide-court",
+      "name": "Wide court behind the Great Gate",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 7,
+      "coords": [
+        1.08899,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the pier stood at the rear of the wide court behind the Gate; the first circle is the only one not divided by the pier. Placed just inside the Great Gate on the east axis.",
+      "summary": "The wide court inside the Great Gate, with the great pier of rock rising at its rear.",
+      "quote": "from the rear of the wide court behind the Gate",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-citadel-slope",
+      "name": "Lamp-lit slope to the seventh gate",
+      "alt_names": [],
+      "kind": "stair",
+      "rank": 8,
+      "coords": [
+        1.08549,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Citadel entrance looked east and was delved in the heart of the rock; a long lamp-lit slope ran up to the seventh gate. Placed on the east axis between the sixth and seventh walls, within the pier.",
+      "summary": "A long lamp-lit slope ran up inside the rock from the delved entrance of the Citadel to the seventh gate.",
+      "quote": "thence a long lamp-lit slope ran up to the seventh gate",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-high-court",
+      "name": "High Court",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 8,
+      "coords": [
+        1.08496,
+        -3.42372
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: past the seventh gate men reached the High Court and the Place of the Fountain before the feet of the White Tower. Placed inside the seventh wall between the gate and the Court of the Fountain, which the base map puts nearby.",
+      "summary": "The High Court of the Citadel, reached after the long slope and the seventh gate.",
+      "quote": "Thus men reached at last the High Court",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-prow-embrasure",
+      "name": "East embrasure of the great battlement",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08527,
+        -3.42371
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: at the east end of the great out-thrust battlement is an embrasure with a stone seat under the sill; placed at the existing prow-battlement position.",
+      "summary": "An embrasure at the east end of the great out-thrust battlement, with a stone seat beneath the sill, from which Pippin and Beregond looked east.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-shoulder",
+      "name": "The shoulder joining the Hill of Guard to Mindolluin",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 6,
+      "coords": [
+        1.08321,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: a narrow shoulder joined the Hill of Guard to the mountain mass, rising to the height of the fifth wall and hedged with ramparts to the precipice at its western end; the tombs lay on it. Placed west of the Citadel on the axis toward Mindolluin, where the existing Hallows and Rath Dinen sit.",
+      "summary": "The narrow shoulder joining the Hill of Guard to Mindolluin rose to the height of the fifth wall, hedged with great ramparts right up to the precipice at its western end.",
+      "details": "The only way a foe could come behind the Citadel, by scaling the lower skirts of Mindolluin. In that space stood the houses and domed tombs of bygone kings and lords.",
+      "quote": "the narrow shoulder that joined the Hill of Guard to the mountain mass",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-royal-tombs",
+      "name": "Houses and domed tombs of the kings and lords",
+      "alt_names": [],
+      "kind": "tomb",
+      "rank": 7,
+      "coords": [
+        1.08286,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: on the shoulder stood the houses and domed tombs of bygone kings and lords, between the mountain and the tower. Placed on the shoulder beside the existing Hallows.",
+      "summary": "The houses and domed tombs of bygone kings and lords stood on the shoulder, for ever silent between the mountain and the tower.",
+      "quote": "for ever silent between the mountain and the tower",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-citadel-arch",
+      "name": "Great arch of the Citadel gate",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08527,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: seventh gate has smooth walls, rooted pillars, and a great arch with a keystone carved as a crowned kingly head. Placed on the existing Citadel gate.",
+      "summary": "The seventh gate had a great arch whose keystone was carved in the likeness of a crowned kingly head, between smooth walls and rooted pillars.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-north-lodging",
+      "name": "Gandalf and Pippin's lodging",
+      "alt_names": [],
+      "kind": "house",
+      "rank": 8,
+      "coords": [
+        1.08422,
+        -3.42301
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: across the Court of the Fountain and into a lane between tall stone buildings, to a house close to the citadel wall on the north side, not far from the shoulder; room with three high narrow windows looking north over the Anduin toward Emyn Muil and Rauros. Placed north of the Court within the Citadel.",
+      "summary": "A house close to the citadel wall on its north side, not far from the shoulder, with a room of three high narrow windows looking north over the great curve of the Anduin to the Emyn Muil and Rauros.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-sixth-circle-stables",
+      "name": "Stables of the errand-riders",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08554,
+        -3.42276
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: stables in the sixth circle outside the citadel walls, hard by the lodgings of the errand-riders. Placed on the sixth circle wall northeast of the axis.",
+      "summary": "Stables in the sixth circle outside the Citadel walls, hard by the lodgings of the errand-riders.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-gate-approach",
+      "name": "Great paved space before the Great Gate",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 7,
+      "coords": [
+        1.09048,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: beyond the Gate lay the great paved space into which all the ways to Minas Tirith ran. Placed immediately east of the Great Gate.",
+      "summary": "The great paved space outside the Great Gate, into which all the ways to Minas Tirith ran, where crowds watched the companies from the fiefs come in.",
+      "quote": "the great paved space into which all the ways to Minas Tirith ran",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-anorien-wall-gate",
+      "name": "Narrow gate in the Rammas Echor (Anórien side)",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        1.0955,
+        -3.378
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf and Pippin, coming by the Anórien road, reach a partly ruinous wall of stone and pass a narrow gate; Gandalf calls it the Rammas Echor in the next paragraph. Placed where the existing Anórien road crosses the northern stretch of the Rammas ring; the text gives no distance.",
+      "summary": "A narrow gate in the out-wall, where the Anórien road enters the Pelennor. Hammers, trowels and wains were at work repairing the partly ruinous wall before dawn, and a guard under Ingold barred the way until Gandalf gave the pass-words.",
+      "details": "Gandalf later says this part of the wall, being the last put in defence because it looks towards Rohan, was the least open to attack.",
+      "quote": "a wall of stone. Partly ruinous it seemed, but already before the night was passed the sound of hurried labour could be heard",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-pelennor-farmsteads",
+      "name": "Farmsteads and little walls of the Pelennor",
+      "alt_names": [],
+      "kind": "farm",
+      "rank": 8,
+      "coords": [
+        1.10739,
+        -3.41843
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Pelennor was dotted into the distance with farmsteads and little walls, barns and byres. Generic placement mid-way between City and wall in the north-east of the field; the text names no single farm.",
+      "summary": "Farmsteads and little walls, barns and byres were dotted over the Pelennor, with oast, garner, fold and byre at each homestead, and rills running down from the highlands to the Anduin.",
+      "details": "No kine or other beasts could be seen, since the herds had been driven off.",
+      "quote": "dotted into the distance with farmsteads and little walls, barns and byres",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        },
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-minas-tirith-wain-lines",
+      "name": "Three lines of traffic on the south road",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.0925,
+        -3.43158
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: wains moved in three lines (horse-drawn, ox-drawn, and carts along the west rim). Placed on the south road below the Gate.",
+      "summary": "Wains moved south in three lines on the chief highway: one swifter drawn by horses, another slower with oxen, and many smaller carts hauled by men along the west rim.",
+      "quote": "along the west rim of the road many smaller carts hauled by trudging men",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
+        }
+      ]
+    },
+    {
+      "id": "rk5-isen-fords-mounds",
+      "name": "Mounds at the Fords of Isen",
+      "alt_names": [],
+      "kind": "tomb",
+      "rank": 8,
+      "coords": [
+        -1.764,
+        -1.9585
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the king's company had not long passed the mounds at the Fords of Isen when a rider overtook them, riding south from Isengard toward the Hornburg. The mounds are named but not located more closely; placed just south-east of the existing Fords of Isen.",
+      "summary": "Mounds stood near the Fords of Isen; the company of Théoden had not long passed them when a rider galloped up from the rear.",
+      "quote": "not long passed the mounds at the Fords of Isen",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-helms-gate-mounds-of-the-fallen",
+      "name": "Mounds of the fallen below Helm's Gate",
+      "alt_names": [],
+      "kind": "tomb",
+      "rank": 8,
+      "coords": [
+        -1.7436,
+        -2.0928
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Legolas, Gimli and Merry went down from the broken gate and passed the mounds of the fallen on the greensward beside the road before standing on the Dike. Placed beside the existing road from the Hornburg to the Dike, on the gore.",
+      "summary": "Mounds of the fallen of the battle lay on the greensward beside the road between the broken gate of the Hornburg and Helm's Dike.",
+      "quote": "passed the mounds of the fallen on the greensward beside the road",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-hornburg-green",
+      "name": "Green before the gate of the Burg",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 8,
+      "coords": [
+        -1.7432,
+        -2.0911
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the king passed down from the gate of the Burg to where the Riders were assembling on the green. The same open ground as the gore below Helm's Gate in the tt3 file; placed on that gore.",
+      "summary": "The Riders assembled on a green below the gate of the Burg, before the king's departure for Edoras and Dunharrow.",
+      "quote": "passed down from the gate of the Burg to where the Riders were assembling on the green",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dimholt-single-stone",
+      "name": "Single mighty stone in Dimholt",
+      "alt_names": [],
+      "kind": "stone",
+      "rank": 8,
+      "coords": [
+        -1.0302,
+        -2.593
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: under the black trees of the Dimholt they found a hollow opening at the mountain's root, and right in their path stood a single mighty stone; the horses would not pass until led about it. Placed on the line between the existing Dimholt wood and the Dark Door.",
+      "summary": "A single mighty stone stood in the path in the Dimholt, like a finger of doom. The horses would not pass it until their riders dismounted and led them about.",
+      "quote": "a single mighty stone like a finger of doom",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dimholt-glen",
+      "name": "Glen before the Dark Door",
+      "alt_names": [],
+      "kind": "valley",
+      "rank": 8,
+      "coords": [
+        -1.0293,
+        -2.593
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the company came deep into the glen, where stood a sheer wall of rock and in it the Dark Door. Placed on the line between the single stone and the Door.",
+      "summary": "A glen ran deep into the mountain's root under the dank fir-needles, ending in a sheer wall of rock where the Dark Door gaped.",
+      "quote": "there stood a sheer wall of rock, and in the wall the Dark Door gaped",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dark-door-arch",
+      "name": "Carved arch of the Dark Door",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        -1.0283,
+        -2.593
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: signs and figures were carved above the wide arch of the Door, too dim to read. Placed at the existing Dark Door.",
+      "summary": "Signs and figures were carved above the wide arch of the Dark Door, too dim to read.",
+      "quote": "Signs and figures were carved above its wide arch too dim to read",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-paths-great-space",
+      "name": "Great empty space in the Paths",
+      "alt_names": [],
+      "kind": "cave",
+      "rank": 8,
+      "coords": [
+        -1.03016,
+        -2.61482
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the road was wide, then the Company came into a great empty space with no walls on either side. No distance is given; placed a third of the way along the drawn course.",
+      "summary": "Within the Paths of the Dead the road widened into a great empty space with no walls on either side.",
+      "quote": "a great empty space, and there were no longer any walls upon either side",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-paths-bones-and-stony-door",
+      "name": "Bones of the mighty man at the stony door",
+      "alt_names": [],
+      "kind": "cave",
+      "rank": 8,
+      "coords": [
+        -1.03013,
+        -2.62088
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: away to the left something glittered; the bones of a mighty man in mail lay near the far wall of the cave before a stony door closed fast. Facing south, left is east, so placed east of the way.",
+      "summary": "A mighty man in gilded mail lay dead before a stony door closed fast, his finger-bones still clawing at the cracks. A notched and broken sword lay by him.",
+      "quote": "before him stood a stony door closed fast",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-paths-south-gateway",
+      "name": "Southern gateway of the Paths",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        -1.04866,
+        -2.66917
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Company heard the tinkle of water and passed through another gateway, high-arched and broad, with a rill running beside them; two hours before sunset. Placed at the end of the drawn course.",
+      "summary": "The Company passed through a second gateway, high-arched and broad, with a rill running out beside them, and beyond it a road went steeply down between sheer cliffs.",
+      "quote": "another gateway, high-arched and broad, and a rill ran out beside them",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-morthond-falls",
+      "name": "Falls of the stream below the ravine",
+      "alt_names": [],
+      "kind": "falls",
+      "rank": 8,
+      "coords": [
+        -1.06488,
+        -2.71202
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: out of the ravine the stream beside them went down with a cold voice over many falls. Placed at the mouth of the ravine.",
+      "summary": "Below the ravine the stream went down with a cold voice over many falls into the uplands of a great vale.",
+      "quote": "the stream beside them went down with a cold voice over many falls",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-morthond-mountain-bridge",
+      "name": "Bridge over the growing torrent",
+      "alt_names": [],
+      "kind": "bridge",
+      "rank": 8,
+      "coords": [
+        -1.0782,
+        -2.7553
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: they rode the mountain-fields until they came to a bridge over the growing torrent and found a road that went down into the land. Midway between the ravine and Erech.",
+      "summary": "A bridge crossed the growing torrent in the mountain-fields of the upper Morthond Vale, where a road went down into the land.",
+      "quote": "a bridge over the growing torrent and found a road that went down into the land",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-erech-camp-by-the-stone",
+      "name": "Camp beside the Stone of Erech",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 8,
+      "coords": [
+        -1.1118,
+        -2.8639
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Company camped beside the Stone and slept little. Placed beside the existing Stone of Erech.",
+      "summary": "The Grey Company camped beside the Stone, hedged by the Shadows, until dawn.",
+      "quote": "The Company camped beside the Stone",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-erech-valley-hamlets",
+      "name": "Houses and hamlets of the upper Morthond Vale",
+      "alt_names": [],
+      "kind": "hamlet",
+      "rank": 8,
+      "coords": [
+        -1.09319,
+        -2.80399
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: far below lights twinkled in the homes of Men; lights went out in house and hamlet as they came; bells rang far below. No settlement is named; generic placement on the road from the bridge to Erech.",
+      "summary": "The Morthond Vale was rich and many folk dwelt there in houses and hamlets, who fled before the Company crying out that the King of the Dead was come.",
+      "quote": "Lights went out in house and hamlet as they came",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fords-of-ciril",
+      "name": "Fords of Ciril",
+      "alt_names": [],
+      "kind": "ford",
+      "rank": 7,
+      "coords": [
+        -0.6,
+        -3.2085
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Company came to Calembel upon Ciril; the township and the fords of Ciril they found deserted. Placed beside the existing Calembel.",
+      "summary": "The township of Calembel and the fords of Ciril were found deserted, since many men had gone to war and the rest fled to the hills.",
+      "quote": "The township and the fords of Ciril they found deserted",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.2 The Passing of the Grey Company"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harrowdale-stony-gate",
+      "name": "Stony gate of the gorge into Harrowdale",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        -1.07652,
+        -2.54763
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the king's company came down a long winding path through a gorge with waterfalls, beside a leaping stream, and the stream flowed out through a stony gate into the wider vale where Harrowdale lay before them. They came from the west hills (the Snowbourn runs from the dale east to Edoras), so the gate is placed about two miles west of the dale's middle.",
+      "summary": "The king's company came down a long winding path through a gorge with waterfalls, beside a leaping stream, and the stream flowed out through a stony gate into the wider vale where Harrowdale lay before them.",
+      "quote": "through a stony gate it flowed out and passed into a wider vale",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harrowdale-gorge-falls",
+      "name": "Waterfalls of the gorge",
+      "alt_names": [],
+      "kind": "falls",
+      "rank": 8,
+      "coords": [
+        -1.08178,
+        -2.54588
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: twilight lay upon the waterfalls at the bottom of the gorge; the stream was a leaping one cleaving its way between pine-clad walls. Placed in the gorge above the stony gate.",
+      "summary": "Twilight lay upon the waterfalls at the bottom of the gorge; the stream was a leaping one cleaving its way between pine-clad walls.",
+      "quote": "Twilight lay upon the waterfalls.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harrowdale-snowbourn-ford",
+      "name": "Guarded ford of the Snowbourn at Dunharrow",
+      "alt_names": [],
+      "kind": "ford",
+      "rank": 7,
+      "coords": [
+        -1.07293,
+        -2.56847
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Snowbourn flowed near the western walls of the dale and the path led to a ford where the shallow waters murmured loudly on the stones; it was guarded. The road then ran east straight across a valley little more than half a mile wide to the cliff where the stair begins. So the ford is placed half a mile west of the foot of the existing stair.",
+      "summary": "The Snowbourn flowed near the western walls of the dale and the path led to a ford where the shallow waters murmured loudly on the stones; it was guarded. The road then ran east straight across a valley little more than half a mile wide to the cliff where the stair begins.",
+      "details": "Men sprang up out of the shadow of the rocks to greet the king; horns answered along the dale and lights shone across the river.",
+      "quote": "the path led them to a ford where the shallow waters murmured loudly on the stones. The ford was guarded.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harrowdale-muster-meads",
+      "name": "Camps of the Rohirrim in Harrowdale",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        -1.07074,
+        -2.56847
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: on all the level spaces by the road were ordered rows of tents and booths, lines of picketed horses and piled spears, with no lanterns or fires lit. Placed on the flats between the ford and the foot of the cliff.",
+      "summary": "On all the level spaces by the road were ordered rows of tents and booths, lines of picketed horses and piled spears, with no lanterns or fires lit.",
+      "details": "Flats and meads of rough grass lay about the road across a valley little more than half a mile wide; the host looked many thousands strong.",
+      "quote": "stretching away into the distance behind there were ordered rows of tents and booths, and lines of picketed horses",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harrowdale-east-wall",
+      "name": "Frowning wall on the east side of the dale",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        -1.06767,
+        -2.56716
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: on the far side of the dale lay a frowning wall, a last outlier of the roots of the Starkhorn, cloven by the river in ages past; the stair begins under the looming cliff on the eastern side. Placed just east of the foot of the stair.",
+      "summary": "On the far side of the dale lay a frowning wall, a last outlier of the roots of the Starkhorn, cloven by the river in ages past; the stair begins under the looming cliff on the eastern side.",
+      "quote": "a frowning wall, a last outlier of the great roots of the Starkhorn, cloven by the river in ages past",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-puekel-men",
+      "name": "Pukel-men at the turnings of the stair",
+      "alt_names": [
+        "Púkel-men"
+      ],
+      "kind": "stone",
+      "rank": 8,
+      "coords": [
+        -1.0675,
+        -2.56365
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: at each turn of the road stood great standing stones carved in the likeness of men, squatting cross-legged with folded arms. Placed on the middle of the existing zigzag as one cluster; each turn had one.",
+      "summary": "At each turn of the road stood great standing stones carved in the likeness of men, squatting cross-legged with folded arms.",
+      "details": "The stones were huge and clumsy-limbed with stumpy arms folded on fat bellies; some had lost all features save the dark holes of their eyes.",
+      "quote": "At each turn of the road there were great standing stones that had been carved in the likeness of men",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-stair-brink",
+      "name": "Brink and cutting at the head of the Stair",
+      "alt_names": [],
+      "kind": "pass",
+      "rank": 8,
+      "coords": [
+        -1.08695,
+        -2.59212
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: at last the road came to a sharp brink and passed into a cutting between walls of rock and up a short slope onto the wide upland. Placed at the head of the existing zigzag, west of the Firienfeld.",
+      "summary": "At last the road came to a sharp brink and passed into a cutting between walls of rock and up a short slope onto the wide upland.",
+      "quote": "the climbing road passed into a cutting between walls of rock, and so went up a short slope and out on to a wide upland",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-stair-bends-view",
+      "name": "Height of the road above the valley",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        -1.06724,
+        -2.56584
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the road is steep as a stair, looped backwards and forwards, up which horses could walk and wains be hauled; no enemy could come that way except out of the air, if it was defended from above. Placed partway up the existing zigzag.",
+      "summary": "The road is steep as a stair, looped backwards and forwards, up which horses could walk and wains be hauled; no enemy could come that way except out of the air, if it was defended from above.",
+      "details": "After a while Merry looked back and found he had climbed some hundreds of feet above the valley.",
+      "quote": "Steep as a stair, it looped backwards and forwards as it climbed.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-firienfeld-pines",
+      "name": "Pine slopes beneath the Dwimorberg",
+      "alt_names": [],
+      "kind": "wood",
+      "rank": 8,
+      "coords": [
+        -1.0668,
+        -2.593
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the grim black wall of the Dwimorberg rose out of steep slopes of sombre pines; the double line of stones dwindled into the dusk and vanished in the trees, leading to the black Dimholt. Placed at the east end of the upland, before the mountain.",
+      "summary": "The grim black wall of the Dwimorberg rose out of steep slopes of sombre pines; the double line of stones dwindled into the dusk and vanished in the trees, leading to the black Dimholt.",
+      "quote": "the grim black wall of the Dwimorberg, the Haunted Mountain rising out of steep slopes of sombre pines",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-firienfeld-north-camp",
+      "name": "Smaller camp with the king's pavilion",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        -1.05803,
+        -2.59037
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: riding east along the stones, clusters of tents and booths lay on either side, huddled towards the cliff brink; the greater number on the right (south) where the Firienfeld was wider, and on the left (north) a smaller camp with a tall pavilion. Placed on the north side of the avenue.",
+      "summary": "Riding east along the stones, clusters of tents and booths lay on either side, huddled towards the cliff brink; the greater number on the right (south) where the Firienfeld was wider, and on the left (north) a smaller camp with a tall pavilion.",
+      "details": "The king's tent had an inner space curtained off with broidered hangings and strewn with skins, with a small table. A little tent for Merry stood beside the king's lodging.",
+      "quote": "on the left there was a smaller camp, in the midst of which stood a tall pavilion",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-firienfeld-south-camp",
+      "name": "Greater camp on the wider side of the Firienfeld",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        -1.05803,
+        -2.59607
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the greater number of tents and booths were on the right where the Firienfeld was wider. Facing east along the stones, right is south.",
+      "summary": "The greater number of tents and booths were on the right where the Firienfeld was wider.",
+      "quote": "The greater number were on the right, where the Firienfeld was wider",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-guard-lodges",
+      "name": "Lodges of the king's guard",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 8,
+      "coords": [
+        -1.05716,
+        -2.59081
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Eowyn led Merry to a booth among the lodges of the king's guard where an armourer brought out a small helm and round shield. Placed near the pavilion camp.",
+      "summary": "Eowyn led Merry to a booth among the lodges of the king's guard where an armourer brought out a small helm and round shield.",
+      "quote": "a booth among the lodges of the king's guard",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-exiles-camp",
+      "name": "Camp of the exiles from Edoras",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 8,
+      "coords": [
+        -1.05935,
+        -2.59475
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: in the camp in the Hold the exiles from Edoras, women, children and old men, were housed. The text does not place it more closely; put with the south camp.",
+      "summary": "In the camp in the Hold the exiles from Edoras, women, children and old men, were housed.",
+      "quote": "the camp in the Hold where the exiles from Edoras were housed",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-dunharrow-muster-flats",
+      "name": "Flats beside the noisy river where the host mustered",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 8,
+      "coords": [
+        -1.07118,
+        -2.56978
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: next morning on the wide flats beside the noisy river were marshalled well nigh five and fifty hundreds of Riders and many hundreds of other men with spare horses; the king then rode down the grey road past Underharrow and Upbourn. Placed in the dale beside the Snowbourn.",
+      "summary": "Next morning on the wide flats beside the noisy river were marshalled well nigh five and fifty hundreds of Riders and many hundreds of other men with spare horses; the king then rode down the grey road past Underharrow and Upbourn.",
+      "quote": "on the wide flats beside the noisy river were marshalled in many companies well nigh five and fifty hundreds of Riders",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fenmarch-oakwoods",
+      "name": "Oakwoods on the skirts of the hills by Halifirien",
+      "alt_names": [],
+      "kind": "wood",
+      "rank": 8,
+      "coords": [
+        -0.38,
+        -2.6
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: through the Fenmarch great oakwoods climbed to the right of the riders on the skirts of the hills under Halifirien by the borders of Gondor; the mists lay on the marshes to the left (north). Facing east, right is south; placed south of the existing Fenmarch.",
+      "summary": "Through the Fenmarch great oakwoods climbed to the right of the riders on the skirts of the hills under Halifirien by the borders of Gondor; the mists lay on the marshes to the left (north).",
+      "quote": "great oakwoods climbed on the skirts of the hills under the shades of dark Halifirien",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-snowbourn-entwash-meeting",
+      "name": "Mouths of the Entwash marshes",
+      "alt_names": [],
+      "kind": "marsh",
+      "rank": 8,
+      "coords": [
+        -0.4,
+        -2.4
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: to the left of the riders in the Fenmarch the mists lay on the marshes fed by the mouths of Entwash. Facing east, left is north; placed north of the Fenmarch.",
+      "summary": "To the left of the riders in the Fenmarch the mists lay on the marshes fed by the mouths of Entwash.",
+      "quote": "the mists lay on the marshes fed by the mouths of Entwash",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.3 The Muster of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "rk5-citadel-armouries",
+      "name": "Armouries of the Citadel",
+      "alt_names": [],
+      "kind": "hall",
+      "rank": 8,
+      "coords": [
+        1.08443,
+        -3.42339
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Denethor sends Pippin from the Tower Hall to the armouries of the Citadel, where the black-and-silver livery of the Tower was ready for him. Placed in the seventh circle beside the Tower; the text gives no position.",
+      "summary": "Denethor sends Pippin from the Tower Hall to the armouries of the Citadel, where the black-and-silver livery of the Tower was ready for him.",
+      "details": "Pippin was given a small black hauberk, a high-crowned helm with raven-wings and a silver star, and a black surcoat embroidered with the Tree.",
+      "quote": "Go to the armouries of the Citadel",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-citadel-messes",
+      "name": "The messes of the Citadel",
+      "alt_names": [],
+      "kind": "hall",
+      "rank": 8,
+      "coords": [
+        1.08412,
+        -3.42351
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: released from service about the eleventh hour, Pippin met Beregond in the messes, and the two then went out to the walls and sat in the east-facing embrasure. Placed in the Citadel; the text gives no position.",
+      "summary": "Released from service about the eleventh hour, Pippin met Beregond in the messes, and the two then went out to the walls and sat in the east-facing embrasure.",
+      "quote": "In the messes he met Beregond again",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-white-tower-high-chamber",
+      "name": "High chamber above the Hall of the White Tower",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08435,
+        -3.42351
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Denethor sat in a high chamber above the Hall of the White Tower with windows north, south and east, from which he looked most to the north. Placed at the Tower.",
+      "summary": "Denethor sat in a high chamber above the Hall of the White Tower with windows north, south and east, from which he looked most to the north.",
+      "details": "Faramir was later laid on a bed in the chamber of the White Tower, and Denethor sat beside him; Pippin waited by the door of the unlit chamber.",
+      "quote": "a high chamber above the Hall of the White Tower",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-white-tower-secret-room",
+      "name": "Secret room under the summit of the White Tower",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08435,
+        -3.42349
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Denethor went up alone into the secret room under the summit of the Tower; a pale light was seen to gleam and flicker from its narrow windows. Placed at the Tower.",
+      "summary": "Denethor went up alone into the secret room under the summit of the Tower; a pale light was seen to gleam and flicker from its narrow windows.",
+      "quote": "the secret room under the summit of the Tower",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-white-tower-private-chamber",
+      "name": "Private chamber of the Lord of the City",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08435,
+        -3.42367
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: from the Tower Hall the party came to the private chamber of the Lord of the City, with deep seats about a charcoal brazier. Placed at the Tower; the text gives no position.",
+      "summary": "From the Tower Hall the party came to the private chamber of the Lord of the City, with deep seats about a charcoal brazier.",
+      "quote": "the private chamber of the Lord of the City",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-citadel-tree-pool",
+      "name": "Dark pool beneath the Withered Tree",
+      "alt_names": [],
+      "kind": "pool",
+      "rank": 8,
+      "coords": [
+        1.08491,
+        -3.42365
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Denethor halted beside the Withered Tree; water dripped from its dead branches into the dark pool. Placed beside the existing Tree.",
+      "summary": "Denethor halted beside the Withered Tree; water dripped from its dead branches into the dark pool.",
+      "quote": "water dripping sadly from the dead branches into the dark pool",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fen-hollen-porter-house",
+      "name": "Porter's house beside the way to Fen Hollen",
+      "alt_names": [],
+      "kind": "house",
+      "rank": 8,
+      "coords": [
+        1.08338,
+        -3.42373
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: a porter sat in a little house beside the way; at the Lord's command he unlocked the door and handed over a lantern. Placed at the door in the rear wall of the sixth circle, which the text puts to the west.",
+      "summary": "A porter sat in a little house beside the way; at the Lord's command he unlocked the door and handed over a lantern.",
+      "details": "Fen Hollen was kept ever shut save at funerals; only the Lord, or those bearing the token of the tombs and tending the houses of the dead, might use it.",
+      "quote": "A porter sat in a little house beside the way",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-causeway-forts-wreck",
+      "name": "Wreck of the Causeway Forts",
+      "alt_names": [],
+      "kind": "ruin",
+      "rank": 7,
+      "coords": [
+        1.1629,
+        -3.34934
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf rode in with wains of wounded saved from the wreck of the Causeway Forts; the Guard-towers had stood upon the Causeway. Placed at the existing Forts.",
+      "summary": "Gandalf rode in with wains of wounded saved from the wreck of the Causeway Forts; the Guard-towers had stood upon the Causeway.",
+      "quote": "all that could be saved from the wreck of the Causeway Forts",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-cair-andros-hither-bank-horses",
+      "name": "Horse-stands on the hither bank opposite Cair Andros",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.25085,
+        -3.05621
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Faramir lay at Cair Andros, the long isle in the River that Gondor held, and horses were kept on the hither bank, where he took horse with three others. The hither bank is the west one; placed half a mile west of the isle.",
+      "summary": "Faramir lay at Cair Andros, the long isle in the River that Gondor held, and horses were kept on the hither bank, where he took horse with three others. The hither bank is the west one.",
+      "quote": "horses are kept on the hither bank",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-osgiliath-fords",
+      "name": "Fords of Osgiliath",
+      "alt_names": [],
+      "kind": "ford",
+      "rank": 7,
+      "coords": [
+        1.21436,
+        -3.33039
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Faramir sent his company south to strengthen the garrison at the fords of Osgiliath, and the Enemy's passage there was won; Denethor expected the weight of the attack at Osgiliath. Placed beside the ruined city; the exact crossing is not given.",
+      "summary": "Faramir sent his company south to strengthen the garrison at the fords of Osgiliath, and the Enemy's passage there was won; Denethor expected the weight of the attack at Osgiliath.",
+      "quote": "the garrison at the fords of Osgiliath",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-enemy-bridges",
+      "name": "Bridges thrown across the Anduin",
+      "alt_names": [],
+      "kind": "bridge",
+      "rank": 7,
+      "coords": [
+        1.21611,
+        -3.32426
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: far behind the battle the River had been swiftly bridged and force and gear of war poured across all day. The text gives no place; placed a little above Osgiliath.",
+      "summary": "Far behind the battle the River had been swiftly bridged and force and gear of war poured across all day.",
+      "quote": "Far behind the battle the River had been swiftly bridged",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-osgiliath-siege-towers",
+      "name": "Siege-towers built in Osgiliath",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.21348,
+        -3.32864
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the great siege-towers built in Osgiliath rolled forward through the dark. Placed in the ruins.",
+      "summary": "The great siege-towers built in Osgiliath rolled forward through the dark.",
+      "quote": "the great siege-towers built in Osgiliath rolled forward through the dark",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-besieging-camps",
+      "name": "Camps of the besiegers on the Pelennor",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.096,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: all about the beleaguered city sprouted great camps of tents, black or sombre red, covering the plain. Placed east of the City on the open fields.",
+      "summary": "All about the beleaguered city sprouted great camps of tents, black or sombre red, covering the plain.",
+      "quote": "great camps of tents, black or sombre red",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-siege-engine-lines",
+      "name": "Lines of catapults behind the trenches",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.09194,
+        -3.4224
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: behind the cover of each trench companies set up great engines for casting missiles; none on the City walls could reach so far. Placed east, before the Gate.",
+      "summary": "Behind the cover of each trench companies set up great engines for casting missiles; none on the City walls could reach so far.",
+      "details": "The missiles passed above the battlement and fell within the first circle, some bursting into flame; others were the heads of the fallen.",
+      "quote": "great engines for the casting of missiles",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-gate-battle-field",
+      "name": "Field before the Gate where Grond was brought",
+      "alt_names": [],
+      "kind": "battlefield",
+      "rank": 7,
+      "coords": [
+        1.09004,
+        -3.42388
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Grond, a ram a hundred feet long hung on chains, was dragged to the Gate; the ground on either side of the Gate was choked with wreck and slain. Placed just beyond the first wall, east.",
+      "summary": "Grond, a ram a hundred feet long hung on chains, was dragged to the Gate; the ground on either side of the Gate was choked with wreck and slain.",
+      "details": "The Gate was wrought of steel and iron with towers and bastions of stone; the doors of iron and posts of steel broke at the third stroke and the Lord of the Nazgûl rode in under the archway.",
+      "quote": "the ground was choked with wreck and with bodies of the slain",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-gate-archway",
+      "name": "Archway of the Great Gate",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        1.08934,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Lord of the Nazgûl rode in under the archway that no enemy ever yet had passed. Placed in the Gate.",
+      "summary": "The Lord of the Nazgûl rode in under the archway that no enemy ever yet had passed.",
+      "quote": "under the archway that no enemy ever yet had passed",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-sortie-muster-under-gate",
+      "name": "Muster place of the cavalry under the walls",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08986,
+        -3.42351
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the mounted men waited drawn up within the shadow of the Gate and under the looming walls outside until Denethor released the sortie. Placed outside the Gate.",
+      "summary": "The mounted men waited drawn up within the shadow of the Gate and under the looming walls outside until Denethor released the sortie.",
+      "quote": "Drawn up within the shadow of the Gate and under the looming walls outside",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.4 The Siege of Gondor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-eilenach-pine-camp",
+      "name": "Rohirrim bivouac in the pine-woods about Eilenach",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        0.90165,
+        -3.19866
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien. Placed at the foot of the existing hill.",
+      "summary": "The host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien.",
+      "details": "The ground was covered with pine-needles. The camp lay less than a day's ride from the out-walls of Minas Tirith. Hill-ridges, thickly wooded, stood behind it.",
+      "quote": "The host was bivouacked in the pine-woods that clustered about Eilenach Beacon",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-wose-council-glade",
+      "name": "Open space where the king met Ghân-buri-Ghân",
+      "alt_names": [],
+      "kind": "glade",
+      "rank": 8,
+      "coords": [
+        0.90428,
+        -3.19954
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: in an open space a small tent had been set up for the king under a great tree, with a covered lantern hung from a bough; there Théoden and Éomer sat before the Wild Man. Placed in the camp.",
+      "summary": "In an open space a small tent had been set up for the king under a great tree, with a covered lantern hung from a bough; there Théoden and Éomer sat before the Wild Man.",
+      "quote": "an open space where a small tent had been set up for the king under a great tree",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-stonewain-valley-narrows",
+      "name": "Narrow ends of the Stonewain Valley way",
+      "alt_names": [],
+      "kind": "pass",
+      "rank": 8,
+      "coords": [
+        0.96158,
+        -3.18811
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Ghân says the way is wide for four horses in Stonewain Valley but narrow at beginning and at end. The beginning is taken west of the existing valley, where the host came down from the ridges.",
+      "summary": "Ghân says the way is wide for four horses in Stonewain Valley but narrow at beginning and at end. The beginning is taken west of the existing valley, where the host came down from the ridges.",
+      "quote": "Way is wide for four horses in Stonewain Valley yonder",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-grey-thickets-gap",
+      "name": "Grey thickets and the great gap in the line of hills",
+      "alt_names": [],
+      "kind": "pass",
+      "rank": 7,
+      "coords": [
+        1.06094,
+        -3.18106
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: late in the afternoon the leaders came to wide grey thickets east of Amon Dîn, masking a great gap in the line of hills that from Nardol to Dîn ran east and west. Placed east of the existing hill.",
+      "summary": "Late in the afternoon the leaders came to wide grey thickets east of Amon Dîn, masking a great gap in the line of hills that from Nardol to Dîn ran east and west.",
+      "details": "Through the gap the forgotten road ran out to the Great Road and the plains of Anduin. To the east and south the slopes were bare and rocky, rising bastion upon bastion into the shoulders of Mindolluin.",
+      "quote": "wide grey thickets stretching beyond the eastward side of Amon Dîn, and masking a great gap",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-mindolluin-bare-slopes",
+      "name": "Bare rocky slopes under the shoulders of Mindolluin",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 8,
+      "coords": [
+        1.07409,
+        -3.19858
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: east and south of the gap the slopes were bare and rocky, as the writhen hills gathered and climbed bastion upon bastion into the great mass and shoulders of Mindolluin. Placed southeast of the gap.",
+      "summary": "East and south of the gap the slopes were bare and rocky, as the writhen hills gathered and climbed bastion upon bastion into the great mass and shoulders of Mindolluin.",
+      "quote": "the slopes were bare and rocky",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-enemy-road-camp-west-of-din",
+      "name": "Enemy camp on the road west of Amon Dîn",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.02151,
+        -3.18194
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: scouts reported a host of the enemy encamped on the road three miles west of Amon Dîn. Ghân also speaks of many men in camp beyond Dîn, an hour's walk west toward the black beacon; taken here as the same camp, though the text does not say so.",
+      "summary": "Scouts reported a host of the enemy encamped on the road three miles west of Amon Dîn. Ghân also speaks of many men in camp beyond Dîn, an hour's walk west toward the black beacon; taken here as the same camp, though the text does not say so.",
+      "details": "Another force was already thrusting along the road and was no more than three leagues away. Orcs roved the hills and woods along the roadside.",
+      "quote": "A host of the enemy was encamped upon it, three miles west of Amon Dîn",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-road-veers-south",
+      "name": "Where the Great Road veers south for Mundburg",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.09988,
+        -3.194
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Elfhelm says that when they come to the road it will veer south, with seven leagues still before them to the wall of the townlands. Seven leagues (21 miles) taken straight north of the north gate in the Rammas.",
+      "summary": "Elfhelm says that when they come to the road it will veer south, with seven leagues still before them to the wall of the townlands. Seven leagues (21 miles) taken straight north of the north gate in the Rammas.",
+      "details": "Much grass lay on either side of the road along most of that way; the errand-riders of Gondor reckoned to make their greatest speed there.",
+      "quote": "When we come to the road it will veer south, and there will lie before us still seven leagues",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-rammas-ruined-north-gate",
+      "name": "Ruined north-gate of the Rammas Echor",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        1.0955,
+        -3.37712
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the king halted before the ruin of the north-gate in the Rammas. The existing Anórien-side gate in the Rammas is taken to be this gate.",
+      "summary": "The king halted before the ruin of the north-gate in the Rammas. The existing Anórien-side gate in the Rammas is taken to be this gate.",
+      "details": "Orcs were busy pulling the out-wall down with earth-thunder and clubs of black iron; few were left upon it, and those heedless. The Riders reached the walls less than a league beyond their halt.",
+      "quote": "the ruin of the north-gate in the Rammas",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-rammas-grimbold-breach",
+      "name": "Great gap in the Rammas wall further east",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        1.11302,
+        -3.37975
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Grimbold's men turned aside and passed round to a great gap in the wall further eastward. Placed east of the north-gate along the wall; the text gives no distance.",
+      "summary": "Grimbold's men turned aside and passed round to a great gap in the wall further eastward.",
+      "quote": "turned aside and passed round to a great gap in the wall further eastward",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-king-halt-before-city",
+      "name": "Halting place of the king's host before the charge",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.12179,
+        -3.39114
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: after a while the king led his men somewhat eastward to come between the fires of the siege and the outer fields, and halted again, facing the City and the dawn. Placed inside the wall, east of the north-gate.",
+      "summary": "After a while the king led his men somewhat eastward to come between the fires of the siege and the outer fields, and halted again, facing the City and the dawn.",
+      "quote": "the king led his men away somewhat eastward, to come between the fires of the siege and the outer fields",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.5 The Ride of the Rohirrim"
+        }
+      ]
+    },
+    {
+      "id": "rk5-theoden-fall-field",
+      "name": "Field where Théoden fell",
+      "alt_names": [],
+      "kind": "battlefield",
+      "rank": 6,
+      "coords": [
+        1.09134,
+        -3.4188
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Théoden reached the road from the Gate to the River and turned towards the City, then less than a mile distant; there the Lord of the Nazgûl struck and Éowyn and Merry fought him. Placed on the road to Osgiliath, which runs northeast from the Gate, less than a mile from the walls.",
+      "summary": "Théoden reached the road from the Gate to the River and turned towards the City, then less than a mile distant; there the Lord of the Nazgûl struck and Éowyn and Merry fought him.",
+      "details": "Théoden charged the Haradrim chieftain and felled him and his serpent standard here. Elfhelm's men were nearer the walls among the siege-engines; the northern half of the Pelennor was overrun.",
+      "quote": "Théoden King of the Mark had reached the road from the Gate to the River",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-haradrim-southern-host",
+      "name": "Main force of the Haradrim, south of the road",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.09493,
+        -3.4285
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: south beyond the road lay the main force of the Haradrim, with their horsemen about the standard of their chieftain. Placed southeast of the City, south of the road to the River.",
+      "summary": "South beyond the road lay the main force of the Haradrim, with their horsemen about the standard of their chieftain.",
+      "quote": "Southward beyond the road lay the main force of the Haradrim",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-snowmanes-howe",
+      "name": "Snowmane's Howe",
+      "alt_names": [],
+      "kind": "tomb",
+      "rank": 7,
+      "coords": [
+        1.09178,
+        -3.4188
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: a grave was dug for Snowmane, Théoden's horse, with a stone carved in the tongues of Gondor and the Mark. Placed where he fell, beside the king.",
+      "summary": "A grave was dug for Snowmane, Théoden's horse, with a stone carved in the tongues of Gondor and the Mark.",
+      "details": "The stone read: 'Faithful servant yet master’s bane, Lightfoot’s foal, swift Snowmane.'",
+      "quote": "for Snowmane they dug a grave and set up a stone",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fell-beast-burning",
+      "name": "Black ground where the fell beast was burned",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.09064,
+        -3.41845
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: after the battle men made a fire where the beast fell and burned its carcase; the ground stayed black and bare. Placed beside the king's fall.",
+      "summary": "After the battle men made a fire where the beast fell and burned its carcase; the ground stayed black and bare.",
+      "quote": "ever black and bare was the ground where the beast was burned",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-mounds-of-mundburg",
+      "name": "Mounds of Mundburg",
+      "alt_names": [],
+      "kind": "tomb",
+      "rank": 6,
+      "coords": [
+        1.09397,
+        -3.41968
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Rohirrim who fell are said in the Rohan song to lie in the Mounds of Mundburg under grass in Gondor by the Great River; Éomer spoke of the king's mound being raised. The text does not place them. Placed on the field near where the king fell.",
+      "summary": "The Rohirrim who fell are said in the Rohan song to lie in the Mounds of Mundburg under grass in Gondor by the Great River; Éomer spoke of the king's mound being raised.",
+      "details": "The song names Théoden, Harding, Guthláf, Dúnhere, Déorwine, Grimbold, Herefara, Herubrand, Horn and Fastred.",
+      "quote": "in the Mounds of Mundburg under mould they lie",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-imrahil-meets-the-bier",
+      "name": "Where Imrahil met the king's bier",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.09119,
+        -3.42019
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the king was borne away towards the City on a bier of cloaks and spears and Merry walked beside, and the van of Gondor under Imrahil met them as they went. Placed between the field and the walls.",
+      "summary": "The king was borne away towards the City on a bier of cloaks and spears and Merry walked beside, and the van of Gondor under Imrahil met them as they went.",
+      "quote": "Imrahil, Prince of Dol Amroth, rode up and drew rein before them",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-pelennor-south-wall-fight",
+      "name": "Fighting under the south walls",
+      "alt_names": [],
+      "kind": "battlefield",
+      "rank": 7,
+      "coords": [
+        1.084,
+        -3.43067
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: under the south walls of the City the footmen of Gondor drove against the legions of Morgul still gathered there. Placed south of the first wall.",
+      "summary": "Under the south walls of the City the footmen of Gondor drove against the legions of Morgul still gathered there.",
+      "details": "Meanwhile the horsemen under Húrin, the Lord of Lossarnach, Hirluin and Imrahil rode eastward to help Éomer.",
+      "quote": "Under the south walls of the City the footmen of Gondor now drove against the legions of Morgul",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-osgiliath-muster-for-sack",
+      "name": "Muster at Osgiliath for the sack of the City",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.21261,
+        -3.32864
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: new strength came streaming to the field out of Osgiliath, where Gothmog had them mustered for the sack of the City. Placed in the ruined city.",
+      "summary": "New strength came streaming to the field out of Osgiliath, where Gothmog had them mustered for the sack of the City.",
+      "details": "Easterlings with axes, Variags of Khand, Southrons in scarlet and black men of Far Harad. Some hastened up behind the Rohirrim; others held westward to keep Gondor and Rohan apart.",
+      "quote": "new strength came now streaming to the field out of Osgiliath",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fire-pits-north-pelennor",
+      "name": "Fire-pits in the north half of the Pelennor",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08964,
+        -3.41947
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Elfhelm's men among the siege-engines drove foes into the fire-pits; the camps there were blazing. Taken as the fire-trenches of the siege, on the north side.",
+      "summary": "Elfhelm's men among the siege-engines drove foes into the fire-pits; the camps there were blazing. Taken as the fire-trenches of the siege, on the north side.",
+      "quote": "driving their foes into the fire-pits",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-anduin-bend-at-harlond",
+      "name": "Bend of Anduin at the Harlond",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.10944,
+        -3.44764
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: from the bend at the Harlond the River so flowed that men in the City could look down it lengthwise for some leagues and see approaching ships. Placed at the existing haven.",
+      "summary": "From the bend at the Harlond the River so flowed that men in the City could look down it lengthwise for some leagues and see approaching ships.",
+      "quote": "from the bend at the Harlond, so flowed that from the City men could look down it lengthwise for some leagues",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-harlond-quays",
+      "name": "Quays of the Harlond",
+      "alt_names": [],
+      "kind": "harbour",
+      "rank": 7,
+      "coords": [
+        1.10769,
+        -3.44414
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the ships turned to the Harlond and men leaped from them onto its quays to sweep north. Placed at the existing haven.",
+      "summary": "The ships turned to the Harlond and men leaped from them onto its quays to sweep north.",
+      "details": "Aragorn's fleet of black-sailed corsair ships came up with a wind from the sea. His standard of the White Tree, Seven Stars and a high crown was raised on the foremost ship.",
+      "quote": "men leaped from the ships to the quays of the Harlond",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-eomer-green-hillock",
+      "name": "Green hillock where Éomer set his banner",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        1.10944,
+        -3.43625
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Éomer, scarcely a mile from the Harlond, cut off from Prince Imrahil and the haven by foes, rode to a green hillock and there set his banner. Placed a little under a mile north of the Harlond.",
+      "summary": "Éomer, scarcely a mile from the Harlond, cut off from Prince Imrahil and the haven by foes, rode to a green hillock and there set his banner.",
+      "quote": "he rode to a green hillock and there set his banner",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-eomer-aragorn-meeting",
+      "name": "Meeting of Éomer and Aragorn",
+      "alt_names": [],
+      "kind": "battlefield",
+      "rank": 7,
+      "coords": [
+        1.10769,
+        -3.43888
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Dol Amroth drove east, Éomer south, and men from the ships swept north from the quays; Éomer and Aragorn met in the midst of the battle. Placed between the hillock and the quays.",
+      "summary": "Dol Amroth drove east, Éomer south, and men from the ships swept north from the quays; Éomer and Aragorn met in the midst of the battle.",
+      "quote": "Éomer and Aragorn met in the midst of the battle",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.6 The Battle of the Pelennor Fields"
+        }
+      ]
+    },
+    {
+      "id": "rk5-descent-columns-and-figures",
+      "name": "Tall columns and carven figures beside the winding road",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08268,
+        -3.42362
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: walking down the steep winding road beyond the Closed Door, Gandalf and Pippin saw the tall columns and carven figures beside the way go slowly by like grey ghosts. Placed on the descent from Fen Hollen.",
+      "summary": "Walking down the steep winding road beyond the Closed Door, Gandalf and Pippin saw the tall columns and carven figures beside the way go slowly by like grey ghosts.",
+      "quote": "the tall columns and carven figures beside the way went slowly by like grey ghosts",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-rath-dinen-descent-foot",
+      "name": "Foot of the descent, end of Rath Dínen",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08208,
+        -3.42347
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf, bearing Faramir back, came to the end of Rath Dínen and from there saw the dome of the House of the Stewards crack and fall. Taken as the end where the winding road comes down.",
+      "summary": "Gandalf, bearing Faramir back, came to the end of Rath Dínen and from there saw the dome of the House of the Stewards crack and fall. Taken as the end where the winding road comes down.",
+      "quote": "even as Gandalf came to the end of Rath Dínen there was a great noise",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-stewards-house-porch",
+      "name": "Porch and topmost step of the House of the Stewards",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08391,
+        -3.4243
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Beregond stood alone in the porch upon the topmost step, holding the door against Denethor's servants; two fell to his sword, staining the hallows with their blood. Placed at the house, on the side nearer the road.",
+      "summary": "Beregond stood alone in the porch upon the topmost step, holding the door against Denethor's servants; two fell to his sword, staining the hallows with their blood.",
+      "details": "The house loomed under its great dome. The door, wrenched open, had a covering drawn across it.",
+      "quote": "alone in the porch upon the topmost step stood Beregond",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-stewards-house-pyre-chamber",
+      "name": "Chamber with the table and pyre of Denethor",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.08347,
+        -3.4243
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: within the house of the dead Faramir lay upon the table; wood was piled under it and high about it, drenched with oil. Placed inside the House of the Stewards.",
+      "summary": "Within the house of the dead Faramir lay upon the table; wood was piled under it and high about it, drenched with oil.",
+      "details": "Denethor laid himself on the table with the palantír and the broken staff of his stewardship; the fire was lit and he was never seen again.",
+      "quote": "Wood was piled under it, and high all about it, and all was drenched with oil",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-stewards-house-ruin",
+      "name": "Burned and fallen House of the Stewards",
+      "alt_names": [],
+      "kind": "ruin",
+      "rank": 7,
+      "coords": [
+        1.08365,
+        -3.42448
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the dome of the house cracked, smoke came out, and with a rush and rumble of stone it fell in a flurry of fire; the flames still danced among the ruins. Placed at the existing house.",
+      "summary": "The dome of the house cracked, smoke came out, and with a rush and rumble of stone it fell in a flurry of fire; the flames still danced among the ruins.",
+      "quote": "the dome of the house crack and smokes issue forth",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-healing-wall-lookout",
+      "name": "Wall near the Houses of Healing, where Gandalf stood",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08488,
+        -3.42498
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf went up on to the walls nearby and stood looking out on the field before the Gate. The Houses stood in the sixth circle nigh its southward wall; placed at that wall.",
+      "summary": "Gandalf went up on to the walls nearby and stood looking out on the field before the Gate. The Houses stood in the sixth circle nigh its southward wall.",
+      "quote": "he went up on to the walls nearby",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.7 The Pyre of Denethor"
+        }
+      ]
+    },
+    {
+      "id": "rk5-burned-circle-inside-gate",
+      "name": "Burned lower circle inside the ruined Gate",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08917,
+        -3.42369
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the wrecked Gate and the lower city were wrapped in smouldering reek; the bearers of Theoden and Eowyn passed through the ash and fume of the burned circle and went up along the streets of stone. Placed just within the Great Gate.",
+      "summary": "The wrecked Gate and the lower city were wrapped in smouldering reek; the bearers of Theoden and Eowyn passed through the ash and fume of the burned circle and went up along the streets of stone.",
+      "quote": "they passed through the ash and fume of the burned circle",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-fourth-circle-lane",
+      "name": "Narrow lane between tall houses and the outer wall of the fourth circle",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08739,
+        -3.42499
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Merry and Pippin met in a narrow lane, otherwise empty; they turned out of the lane that ran between tall houses and the outer wall of the fourth circle and regained the main street climbing to the Citadel. Bearing is arbitrary; radius is between the third and fourth walls.",
+      "summary": "Merry and Pippin met in a narrow lane, otherwise empty; they turned out of the lane that ran between tall houses and the outer wall of the fourth circle and regained the main street climbing to the Citadel. Bearing is arbitrary; radius is between the third and fourth walls.",
+      "quote": "the lane that ran between tall houses and the outer wall of the fourth circle",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-hall-of-the-tower-bed-of-state",
+      "name": "Bed of state of Theoden before the dais, Hall of the Tower",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.08435,
+        -3.42363
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: in the Hall of the Tower the Steward's chair stood empty and before the dais lay Theoden on a bed of state, with twelve torches and twelve guards, hangings of green and white, the cloth of gold up to his breast, sword and shield. Placed in the Tower of Ecthelion.",
+      "summary": "In the Hall of the Tower the Steward's chair stood empty and before the dais lay Theoden on a bed of state, with twelve torches and twelve guards, hangings of green and white, the cloth of gold up to his breast, sword and shield.",
+      "details": "Twelve torches and twelve guards, knights of Rohan and Gondor, stood about the bed.",
+      "quote": "before the dais lay Théoden King of the Mark upon a bed of state",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-healing-door-lantern",
+      "name": "Doors of the Houses of Healing, with the lantern by the door",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 8,
+      "coords": [
+        1.08487,
+        -3.42469
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Imrahil and Eomer met Gandalf and the cloaked Aragorn before the doors of the Houses of Healing, where a lantern stood by the door; two Citadel guards stood at the door within. Placed at the existing Houses.",
+      "summary": "Imrahil and Eomer met Gandalf and the cloaked Aragorn before the doors of the Houses of Healing, where a lantern stood by the door; two Citadel guards stood at the door within.",
+      "quote": "they met before the doors of the Houses of Healing",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-healing-sick-chambers",
+      "name": "Rooms where the sick were tended, with window",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.0849,
+        -3.42463
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Faramir, Eowyn and Merry lay in separate rooms; in Eowyn's chamber a keen wind seemed to blow through the window as athelas was bruised. The House also had a store of herbs and a herb-master. Placed within the Houses.",
+      "summary": "Faramir, Eowyn and Merry lay in separate rooms; in Eowyn's chamber a keen wind seemed to blow through the window as athelas was bruised. The House also had a store of herbs and a herb-master.",
+      "quote": "a keen wind blew through the window",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-merrys-room-houses-of-healing",
+      "name": "Merry's room in the Houses of Healing",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08491,
+        -3.42466
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf and Pippin came to Merry's room, where Aragorn stood by the bed; Pippin's pack lay by the bed. Room position inside the House is unknown.",
+      "summary": "Gandalf and Pippin came to Merry's room, where Aragorn stood by the bed; Pippin's pack lay by the bed. Room position inside the House is unknown.",
+      "quote": "Gandalf and Pippin came to Merry’s room",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        }
+      ]
+    },
+    {
+      "id": "rk5-aragorn-tent-before-gate",
+      "name": "Aragorn's tents on the field before the Gate",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.09031,
+        -3.42395
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Aragorn would not enter unbidden: men were to pitch his tents upon the field before the Gate, and he went to his tent just ere dawn after healing through the night. Placed on the Pelennor east of the Great Gate.",
+      "summary": "Aragorn would not enter unbidden: men were to pitch his tents upon the field before the Gate, and he went to his tent just ere dawn after healing through the night.",
+      "quote": "Men shall pitch my tents upon the field",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.8 The Houses of Healing"
+        },
+        {
+          "work": "RK",
+          "ref": "V.9 The Last Debate"
+        }
+      ],
+      "details": " In V.9 the tents stand on the field not far from the place where King Théoden had fallen."
+    },
+    {
+      "id": "rk5-healing-garden-wall-seat",
+      "name": "Wall with the greensward of the Houses of Healing behind it",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.08487,
+        -3.425
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Merry, Pippin, Legolas and Gimli sat upon the wall with the greensward of the Houses of Healing behind them, looking south over the Anduin toward Lebennin and South Ithilien; Legolas saw sea-birds beating up the River. Placed at the south edge of the sixth circle, where the Houses stand nigh its southward wall.",
+      "summary": "Merry, Pippin, Legolas and Gimli sat upon the wall with the greensward of the Houses of Healing behind them, looking south over the Anduin toward Lebennin and South Ithilien; Legolas saw sea-birds beating up the River.",
+      "details": "From here the Anduin glittered southward and flowed out of sight into the wide flats and green haze of Lebennin and South Ithilien.",
+      "quote": "sat upon the wall with the greensward of the Houses of Healing behind them",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.9 The Last Debate"
+        }
+      ]
+    },
+    {
+      "id": "rk5-pelargir-havens",
+      "name": "Havens of Pelargir, where the fleet of Umbar lay",
+      "alt_names": [],
+      "kind": "harbour",
+      "rank": 6,
+      "coords": [
+        0.69728,
+        -4.26836
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: at Pelargir lay the main fleet of Umbar, fifty great ships and smaller vessels beyond count; some ships had put off down the River or toward the far shore and many small craft were ablaze. Aragorn's host took the havens and manned the captured ships. Placed at the existing city of Pelargir; the text gives no separate coordinates.",
+      "summary": "At Pelargir lay the main fleet of Umbar, fifty great ships and smaller vessels beyond count; some ships had put off down the River or toward the far shore and many small craft were ablaze. Aragorn's host took the havens and manned the captured ships.",
+      "details": "From Pelargir it was forty leagues and two up the Great River to the landings at the Harlond; the ships were rowed by freed men against the stream, with no help of wind.",
+      "quote": "There at Pelargir lay the main fleet of Umbar, fifty great ships and smaller vessels beyond count",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.9 The Last Debate"
+        }
+      ]
+    },
+    {
+      "id": "rk5-pelennor-muster-east-of-city",
+      "name": "Muster of the Army of the West on the Pelennor",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 7,
+      "coords": [
+        1.09206,
+        -3.42281
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: two days after the debate the army was assembled on the Pelennor; at the trumpets it wheeled and went off eastward down the great road to the Causeway while Merry watched. Placed on the field east of the Great Gate.",
+      "summary": "Two days after the debate the army was assembled on the Pelennor; at the trumpets it wheeled and went off eastward down the great road to the Causeway while Merry watched.",
+      "quote": "Two days later the army of the West was all assembled on the Pelennor.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-osgiliath-boat-bridges-ferries",
+      "name": "Ferries and boat-bridges at Osgiliath, mended for the march",
+      "alt_names": [],
+      "kind": "bridge",
+      "rank": 7,
+      "coords": [
+        1.21436,
+        -3.32951
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: before noon the army came to Osgiliath where workers were strengthening the ferries and boat-bridges the enemy had made and in part destroyed when they fled. Placed at the river crossing already marked at Osgiliath.",
+      "summary": "Before noon the army came to Osgiliath where workers were strengthening the ferries and boat-bridges the enemy had made and in part destroyed when they fled.",
+      "quote": "Some were strengthening the ferries and boat-bridges that the enemy had made and in part destroyed when they fled",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-osgiliath-east-bank-works",
+      "name": "Hasty works of defence on the eastern bank at Osgiliath",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.21786,
+        -3.32733
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: others on the eastern side across the River were throwing up hasty works of defence. Placed east of the river at Osgiliath.",
+      "summary": "Others on the eastern side across the River were throwing up hasty works of defence.",
+      "quote": "others on the eastern side across the River were throwing up hasty works of defence",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-first-day-halt-beyond-osgiliath",
+      "name": "First night's halt, five miles beyond Osgiliath",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.25647,
+        -3.31656
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the vanguard passed through the ruins of Old Gondor, over the River and up the long straight road toward Minas Morgul, and five miles beyond Osgiliath halted. The bearing is that of the straight line from Osgiliath to the Cross-roads, since the road ran straight toward the Tower of the Moon.",
+      "summary": "The vanguard passed through the ruins of Old Gondor, over the River and up the long straight road toward Minas Morgul, and five miles beyond Osgiliath halted. The bearing is that of the straight line from Osgiliath to the Cross-roads, since the road ran straight toward the Tower of the Moon.",
+      "quote": "Five miles beyond Osgiliath they halted, ending their first day’s march.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-crossroads-fanfare-stations",
+      "name": "Four trumpeters at the four roads into the ring of trees",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.46781,
+        -3.25705
+      ],
+      "positioning": "text-derived",
+      "position_note": "Text: Aragorn set trumpeters at each of the four roads that ran into the ring of trees and heralds proclaimed the return of the Lords of Gondor; the orc-head was cast down and the old king's head set back, still crowned with white and golden flowers. Same ring as the existing Cross-roads.",
+      "summary": "Aragorn set trumpeters at each of the four roads that ran into the ring of trees and heralds proclaimed the return of the Lords of Gondor; the orc-head was cast down and the old king's head set back, still crowned with white and golden flowers. Same ring as the existing Cross-roads.",
+      "details": "Orcs' foul scrawls on the stone were washed and pared away by working men.",
+      "quote": "Aragorn set trumpeters at each of the four roads that ran into the ring of trees",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-crossroads-archer-guard",
+      "name": "Archers' guard in the woods and slopes about the Cross-roads",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 8,
+      "coords": [
+        1.47131,
+        -3.25968
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: a strong guard of archers who knew the ways of Ithilien was set to lie hid in the woods and slopes about the meeting of the ways, against force coming over the Morgul Pass or up from the South. Placed beside the Cross-roads.",
+      "summary": "A strong guard of archers who knew the ways of Ithilien was set to lie hid in the woods and slopes about the meeting of the ways, against force coming over the Morgul Pass or up from the South.",
+      "quote": "lie hid in the woods and slopes about the meeting of the ways",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-morgul-vale-entrance",
+      "name": "Entrance of Morgul Vale, where Gandalf and Aragorn looked on the city",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.4905,
+        -3.2573
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: Gandalf and Aragorn rode with the vanguard to the entrance of Morgul Vale and looked on the evil city. Placed at the vale's western mouth, east of the Cross-roads.",
+      "summary": "Gandalf and Aragorn rode with the vanguard to the entrance of Morgul Vale and looked on the evil city.",
+      "quote": "Gandalf and Aragorn rode with the vanguard to the entrance of Morgul Vale and looked on the evil city",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-morgul-vale-burned-fields",
+      "name": "Noisome fields of Morgul Vale set aflame",
+      "alt_names": [],
+      "kind": "field",
+      "rank": 8,
+      "coords": [
+        1.5,
+        -3.2548
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: they broke the evil bridge and set red flames in the noisome fields and departed. Placed in the vale near the broken bridge.",
+      "summary": "They broke the evil bridge and set red flames in the noisome fields and departed.",
+      "quote": "Then they broke the evil bridge and set red flames in the noisome fields and departed.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-orc-ambush-in-cutting",
+      "name": "Ambush of Orcs and Easterlings in the road-cutting, trapped",
+      "alt_names": [],
+      "kind": "battlefield",
+      "rank": 7,
+      "coords": [
+        1.36529,
+        -2.83484
+      ],
+      "positioning": "text-derived",
+      "position_note": "Text: near the end of the second day's march north from the Cross-roads, a force of Orcs and Easterlings ambushed the leading companies where Faramir had waylaid the Haradrim, the road in a deep cutting through an out-thrust of the eastward hills; horsemen went wide westward and trapped them. Placed beside the existing Slope of the Southron ambush.",
+      "summary": "Near the end of the second day's march north from the Cross-roads, a force of Orcs and Easterlings ambushed the leading companies where Faramir had waylaid the Haradrim, the road in a deep cutting through an out-thrust of the eastward hills; horsemen went wide westward and trapped them.",
+      "quote": "in the very place where Faramir had waylaid the men of Harad, and the road went in a deep cutting",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-living-lands-end",
+      "name": "End of the living lands, edge of the desolation",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 7,
+      "coords": [
+        1.59573,
+        -2.53944
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: on the fourth day from the Cross-roads they came to the end of the living lands and began to pass into the desolation before the Pass of Cirith Gorgor, seeing the marshes and desert stretching north and west to the Emyn Muil. Placed southwest of the Desolation, on the line of the road.",
+      "summary": "On the fourth day from the Cross-roads they came to the end of the living lands and began to pass into the desolation before the Pass of Cirith Gorgor, seeing the marshes and desert stretching north and west to the Emyn Muil.",
+      "quote": "came at last to the end of the living lands",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-last-camp-before-morannon",
+      "name": "Last camp of the host, fires of dead wood and heath",
+      "alt_names": [],
+      "kind": "camp",
+      "rank": 7,
+      "coords": [
+        1.56769,
+        -2.46585
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: at nightfall of the fifth day from Morgul Vale they made their last camp and set fires of dead wood and heath; wolves howled and smokes rose out of the earth. In the morning they approached the Morannon from the northwest. Placed some miles northwest of the Slag-mounds.",
+      "summary": "At nightfall of the fifth day from Morgul Vale they made their last camp and set fires of dead wood and heath; wolves howled and smokes rose out of the earth. In the morning they approached the Morannon from the northwest.",
+      "quote": "they made their last camp, and set fires about it of such dead wood and heath as they could find",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-old-road-left-at-bend",
+      "name": "Where the host left the old road as it bent east",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.58521,
+        -2.51842
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: in their last march the Captains turned away from the old road as it bent east, avoiding the lurking hills, and so approached the Morannon from the northwest. The distance and side are not given; this is a guess on the line between the end of the living lands and the mounds.",
+      "summary": "In their last march the Captains turned away from the old road as it bent east, avoiding the lurking hills, and so approached the Morannon from the northwest. The distance and side are not given; this is a guess on the line between the end of the living lands and the mounds.",
+      "quote": "the Captains had turned away from the old road as it bent east",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-northern-slag-heaps",
+      "name": "First of the great heaps and hills of slag, north amid noisome pits",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 8,
+      "coords": [
+        1.6115,
+        -2.46147
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: in the morning the first of the great heaps and hills of slag lay north amid their noisome pits, while south and near loomed Cirith Gorgor. Placed north of the Captains' mounds.",
+      "summary": "In the morning the first of the great heaps and hills of slag lay north amid their noisome pits, while south and near loomed Cirith Gorgor.",
+      "quote": "North amid their noisome pits lay the first of the great heaps and hills of slag and broken rock and blasted earth",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-captains-hill-tree-and-stars",
+      "name": "Hill of Aragorn and Gandalf with the banner of the Tree and Stars",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        1.6115,
+        -2.48074
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the host was drawn up on two great hills of blasted stone and earth piled by orcs; on one hill stood Aragorn and Gandalf with the banner of the Tree and Stars, on the other hard by the banners of Rohan and Dol Amroth. Sons of Elrond and the Dunedain held the left of the front, Imrahil the right; facing east, left is north, so this hill is placed north of the other.",
+      "summary": "The host was drawn up on two great hills of blasted stone and earth piled by orcs; on one hill stood Aragorn and Gandalf with the banner of the Tree and Stars, on the other hard by the banners of Rohan and Dol Amroth. Sons of Elrond and the Dunedain held the left of the front, Imrahil the right; facing east, left is north, so this hill is.",
+      "quote": "Upon the one hill he stood with Gandalf, and there fair and desperate was raised the banner of the Tree and Stars.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-captains-hill-horse-and-swan",
+      "name": "Hill of Rohan and Dol Amroth, banners White Horse and Silver Swan",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        1.6115,
+        -2.486
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: upon the other hill hard by stood the banners of Rohan and Dol Amroth, White Horse and Silver Swan. Placed south of the Tree-and-Stars hill, because Imrahil's men held the right (south) of the front.",
+      "summary": "Upon the other hill hard by stood the banners of Rohan and Dol Amroth, White Horse and Silver Swan.",
+      "quote": "Upon the other hill hard by stood the banners of Rohan and Dol Amroth, White Horse and Silver Swan.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    },
+    {
+      "id": "rk5-parley-ground-before-gate",
+      "name": "Where the Captains halted within cry of the Morannon",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 8,
+      "coords": [
+        1.62596,
+        -2.48599
+      ],
+      "positioning": "inferred",
+      "position_note": "Text: the Captains rode forth toward the Black Gate with guard, banner, heralds and trumpeters, and came within cry of the Morannon; the Mouth of Sauron halted a few paces before them. Before the hills lay a mire like a moat. Placed between the mounds and the Gate.",
+      "summary": "The Captains rode forth toward the Black Gate with guard, banner, heralds and trumpeters, and came within cry of the Morannon; the Mouth of Sauron halted a few paces before them. Before the hills lay a mire like a moat.",
+      "quote": "They came within cry of the Morannon, and unfurled the banner, and blew upon their trumpets",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.10 The Black Gate Opens"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-minas-tirith-paved-way",
+          "name": "Paved way up Minas Tirith",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: the paved way climbed toward the Citadel, turning this way and that across the hill face, passing the Great Gate line each time through an arched tunnel in the rock pier. Drawn as a zigzag through the gates placed on the circle walls and the east axis; the exact street plan is not given.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.1 Minas Tirith"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.08943,
+              -3.42369
+            ],
+            [
+              1.08752,
+              -3.4266
+            ],
+            [
+              1.08703,
+              -3.42127
+            ],
+            [
+              1.08653,
+              -3.42561
+            ],
+            [
+              1.08603,
+              -3.42227
+            ],
+            [
+              1.08554,
+              -3.42462
+            ],
+            [
+              1.08522,
+              -3.42369
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-minas-tirith-shoulder-ramparts",
+          "name": "Ramparts of the shoulder",
+          "kind": "wall",
+          "positioning": "inferred",
+          "note": "Text: the shoulder was hedged with great ramparts right up to the precipice overhanging its western end. Drawn as an arc west of the Citadel; extent not given.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.1 Minas Tirith"
+            }
+          ],
+          "place_id": "rk5-minas-tirith-shoulder"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.08327,
+              -3.42482
+            ],
+            [
+              1.08309,
+              -3.42457
+            ],
+            [
+              1.08296,
+              -3.42429
+            ],
+            [
+              1.08288,
+              -3.42399
+            ],
+            [
+              1.08286,
+              -3.42369
+            ],
+            [
+              1.08288,
+              -3.42339
+            ],
+            [
+              1.08296,
+              -3.42309
+            ],
+            [
+              1.08309,
+              -3.42281
+            ],
+            [
+              1.08327,
+              -3.42256
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-pelennor-causeway",
+          "name": "Walled causeway from Osgiliath",
+          "kind": "causeway",
+          "positioning": "inferred",
+          "note": "Text: at the furthest point of the Rammas the road came in from the fords and bridges of Osgiliath on a walled causeway and passed through a guarded gate between embattled towers. Drawn as a straight line from Osgiliath to the Causeway Forts; the actual line is not given.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.1 Minas Tirith"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.21436,
+              -3.32864
+            ],
+            [
+              1.19,
+              -3.3385
+            ],
+            [
+              1.16378,
+              -3.34934
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-south-road-riding-track",
+          "name": "Riding-track and wall beside the south road",
+          "kind": "path",
+          "positioning": "inferred",
+          "note": "Text: the chief highway, wide and well-paved, had a broad green riding-track along its eastern edge, and beyond it a wall. Offset east of the existing Harad Road alignment out of the City; its exact line is inferred.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.1 Minas Tirith"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.01261,
+              -3.489
+            ],
+            [
+              1.04061,
+              -3.46
+            ],
+            [
+              1.08061,
+              -3.428
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-helms-deep-ride-out",
+          "name": "Path out of the Deeping-coomb eastward",
+          "kind": "path",
+          "positioning": "inferred",
+          "note": "Text: the king's Riders rode over the Dike and down the Coomb, then turned swiftly east on a path that skirted the foothills for a mile or so, until bending south it passed back among the hills. Drawn from the Dike down the coomb, a mile east, then south; the rest is unspecified.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.2 The Passing of the Grey Company"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.74315,
+              -2.09106
+            ],
+            [
+              -1.7285,
+              -2.0865
+            ],
+            [
+              -1.7135,
+              -2.083
+            ],
+            [
+              -1.6975,
+              -2.0838
+            ],
+            [
+              -1.6955,
+              -2.0958
+            ],
+            [
+              -1.6975,
+              -2.1065
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-paths-of-the-dead",
+          "name": "Paths of the Dead",
+          "kind": "tunnel",
+          "positioning": "inferred",
+          "note": "Text: from the Dark Door the Company walked with torches, with no distance given; they came out of another gateway two hours before sunset on the day they set out at first light. Drawn south through the mountain for about nine miles; length and course are guessed.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.2 The Passing of the Grey Company"
+            }
+          ],
+          "place_id": "rk5-paths-south-gateway"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.02825,
+              -2.593
+            ],
+            [
+              -1.03054,
+              -2.61919
+            ],
+            [
+              -1.03738,
+              -2.64477
+            ],
+            [
+              -1.04866,
+              -2.66917
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-paths-ravine",
+          "name": "Ravine below the Paths",
+          "kind": "valley",
+          "positioning": "inferred",
+          "note": "Text: beyond the gateway a road went steeply down between sheer cliffs so deep and narrow that the sky was dark; they came out of the ravine as suddenly as from a crack in a wall. Drawn from the gateway toward Erech.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.2 The Passing of the Grey Company"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.04866,
+              -2.66917
+            ],
+            [
+              -1.05489,
+              -2.67956
+            ],
+            [
+              -1.06322,
+              -2.70661
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-morthond-road-to-erech",
+          "name": "Road down the Morthond Vale to Erech",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: from the bridge the road went down into the land past house and hamlet; the Company rode by night to the Hill of Erech. Drawn from the bridge to Erech.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.2 The Passing of the Grey Company"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.0782,
+              -2.7553
+            ],
+            [
+              -1.09069,
+              -2.79588
+            ],
+            [
+              -1.10318,
+              -2.83645
+            ],
+            [
+              -1.1115,
+              -2.8635
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-harrowdale-gorge-path",
+          "name": "Path down the gorge to Harrowdale",
+          "kind": "path",
+          "positioning": "inferred",
+          "note": "Text: the path turned round a huge bare shoulder of rock, plunged into fir-woods, and went down a long winding file to the bottom of the gorge, beside a stream running down from the high pass behind. Lengths are guessed; direction is from the west.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.3 The Muster of Rohan"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.09405,
+              -2.5415
+            ],
+            [
+              -1.08529,
+              -2.545
+            ],
+            [
+              -1.07652,
+              -2.54763
+            ],
+            [
+              -1.06426,
+              -2.54675
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-rohirrim-road-dunharrow-edoras",
+          "name": "Grey road beside the Snowbourn to Edoras",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: down the grey road beside the Snowbourn rushing on its stones, through the hamlets of Underharrow and Upbourn, to Edoras. Drawn through the existing hamlet positions.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.3 The Muster of Rohan"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.06855,
+              -2.56847
+            ],
+            [
+              -1.07,
+              -2.5585
+            ],
+            [
+              -1.065,
+              -2.558
+            ],
+            [
+              -1.0608,
+              -2.5158
+            ],
+            [
+              -0.98,
+              -2.49
+            ],
+            [
+              -0.925,
+              -2.47047
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-rohirrim-east-road",
+          "name": "Road east from Edoras through Folde and Fenmarch",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: from Edoras east, camping where Snowbourn flows into Entwash, twelve leagues east of Edoras, then through the Folde and the Fenmarch with oakwoods on skirts of the hills to the right under Halifirien and mists on the marshes to the left, to the Firienwood. Drawn through the existing places.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.3 The Muster of Rohan"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -0.92521,
+              -2.47047
+            ],
+            [
+              -0.78,
+              -2.42
+            ],
+            [
+              -0.62341,
+              -2.38165
+            ],
+            [
+              -0.52,
+              -2.4378
+            ],
+            [
+              -0.415,
+              -2.494
+            ],
+            [
+              -0.25,
+              -2.65
+            ],
+            [
+              -0.102,
+              -2.841
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-fen-hollen-descent",
+          "name": "Winding road down from Fen Hollen to the Silent Street",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: beyond the door a winding road descended in many curves to the narrow land under Mindolluin's precipice, between ancient walls and many-pillared balusters, and came to Rath Dínen. Curves schematic; length not given.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.4 The Siege of Gondor"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.0833,
+              -3.42369
+            ],
+            [
+              1.08309,
+              -3.42328
+            ],
+            [
+              1.08287,
+              -3.42393
+            ],
+            [
+              1.08263,
+              -3.42334
+            ],
+            [
+              1.08234,
+              -3.42389
+            ],
+            [
+              1.08208,
+              -3.42347
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-siege-fire-trenches",
+          "name": "Ring of fire-trenches about the City",
+          "kind": "earthwork",
+          "positioning": "inferred",
+          "note": "Text: orcs dug deep trenches in a huge ring just out of bowshot from the walls, each filled with fire, with devious paths left between them. Radius is a guess: the outer wall is about 0.55 miles from the centre and a bowshot is a few hundred yards.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.4 The Siege of Gondor"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.08461,
+              -3.41738
+            ],
+            [
+              1.08571,
+              -3.41748
+            ],
+            [
+              1.08677,
+              -3.41776
+            ],
+            [
+              1.08776,
+              -3.41823
+            ],
+            [
+              1.08867,
+              -3.41886
+            ],
+            [
+              1.08944,
+              -3.41963
+            ],
+            [
+              1.09007,
+              -3.42054
+            ],
+            [
+              1.09054,
+              -3.42153
+            ],
+            [
+              1.09082,
+              -3.42259
+            ],
+            [
+              1.09092,
+              -3.42369
+            ],
+            [
+              1.09082,
+              -3.42479
+            ],
+            [
+              1.09054,
+              -3.42585
+            ],
+            [
+              1.09007,
+              -3.42684
+            ],
+            [
+              1.08944,
+              -3.42775
+            ],
+            [
+              1.08867,
+              -3.42852
+            ],
+            [
+              1.08776,
+              -3.42915
+            ],
+            [
+              1.08677,
+              -3.42962
+            ],
+            [
+              1.08571,
+              -3.4299
+            ],
+            [
+              1.08461,
+              -3.43
+            ],
+            [
+              1.08351,
+              -3.4299
+            ],
+            [
+              1.08245,
+              -3.42962
+            ],
+            [
+              1.08146,
+              -3.42915
+            ],
+            [
+              1.08055,
+              -3.42852
+            ],
+            [
+              1.07978,
+              -3.42775
+            ],
+            [
+              1.07915,
+              -3.42684
+            ],
+            [
+              1.07868,
+              -3.42585
+            ],
+            [
+              1.0784,
+              -3.42479
+            ],
+            [
+              1.0783,
+              -3.42369
+            ],
+            [
+              1.0784,
+              -3.42259
+            ],
+            [
+              1.07868,
+              -3.42153
+            ],
+            [
+              1.07915,
+              -3.42054
+            ],
+            [
+              1.07978,
+              -3.41963
+            ],
+            [
+              1.08055,
+              -3.41886
+            ],
+            [
+              1.08146,
+              -3.41823
+            ],
+            [
+              1.08245,
+              -3.41776
+            ],
+            [
+              1.08351,
+              -3.41748
+            ],
+            [
+              1.08461,
+              -3.41738
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-druadan-stonewain-road",
+          "name": "Forgotten stone-wain road through the Drúadan Forest",
+          "kind": "road",
+          "positioning": "inferred",
+          "note": "Text: Ghân says Stonehouse-folk once carved hills and went through Drúadan to Rimmon with great wains; the road lies forgotten under grass and tree behind Rimmon and down to Dîn, and back at the end to the Horse-men's road. The host went by paths over wooded ridges to the Stonewain Valley and emerged at the gap beyond Dîn. Line is schematic; the road runs on west behind Rimmon, which the text gives no course for.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.5 The Ride of the Rohirrim"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              0.90165,
+              -3.19866
+            ],
+            [
+              0.92794,
+              -3.20479
+            ],
+            [
+              0.95422,
+              -3.19603
+            ],
+            [
+              0.98489,
+              -3.20041
+            ],
+            [
+              0.98787,
+              -3.18636
+            ],
+            [
+              1.01416,
+              -3.18286
+            ],
+            [
+              1.03466,
+              -3.18106
+            ],
+            [
+              1.06094,
+              -3.18106
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "rk5-siege-fire-crescent",
+          "name": "Crescent of fires seen from the king's halt",
+          "kind": "earthwork",
+          "positioning": "inferred",
+          "note": "Text: far off a great burning, between it and the Riders lines of fire in a vast crescent, at the nearest point less than a league distant. Drawn on the north side of the siege ring from the king's halt.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.5 The Ride of the Rohirrim"
+            }
+          ]
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.07892,
+              -3.4204
+            ],
+            [
+              1.07814,
+              -3.42255
+            ],
+            [
+              1.07814,
+              -3.42483
+            ],
+            [
+              1.07892,
+              -3.42698
+            ],
+            [
+              1.08039,
+              -3.42872
+            ],
+            [
+              1.08236,
+              -3.42987
+            ],
+            [
+              1.08461,
+              -3.43026
+            ],
+            [
+              1.08686,
+              -3.42987
+            ],
+            [
+              1.08883,
+              -3.42872
+            ],
+            [
+              1.0903,
+              -3.42698
+            ],
+            [
+              1.09108,
+              -3.42483
+            ],
+            [
+              1.09108,
+              -3.42255
+            ],
+            [
+              1.0903,
+              -3.4204
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "routes": []
+}
