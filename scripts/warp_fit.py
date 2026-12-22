@@ -36,8 +36,8 @@ STATEMENT = {
     "shire-bywater-tuckborough": ("estimate", "or so"),
     "shire-bywater-waymeet": ("estimate", "Cotton"),
     "shire-glade-ferry": ("firm", "straight line"),
-    "shire-maggot-ferry": ("firm", "or more"),
-    "shire-ferry-bridge": ("firm", "ten north"),
+    "shire-maggot-ferry": ("estimate", "or more"),
+    "shire-ferry-bridge": ("estimate", "ten north"),
     "eriador-bree-fornost": ("firm", "or more"),
     "eriador-forochel-shire": ("unverified", "hardly more"),
     "eriador-rivendell-hollin": ("estimate", "crow"),
@@ -48,24 +48,24 @@ STATEMENT = {
     "lorien-cerin-sarn": ("guess", "I guess"),
     "route-boromir": ("guess", "reckoned"),
     "rohan-emynmuil-fangorn": ("firm", "measured"),
-    "rohan-edoras-fords": ("estimate", "bird flies"),
+    "rohan-edoras-fords": ("narrator", "bird flies"),
     "rohan-coomb-fords": ("firm", "five"),
     "rohan-fords-isengardgate": ("firm", "ten more"),
     "rohan-nancurunir-gate": ("narrator", "or more"),
-    "whole-barad-orthanc": ("firm", "or more"),
+    "whole-barad-orthanc": ("estimate", "or more"),
     "rohan-isengard-edoras": ("firm", "more than"),
     "whole-isengard-minastirith": ("firm", "wind speed"),
     "whole-edoras-minastirith": ("firm", "Theoden"),
     "rohan-edoras-willows": ("narrator", "twelve"),
     "rohan-erech-pelargir": ("firm", "Aragorn"),
-    "gondor-pelargir-harlond": ("narrator", "forty-two"),
+    "gondor-pelargir-harlond": ("firm", "forty-two"),
     "gondor-faramir-parting-mt": ("guess", "some, bird"),
     "gondor-osgiliath-halt": ("narrator", "five"),
     "gondor-crossroads-morannon": ("estimate", "some"),
     "mordor-morannon-crossroads": ("guess", "nearly"),
     "gondor-glade-anduin": ("estimate", "close on"),
     "gondor-glade-henneth": ("estimate", "somewhat less"),
-    "mordor-morgai-orodruin": ("narrator", "at least"),
+    "mordor-morgai-orodruin": ("estimate", "at least"),
     "mordor-isenmouthe-orodruin": ("guess", "looks"),
 }
 
@@ -75,6 +75,7 @@ LOCAL_TOLERANCE = 0.03
 PIN_POINT = (-4.33064, 0.41886)
 BAND_SCALE = 0.03
 SOFT_EPS = 0.004
+SPEC_STEP = 0.05
 PASS_EPS = 0.004
 
 
@@ -128,6 +129,47 @@ def route_points(layer_features, name, a, b):
     return np.array(pts, dtype=float)
 
 
+def sub_path(coords, start, end):
+    coords = np.array(coords, dtype=float)
+    if start is None or end is None:
+        return coords
+    ia, _ = nearest_vertex(coords, start)
+    ib, _ = nearest_vertex(coords, end)
+    lo, hi = sorted((ia, ib))
+    pts = coords[lo : hi + 1]
+    return pts[::-1] if ia > ib else pts
+
+
+def spec_part(part, roads, journeys):
+    start, end = part.get("start"), part.get("end")
+    if "waypoints" in part:
+        return np.array(part["waypoints"], dtype=float)
+    if "journey" in part:
+        coords = journeys[part["journey"]]["legs"][part["leg"]]["path"]
+    else:
+        key = part["road"]
+        feature = roads[key] if isinstance(key, int) else next(f for f in roads if f["properties"].get("name") == key)
+        coords = feature["geometry"]["coordinates"]
+    pts = sub_path(coords, start, end)
+    return pts[::-1] if part.get("reverse") else pts
+
+
+def densify(points, step=SPEC_STEP):
+    out = [points[0]]
+    for p, q in zip(points[:-1], points[1:]):
+        n = max(1, int(np.ceil(np.hypot(*(q - p)) / step)))
+        for t in range(1, n + 1):
+            out.append(p + (q - p) * t / n)
+    return np.array(out)
+
+
+def path_from_spec(spec, a, b, roads, journeys):
+    parts = [np.array([a], dtype=float)]
+    parts += [spec_part(part, roads, journeys) for part in spec]
+    parts.append(np.array([b], dtype=float))
+    return densify(np.concatenate(parts))
+
+
 def build_constraints(overrides=None):
     overrides = overrides or {}
     raw = json.load(open(CONSTRAINTS_JSON))
@@ -137,6 +179,7 @@ def build_constraints(overrides=None):
         raise SystemExit(f"STATEMENT mismatch: missing {missing} extra {extra}")
     rivers = load_features("rivers")
     roads = load_features("roads")
+    journeys = {j["id"]: j for j in json.load(open(DATA / "routes.json"))}
     out = []
     for c in raw:
         cls, cue = overrides.get(c["id"], STATEMENT[c["id"]])
@@ -144,7 +187,9 @@ def build_constraints(overrides=None):
         a, b = c["a_coords"], c["b_coords"]
         axis = c.get("axis") or ""
         pts = None
-        if c.get("via"):
+        if c.get("path_spec"):
+            pts = path_from_spec(c["path_spec"], a, b, roads, journeys)
+        elif c.get("via"):
             pts = np.array([a] + [VIA_COORDS[v] for v in c["via"]] + [b], dtype=float)
         elif c["kind"] == "by-road" and c.get("route"):
             pts = route_points(roads, c["route"], a, b)
