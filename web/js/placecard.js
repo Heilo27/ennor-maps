@@ -4,6 +4,13 @@ import { fmtCoord, fmtMiles, fmtElevation, sampleElevation, nearestPlaces } from
 import { loadElevation } from "./data.js";
 
 const BADGE_CLASS = { "canon-map": "badge-canon", "text-derived": "badge-text", inferred: "badge-inferred" };
+const STATE_TEXT = {
+  ruined: "Shown in ruins",
+  standing: "Shown standing",
+  breached: "Shown breached",
+  razed: "Shown razed",
+  rebuilt: "Shown rebuilt",
+};
 
 function paragraphs(text) {
   return String(text).split(/\n{2,}/).map((part) => part.trim()).filter(Boolean).map((part) => h("p", { text: part }));
@@ -61,6 +68,7 @@ export function createPlaceCard(ctx) {
       h("div", { class: "chip-row" },
         h("span", { class: "chip chip-kind" }, glyphCanvas(place.kind, 18), h("span", { text: place.kind })),
         place.region ? h("span", { class: "chip", text: place.region }) : null,
+        STATE_TEXT[place.state] ? h("span", { class: "chip chip-state", text: STATE_TEXT[place.state] }) : null,
         h("span", { class: `chip ${BADGE_CLASS[place.positioning] ?? "badge-inferred"}`, text: info.short })),
       h("div", { class: "card-actions" },
         h("button", { type: "button", class: "action action-primary", onclick: () => ctx.directionsTo(place) }, icon("directions", 18), h("span", { text: "Directions" })),

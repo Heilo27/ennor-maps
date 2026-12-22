@@ -537,7 +537,7 @@
           "text": "After the Battle of Five Armies Bard rebuilds the town in Dale."
         }
       ],
-      "state": "rebuilt",
+      "state": "ruined",
       "quote": "Bard had rebuilt the town in Dale",
       "details": "The story of the War of the Ring finds Dale rebuilt, with Bard II, Brand's son, King in Dale. The map draws the town as it stood in the tale of the Hobbit before the rebuilding: the grey ruins of ancient houses, towers and walls in the wide valley, the fallen bridge over the river and the post on Ravenhill."
     },
@@ -563,7 +563,7 @@
           "ref": "Thror's Map"
         }
       ],
-      "quote": "a dark cavernous opening in a great cliff-wall"
+      "quote": "the dark cavernous opening in a great cliff-wall"
     },
     {
       "id": "wild-ravenhill",

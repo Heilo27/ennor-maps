@@ -8,19 +8,19 @@ const ruinSub = (...names) => ["in", ["get", "sub"], ["literal", names]];
 const RUIN_FILL = [
   "match", ["get", "sub"],
   "ruinwall", "#a39b8b", "ruinblock", "#b0a898", "ruinstump", "#8f877a", "ruinmound", "#8aa06a",
-  "ruinbank", "#9bb07a", "ruinstone", "#7d776c", "ruinglobe", "#1d1b1a", "ruinpave", "#c9c2b2",
+  "ruinbank", "#9bb07a", "ruinstone", "#7d776c", "ruinglobe", "#1d1b1a", "ruinpave", "#bfb6a3",
   "ruinstep", "#b3ab9a", "ruinpier", "#9a9284", "ruintower", "#4a4540", "ruintree", "#4f7a3d",
   "ruinpit", "#4a3f35", "#a39b8b",
 ];
 
 const RUIN_EDGE = [
   "match", ["get", "sub"],
-  "ruinmound", "#5f7a45", "ruinbank", "#6f8a52", "ruintree", "#2f5a2a", "ruinpave", "#a79f8e",
+  "ruinmound", "#5f7a45", "ruinbank", "#6f8a52", "ruintree", "#2f5a2a", "ruinpave", "#8f8573",
   "ruinglobe", "#000000", "ruinpit", "#2a221a", "#5e564a",
 ];
 
 const RUIN_H = ["coalesce", ["get", "h"], 1];
-const RUIN_HEIGHT_STOPS = [[11, 1], [13, 4], [14.5, 7], [16, 3], [17, 1.5]];
+const RUIN_HEIGHT_STOPS = [[11, 1], [13, 4], [14.5, 8], [16, 5], [17, 2.5]];
 
 export const NOT_RUIN = ["!=", ["slice", ["coalesce", ["get", "sub"], ""], 0, 4], "ruin"];
 

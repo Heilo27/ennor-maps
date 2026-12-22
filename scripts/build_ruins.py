@@ -554,7 +554,7 @@ def build_dale():
             if avoid is None or not p.buffer(0.02).intersects(avoid):
                 tw.append(blob(x, y, 0.0105, 8, 0.2))
                 break
-    F(s, "ruins-dale-tower-stumps", "ruinstump", tile(tw), "Stumps of the towers of Dale, broken off; the text gives no count or height.", fs, place_id="wild-dale-ruins", h=14)
+    F(s, "ruins-dale-tower-stumps", "ruinstump", tile(tw), "Stumps of the towers of Dale, broken off; the text gives no count or height.", fs, place_id="wild-dale-ruins", h=10)
     wall = ring_pieces(0, 0, 0.5, 0.012, gapfrac=0.1, seg=(15, 45), gap=(8, 20), squash=0.8, wob=0.05, a0=100, a1=330)
     if avoid is not None:
         wall = wall.difference(avoid)
