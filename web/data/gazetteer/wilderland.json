@@ -652,7 +652,9 @@
     {
       "id": "wild-gladden-mouth",
       "name": "Gladden Fields",
-      "alt_names": [],
+      "alt_names": [
+        "Loeg Ningloron"
+      ],
       "kind": "landmark",
       "rank": 6,
       "coords": [
@@ -669,9 +671,15 @@
         {
           "work": "FR",
           "ref": "II.2 The Council of Elrond"
+        },
+        {
+          "work": "UT",
+          "ref": "Part Three, I The Disaster of the Gladden Fields",
+          "checked": false
         }
       ],
-      "position_note": "Placed from the Gladden Fields label on the base map; the text names the Fields but does not say that the Gladden's mouth lies here."
+      "position_note": "Placed from the Gladden Fields label on the base map; the text names the Fields but does not say that the Gladden's mouth lies here.",
+      "details": "Unfinished Tales gives the Sindarin name as Loeg Ningloron and describes a marsh that was once a lake, full of reeds, rushes, yellow irises and small islets, with a grassy path along its eastern side and the Greenwood forest close on that side. Thranduil's warriors were about four days away when Isildur's company was attacked here."
     },
     {
       "id": "wild-isildurs-death",
@@ -689,15 +697,29 @@
         {
           "work": "FR",
           "ref": "II.2 The Council of Elrond"
+        },
+        {
+          "work": "UT",
+          "ref": "Part Three, I The Disaster of the Gladden Fields",
+          "checked": false
+        },
+        {
+          "work": "App",
+          "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Near the Gladden Fields, east of the Great River; no exact spot.",
+      "position_note": "Near the Gladden Fields, east of the Great River; no exact spot. Unfinished Tales (not checked against the book) says the Dúnedain walked a grassy path along the east side of the Fields, with forest on the right and marsh and river on the left; it gives no distance, so the position stays inferred.",
       "events": [
         {
           "date": "TA 2",
-          "text": "Isildur is killed by orcs at the Gladden Fields."
+          "text": "Isildur is killed by orcs at the Gladden Fields; Unfinished Tales puts the ambush in early October, on the thirtieth day of the march from Osgiliath (secondary sources give 4 or 5 October; the exact day is not confirmed)."
+        },
+        {
+          "date": "TA 3",
+          "text": "Ohtar brings the shards of Narsil to Imladris (Appendix B)."
         }
-      ]
+      ],
+      "details": "Unfinished Tales tells the fuller story. Isildur stayed about a year in Gondor setting his kingdom in order, then left Osgiliath in the autumn of the second year of the Third Age with about two hundred Dúnedain on foot and his three eldest sons, Elendur, Aratan and Ciryon, meaning to reach Imladris by the northern road in about forty days. Floods on the Anduin drove him onto the eastern slopes, and on the thirtieth day, at sunset, a great host of Orcs came out of the forest on his right as he passed along the grassy edge of the Gladden Fields. The Dúnedain were outnumbered perhaps ten to one; they formed a shield-wall, withdrew by night towards the river, and were surrounded. Before the end Isildur gave the shards of Narsil and its sheath to his esquire Ohtar and sent him away with a companion. Elendur urged his father to take the Ring to the keepers of the Three; Isildur put it on, vanished, and escaped to the river, where it slipped from his finger and the Orcs shot him. Only three men lived: Ohtar, his companion, and Elendur's esquire Estelmo, and the tale was pieced together only in the days of King Elessar. The Ring and Isildur's body were never found. Appendix B has the same facts in brief (the three elder sons slain; Ohtar brings the shards to Imladris in TA 3); the Orc-ambush and the river leap agree with the Council of Elrond."
     },
     {
       "id": "wild-deagols-find",

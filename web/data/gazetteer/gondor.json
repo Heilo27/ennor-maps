@@ -764,6 +764,21 @@
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
+    }
+   ],
+   "alt_names": [
+    "Amon Anwar"
+   ],
+   "details": "Unfinished Tales gives the hill an older Gondorian name, Amon Anwar; Halifirien is the Rohirric name and means holy mountain. Elendil's tomb lay on the hill, and there Cirion, Steward of Gondor, and Eorl swore the oath of lasting friendship between Gondor and Rohan after the Field of Celebrant.",
+   "events": [
+    {
+     "date": "TA 2510",
+     "text": "Cirion grants Calenardhon to Eorl and the oath of friendship between Gondor and Rohan is sworn at the tomb of Elendil on Halifirien."
     }
    ]
   },
@@ -829,10 +844,15 @@
     {
      "work": "App",
      "ref": "F The Languages and Peoples of the Third Age"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, I The Drúedain",
+     "checked": false
     }
    ],
    "position_note": "In East Anórien beside the great road, around Eilenach Beacon (RK V.5); the Stonewain Valley lies south of the camp there.",
-   "details": "Théoden's host bivouacked in the pine-woods about Eilenach Beacon on 13 March, and Ghân-buri-Ghân, headman of the Wild Men, met him there. After the war Aragorn gave the forest to Ghân-buri-Ghân and his folk for their own.",
+   "details": "Théoden's host bivouacked in the pine-woods about Eilenach Beacon on 13 March, and Ghân-buri-Ghân, headman of the Wild Men, met him there. After the war Aragorn gave the forest to Ghân-buri-Ghân and his folk for their own. Unfinished Tales, in its essay on the Drúedain, says the Woses are the Drúedain: a short, broad, deep-eyed people of great woodcraft and stillness, who carved stone images of themselves, and that a remnant lived on in this forest.",
    "events": [
     {
      "date": "TA 3019 Mar 13",
@@ -855,10 +875,15 @@
     {
      "work": "RK",
      "ref": "V.5 The Ride of the Rohirrim"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, I The Drúedain",
+     "checked": false
     }
    ],
    "position_note": "\"Wild Man could walk from here to Dîn between sunrise and noon\" (RK V.5 The Ride of the Rohirrim). The valley runs from the hills behind the camp at Eilenach to the Grey Wood; the point is the midpoint of Eilenach and the Grey Wood. Not mapped; offset schematic.",
-   "details": "Ghân-buri-Ghân called it wide enough for four horses, narrow at its beginning and its end, and said a Wild Man could walk from the camp to Amon Dîn between sunrise and noon."
+   "details": "Ghân-buri-Ghân called it wide enough for four horses, narrow at its beginning and its end, and said a Wild Man could walk from the camp to Amon Dîn between sunrise and noon. Unfinished Tales places the forgotten old road through this valley in the southern part of the Drúadan Forest."
   },
   {
    "id": "gondor-grey-wood",
@@ -909,9 +934,19 @@
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
     }
    ],
-   "position_note": "Under Halifirien on the Rohan–Gondor border; the text lists it on Théoden's road after the Fenmarch."
+   "position_note": "Under Halifirien on the Rohan–Gondor border; the text lists it on Théoden's road after the Fenmarch.",
+   "alt_names": [
+    "Firienholt",
+    "Eryn Fuir"
+   ],
+   "details": "Unfinished Tales names it the Firienholt, and says the Mering Stream, the old boundary between Rohan and Gondor, rose in the dale beneath Halifirien and ran through the wood."
   },
   {
    "id": "gondor-lossarnach",
@@ -2003,6 +2038,61 @@
     {
      "work": "App",
      "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  {
+   "id": "gondor-elendil-grave-halifirien",
+   "name": null,
+   "kind": "tomb",
+   "rank": 5,
+   "coords": [
+    0.02434,
+    -2.88
+   ],
+   "positioning": "inferred",
+   "summary": "The tomb of Elendil on Halifirien (Amon Anwar), a hallowed place of both Gondor and Rohan.",
+   "details": "Unfinished Tales says Cirion and Eorl swore their oath of friendship at Elendil's tomb on the hill.",
+   "position_note": "On Halifirien, taken from Unfinished Tales (not checked against the book), which states no distance or direction from the beacon; the small offset from the beacon point is schematic.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "id": "gondor-edhellond",
+   "name": "Edhellond",
+   "alt_names": [
+    "Amroth's Haven"
+   ],
+   "kind": "harbour",
+   "rank": 4,
+   "coords": [
+    -1.19436,
+    -3.99565
+   ],
+   "positioning": "inferred",
+   "summary": "The Elven haven on the Morthond, below its meeting with the Ringló and near the sea, from which Amroth's ship sailed.",
+   "details": "Unfinished Tales tells how Nimrodel was lost in the mountains and Amroth, waiting at the haven, was lost into the sea of the bay when his ship sailed.",
+   "position_note": "On the Morthond a few miles below its meeting with the Ringló, per Unfinished Tales (not checked against the book), which gives no distance or bearing. Placed on the base map's Morthond just below the base Ringló junction.",
+   "events": [
+    {
+     "date": "TA 1981",
+     "text": "Amroth and Nimrodel are lost."
+    }
+   ],
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Part Two, IV The History of Galadriel and Celeborn",
+     "checked": false
     },
     {
      "work": "App",

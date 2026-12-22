@@ -348,10 +348,15 @@
     {
      "work": "TT",
      "ref": "III.10 The Voice of Saruman"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, III The Palantíri",
+     "checked": false
     }
    ],
    "position_note": "At the centre of the Ring of Isengard as the text shows it.",
-   "details": "Its only entrance is a great door high on the east side, in the angle of two piers, reached by a flight of twenty-seven broad stairs. Above the door is a shuttered window opening on a balcony hedged with iron bars, from which Saruman spoke. When he fell back, a crystal ball came hurtling down from a window far above and smote the stair; Gandalf said it was not thrown by Saruman and fancied it a parting shot from Wormtongue.",
+   "details": "Its only entrance is a great door high on the east side, in the angle of two piers, reached by a flight of twenty-seven broad stairs. Above the door is a shuttered window opening on a balcony hedged with iron bars, from which Saruman spoke. When he fell back, a crystal ball came hurtling down from a window far above and smote the stair; Gandalf said it was not thrown by Saruman and fancied it a parting shot from Wormtongue. Unfinished Tales says Orthanc was built by the Númenóreans of Gondor and held one of the palantíri, the Orthanc-stone.",
    "events": [
     {
      "date": "TA 3019 Mar 5",
@@ -443,9 +448,14 @@
     {
      "work": "App",
      "ref": "B The Tale of Years"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, V The Battles of the Fords of Isen",
+     "checked": false
     }
    ],
-   "details": "The Riders fought two battles at the Fords. Theodred was slain on 25 February in the first.",
+   "details": "The Riders fought two battles at the Fords. Theodred was slain on 25 February in the first. Unfinished Tales adds that Théodred set Grimbold over the garrison on the west bank, and that he himself fell on the knoll of the eyot, hewn down by a great orc-man, as Grimbold reached him. Elfhelm came from Edoras with four companies and slew one of two axe-men fighting over the body, and Grimbold the other. In the second battle Grimbold was forced back across the Isen and the eyot was lost. The dates in the Tale of Years stand.",
    "events": [
     {
      "date": "TA 3019 Feb 25",
@@ -1197,7 +1207,10 @@
   {
    "id": "rohan-firien-wood",
    "name": "Firien Wood",
-   "alt_names": [],
+   "alt_names": [
+    "Firienholt",
+    "Eryn Fuir"
+   ],
    "kind": "wood",
    "rank": 5,
    "coords": [
@@ -1214,13 +1227,21 @@
     {
      "work": "App",
      "ref": "A.II The House of Eorl"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
     }
-   ]
+   ],
+   "details": "Unfinished Tales names it the Firienholt, and says the Mering Stream, the old boundary between Rohan and Gondor, rose in the dale beneath Halifirien and ran through the wood."
   },
   {
    "id": "rohan-halifirien",
    "name": "Halifirien",
-   "alt_names": [],
+   "alt_names": [
+    "Amon Anwar"
+   ],
    "kind": "peak",
    "rank": 5,
    "coords": [
@@ -1237,6 +1258,18 @@
     {
      "work": "RK",
      "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
+    }
+   ],
+   "details": "Unfinished Tales gives the hill an older Gondorian name, Amon Anwar; Halifirien is the Rohirric name and means holy mountain. Elendil's tomb lay on the hill, and there Cirion, Steward of Gondor, and Eorl swore the oath of lasting friendship between Gondor and Rohan after the Field of Celebrant.",
+   "events": [
+    {
+     "date": "TA 2510",
+     "text": "Cirion grants Calenardhon to Eorl and the oath of friendship between Gondor and Rohan is sworn at the tomb of Elendil on Halifirien."
     }
    ]
   },
@@ -1517,6 +1550,82 @@
     {
      "work": "TT",
      "ref": "III.8 The Road to Isengard"
+    }
+   ]
+  },
+  {
+   "id": "rohan-mering-stream",
+   "name": "Mering Stream",
+   "alt_names": [
+    "Glanhír"
+   ],
+   "kind": "landmark",
+   "rank": 5,
+   "coords": [
+    -0.10783,
+    -2.841
+   ],
+   "positioning": "inferred",
+   "summary": "The border stream between Rohan and Gondor, Glanhír in Sindarin, rising beneath Halifirien and running through the Firien Wood towards the Entwash.",
+   "details": "Unfinished Tales says the Rohirrim's name Mering means boundary and translates the Sindarin Glanhír, border stream. Anórien lay east of it and the Eastfold of Rohan west of it, and the Firien Wood grew on both banks.",
+   "position_note": "A point on the base map's Mering Stream nearest to the Firien Wood. The course (from Halifirien through the wood, then east through the Fenmarch to the Entwash) is from Unfinished Tales, not checked against the book, and gives no distances.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "id": "rohan-aldburg",
+   "name": "Aldburg",
+   "alt_names": [],
+   "kind": "village",
+   "rank": 5,
+   "coords": [
+    -0.48921,
+    -2.43783
+   ],
+   "positioning": "inferred",
+   "summary": "The seat Eorl built for himself in the Folde, the first royal dwelling of the Mark before the Kings moved to Edoras.",
+   "details": "Unfinished Tales says Eorl dwelt at Aldburg and that Brego later built Meduseld at Edoras. The Lord of the Rings itself does not name Aldburg and credits Brego with the Golden Hall.",
+   "position_note": "In the Folde, per Unfinished Tales (not checked against the book), which states no distance or bearing; placed in the middle of the Folde as drawn here.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Part Three, II Cirion and Eorl and the Friendship of Gondor and Rohan",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "id": "rohan-isen-eyot",
+   "name": "Eyot of the Fords",
+   "alt_names": [],
+   "kind": "island",
+   "rank": 6,
+   "coords": [
+    -1.7657,
+    -1.95607
+   ],
+   "positioning": "inferred",
+   "summary": "The bare eyot in the middle of the Fords of Isen, where the stepping-stones and horse fords from either bank meet.",
+   "details": "Unfinished Tales says Théodred was slain on the knoll of the eyot in the first battle, and that it was lost in the second.",
+   "position_note": "Mid-river at the Fords, per the description in The Two Towers; Unfinished Tales (not checked against the book) adds no distance.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, V The Battles of the Fords of Isen",
+     "checked": false
     }
    ]
   }

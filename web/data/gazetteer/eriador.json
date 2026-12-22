@@ -32,10 +32,15 @@
     {
      "work": "App",
      "ref": "App B"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, III The Quest of Erebor",
+     "checked": false
     }
    ],
    "position_note": "Placed on The Hill base point at Hobbiton. Text puts Bag End at the top of the Hill, with Bagshot Row below it and the Water in the valley to the south.",
-   "details": "Bilbo's smial is a tunnel dwelling whose best rooms have deep-set round windows looking over his garden and the meadows sloping down to the river. Frodo sold it to the Sackville-Bagginses before he left; in the Scouring it was held by Lotho, called Pimple, and then by the ruffians' chief, the Boss, and the Hill was cluttered with huts.",
+   "details": "Bilbo's smial is a tunnel dwelling whose best rooms have deep-set round windows looking over his garden and the meadows sloping down to the river. Frodo sold it to the Sackville-Bagginses before he left; in the Scouring it was held by Lotho, called Pimple, and then by the ruffians' chief, the Boss, and the Hill was cluttered with huts. Unfinished Tales says Gandalf, having met Thorin at Bree in March 2941, insisted that Bilbo be the fourteenth member of the company and marked Bag End's door for the Dwarves.",
    "quote": "In a hole in the ground there lived a hobbit.",
    "events": [
     {
@@ -435,10 +440,15 @@
     {
      "work": "App",
      "ref": "App A"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, III The Palantíri",
+     "checked": false
     }
    ],
    "position_note": "Placed on the Tower Hills base point. The text says the tallest tower stood furthest away from the Shire, alone on a green mound, beyond the western marches (FR Prologue 1).",
-   "details": "The Prologue says it stood alone on a green mound, furthest from the Shire, and the hobbits of the Westfarthing said the Sea could be seen from its top, though none climbed it. Its Stone looks towards the Gulf of Lune."
+   "details": "The Prologue says it stood alone on a green mound, furthest from the Shire, and the hobbits of the Westfarthing said the Sea could be seen from its top, though none climbed it. Its Stone looks towards the Gulf of Lune. Unfinished Tales, in its account of the palantíri, says the tower was one of the White Towers raised by Gil-galad for Elendil, and that Elendil's own Stone, kept in this tower, looked only west across the Sea, not to the other Stones."
   },
   {
    "id": "eriador-havens",
@@ -459,6 +469,15 @@
     {
      "work": "App",
      "ref": "App B"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, IV The Istari",
+     "checked": false
     }
    ],
    "alt_names": [
@@ -467,11 +486,15 @@
    "position_note": "Placed at the head of the Gulf of Lune beside Mithlond, where the Ringbearers boarded the ship.",
    "events": [
     {
+     "date": "TA 1000",
+     "text": "About this time the Istari appear in Middle-earth; Gandalf is welcomed at the Grey Havens by Círdan (Appendix B). Unfinished Tales has the Wizards land at Mithlond, Saruman first and Gandalf last."
+    },
+    {
      "date": "TA 3021 Sep 29",
      "text": "They come to the Grey Havens; Frodo and Bilbo depart over the Sea with the Three Keepers (Appendix B)."
     }
    ],
-   "details": "Círdan the Shipwright dwelt there."
+   "details": "Círdan the Shipwright dwelt there. Appendix B places the coming of the Istari about a thousand years into the Third Age, and Círdan welcomed Gandalf there, knowing whence he came, and later gave him Narya. Unfinished Tales adds that the Wizards came by ship to Mithlond, that Saruman landed first and Gandalf last, and that Círdan gave Gandalf Narya on his arrival, which Saruman afterwards resented."
   },
   {
    "id": "eriador-golden-perch",
@@ -802,10 +825,23 @@
     {
      "work": "App",
      "ref": "App B"
+    },
+    {
+     "work": "App",
+     "ref": "App A"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Three, III The Quest of Erebor",
+     "checked": false
     }
    ],
    "position_note": "Text: 'Down on the Road, where it swept to the right to go round the foot of the hill, there was a large inn' (FR I.9). Placed on the base Great East Road at its nearest point to Bree-hill, where it rounds the hill's foot.",
    "events": [
+    {
+     "date": "TA 2941 Mar 15",
+     "text": "Thorin and Gandalf meet at Bree and plan the quest of Erebor (Appendix A)."
+    },
     {
      "date": "TA 3018 Sep 29",
      "text": "Frodo reaches Bree at night and stays at the Prancing Pony (Appendix B)."
@@ -815,7 +851,7 @@
      "text": "The Inn at Bree is raided in the early hours (Appendix B)."
     }
    ],
-   "details": "Here the hobbits met Strider, and Frodo slipped on the Ring in the common room."
+   "details": "Here the hobbits met Strider, and Frodo slipped on the Ring in the common room. Years before, on 15 March in TA 2941, Thorin Oakenshield, returning west from a journey, stayed the night here and spoke with Gandalf; their talk led to the quest of Erebor and to Bilbo's part in it (Appendix A). Unfinished Tales gives Gandalf's side: he was troubled by the danger of Smaug and Sauron's plans, and he told Thorin of meeting Thráin in Dol Guldur and of the map and key."
   },
   {
    "id": "eriador-bree-west-gate",
@@ -1410,6 +1446,103 @@
    "position_note": "Text: Frodo guessed 'they were at last approaching the gap in the hills, the north-gate of the Barrow-downs' (FR I.8). Placed at the middle of the gap feature, on the northern edge of the Downs; no distance is given.",
    "details": "Frodo passed between the stones almost before he knew it, and darkness fell round him; his pony reared and snorted.",
    "quote": "like the pillars of a headless door, two huge standing stones"
+  },
+  {
+   "id": "eriador-tharbad",
+   "name": "Tharbad",
+   "kind": "ruin",
+   "rank": 4,
+   "coords": [
+    -3.08706,
+    -0.88872
+   ],
+   "positioning": "canon-map",
+   "summary": "The old town on the Greyflood in the south of Eriador, ruined and deserted after the great floods of TA 2912.",
+   "details": "The Greyflood and the Glanduin that joins it above Tharbad bounded Eriador in the south. In Unfinished Tales' account of the hunt for the Ring, the Black Riders came by Tharbad after the Fords of Isen, crossed the Greyflood there, and near the place seized a Southerner who was Saruman's agent; the Witch-king sent him to Bree to watch for travellers leaving the Shire (this account is from secondary summaries, not checked against the book).",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "App A"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, II The Hunt for the Ring",
+     "checked": false
+    }
+   ],
+   "events": [
+    {
+     "date": "TA 2912",
+     "text": "Great floods devastate Enedwaith and Minhiriath; Tharbad is ruined and deserted (Appendix B)."
+    }
+   ]
+  },
+  {
+   "id": "eriador-sarn-ford",
+   "name": "Sarn Ford",
+   "kind": "ford",
+   "rank": 5,
+   "coords": [
+    -4.09906,
+    -0.0098
+   ],
+   "positioning": "inferred",
+   "position_note": "Placed on the Brandywine at the southern end of the Shire, just south of Longbottom. The texts put Sarn Ford on the Brandywine at the Shire's southern border, guarded by Rangers, with the Southfarthing's pipe-weed wagons passing over it; they give no distance, so the position is inferred. Unfinished Tales (not checked against the book) calls the same crossing the place where the Riders entered the Shire.",
+   "summary": "The ford over the Brandywine at the southern border of the Shire, where the Rangers kept guard and where the Black Riders broke through on 22 September.",
+   "details": "On the evening of 22 September 3018 the Black Riders reached Sarn Ford and drove off the guard of Rangers; four of them entered the Shire before dawn on the 23rd while the others chased the Rangers eastward and then returned to watch the Greenway (Appendix B). Gandalf reached the ford on the 28th. Years later, in the Scouring, Hobbiton's pipe-weed was said to have gone in waggons out of the Southfarthing by the old road over Sarn Ford way. Unfinished Tales gives Khamûl as the Rider who went on to Hobbiton, and has the Riders arriving from Tharbad and the Greyflood (not checked against the book).",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "UT",
+     "ref": "Part Four, II The Hunt for the Ring",
+     "checked": false
+    }
+   ],
+   "events": [
+    {
+     "date": "TA 3018 Sep 22",
+     "text": "The Black Riders reach Sarn Ford at evening and drive off the Rangers (Appendix B)."
+    },
+    {
+     "date": "TA 3018 Sep 28",
+     "text": "Gandalf reaches Sarn Ford (Appendix B)."
+    }
+   ]
+  },
+  {
+   "id": "eriador-lond-daer",
+   "name": "Lond Daer",
+   "kind": "harbour",
+   "rank": 5,
+   "coords": [
+    -4.13681,
+    -1.6956
+   ],
+   "positioning": "canon-map",
+   "alt_names": [
+    "Vinyalondë",
+    "Great Haven"
+   ],
+   "summary": "The Númenórean haven at the mouth of the Greyflood, founded by Aldarion.",
+   "details": "Unfinished Tales says Aldarion of Númenor built the haven on the estuary of the Gwathló and first named it Vinyalondë, New Haven; it later became known as Lond Daer, the Great Haven, on the coast between Minhiriath and Enedwaith (secondary sources; not checked against the book).",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Part Two, II Aldarion and Erendis",
+     "checked": false
+    }
+   ]
   }
  ],
  "features": {
