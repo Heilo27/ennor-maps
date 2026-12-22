@@ -74,6 +74,7 @@ export function createEarth(map, base) {
     }
     map.setMaxPitch(MAX_PITCH);
     map.dragRotate.enable();
+    map.touchZoomRotate.enableRotation();
     map.setTerrain({ source: "earth-dem", exaggeration: EXAGGERATION });
     map.setSky({
       "sky-color": "#6f9fd8", "horizon-color": "#dfe8ef", "fog-color": "#c9d5de",
@@ -95,6 +96,7 @@ export function createEarth(map, base) {
     map.setPaintProperty("sea", "background-color", flatSea);
     for (const [id, opacity] of Object.entries(flatLines)) map.setPaintProperty(id, "line-opacity", opacity);
     map.dragRotate.disable();
+    map.touchZoomRotate.disableRotation();
     map.setMaxPitch(0);
     map.easeTo({ pitch: 0, bearing: 0, duration: 400 });
     emit();

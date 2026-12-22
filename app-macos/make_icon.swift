@@ -1,13 +1,13 @@
 import AppKit
 
-func render(_ size: Int) -> Data {
+func render(_ size: Int, fullBleed: Bool = false) -> Data {
     let s = CGFloat(size)
-    let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: size, pixelsHigh: size, bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
+    let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: size, pixelsHigh: size, bitsPerSample: 8, samplesPerPixel: fullBleed ? 3 : 4, hasAlpha: !fullBleed, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
     NSGraphicsContext.saveGraphicsState()
     NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
-    let inset = s * 0.06
+    let inset = fullBleed ? 0 : s * 0.06
     let rect = NSRect(x: inset, y: inset, width: s - 2 * inset, height: s - 2 * inset)
-    let tile = NSBezierPath(roundedRect: rect, xRadius: s * 0.22, yRadius: s * 0.22)
+    let tile = fullBleed ? NSBezierPath(rect: rect) : NSBezierPath(roundedRect: rect, xRadius: s * 0.22, yRadius: s * 0.22)
     NSGradient(colors: [NSColor(srgbRed: 0.35, green: 0.60, blue: 0.97, alpha: 1), NSColor(srgbRed: 0.10, green: 0.45, blue: 0.91, alpha: 1)])!.draw(in: tile, angle: -90)
     tile.addClip()
     func p(_ x: CGFloat, _ y: CGFloat) -> NSPoint { NSPoint(x: s * x, y: s * y) }
@@ -24,6 +24,11 @@ func render(_ size: Int) -> Data {
     NSColor(white: 1, alpha: 0.9).setFill(); sun.fill()
     NSGraphicsContext.restoreGraphicsState()
     return rep.representation(using: .png, properties: [:])!
+}
+
+if CommandLine.arguments[1] == "--ios" {
+    try! render(1024, fullBleed: true).write(to: URL(fileURLWithPath: CommandLine.arguments[2]))
+    exit(0)
 }
 
 let dir = CommandLine.arguments[1]

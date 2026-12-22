@@ -11,7 +11,7 @@ trap 'rm -rf "$work"' EXIT
 rm -rf "$app" "$dist/Middle-earth.zip"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 
-swiftc -O -o "$app/Contents/MacOS/Middle-earth" "$here/Sources/main.swift"
+swiftc -O -o "$app/Contents/MacOS/Middle-earth" "$here/Sources/main.swift" "$repo/app-shared/MiddleEarthScheme.swift"
 
 mkdir -p "$work/AppIcon.iconset"
 swiftc -o "$work/make_icon" "$here/make_icon.swift"

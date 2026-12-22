@@ -6,3 +6,6 @@ web/data/*.json
 __pycache__/
 .DS_Store
 dist/
+app-ios/MiddleEarth.xcodeproj/
+app-ios/Resources/Info.plist
+app-ios/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png
