@@ -1,0 +1,4268 @@
+{
+ "region": "tt4",
+ "places": [
+  {
+   "id": "tt4-rope-stump",
+   "name": "Stump of the Lórien rope",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    1.12,
+    -2.07
+   ],
+   "positioning": "inferred",
+   "position_note": "Tied at the stump nearest the brink at the head of the gully; the existing gazetteer puts the rope cliff at gondor-emyn-muil-cliff, so the stump sits at that point.",
+   "summary": "The stump nearest the cliff brink to which Sam made fast the Elvish rope; the rope was left hanging there when Gollum was drawn down after them.",
+   "details": "The rope is about thirty ells long. Sam looped it round the stump and tied the other end round his own waist before going over the edge, and Frodo lowered him.",
+   "quote": "made it fast over the stump nearest to the brink",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cliff-undercut",
+   "name": "Undercut of the Emyn Muil cliff",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.12018,
+    -2.07
+   ],
+   "positioning": "inferred",
+   "position_note": "The text puts it on the face of the same cliff, somewhere below the brink; placed beside the stump.",
+   "summary": "The one awkward spot on the descent where there was no ledge and the wall was undercut, where Sam slipped and swung out on the rope.",
+   "details": "Near the foot the cliff is slightly undercut again, so that Gollum could not find a hold and had to be lowered or dropped the last stretch.",
+   "quote": "There was one awkward spot, where there was no ledge and the wall was sheer and even undercut for a short space",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cliff-foot-boulder",
+   "name": "Boulder at the foot of the cliff",
+   "kind": "rock",
+   "rank": 8,
+   "coords": [
+    1.12053,
+    -2.07018
+   ],
+   "positioning": "inferred",
+   "position_note": "\"under the lee of a boulder lying not far from the foot of the precipice\"; the cliff is about eighteen fathoms, so a few hundred feet east of the brink.",
+   "summary": "The large boulder in the rubble at the cliff foot where the hobbits huddled for the night and watched Gollum come down the face head first.",
+   "quote": "under the lee of a boulder lying not far from the foot of the precipice",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-brink-hollow",
+   "name": "Stony hollow on the outer brink",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.02976,
+    -1.91058
+   ],
+   "positioning": "inferred",
+   "position_note": "Journeys place the fall of the cliff-top and Gollum's capture here; the text only says the hollow lay among jagged pinnacles on the outer edge of the Emyn Muil, before they followed the ridge north.",
+   "summary": "The stony hollow and nook among the jagged pinnacles on the eastern brink of the Emyn Muil where Frodo and Sam slept and from which they first looked out on the marshes.",
+   "details": "From it they saw the livid festering marshes, the mist at the cliff-foot and the dark line of mountains to the south and east.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gully-rest",
+   "name": "Resting place in the gully",
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    1.22487,
+    -2.14774
+   ],
+   "positioning": "inferred",
+   "position_note": "The gully walls were low at the rest place (a tall man's height) with dry flat stone shelves; taken half way along the gully, with the water channel on the far side.",
+   "summary": "Where the gully walls were low enough to climb and had wide flat shelves of dry stone, the hobbits rested a day beside the water channel.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-marsh-stream-end",
+   "name": "The last shelf of stone",
+   "kind": "falls",
+   "rank": 8,
+   "coords": [
+    1.24327,
+    -2.14949
+   ],
+   "positioning": "inferred",
+   "position_note": "Where the water-course ends at the northern border of the Dead Marshes; taken at the end of the gully line.",
+   "summary": "The last shelf of rotting stone over which the gully stream falls into the brown bog and is lost, at the northern border of the Dead Marshes.",
+   "details": "The banks have become moss-grown mounds and dry reeds stand about; the fens stretch away south and east.",
+   "quote": "Over the last shelf of rotting stone the stream gurgled and fell down into a brown bog and was lost.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-reed-thicket",
+   "name": "The great reed-thicket",
+   "kind": "marsh",
+   "rank": 7,
+   "coords": [
+    1.24502,
+    -2.1565
+   ],
+   "positioning": "inferred",
+   "position_note": "Reached on the third day of the marsh crossing, before the midst of the marshes; taken just north of the existing Dead Marshes point.",
+   "summary": "A great brown reed-thicket in whose borders the hobbits squatted to rest in deep silence, only the seed-heads quivering.",
+   "quote": "the borders of a great brown reed-thicket",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-black-mere",
+   "name": "The black mere",
+   "kind": "pool",
+   "rank": 7,
+   "coords": [
+    1.24852,
+    -2.16701
+   ],
+   "positioning": "inferred",
+   "position_note": "In the very midst of the marshes the fens open into wide stagnant meres; the black mere with the dead faces is passed at night, crawling right round it and crossing by island tussocks. Taken near the existing Dead Marshes point.",
+   "summary": "The black mere in the midst of the Dead Marshes, where pale faces gleam under the water and the hobbits crawl round its edge by night.",
+   "quote": "wide stagnant meres",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-firmer-ground",
+   "name": "Firmer ground beyond the mere",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.25466,
+    -2.17227
+   ],
+   "positioning": "inferred",
+   "position_note": "The text says there was firmer ground after the black mere, where the Nazgûl passed overhead; no distance given.",
+   "summary": "The firmer ground south and east of the black mere where the hobbits lay in the night while the Nazgûl wheeled and cried above them.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-black-stone",
+   "name": "The black stone",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    1.2862,
+    -2.1898
+   ],
+   "positioning": "inferred",
+   "position_note": "They shelter under a black stone on the morning after the marshes end; taken on the dry flats.",
+   "summary": "A black stone on the dry flats at the end of the marshes under which the hobbits and Gollum took shelter from the dawn.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gasping-pools",
+   "name": "The ash-choked pools",
+   "kind": "pool",
+   "rank": 7,
+   "coords": [
+    1.57821,
+    -2.48337
+   ],
+   "positioning": "inferred",
+   "position_note": "On the fifth morning of the crossing the hobbits come to the Desolation; the pools lie west of the slag-heaps. The text gives no distance.",
+   "summary": "The gasping pools choked with ash and crawling muds, sickly white and grey, that lie in the land before the Morannon.",
+   "quote": "The gasping pools were choked with ash and crawling muds",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-slag-mound-rest",
+   "name": "The mound of slag",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    1.59398,
+    -2.48512
+   ],
+   "positioning": "inferred",
+   "position_note": "They sit under a mound of slag with foul fumes before finding the pit; placed in the field of mounds west of the Gate. Not a named hill.",
+   "summary": "A mound of crushed rock and slag under which Gollum led the hobbits to sit, with fumes rising from it, before they crept to the pit.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.2 The Passage of the Marshes"
+    }
+   ]
+  },
+  {
+   "id": "tt4-day-pit",
+   "name": "The pit of the day-hide",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.60011,
+    -2.48249
+   ],
+   "positioning": "inferred",
+   "position_note": "A wide almost circular pit, high-banked on the west, with an oily sump at the bottom. They hide in it by day within a march of the Morannon; taken 3.5 miles west of the Gate. The text says the pit's bank shades the hobbits and that they set out west over its rim.",
+   "summary": "The wide, almost circular pit, cold and dead, where Frodo, Sam and Gollum lay all one day before moving on toward the Black Gate.",
+   "details": "The pit is high-banked on the west and has a foul sump of oily many-coloured ooze at the bottom; they climbed out over its westward rim at dusk.",
+   "quote": "a wide almost circular pit, high-banked upon the west",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-orc-caves",
+   "name": "The Orc-caves under the Teeth",
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    1.63428,
+    -2.47898
+   ],
+   "positioning": "inferred",
+   "position_note": "\"Beneath the hills on either side the rock was bored into a hundred caves and maggot-holes\"; the hills are the two that thrust forward from the mouth of the pass, so the caves are put under the north hill near Narchost.",
+   "summary": "The hundred caves and maggot-holes bored into the rock under the two hills of the Teeth, where a host of orcs waited to issue out like black ants.",
+   "quote": "the rock was bored into a hundred caves and maggot-holes",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate Is Closed"
+    }
+   ]
+  },
+  {
+   "id": "tt4-western-watch-foundations",
+   "name": "Foundations of the western watch-tower",
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    1.63496,
+    -2.48969
+   ],
+   "positioning": "inferred",
+   "position_note": "Stands in the midst of the trench-like valley below the hollow; the text says the road bends sharply round this tower, then runs into a narrow defile not far below the hollow. Placed east of the hollow where the road from the Gate comes to the valley.",
+   "summary": "The black foundations of an old watch-tower in the midst of the long valley below the hobbits' hollow, round which the road to the south bends sharply.",
+   "quote": "the black foundations of the western watch-tower",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate Is Closed"
+    }
+   ]
+  },
+  {
+   "id": "tt4-heath-hide",
+   "name": "Heath hiding-place of the first day",
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    1.51588,
+    -2.64881
+   ],
+   "positioning": "inferred",
+   "position_note": "They walked about eight leagues (24 miles) from the pit in the first night. Taken 22 miles along the line from the hollow to the road-cutting, east of the road under the mountains.",
+   "summary": "The tumbled heathland of ling, broom and cornel with knots of tall pines where the hobbits lay hidden in the heather through the second day, still under the shadow of Ephel Dúath.",
+   "details": "Slopes of sombre trees lay beyond the road, which here bore away from the roots of the hills and slanted westwards.",
+   "quote": "a tumbled heathland, grown with ling and broom and cornel",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-northern-shoulder",
+   "name": "Northern shoulder of the lower mountains",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.57831,
+    -2.56135
+   ],
+   "positioning": "inferred",
+   "position_note": "\"they had turned the dark northern shoulder of the lower mountains and were heading southwards\" after many miles; the red Eye vanished there. Placed about a fifth of the way from the Gate to the cutting.",
+   "summary": "The dark northern shoulder of the lower Ephel Dúath where the Eye vanished behind the hills and the hobbits turned south.",
+   "quote": "they had turned the dark northern shoulder of the lower mountains and were heading southwards",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-road-arch",
+   "name": "Arched bridge of the old road",
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    1.48837,
+    -2.67908
+   ],
+   "positioning": "inferred",
+   "position_note": "The text says the road \"now and again\" leaped over a stream on a wide masonry arch; no single bridge is placed. This is one such arch, put in the repaired stretch.",
+   "summary": "One of the wide shapely arches of enduring masonry by which the old road crossed streams in the north marches of Ithilien.",
+   "quote": "leaped over a stream upon a wide shapely arch of enduring masonry",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-road-broken-pillar",
+   "name": "Broken pillar by the road",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    1.39844,
+    -2.79682
+   ],
+   "positioning": "inferred",
+   "position_note": "\"a broken pillar here and there, peering out of bushes\" where the stonework fades; one is placed in the lower stretch.",
+   "summary": "A broken pillar peering out of bushes beside the road where the old stonework has faded.",
+   "quote": "a broken pillar here and there, peering out of bushes at the side",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cloven-way",
+   "name": "The cloven way",
+   "kind": "pass",
+   "rank": 7,
+   "coords": [
+    1.37274,
+    -2.83046
+   ],
+   "positioning": "inferred",
+   "position_note": "The long cutting where \"the road clove its way through a stony ridge\", deep and sheer-sided in the middle. The same place is the ambush point for the Southron regiment, \"the cloven way\". Placed at the existing nearest road point to the glade.",
+   "summary": "The long cutting by which the old road cleaves a stony ridge in the north of Ithilien; the hobbits climbed its westward bank at dawn, and the same day Faramir's men ambushed a Haradrim column there.",
+   "details": "The hobbits halt at its end, climb the west bank and look out over Ithilien. At noon the Southrons are driven down from the road above.",
+   "quote": "the road clove its way through a stony ridge",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-ambush-slope",
+   "name": "Slope of the Southron ambush",
+   "kind": "battlefield",
+   "rank": 7,
+   "coords": [
+    1.36398,
+    -2.83396
+   ],
+   "positioning": "inferred",
+   "position_note": "The fight came down the slope from the road above the glade, with men running down toward the hobbits' bay-trees; the Mûmak crashed through bay-trees and thicket. Placed west of the cutting, between road and lake.",
+   "summary": "The wooded slope below the road where the Rangers fell on the Haradrim regiment and Sam saw a Mûmak crash through the trees.",
+   "details": "The man in scarlet fell over the rim of the bank beside the hobbits. The Mûmak bore down on them and veered aside a few yards away.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-stone-basin-lake",
+   "name": "The old basin lake",
+   "kind": "pool",
+   "rank": 7,
+   "coords": [
+    1.32709,
+    -2.83776
+   ],
+   "positioning": "inferred",
+   "position_note": "They followed a stream downhill, close to the road, to a small clear lake in a shallow dell, in the ruins of an ancient stone basin; the hiding-place is a little way back above it. Placed 0.25 miles from the existing glade point, downhill to the west.",
+   "summary": "A small clear lake in a shallow dell lying in the broken ruins of an old stone basin, with a carved rim hidden by moss and rose-brambles, iris-swords round it and water-lily leaves floating.",
+   "details": "It is deep and fresh and spills softly over a stony lip at the far end. Here the hobbits washed and drank at the in-falling freshet.",
+   "quote": "it lay in the broken ruins of an ancient stone basin",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-lake-outfall",
+   "name": "Outfall of the basin",
+   "kind": "spring",
+   "rank": 8,
+   "coords": [
+    1.32656,
+    -2.83794
+   ],
+   "positioning": "inferred",
+   "position_note": "\"spilled ever softly out over a stony lip at the far end\" of the lake; Sam scrambled below it. The far end is taken as the downhill (west) side.",
+   "summary": "The stony lip at the far end of the basin where the lake spills out into the stream running on down toward Anduin.",
+   "quote": "spilled ever softly out over a stony lip at the far end",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-burned-ring",
+   "name": "The ring of charred bones",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.32604,
+    -2.83811
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam found it below the outfall of the lake while scrambling about, not ancient, already veiled by briar and clematis.",
+   "summary": "A ring scorched by fire with a pile of charred and broken bones and skulls, the place of a recent feast and slaughter by orcs, which Sam found below the outfall.",
+   "quote": "a pile of charred and broken bones and skulls",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-filth-pit",
+   "name": "Pit of filth and refuse",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.36836,
+    -2.82871
+   ],
+   "positioning": "inferred",
+   "position_note": "Seen close to the road among the scars of the old wars and the newer wounds made by the orcs; placed near the road at the head of the stream.",
+   "summary": "A pit of uncovered filth and refuse, one of the marks of orc work in the woods of Ithilien near the road.",
+   "quote": "a pit of uncovered filth and refuse",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-hewn-trees",
+   "name": "Trees hewn down and marked",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    1.36748,
+    -2.83046
+   ],
+   "positioning": "inferred",
+   "position_note": "Trees \"hewn down wantonly and left to die\", marked with evil runes or the Eye; placed near the road, beside the pit.",
+   "summary": "Trees cut down for spite and left to die, with evil runes and the fell sign of the Eye hacked into their bark.",
+   "quote": "trees hewn down wantonly and left to die",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-bay-thicket-bank",
+   "name": "Bay-thicket bank",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    1.33016,
+    -2.83644
+   ],
+   "positioning": "inferred",
+   "position_note": "\"a thicket of dark-leaved bay-trees climbing up a steep bank that was crowned with old cedars\" lay beyond a bed of fern a little way back above the lake; placed at the existing glade point.",
+   "summary": "The steep bank crowned with old cedars and clothed in dark bay-trees above the fern-brake where the hobbits rested and from whose edge Sam saw the battle.",
+   "details": "Sam climbed a bay-tree here to see the Southrons driven down the slope.",
+   "quote": "a thicket of dark-leaved bay-trees climbing up a steep bank that was crowned with old cedars",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-fern-brake",
+   "name": "The brown fern-brake",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    1.32928,
+    -2.83732
+   ],
+   "positioning": "inferred",
+   "position_note": "\"a deep brown bed of last year's fern\" a little way back above the lake, where Frodo slept and the hobbits ate; the existing gondor-sams-rabbit-glade marks the same place.",
+   "summary": "The deep brown bed of last year's fern in which Frodo slept while Sam cooked, and where Faramir's men found them.",
+   "quote": "a deep brown bed of last year",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-sams-fire",
+   "name": "Sam's cooking fire",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.32972,
+    -2.83758
+   ],
+   "positioning": "inferred",
+   "position_note": "\"at the foot of the bank just outside the fern-brake\", a hole cut out of turves with dry fern and cedar twigs as fuel. The smoke gave away the camp; placed at the foot of the bank.",
+   "summary": "The shallow hole in the turf at the foot of the bank where Sam lit a small smokeless fire to stew the rabbits for close on an hour.",
+   "quote": "made a shallow hole and laid his fuel in it",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    }
+   ]
+  },
+  {
+   "id": "tt4-window-doorstep",
+   "name": "Doorstep of the Window",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.25967,
+    -2.88419
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits are set on a wet floor of polished stone before the veil, facing west; the existing Window point is taken as the arch itself.",
+   "summary": "The wet polished floor, the doorstep of a rough-hewn gate of rock, from which the sunset is seen through the water.",
+   "quote": "a thin veil of water was hung",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-window-arch",
+   "name": "The low forbidding arch",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.25976,
+    -2.88428
+   ],
+   "positioning": "inferred",
+   "position_note": "The cave is entered by passing under a low arch from the doorstep; one of only two ways out of the cave, the other being the blindfold passage.",
+   "summary": "The low forbidding arch between the doorstep and the cave, and through the curtain of falling water the only other way out, into the stony bowl.",
+   "quote": "under the low forbidding arch",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cave-chamber",
+   "name": "Cave of Henneth Annûn",
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    1.26011,
+    -2.88432
+   ],
+   "positioning": "inferred",
+   "position_note": "The cave lies behind the fall, eastward of the Window (the fall faces west); its extent is not given beyond being larger than the hobbits guessed. Placed immediately behind the Window point.",
+   "summary": "A wide rough rock-chamber with an uneven stooping roof, once a watercourse, sealed against water and aught else save one way, stocked with arms and victuals; no fire is allowed.",
+   "quote": "a rock-chamber, wide and rough, with an uneven stooping roof",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cave-recess",
+   "name": "Faramir's recess",
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.26046,
+    -2.88437
+   ],
+   "positioning": "inferred",
+   "position_note": "A recess at the back of the cave, partly screened by curtains, with a chair and two stools and a lamp in a niche; the back is taken as the eastern end.",
+   "summary": "The curtained recess at the back of the cave where Faramir talks privately with Frodo and Sam and later questions Gollum.",
+   "quote": "a recess at the back of the cave, partly screened by curtains",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cave-side-door",
+   "name": "The narrow side door",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.26055,
+    -2.88415
+   ],
+   "positioning": "inferred",
+   "position_note": "\"a dark narrow door on one side\" by which men come in; it opens on the passage that the blindfolded hobbits used. The side is not stated; placed on the north side, toward the stream.",
+   "summary": "The dark narrow door in the side of the cave where men came in by twos and threes.",
+   "quote": "a dark narrow door on one side",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gorge-meeting",
+   "name": "Where the stream is met in its gorge",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.27106,
+    -2.88165
+   ],
+   "positioning": "inferred",
+   "position_note": "The party turned right to \"a small river in a narrow gorge\", the stream of the round pool grown into a torrent; Frodo and Sam were blindfolded a mile or so from the falls. The point is placed one mile east of the cave.",
+   "summary": "The brink where the woods grow thin and the land falls steeply, where Faramir's party turned aside to the stream in its gorge and from which the far Anduin and the western meads are seen.",
+   "details": "Hobbits were blindfolded here and led the last mile.",
+   "quote": "overhung with ilex and dark box-woods",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-upper-platform",
+   "name": "The high platform above the fall",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.26011,
+    -2.88389
+   ],
+   "positioning": "inferred",
+   "position_note": "A wide flat rock without rail or parapet, reached by the turret-stair; the torrent falls to the east (right) and the edge yawns on the left (west) as Frodo faces north. Placed immediately south of the channel above the Window.",
+   "summary": "The wide flat rock above the cave from which Frodo watches the moonset over Gondor and, below, Gollum fishing.",
+   "details": "The moon sets in the West above the mists on the Anduin and the White Mountains show white-tipped.",
+   "quote": "a wide flat rock without rail or parapet",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-landing",
+   "name": "The stair landing",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.26072,
+    -2.88393
+   ],
+   "positioning": "inferred",
+   "position_note": "A small flat landing in the stone, lit by pale sky through a long deep shaft; from it one flight turns left to the platform, the other goes on up to the high bank of the stream.",
+   "summary": "A small flat landing cut in the stone where two stairs part, lit by the sky far above through a long deep shaft.",
+   "quote": "a small flat landing cut in the stone",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-bank-exit",
+   "name": "Bushy opening on the southern bank",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.26011,
+    -2.88489
+   ],
+   "positioning": "inferred",
+   "position_note": "The top of the second stair gives onto the southern bank above the pool through bushes. Placed south of the cave, above the pool's east end.",
+   "summary": "The narrow opening shrouded with thick bushes through which Anborn and Frodo came out on the top of the southern bank above the pool.",
+   "quote": "a narrow opening shrouded with thick bushes",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gollums-fishing",
+   "name": "Gollum's fishing place",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.25923,
+    -2.88516
+   ],
+   "positioning": "inferred",
+   "position_note": "Gollum is on the rocks of the southern bank above the pool, within hearing a little way ahead of Frodo and Anborn (\"not far ahead\"); rocks flat, smooth and slippery.",
+   "summary": "The slippery flat rocks on the south side of the pool where Frodo creeps forward to Gollum, who has fish.",
+   "quote": "The rocks were for the most part flat and smooth but slippery",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-bowl-of-knives",
+   "name": "The stony bowl below the Window",
+   "kind": "rock",
+   "rank": 8,
+   "coords": [
+    1.25932,
+    -2.88428
+   ],
+   "positioning": "inferred",
+   "position_note": "\"a deep bowl filled with knives of stone\" lies beyond the curtain; the water falls into a foaming bowl and then swirls about a deep oval basin; I place the bowl just under the fall and the basin at the existing pool.",
+   "summary": "The deep bowl filled with knives of stone into which the fall pours, the third way out of the cave and the second after the curtain.",
+   "quote": "a deep bowl filled with knives of stone",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.5 The Window on the West"
+    }
+   ]
+  },
+  {
+   "id": "tt4-basin-outflow",
+   "name": "The narrow gate of the pool",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.25713,
+    -2.88525
+   ],
+   "positioning": "inferred",
+   "position_note": "The water leaves the basin \"through a narrow gate\" and flows away into calmer and more level reaches; placed at the west end, beside the existing stream line.",
+   "summary": "The narrow outlet of the basin where the stream passes out into calmer reaches on its way to the Anduin.",
+   "quote": "through a narrow gate",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-moonset-view",
+   "name": "The view of the vale and the White Mountains",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.26011,
+    -2.88389
+   ],
+   "positioning": "inferred",
+   "position_note": "What Frodo sees from the platform: the full moon sinking in the West, pale mists in the great vale, the Anduin below and the white tips of Ered Nimrais. The view point is the platform.",
+   "summary": "The moonset view from the high platform over the mist of the Anduin to the snow peaks of the White Mountains.",
+   "quote": "Pale mists shimmered in the great vale below",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.6 The Forbidden Pool"
+    }
+   ]
+  },
+  {
+   "id": "tt4-parting-of-ways",
+   "name": "The last parting of the ways",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.26493,
+    -2.89742
+   ],
+   "positioning": "inferred",
+   "position_note": "Faramir leaves them in the woods after they come out of the blindfold, on a long southward slope between them and the ravine with light to the west like the end of the world. Placed some miles south of the falls.",
+   "summary": "The woodland spot where Faramir embraces the hobbits and bids them go straight on south under cover of the trees, keeping near the western edge.",
+   "quote": "Here is the last parting of our ways",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-first-halt",
+   "name": "The ancient tree of the second night",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    1.25617,
+    -3.06828
+   ],
+   "positioning": "inferred",
+   "position_note": "\"seven leagues or more\" (21 miles) from Henneth Annûn, on deep mould beneath an ancient tree; placed 21 miles by line south of the falls.",
+   "summary": "The ancient tree on the deep leaf-mould where Frodo slept the night while Gollum prowled.",
+   "quote": "Frodo lay and slept away the night on the deep mould beneath an ancient tree",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-ilex-glades",
+   "name": "The glades of great ilexes",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    1.34514,
+    -3.21324
+   ],
+   "positioning": "inferred",
+   "position_note": "Where the forest opened out and the trees grew larger and scattered, in the third stage of the second day; placed some miles north-west of the Cross-roads valley.",
+   "summary": "Wide glades with great ilexes, hoary ash-trees, giant oaks just putting out buds, long launds of grass dappled with celandine and anemones, and woodland hyacinths.",
+   "details": "No living creature was seen there, and Gollum grew afraid in the open.",
+   "quote": "Great ilexes of huge girth stood dark and solemn in wide glades",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-forest-end-oak",
+   "name": "The old gnarled oak at the forest end",
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    1.37,
+    -3.225
+   ],
+   "positioning": "inferred",
+   "position_note": "They halt at the forest-end above the Morgul valley, on its northern, hither side, with the road on their side of the stream below. Placed about 8 miles west-north-west of the Cross-roads, above the road toward Osgiliath.",
+   "summary": "An old gnarled oak whose roots twist like snakes down a steep crumbling bank at the forest edge, from which the hobbits see the Morgul valley, the pale road and the dim towers of the ruined city.",
+   "details": "From here Gollum names the road and wants to go east.",
+   "quote": "an old gnarled oak that sent its roots twisting like snakes down a steep crumbling bank",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-holm-oak",
+   "name": "The holm-oak refuge",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    1.385,
+    -3.222
+   ],
+   "positioning": "inferred",
+   "position_note": "\"working eastward for a while along the straggling edges of the wood\" from the forest-end oak, they climb into a large holm-oak; placed about 1.5 miles east of the oak.",
+   "summary": "A large holm-oak with thick branches springing together from its trunk, where the hobbits kept watch in the night and Gollum slept.",
+   "quote": "they all climbed up into the crotch of a large holm-oak",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gorse-hog-back",
+   "name": "The gorse-covered hog-back",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    1.44,
+    -3.19
+   ],
+   "positioning": "inferred",
+   "position_note": "A great hog-back of land covered with gorse, whortleberry and low thorns, with clearings from recent fires; reached before dawn, with the mountains of the Ephel Dúath across tumbled lands to the east, a shoulder of them thrusting westward on the right (south). Placed near the Cross-roads, a few miles north-west.",
+   "summary": "A broad hill-back thick with ancient gorse (aisles tall enough to walk upright) and whortleberry, where they hid on the farther edge.",
+   "quote": "a great hog-back of land",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-thorn-hide",
+   "name": "The thorn-knot hollow",
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    1.4465,
+    -3.1895
+   ],
+   "positioning": "inferred",
+   "position_note": "On the far edge of the hill-back, under a tangled knot of thorns overridden by old briars, a hollow hall roofed with the first spring leaves; the far edge is taken as the east side.",
+   "summary": "The hollow inside a knot of thorns and briars where the hobbits lay hidden through the dim day while Gollum was away.",
+   "quote": "a hollow hall, raftered with dead branch and bramble",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-statue-head",
+   "name": "The head of the old king",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    1.46746,
+    -3.25696
+   ],
+   "positioning": "inferred",
+   "position_note": "\"lying rolled away by the roadside\" near the statue; seen when the sun lights it from the west. Placed beside the statue on the Osgiliath road.",
+   "summary": "The fallen carven head, wreathed by a trailing plant with flowers like small white stars and a coronal of silver and gold, yellow stone-crop in the stone hair.",
+   "quote": "Look! The king has got a crown again!",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-statue-seat",
+   "name": "The seat and pedestal of the statue",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    1.46799,
+    -3.25692
+   ],
+   "positioning": "inferred",
+   "position_note": "The statue stands at the centre of the ring, seen from the Osgiliath road along its line; the huge sitting figure, scrawled with Mordor's foul symbols. The existing headless-statue point is the statue; this is the seat and pedestal.",
+   "summary": "The great chair and pedestal of the seated figure, covered with idle scrawls and the foul symbols of the orcs, the head replaced by a roughly painted stone.",
+   "details": "The head is a round rough stone painted with a grinning face and one red eye.",
+   "quote": "a round rough-hewn stone, rudely painted by savage hands",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-morgul-road-view",
+   "name": "The tops of the ruined towers",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.495,
+    -3.2575
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo sees far off, floating as on a shadowy sea, the high dim tops and broken pinnacles of old towers in mist from the forest-end; the towers are those of the Tower of the Moon or Minas Morgul, up the valley (east).",
+   "summary": "The ruined towers of the old city seen far off from the edge of the woods, afloat above the grey mist on the road to Osgiliath.",
+   "quote": "the high dim tops and broken pinnacles of old towers forlorn and dark",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "tt4-great-shoulder",
+   "name": "The great shoulder of rock",
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    1.48709,
+    -3.25968
+   ],
+   "positioning": "inferred",
+   "position_note": "The road bends south under a great shoulder of rock seen from afar, rounds it, and springs east again, climbing steeply; the ring of trees lies west of it. Placed about two miles east of the Cross-roads, south of the road line.",
+   "summary": "The black shoulder of the mountains round which the Morgul road bends southward and then east, a short way beyond the Cross-roads.",
+   "details": "Not a named peak; it hides the vale until the road rounds it.",
+   "quote": "Black and forbidding it loomed above them",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-morgul-vale-view",
+   "name": "Where Minas Morgul first appears",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.492,
+    -3.2535
+   ],
+   "positioning": "inferred",
+   "position_note": "As Frodo feels the way become steep after rounding the shoulder, he sees the city across the long-tilted valley; placed on the road at the start of the existing Morgul road feature.",
+   "summary": "The first sight of the Ringwraiths' city across a deep gulf of shadow, where Frodo cowers against the stony bank.",
+   "quote": "He cowered against the stony bank.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-bridge-figures",
+   "name": "Carven figures at the bridge head",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    1.51667,
+    -3.25034
+   ],
+   "positioning": "inferred",
+   "position_note": "\"Figures stood there at its head\", the near (western) end by which the hobbits approach.",
+   "summary": "Corrupt and loathsome figures carved cunningly in human and bestial forms at the head of the white bridge.",
+   "quote": "Figures stood there at its head",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-wall-gap",
+   "name": "The gap in the stone wall",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.51597,
+    -3.2499
+   ],
+   "positioning": "inferred",
+   "position_note": "\"Not far from the near bank of the stream there was a gap in the stone-wall beside the road\"; placed a little west of the bridge on the north side of the road.",
+   "summary": "The break in the low stone wall beside the road through which Sam leads Frodo onto the narrow side path.",
+   "quote": "there was a gap in the stone-wall beside the road",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-rock-hump",
+   "name": "The great hump of bare rock",
+   "kind": "rock",
+   "rank": 7,
+   "coords": [
+    1.5195,
+    -3.2455
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits climb above the stench of the stream to the top of \"a great hump of bare rock\" where Frodo sits on a stone, with the city below across the valley; placed on the north side, just west of the stair mouth.",
+   "summary": "The bare rock where Frodo rests and sees the host of Morgul come out of the gate.",
+   "quote": "a great hump of bare rock",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-valley-bay",
+   "name": "The bay in the valley-side",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.52254,
+    -3.24421
+   ],
+   "positioning": "inferred",
+   "position_note": "Ahead of the hump \"there was a bay in the valley-side, and round the head of this the path went on\", the chasm on the right, the south, across the sheer southward face of the mountain; placed immediately before the first stair.",
+   "summary": "The curving bay round whose head the ledge path runs, high above the chasm.",
+   "quote": "a bay in the valley-side",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-first-stair-mouth",
+   "name": "The opening of the first stair",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.5262,
+    -3.2441
+   ],
+   "positioning": "inferred",
+   "position_note": "At a rounded angle where the mountain-side swells out the path \"suddenly entered a narrow opening in the rock\"; the existing Straight Stair point is taken as the stair; this is its foot.",
+   "summary": "The narrow opening in the rock where the path begins the first stair, with a wall on either side.",
+   "quote": "a narrow opening in the rock",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-upper-shelf",
+   "name": "The wide shelf above the passage",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.54707,
+    -3.24114
+   ],
+   "positioning": "inferred",
+   "position_note": "They came out \"on to a wide shelf\" many hundreds of feet up, with a cliff on the left and a chasm on the right, between tall peaks like pillars holding up a sagging roof; the path runs east so the cliff is on the north.",
+   "summary": "A broken shelf of fallen stone where the dark path follows the cliff-foot with the chasm to the right.",
+   "quote": "A cliff was on their left and a chasm on their right.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-great-ravine",
+   "name": "The great ravine at the head of the vale",
+   "kind": "valley",
+   "rank": 6,
+   "coords": [
+    1.56109,
+    -3.24684
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo sees below him \"the great ravine at the head of the Morgul Valley\" with the wraith-road shining like a glow-worm thread from the dead city to the Nameless Pass; it lies south of the climbing path.",
+   "summary": "The vast pit of the ravine at the head of the Morgul Valley, down in which the Morgul road is a glimmering thread.",
+   "quote": "the great ravine at the head of the Morgul Valley",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-piers-and-crevices",
+   "name": "Tall piers and fissures",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.61341,
+    -3.23933
+   ],
+   "positioning": "inferred",
+   "position_note": "Tall piers and jagged pinnacles of stone on either side with great crevices; unnamed.",
+   "summary": "Piers and pinnacles with black fissures gnawed by forgotten winters, flanking the lesser cleft.",
+   "quote": "tall piers and jagged pinnacles of stone",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-hobbits-last-meal",
+   "name": "The crevice of the last meal",
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    1.642,
+    -3.2345
+   ],
+   "positioning": "inferred",
+   "position_note": "In a dark crevice between two great piers where the hobbits eat and sleep; still far below the topmost ridge and the cleft; Frodo sees the tower from here.",
+   "summary": "The dark crevice between two great piers of rock where the hobbits eat the food of Gondor and sleep while Gollum is away.",
+   "quote": "In a dark crevice between two great piers of rock they sat down",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-sighting-of-tower",
+   "name": "The first sight of the cleft and horn",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.642,
+    -3.2345
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo looking up sees the topmost ridge with a cleft between two black shoulders, a horn of stone on each; the left (north) one a black tower poised above the outer pass.",
+   "summary": "The cleft in the topmost ridge between two black shoulders, with a horn of stone on either shoulder; the left one is a tower.",
+   "details": "Cirith Ungol, as Frodo first sees it.",
+   "quote": "a cleft was outlined in the topmost ridge",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.8 The Stairs of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cave-reek",
+   "name": "The reek of the cave mouth",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.65555,
+    -3.23202
+   ],
+   "positioning": "inferred",
+   "position_note": "The stench is a foul reek of unnameable filth, not the charnel-smell of the Morgul meads; it comes from the mouth of the cave.",
+   "summary": "The foul reek that pours from the tunnel mouth, unlike the sickly smell of Morgul's meads.",
+   "quote": "a foul reek, as if filth unnameable were piled and hoarded in the dark within",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-side-opening-1",
+   "name": "First side opening",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.659,
+    -3.2316
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam on the right feels \"an opening at the side\", then three or four more, some wider, some smaller, on both walls; the openings are not mapped beyond their number.",
+   "summary": "One of the side openings passed in the dark, some wider and some smaller; the main way is straight.",
+   "quote": "there was as yet no doubt of the main way",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-side-opening-2",
+   "name": "Second side opening",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.66,
+    -3.2314
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam on the right feels \"an opening at the side\", then three or four more, some wider, some smaller, on both walls; the openings are not mapped beyond their number.",
+   "summary": "One of the side openings passed in the dark, some wider and some smaller; the main way is straight.",
+   "quote": "there was as yet no doubt of the main way",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-side-opening-3",
+   "name": "Third side opening",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.6608,
+    -3.2312
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam on the right feels \"an opening at the side\", then three or four more, some wider, some smaller, on both walls; the openings are not mapped beyond their number.",
+   "summary": "One of the side openings passed in the dark, some wider and some smaller; the main way is straight.",
+   "quote": "there was as yet no doubt of the main way",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-lair-opening",
+   "name": "The great opening on the left",
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    1.6615,
+    -3.2308
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo groping along the left-hand wall \"came suddenly to a void\", a far wider opening than the others, from which comes the stench; the lair proper. It is on the left, the north side as they go east; position is a guess along the tunnel.",
+   "summary": "The wide black opening on the left wall from which the stench and malice pour, past which they stumble six steps.",
+   "quote": "some opening in the rock far wider than any they had yet passed",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-tunnel-fork",
+   "name": "The fork of the tunnel",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.6643,
+    -3.2312
+   ],
+   "positioning": "inferred",
+   "position_note": "After six steps beyond the lair opening \"the tunnel forked, or so it seemed\"; the left opening is blocked and they take the right. Placed a short distance beyond the lair opening.",
+   "summary": "The place where the tunnel seems to fork, the left mouth blocked by a fallen stone or a blind, the right the way.",
+   "quote": "The tunnel forked, or so it seemed",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-fork-left-blocked",
+   "name": "The blocked left opening",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6643,
+    -3.2308
+   ],
+   "positioning": "inferred",
+   "position_note": "\"the opening on the left was blocked: either it was a blind, or else some great stone had fallen in the passage\".",
+   "summary": "The blocked left branch, either a blind or a fall of stone.",
+   "quote": "the opening on the left was blocked",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-flight-back",
+   "name": "Where the hobbits turned back",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.665,
+    -3.2312
+   ],
+   "positioning": "inferred",
+   "position_note": "They go on only a few yards beyond the fork before Shelob's sound is heard behind; later they run back and forth between the web and the lair opening; this marks the stand with the Phial.",
+   "summary": "The stretch of tunnel where Frodo raises the Phial and Shelob's many eyes are driven back.",
+   "quote": "a gurgling, bubbling noise, and a long venomous hiss",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-web-barrier",
+   "name": "Shelob's web at the tunnel end",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.6685,
+    -3.2308
+   ],
+   "positioning": "inferred",
+   "position_note": "The outlet \"was blocked with some barrier, but not of stone\"; a vast web spread across the whole width and height of the tunnel, cords as thick as rope; Frodo cuts a great rent and the upper part blows loose.",
+   "summary": "The web spun across the width and height of the tunnel's high end, a greyness the Phial cannot pierce, cut through by Sting.",
+   "details": "Cut by Frodo with Sting, 'drawing the bitter edge swiftly across a ladder of close-strung cords'.",
+   "quote": "each thread was as thick as rope",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-tunnel-upper-mouth",
+   "name": "The upper mouth of the tunnel",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    1.669,
+    -3.2306
+   ],
+   "positioning": "inferred",
+   "position_note": "The tunnel's end is the outlet where the web hung; Sam looks back to \"the dark arch of the tunnel\" as he runs; placed just beyond the web.",
+   "summary": "The dark arch of the tunnel through which the hobbits come out in the shadow beneath the cliff at the summit of the wall.",
+   "quote": "the dark arch of the tunnel",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-shelob-upper-exit",
+   "name": "Shelob's upper exit",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.673,
+    -3.2297
+   ],
+   "positioning": "inferred",
+   "position_note": "\"issuing from a black hole of shadow under the cliff\" a little ahead and to Sam's left; in IV.10 Frodo lies before \"the opening in the dark cliff behind\" and the Cleft is only \"a couple of hundred yards ahead, or less\", so the hole is moved to about 220 yards west of the Cleft, on the north (left) side of the path.",
+   "summary": "The black hole of shadow under the cliff from which Shelob comes out upon the path ahead of Sam.",
+   "details": "\"She had many exits from her lair.\"",
+   "quote": "issuing from a black hole of shadow under the cliff",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    },
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cleft-horns",
+   "name": "The horns of rock on either side of the Cleft",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.6743,
+    -3.2294
+   ],
+   "positioning": "inferred",
+   "position_note": "\"the horns of rock darkling in the sky on either side\"; the left one carries the tower; the existing Cleft point lies between them.",
+   "summary": "The two horns of stone on the shoulders of the Cleft, the left holding the black tower.",
+   "quote": "the horns of rock darkling in the sky on either side",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-tower-red-window",
+   "name": "The red window in the tower",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.2287
+   ],
+   "positioning": "inferred",
+   "position_note": "\"the window in the tower was glowing red\" even after the sky behind went dark; the window faces the hobbits, so west; placed at the existing tower.",
+   "summary": "The glowing red window seen high in the tower of Cirith Ungol as Sam runs toward the Cleft.",
+   "quote": "the window in the tower was glowing red",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-gollums-ambush",
+   "name": "Gollum's ambush",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67,
+    -3.2306
+   ],
+   "positioning": "inferred",
+   "position_note": "Gollum seizes Sam from behind on the path between the tunnel mouth and the Cleft; the fight takes place a little way up the path; Gollum flees back to the tunnel.",
+   "summary": "The place on the path above the tunnel where Gollum grabs Sam from behind and is beaten off with the staff.",
+   "quote": "A long clammy hand went over his mouth",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-orc-delved-passages",
+   "name": "Orc-delved passages",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    1.67167,
+    -3.22852
+   ],
+   "positioning": "inferred",
+   "position_note": "\"however busily they delved new winding passages from the pass and from their tower, ever she found some way to snare them\"; no location is given; placed as a schematic point near the tower.",
+   "summary": "Winding passages dug by the Orcs from the pass and the tower, in which Shelob still catches them.",
+   "quote": "they delved new winding passages from the pass and from their tower",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.9 Shelob's Lair"
+    }
+   ]
+  },
+  {
+   "id": "tt4-frodo-fall",
+   "name": "Where Frodo lay",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6731,
+    -3.2301
+   ],
+   "positioning": "inferred",
+   "position_note": "Shelob drags Frodo before \"the opening in the dark cliff behind\" and Sam later runs back to him; the Cleft is \"a couple of hundred yards ahead, or less\" and the tunnel \"some way behind\"; placed on the path just below the hole.",
+   "summary": "The place on the path under the dark cliff where Frodo lies bound and poisoned, where Sam fights Shelob and takes the Ring, and from which the Orcs carry him off.",
+   "details": "The scene Sam saw in Galadriel's mirror: Frodo 'fast asleep under a great dark cliff'.",
+   "quote": "Frodo was lying face upward on the ground and the monster was bending over him",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-cleft-top-view",
+   "name": "The head of the path into the Nameless Land",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6748,
+    -3.2304
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam stops \"before he looked at last on the path descending into the Nameless Land\", only a few steps below which he would not see the high place again; placed just east of the Cleft point.",
+   "summary": "The summit of the Cleft where the way turns down into the Nameless Land, hemmed by sheer sides.",
+   "quote": "the path descending into the Nameless Land",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-sams-look-back",
+   "name": "Sam's last look back",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.674,
+    -3.2302
+   ],
+   "positioning": "inferred",
+   "position_note": "In the Cleft Sam turns and sees \"the mouth of the tunnel\" as a blot in the gloom and guesses where Frodo lies; the tunnel mouth lies west and the line of sight runs back along the path.",
+   "summary": "The place in the Cleft from which Sam looks back at the tunnel mouth and the dim place where Frodo lies.",
+   "quote": "like a small blot in the gathering gloom, the mouth of the tunnel",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-tower-far-entry",
+   "name": "The entry to the tower on the far side",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.6753,
+    -3.23
+   ],
+   "positioning": "inferred",
+   "position_note": "Orcs come \"up to the Cleft from the far side, from some entry to the tower, perhaps\"; Sam does not know it; placed on the east side of the Cleft below the tower.",
+   "summary": "The way from the tower down to the Cleft by which a second company of Orcs comes up from the far side.",
+   "quote": "from some entry to the tower, perhaps",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-great-round-pit",
+   "name": "The great round pit of the lair",
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    1.6613,
+    -3.2306
+   ],
+   "positioning": "inferred",
+   "position_note": "The text calls Shelob's lair \"the great round pit\" made with the main tunnel in a far-off time; the byways delved \"about it on either side\" let the Orcs escape the lair; placed at the existing great opening on the left.",
+   "summary": "The great round pit where Shelob took up her abode in ages past, avoided by orc byways dug on either side.",
+   "quote": "the main tunnel and the great round pit had been made",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-stone-door",
+   "name": "The stone door in the left passage",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.6644,
+    -3.2309
+   ],
+   "positioning": "inferred",
+   "position_note": "Sam finds that \"the great block was shaped like a heavy door, and was less than twice his own height\", with a dark blank space above, in the opening that had been blocked; the Orcs go through \"back towards the tower\".",
+   "summary": "The blocked left opening, a great stone shaped like a heavy door, fastened on the inside; Sam climbs over its top.",
+   "quote": "the great block was shaped like a heavy door",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-undergate-doors",
+   "name": "The double doors of the Undergate",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    1.674,
+    -3.2283
+   ],
+   "positioning": "inferred",
+   "position_note": "The existing Under-gate is the place where the Orcs go in; the text gives \"great double doors\" at the end of a straight incline, with brazen plates and iron bars inside, \"deep chambers far below the high horn of the tower\".",
+   "summary": "The great double doors of brazen plates barred with iron inside, the Orcs' Undergate, slammed behind Gorbag and Shagrat while Sam hurls himself against them.",
+   "quote": "great double doors, leading probably to deep chambers far below the high horn of the tower",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-undergate-threshold",
+   "name": "Where Sam fell before the Undergate",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6738,
+    -3.2284
+   ],
+   "positioning": "inferred",
+   "position_note": "\"Sam hurled himself against the bolted brazen plates and fell senseless to the ground\" outside the shut gate; \"He was out in the darkness.\"",
+   "summary": "The threshold outside the shut double doors on which Sam falls senseless at the end of the book.",
+   "quote": "fell senseless to the ground",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  },
+  {
+   "id": "tt4-tower-dungeons",
+   "name": "The dungeons of the tower",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6755,
+    -3.229
+   ],
+   "positioning": "inferred",
+   "position_note": "With the Ring on Sam hears \"voices in the dungeons of the tower\"; placed under the existing tower, below the deep chambers.",
+   "summary": "The dungeons of the Tower of Cirith Ungol whose voices Sam hears with the Ring on.",
+   "quote": "voices in the dungeons of the tower",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
+    }
+   ]
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-emyn-muil-gully",
+     "name": "The gully above the rope",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "Not given in length; \"after some fifty yards\" the trees fail but the stumps go on to the brink, so the gully is taken as a few hundred yards. Runs roughly east to the brink at the rope stump, floor along a rock-fault.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.1 The Taming of Sméagol"
+      }
+     ],
+     "quote": "after some fifty yards, the trees came to an end"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.11562,
+       -2.06895
+      ],
+      [
+       1.11737,
+       -2.06956
+      ],
+      [
+       1.11912,
+       -2.06991
+      ],
+      [
+       1.12,
+       -2.07
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-emyn-muil-brink-flat",
+     "name": "Tumbled flat on the outer brink",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "The text says the ridge bends north and the brink is a wide flat of scored rock cut by trench-like gullies sloping to notches in the cliff-face; the extent is not given, so a small block west of the rope cliff is drawn.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.1 The Taming of Sméagol"
+      }
+     ],
+     "quote": "a wide tumbled flat of scored and weathered rock"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.11474,
+        -2.06562
+       ],
+       [
+        1.11912,
+        -2.06562
+       ],
+       [
+        1.11912,
+        -2.07263
+       ],
+       [
+        1.11474,
+        -2.07263
+       ],
+       [
+        1.11474,
+        -2.06562
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-emyn-muil-cliff-face",
+     "name": "Great grey cliff",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "Eighteen fathoms by Frodo's guess; drawn as a short line through the rope stump, with the cliff running north-south and the marshes to the east. Frodo says it looks like a great rampart or sea-wall whose foundations had shifted.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.1 The Taming of Sméagol"
+      }
+     ],
+     "place_id": "gondor-emyn-muil-cliff",
+     "quote": "It looked like a great rampart or sea-wall whose foundations had shifted"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.12,
+       -2.06606
+      ],
+      [
+       1.12018,
+       -2.06869
+      ],
+      [
+       1.12,
+       -2.07
+      ],
+      [
+       1.12018,
+       -2.07175
+      ],
+      [
+       1.12,
+       -2.07394
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-emyn-muil-foot-boulders",
+     "name": "Rubble at the cliff foot",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "A wilderness of boulders and rough stones, wet and slippery, where the ground still fell away sharply; extent not given.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.1 The Taming of Sméagol"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.12018,
+        -2.06737
+       ],
+       [
+        1.12175,
+        -2.06737
+       ],
+       [
+        1.12175,
+        -2.07263
+       ],
+       [
+        1.12018,
+        -2.07263
+       ],
+       [
+        1.12018,
+        -2.06737
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-marsh-gully",
+     "name": "Gully of the marsh stream",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Gollum led them to the narrow gully they had struck before. It was fifteen feet deep and a dozen across with a stream in a stony bed. It turned south, then east, broadening and shallowing. The path is drawn from the rope cliff to the northern border of the marsh.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.2 The Passage of the Marshes"
+      }
+     ],
+     "quote": "Over the last shelf of rotting stone the stream gurgled and fell down into a brown bog and was lost."
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.1235,
+       -2.07526
+      ],
+      [
+       1.13314,
+       -2.08752
+      ],
+      [
+       1.23626,
+       -2.15037
+      ],
+      [
+       1.24327,
+       -2.14949
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-marsh-mere-network",
+     "name": "The Dead Marshes",
+     "kind": "marsh",
+     "positioning": "inferred",
+     "note": "An endless network of pools, soft mires and winding strangled watercourses; the text gives no outline, so a polygon around the existing marker is drawn.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.2 The Passage of the Marshes"
+      }
+     ],
+     "place_id": "gondor-dead-marshes"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.22925,
+        -2.14774
+       ],
+       [
+        1.26867,
+        -2.15037
+       ],
+       [
+        1.27744,
+        -2.18541
+       ],
+       [
+        1.25115,
+        -2.19418
+       ],
+       [
+        1.22487,
+        -2.18103
+       ],
+       [
+        1.22925,
+        -2.14774
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-marsh-flats",
+     "name": "Dry flats at the eastern end",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "\"dead peats and wide flats of dry cracked mud\" with the land rising in long shallow slopes toward the desert at Sauron's gate; drawn along the line toward the Morannon.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.2 The Passage of the Marshes"
+      }
+     ],
+     "quote": "dead peats and wide flats of dry cracked mud"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.27744,
+        -2.18103
+       ],
+       [
+        1.29934,
+        -2.19155
+       ],
+       [
+        1.31686,
+        -2.20732
+       ],
+       [
+        1.29496,
+        -2.21608
+       ],
+       [
+        1.27306,
+        -2.1968
+       ],
+       [
+        1.27744,
+        -2.18103
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-desolation-field",
+     "name": "The field of slag-mounds and cones",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "\"High mounds of crushed and powdered rock, great cones of earth fire-blasted and poison-stained\" in endless rows, with ash-choked pools between; the existing Desolation of the Morannon marker lies in this area.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.2 The Passage of the Marshes"
+      }
+     ],
+     "place_id": "mordor-desolation-morannon",
+     "quote": "High mounds of crushed and powdered rock, great cones of earth fire-blasted and poison-stained, stood like an obscene graveyard in endless rows"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.56069,
+        -2.46058
+       ],
+       [
+        1.61764,
+        -2.46058
+       ],
+       [
+        1.61764,
+        -2.51316
+       ],
+       [
+        1.56069,
+        -2.51316
+       ],
+       [
+        1.56069,
+        -2.46058
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morannon-rampart",
+     "name": "The rampart across the pass",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "\"from cliff to cliff, the Dark Lord had built a rampart of stone\", with a single iron gate in it and sentinels on the battlement. The line runs north-south through the Gate between Narchost and Carchost and a little beyond; cliff ends are not placed in the text.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ],
+     "place_id": "mordor-black-gate",
+     "quote": "the Dark Lord had built a rampart of stone"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63078,
+       -2.47636
+      ],
+      [
+       1.63078,
+       -2.48249
+      ],
+      [
+       1.63078,
+       -2.48687
+      ],
+      [
+       1.63078,
+       -2.49125
+      ],
+      [
+       1.63078,
+       -2.49738
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morannon-trench-valley",
+     "name": "The trench-like valley",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "The hollow was at some height above \"a long trenchlike valley that lay between it and the outer buttresses of the mountain-wall\"; the foundations of the western tower stand in its midst. Drawn running north-south just east of the hollow; width and length not stated.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ],
+     "quote": "the black foundations of the western watch-tower"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63583,
+       -2.48356
+      ],
+      [
+       1.63496,
+       -2.48969
+      ],
+      [
+       1.63408,
+       -2.49757
+      ],
+      [
+       1.63145,
+       -2.50809
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-defile",
+     "name": "Narrow defile below the hollow",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "The road enters a narrow defile and passes not far below the hollow, then skirts the mountain shoulders; it is taken just south of the hollow.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63233,
+       -2.4967
+      ],
+      [
+       1.6297,
+       -2.49845
+      ],
+      [
+       1.62707,
+       -2.5002
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-north-from-gate",
+     "name": "The road back north",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"one winding back northwards\"; the text names no destination here but the slag plain and the wastes of the north lie that way.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63078,
+       -2.48687
+      ],
+      [
+       1.62377,
+       -2.48424
+      ],
+      [
+       1.62027,
+       -2.4711
+      ],
+      [
+       1.62202,
+       -2.45182
+      ],
+      [
+       1.61764,
+       -2.42992
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-east-from-gate",
+     "name": "The road east to Ered Lithui",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"another dwindling eastwards into the mists that clung about the feet of Ered Lithui\"; drawn east through Cirith Gorgor.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63078,
+       -2.48687
+      ],
+      [
+       1.64655,
+       -2.48687
+      ],
+      [
+       1.66583,
+       -2.48337
+      ],
+      [
+       1.69211,
+       -2.48512
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-gate-to-south",
+     "name": "The road from the Gate toward the hollow",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "It bends sharply round the western tower, runs through a narrow defile, passes not far below the hollow, then skirts the shoulders of Ephel Dúath and goes south into the shadow of its western sides. Taken as the head of the Southward Road.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.3 The Black Gate Is Closed"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.63078,
+       -2.48687
+      ],
+      [
+       1.63496,
+       -2.48969
+      ],
+      [
+       1.63408,
+       -2.49757
+      ],
+      [
+       1.6262,
+       -2.50108
+      ],
+      [
+       1.61656,
+       -2.51159
+      ],
+      [
+       1.6078,
+       -2.5335
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-night-march-1",
+     "name": "The first night's march",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "From the pit, with the road kept on their left (east) at a little distance, over a barren stony country, to the heath.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "they kept it on their left, following its line as well as they could at a little distance"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.59903,
+       -2.48969
+      ],
+      [
+       1.61218,
+       -2.50283
+      ],
+      [
+       1.57831,
+       -2.56135
+      ],
+      [
+       1.5115,
+       -2.64881
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-repaired-stretch",
+     "name": "The newly repaired road below the Morannon",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"for perhaps thirty miles below the Morannon it had been newly repaired\", straight and level; drawn from the hollow to the thirtieth mile down the base line.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "for perhaps thirty miles below the Morannon it had been newly repaired"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6262,
+       -2.50108
+      ],
+      [
+       1.57831,
+       -2.56135
+      ],
+      [
+       1.5115,
+       -2.64881
+      ],
+      [
+       1.47038,
+       -2.70263
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-decayed-stretch",
+     "name": "The road as it fades in Ithilien",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The wild encroaches southward: stonework fades to broken pillars and old paving amid weeds, until it dwindles to a little-used cart-road; it does not wind but keeps its sure straight course.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "it did not wind: it held on its own sure course"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.47038,
+       -2.70263
+      ],
+      [
+       1.42413,
+       -2.76318
+      ],
+      [
+       1.37274,
+       -2.83046
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-mumak-path",
+     "name": "The Mûmak's rampage",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "It careered down the slope, swerved past the hobbits and went on \"through pool and thicket\", lost to view; its end was not known. Direction taken as downslope toward the river.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "blundering in blind wrath through pool and thicket"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.36573,
+       -2.83221
+      ],
+      [
+       1.35872,
+       -2.83747
+      ],
+      [
+       1.35084,
+       -2.83922
+      ],
+      [
+       1.33769,
+       -2.84273
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-stone-basin-lake-shape",
+     "name": "The stone basin",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "A ruined carven stone basin of small size, rim covered with moss and rose-brambles; size not stated, drawn as a small ellipse around the lake point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "place_id": "tt4-stone-basin-lake"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.32674,
+        -2.8375
+       ],
+       [
+        1.32744,
+        -2.8375
+       ],
+       [
+        1.32744,
+        -2.83802
+       ],
+       [
+        1.32674,
+        -2.83802
+       ],
+       [
+        1.32674,
+        -2.8375
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-lake-stream",
+     "name": "The stream to the basin",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The hobbits turned their backs on the road, went downhill, and followed a stream that went quickly down before them until it brought them to the lake. The text names no stream.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "They followed a stream that went quickly down before them"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.36924,
+       -2.83134
+      ],
+      [
+       1.36398,
+       -2.83221
+      ],
+      [
+       1.33147,
+       -2.83688
+      ],
+      [
+       1.32709,
+       -2.83776
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-ithilien-north-woods",
+     "name": "Woods of the northern march",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "Small woods of fir, cedar and cypress with wide glades lie on the gentle slopes west of the cutting; extent not stated, so an area west of the road is drawn.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "place_id": "gondor-ithilien",
+     "quote": "small woods of resinous trees, fir and cedar and cypress, and other kinds unknown in the Shire"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.36836,
+        -2.81732
+       ],
+       [
+        1.37712,
+        -2.81732
+       ],
+       [
+        1.37712,
+        -2.84798
+       ],
+       [
+        1.34645,
+        -2.84798
+       ],
+       [
+        1.34645,
+        -2.82608
+       ],
+       [
+        1.36836,
+        -2.81732
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-ithilien-garden-slopes",
+     "name": "The herb slopes of Ithilien",
+     "kind": "land",
+     "positioning": "inferred",
+     "note": "The tamarisk, terebinth, olive and bay groves, thyme and sage, and starred grots of the slopes running down to the pools and Anduin; the text gives no boundary.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.4 Of Herbs and Stewed Rabbit"
+      }
+     ],
+     "quote": "groves and thickets there were of tamarisk and pungent terebinth, of olive and of bay"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.37011,
+        -2.8217
+       ],
+       [
+        1.33769,
+        -2.83484
+       ],
+       [
+        1.32893,
+        -2.85675
+       ],
+       [
+        1.36398,
+        -2.85675
+       ],
+       [
+        1.37011,
+        -2.8217
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cave-chamber-plan",
+     "name": "The cave chamber",
+     "kind": "cave",
+     "positioning": "inferred",
+     "note": "Plan of a wide rough chamber behind the fall; size not stated, drawn as a small rectangle east of the Window point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.5 The Window on the West"
+      }
+     ],
+     "place_id": "tt4-cave-chamber"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.25967,
+        -2.88402
+       ],
+       [
+        1.26055,
+        -2.88402
+       ],
+       [
+        1.26055,
+        -2.88454
+       ],
+       [
+        1.25967,
+        -2.88454
+       ],
+       [
+        1.25967,
+        -2.88402
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-blindfold-passage",
+     "name": "The passage to the cave",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "The last stretch of the hobbits' blindfolded route: a path descending steeply between stony walls with the water on their right, a short climb, then down many steps and round a corner into the spray; passage and door lie north-east of the cave.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.5 The Window on the West"
+      }
+     ],
+     "quote": "Always the noise of the running water was on their right hand"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26405,
+       -2.88078
+      ],
+      [
+       1.2623,
+       -2.88297
+      ],
+      [
+       1.2609,
+       -2.88402
+      ],
+      [
+       1.26055,
+       -2.88415
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-blindfold-path",
+     "name": "Faramir's way to the falls",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "From the stream by the lake they crossed and climbed a long bank into woods running downwards and westwards, turned to the right (north) to the small river in its gorge, then followed it down with the water on their right (north) hand. The whole is a little under ten miles, as Faramir said of the distance.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.5 The Window on the West"
+      }
+     ],
+     "quote": "green-shadowed woodlands that marched ever downwards and westwards"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.32709,
+       -2.83776
+      ],
+      [
+       1.30436,
+       -2.85799
+      ],
+      [
+       1.28245,
+       -2.87377
+      ],
+      [
+       1.27106,
+       -2.88165
+      ],
+      [
+       1.26405,
+       -2.88078
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-ithilien-gorge-stream",
+     "name": "The stream from the pool to the falls",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The same stream that trickled out of the round pool, now a swift torrent leaping down over many stones in a deep-cloven bed; it reaches the falls from the east (the torrent is at their right, eastward, as Frodo faces north on the platform). No stream is named.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.5 The Window on the West"
+      }
+     ],
+     "quote": "leaping down over many stones in a deep-cloven bed"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.32656,
+       -2.83794
+      ],
+      [
+       1.30436,
+       -2.85799
+      ],
+      [
+       1.28245,
+       -2.87377
+      ],
+      [
+       1.27106,
+       -2.88165
+      ],
+      [
+       1.26493,
+       -2.8834
+      ],
+      [
+       1.26002,
+       -2.88349
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-gorge-ravine",
+     "name": "The ravine of the stream",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "\"a long southward slope\" lay between the ravine and the party next morning, so the ravine lies north of the cave and the woods; width is not stated.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.6 The Forbidden Pool"
+      }
+     ],
+     "quote": "a long southward slope lay now between them and the ravine in which the stream flowed"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.27457,
+        -2.8799
+       ],
+       [
+        1.27457,
+        -2.8834
+       ],
+       [
+        1.26142,
+        -2.88428
+       ],
+       [
+        1.26142,
+        -2.88253
+       ],
+       [
+        1.27457,
+        -2.8799
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-fall-upper-works",
+     "name": "The upper course, changed by workmen of old",
+     "kind": "dam",
+     "positioning": "inferred",
+     "note": "The water once flowed through the cave and out of the arch; its course was changed further up the gorge and the stream sent down a fall of doubled height. Placement is a guess immediately above the falls; no engineering is described.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.5 The Window on the West"
+      }
+     ],
+     "quote": "its course was changed further up the gorge, by workmen of old"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26756,
+       -2.88323
+      ],
+      [
+       1.2658,
+       -2.88349
+      ],
+      [
+       1.26405,
+       -2.88375
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-fall-channel",
+     "name": "The channel and terraces above the brink",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The torrent falls over many terraces, then pours down a steep race into a smooth-hewn channel and plunges sheer over the edge. Drawn from the terraces, east of the platform, to the brink.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.6 The Forbidden Pool"
+      }
+     ],
+     "quote": "it filled a smooth-hewn channel with a dark force of water"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26405,
+       -2.8834
+      ],
+      [
+       1.2623,
+       -2.88358
+      ],
+      [
+       1.26098,
+       -2.88349
+      ],
+      [
+       1.26002,
+       -2.88349
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-turret-stair",
+     "name": "The winding stair to the platform",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "From the landing the flight turning to the left winds up like a turret-stair to the platform; its direction left is relative to an unknown approach, so the path is schematic.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.6 The Forbidden Pool"
+      }
+     ],
+     "quote": "It wound its way up like a turret-stair"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26072,
+       -2.88393
+      ],
+      [
+       1.26055,
+       -2.88384
+      ],
+      [
+       1.26037,
+       -2.8838
+      ],
+      [
+       1.2602,
+       -2.88384
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-bank-stair",
+     "name": "The upper stair to the southern bank",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "The other flight going on up to the high bank of the stream, to \"a narrow opening shrouded with thick bushes\" on the top of the southern bank above the pool. Anborn leads Frodo that way; the exit is placed south of the cave.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.6 The Forbidden Pool"
+      }
+     ],
+     "quote": "a narrow opening shrouded with thick bushes"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26072,
+       -2.88393
+      ],
+      [
+       1.2609,
+       -2.88428
+      ],
+      [
+       1.2609,
+       -2.88481
+      ],
+      [
+       1.26011,
+       -2.88489
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-fall-basin",
+     "name": "The basin of the fall",
+     "kind": "pool",
+     "positioning": "inferred",
+     "note": "\"a deep oval basin in the rocks\" with a near bank, a far end and a stony wall at the pool's end. Size unstated; drawn small around the existing pool point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.6 The Forbidden Pool"
+      }
+     ],
+     "place_id": "gondor-henneth-annun-pool",
+     "quote": "a deep oval basin in the rocks"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.25731,
+        -2.88481
+       ],
+       [
+        1.25853,
+        -2.88481
+       ],
+       [
+        1.25853,
+        -2.88551
+       ],
+       [
+        1.25731,
+        -2.88551
+       ],
+       [
+        1.25731,
+        -2.88481
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-western-edge",
+     "name": "The western edge of the woods",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "\"On your west is an edge where the land falls into the great vales, sometimes suddenly and sheer, sometimes in long hillsides\"; the line shows a western limit running south. The distance matches no number in the text and is a schematic line along the Anduin side.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "an edge where the land falls into the great vales"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.25529,
+       -2.89567
+      ],
+      [
+       1.23426,
+       -2.96314
+      ],
+      [
+       1.21674,
+       -3.05952
+      ],
+      [
+       1.38895,
+       -3.23076
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-march-two-days",
+     "name": "The two days walk to the Cross-roads",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "First day, seven leagues or more from Henneth Annûn, under the trees; second day through thinning forest to its southern end. Distances from the text; the line is straight south then east.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "they had walked seven leagues or more from Henneth Annûn"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.26493,
+       -2.89742
+      ],
+      [
+       1.26055,
+       -2.98942
+      ],
+      [
+       1.25617,
+       -3.07704
+      ],
+      [
+       1.38895,
+       -3.23076
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgul-valley-view",
+     "name": "The valley of the Morgulduin",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "\"A deep dim valley\" with a hurrying stream and a pale road beside it on the hither side, falling in a widening trough towards the Anduin; Mordor's walls lie to the left, east. Drawn as a band west of the vale.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "a deep dim valley lay before them"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.355,
+        -3.215
+       ],
+       [
+        1.5,
+        -3.24
+       ],
+       [
+        1.5,
+        -3.29
+       ],
+       [
+        1.355,
+        -3.285
+       ],
+       [
+        1.355,
+        -3.215
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-night-climb",
+     "name": "The night climb eastward",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "After midnight Gollum led them east and up through thickets, brambles, clefts and bushy hollows, always climbing, to the great hog-back; length not stated. Placed to arrive north-west of the Cross-roads.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "They were climbing steadily"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.385,
+       -3.222
+      ],
+      [
+       1.4,
+       -3.215
+      ],
+      [
+       1.425,
+       -3.2
+      ],
+      [
+       1.44,
+       -3.19
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-hobbits-approach-cr",
+     "name": "The approach to the Cross-roads",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "About an hour south down the hillside across a long broken slope toward the mountains, then east up the slope to meet the Southward Road, then along its westward edge under a stony bank into the ring of trees. An hour's walk is about 3 miles.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "they steered as straight a course as Gollum could find across a long broken slope"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.4465,
+       -3.1895
+      ],
+      [
+       1.452,
+       -3.215
+      ],
+      [
+       1.452,
+       -3.245
+      ],
+      [
+       1.466,
+       -3.252
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-crossroads-ring",
+     "name": "The ring of trees",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "\"a great roofless ring\" of very ancient trees around the central meeting of four ways; the boles are vast, so the radius is guessed at about 0.1 mile.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "place_id": "gondor-cross-roads",
+     "quote": "a great roofless ring, open in the middle to the sombre sky"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.46676,
+        -3.25705
+       ],
+       [
+        1.46711,
+        -3.25631
+       ],
+       [
+        1.46781,
+        -3.256
+       ],
+       [
+        1.46855,
+        -3.25631
+       ],
+       [
+        1.46886,
+        -3.25705
+       ],
+       [
+        1.46855,
+        -3.25779
+       ],
+       [
+        1.46781,
+        -3.2581
+       ],
+       [
+        1.46711,
+        -3.25779
+       ],
+       [
+        1.46676,
+        -3.25705
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cr-road-north",
+     "name": "Road to the Morannon",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"Behind them lay the road to the Morannon\", the way they have come; the road arrives from the north and is drawn schematically, curving about the outer feet of the mountains.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "Behind them lay the road to the Morannon"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.46781,
+       -3.25705
+      ],
+      [
+       1.46606,
+       -3.25355
+      ],
+      [
+       1.45905,
+       -3.23953
+      ],
+      [
+       1.4465,
+       -3.1895
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cr-road-west",
+     "name": "Road to old Osgiliath",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"the road from old Osgiliath came climbing up\" from the west, running almost as straight as a stretched ribbon; its line joins the base map's unnamed road, which lies south of the forest-end.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "running almost as straight as a stretched ribbon"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.46781,
+       -3.25705
+      ],
+      [
+       1.43276,
+       -3.26932
+      ],
+      [
+       1.39772,
+       -3.27808
+      ],
+      [
+       1.38,
+       -3.2725
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cr-road-east",
+     "name": "The road to Mordor",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The fourth way, \"the road they were to take\"; it continues east into Mordor as the Morgul Road toward the Vale.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "passed out eastward into darkness"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.46781,
+       -3.25705
+      ],
+      [
+       1.4941,
+       -3.25793
+      ],
+      [
+       1.49,
+       -3.2605
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cr-road-south",
+     "name": "The Southward Road",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Before them the road \"ran out again upon its long journey south\", toward Harad; drawn only as a short stub.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.7 Journey to the Cross-roads"
+      }
+     ],
+     "quote": "it ran out again upon its long journey south"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.46781,
+       -3.25705
+      ],
+      [
+       1.47219,
+       -3.27019
+      ],
+      [
+       1.48533,
+       -3.30086
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-road-to-shoulder",
+     "name": "The road from the ring to the shoulder",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "\"it began to bend away southwards\" till it comes under the shoulder, rounds it and climbs east; joins the start of the existing Morgul road feature at [1.485,-3.253].",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "rounding it sprang east again and began to climb steeply"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.46912,
+       -3.25705
+      ],
+      [
+       1.47657,
+       -3.25836
+      ],
+      [
+       1.48358,
+       -3.26494
+      ],
+      [
+       1.48884,
+       -3.26581
+      ],
+      [
+       1.485,
+       -3.253
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgul-vale-long",
+     "name": "The long-tilted valley",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "\"A long-tilted valley, a deep gulf of shadow, ran back far into the mountains\" with the city on the further, southern, side; the road enters from the west; the tilt is toward the Anduin, west. Extent is a guess drawn around the existing vale point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-morgul-vale",
+     "quote": "A long-tilted valley, a deep gulf of shadow"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.485,
+        -3.24
+       ],
+       [
+        1.56,
+        -3.235
+       ],
+       [
+        1.575,
+        -3.275
+       ],
+       [
+        1.49,
+        -3.275
+       ],
+       [
+        1.485,
+        -3.24
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgul-meads",
+     "name": "The shadowy meads of the Morgulduin",
+     "kind": "field",
+     "positioning": "inferred",
+     "note": "\"Wide flats lay on either bank\" of the stream at the bridge, filled with pale luminous flowers; the extent is a few tenths of a mile either side of the bridge.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-morgul-bridge",
+     "quote": "shadowy meads filled with pale white flowers"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.5065,
+        -3.2455
+       ],
+       [
+        1.5285,
+        -3.2455
+       ],
+       [
+        1.5285,
+        -3.255
+       ],
+       [
+        1.5065,
+        -3.255
+       ],
+       [
+        1.5065,
+        -3.2455
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgulduin-silent",
+     "name": "The steaming stream",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The water beneath the bridge is silent and steams, with deadly cold vapour; it flows west down the vale to the Anduin as the Morgulduin. Direction is the text of IV.7, the course here a guess.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "The water flowing beneath was silent, and it steamed"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.4065,
+       -3.286
+      ],
+      [
+       1.4527,
+       -3.2735
+      ],
+      [
+       1.51728,
+       -3.25034
+      ],
+      [
+       1.5295,
+       -3.2705
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgul-side-path",
+     "name": "The narrow path above the meads",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "The narrow path gleamed faintly like the main road until it climbed above the meads, then went dark, \"winding its crooked way up into the northern sides of the valley\"; it climbs on the north side to the hump of rock.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "winding its crooked way up into the northern sides of the valley"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.51597,
+       -3.2499
+      ],
+      [
+       1.51859,
+       -3.24727
+      ],
+      [
+       1.5221,
+       -3.24596
+      ],
+      [
+       1.5195,
+       -3.2455
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-morgul-ledge",
+     "name": "The ledge path above the chasm",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "\"no more than a wide ledge with a chasm on the right\" crawling up the sheer southward face; leads to the rounded angle and the first stair.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "no more than a wide ledge with a chasm on the right"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.5195,
+       -3.2455
+      ],
+      [
+       1.52385,
+       -3.24377
+      ],
+      [
+       1.52516,
+       -3.24421
+      ],
+      [
+       1.52604,
+       -3.24421
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-first-stair-flight",
+     "name": "The first stair",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "\"almost as steep as a ladder\", cut into the mountain between walls; the narrow steps are unevenly spaced, worn, broken and cracked. Length is not given: the later passage \"seemed to go on for miles\", so the stair is drawn short and the passage as a separate feature.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "the stairway was almost as steep as a ladder"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.5262,
+       -3.2441
+      ],
+      [
+       1.5297,
+       -3.24322
+      ],
+      [
+       1.53321,
+       -3.24235
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-stair-passage",
+     "name": "The dark passage above the first stair",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "A deep dark passage of gentler slope with no steps; a chill draught blows down it; it ends where there is no wall at the right hand. It \"seemed to go on for miles\", which is a feeling not a measure, so it is drawn as about three miles.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "The passage seemed to go on for miles"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.53321,
+       -3.24235
+      ],
+      [
+       1.54022,
+       -3.24147
+      ],
+      [
+       1.54723,
+       -3.24103
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-second-stair",
+     "name": "The winding second stair",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "\"the path like a snake wound to and fro across\" a sloping cliff-face, once to the very edge of the chasm; ends in a final short straight flight. Joins the existing Winding Stair point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "place_id": "mordor-winding-stair",
+     "quote": "the path like a snake wound to and fro across it"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.55408,
+       -3.24071
+      ],
+      [
+       1.55758,
+       -3.23939
+      ],
+      [
+       1.56109,
+       -3.24158
+      ],
+      [
+       1.56459,
+       -3.23939
+      ],
+      [
+       1.5681,
+       -3.23983
+      ],
+      [
+       1.58274,
+       -3.23889
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-wraith-road",
+     "name": "The wraith-road in the ravine",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The Morgul road continues from the dead city up the ravine to the Nameless Pass; this is a different route from the stairs, seen far below them.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "glimmered like a glow-worm thread the wraith-road"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.52564,
+       -3.2553
+      ],
+      [
+       1.54228,
+       -3.25705
+      ],
+      [
+       1.55543,
+       -3.25267
+      ],
+      [
+       1.56857,
+       -3.24829
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-lesser-cleft",
+     "name": "The lesser cleft above the stairs",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "After the final flight the path \"followed its own perilous course at the bottom of a lesser cleft\" away from the main pass; walled with piers and pinnacles; the cleft is lengthened to end about a mile short of the existing Torech Ungol entrance, because IV.9 puts the great grey wall only a mile or so beyond the hobbits' resting place.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.8 The Stairs of Cirith Ungol"
+      }
+     ],
+     "quote": "at the bottom of a lesser cleft among the higher regions of the Ephel Dúath"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.58274,
+       -3.23889
+      ],
+      [
+       1.58624,
+       -3.23845
+      ],
+      [
+       1.5915,
+       -3.23889
+      ],
+      [
+       1.60903,
+       -3.23977
+      ],
+      [
+       1.636,
+       -3.2345
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-long-ravine",
+     "name": "The long ravine of piers and columns",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "\"up the long ravine between the piers and columns of torn and weathered rock\", a mile or so to the great grey wall; the hobbits' resting-place is moved accordingly.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.9 Shelob's Lair"
+      }
+     ],
+     "quote": "between the piers and columns of torn and weathered rock"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.642,
+       -3.2345
+      ],
+      [
+       1.64638,
+       -3.2345
+      ],
+      [
+       1.65076,
+       -3.2345
+      ],
+      [
+       1.65599,
+       -3.23202
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-grey-wall",
+     "name": "The great grey wall",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "\"a last huge upthrusting mass of mountain-stone\" that towers up and shuts out the view beyond; the cave opens in the deep shadow at its foot, so the wall's west face runs through the cave mouth; it is the summit of the wall that Frodo nearly reaches after the web.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.9 Shelob's Lair"
+      }
+     ],
+     "place_id": "mordor-torech-ungol",
+     "quote": "a great grey wall, a last huge upthrusting mass of mountain-stone"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6555,
+       -3.2255
+      ],
+      [
+       1.6558,
+       -3.229
+      ],
+      [
+       1.6555900000000001,
+       -3.23202
+      ],
+      [
+       1.6557,
+       -3.2355
+      ],
+      [
+       1.6552,
+       -3.2395
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-shelob-tunnel",
+     "name": "The tunnel of Torech Ungol",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "A straight high wide tunnel, smooth-walled and floored, climbing at one stiff slope all the way to the web at the high end; hours of groping, but \"time and distance soon passed out of his reckoning\", so the drawn length of about one and a half miles is a minimum guess from the endpoints given by the existing Cleft and Tower.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.9 Shelob's Lair"
+      }
+     ],
+     "place_id": "mordor-shelobs-tunnel",
+     "quote": "going ever up at the same stiff slope"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.65599,
+       -3.23202
+      ],
+      [
+       1.6595,
+       -3.2318
+      ],
+      [
+       1.6615,
+       -3.2312
+      ],
+      [
+       1.6643,
+       -3.2312
+      ],
+      [
+       1.6685,
+       -3.2308
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-summit-path",
+     "name": "The path from the tunnel to the Cleft",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "\"a short race, a sprinter's course\" from the tunnel mouth to the Cleft, with a deep gloom beneath the cliff on the left; the existing Cleft point is the end.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.9 Shelob's Lair"
+      }
+     ],
+     "place_id": "mordor-cleft-pass",
+     "quote": "A short race, a sprinter's course"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6685,
+       -3.2308
+      ],
+      [
+       1.6695,
+       -3.2308
+      ],
+      [
+       1.6712,
+       -3.2304
+      ],
+      [
+       1.67431,
+       -3.2303
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cleft-trough",
+     "name": "The trough below the Cleft",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "\"a deep rut worn in ages of passage, running now gently up in a long trough with cliffs on either side\"; it \"narrowed rapidly\"; length fixed by the couple of hundred yards to the Cleft.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.10 The Choices of Master Samwise"
+      }
+     ],
+     "place_id": "mordor-cleft-pass",
+     "quote": "a long trough with cliffs on either side"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6731,
+       -3.2301
+      ],
+      [
+       1.6735,
+       -3.23
+      ],
+      [
+       1.6738,
+       -3.2301
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-cleft-broad-steps",
+     "name": "The long flight of broad shallow steps",
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "\"a long flight of broad shallow steps\" immediately below the Cleft; the tower frowns right above and Sam is in its dark shadow at the top; steps are given the last stretch before the existing Cleft point.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.10 The Choices of Master Samwise"
+      }
+     ],
+     "place_id": "mordor-cleft-pass",
+     "quote": "a long flight of broad shallow steps"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6738,
+       -3.2301
+      ],
+      [
+       1.6741,
+       -3.2302
+      ],
+      [
+       1.67431,
+       -3.2303
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-orc-carry-way",
+     "name": "The way the Orcs carry Frodo back",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Four Orcs carry Frodo's body high on their shoulders from where he lay back to the tunnel, then into the tunnel: \"Back to the Undergate!\"; the route is the path Sam ran, reversed.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.10 The Choices of Master Samwise"
+      }
+     ],
+     "place_id": "tt4-tunnel-upper-mouth",
+     "quote": "Four in the middle were carrying a body high on their shoulders"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6731,
+       -3.2301
+      ],
+      [
+       1.671,
+       -3.2303
+      ],
+      [
+       1.6695,
+       -3.2306
+      ],
+      [
+       1.6685,
+       -3.2308
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "tt4-orc-winding-passage",
+     "name": "The orc passage from the stone door to the Undergate",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "Past the stone door a \"winding tunnel\" that \"twisted and turned constantly\", running \"straight at last, up an incline\" to double doors \"far below the high horn of the tower\"; the length is a guess from the two end points, the blocked left opening and the existing Undergate.",
+     "sources": [
+      {
+       "work": "TT",
+       "ref": "IV.10 The Choices of Master Samwise"
+      }
+     ],
+     "place_id": "mordor-under-gate",
+     "quote": "a winding tunnel"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6644,
+       -3.2309
+      ],
+      [
+       1.666,
+       -3.2305
+      ],
+      [
+       1.668,
+       -3.23
+      ],
+      [
+       1.67,
+       -3.2296
+      ],
+      [
+       1.672,
+       -3.229
+      ],
+      [
+       1.6736,
+       -3.22845
+      ],
+      [
+       1.67398,
+       -3.22827
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}
