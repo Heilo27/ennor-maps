@@ -33,7 +33,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 | details | string | optional longer paraphrase: what the texts say it looks like, who lives there, what happened there |
 | quote | string | optional, 30 words or fewer, one per place |
 | events | {date, text}[] | optional; dates as in Appendix B, for example `"TA 3018 Sep 23"` or `"SR 1341"` |
-| sources | {work, ref}[] | work in `H, FR, TT, RK, App, UT, Silm, Letters, Maps`; ref as `"I.3 Three is Company"` (book.chapter title) or `"App A"` |
+| sources | {work, ref, checked?}[] | work in `H, FR, TT, RK, App, UT, Silm, Letters, Maps`; ref as `"I.3 Three is Company"` (book.chapter title) or `"App A"`. `checked: false` marks a source not verified against the book's text (from a secondary source or recall); the place card says so. UT and Letters sources must carry `checked: false` until those books are available to check. |
 
 ## Feature (GeoJSON)
 

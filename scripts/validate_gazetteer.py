@@ -18,6 +18,7 @@ FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dik
                  "bridge", "ford", "field", "wood", "marsh", "lake", "pool", "cliff", "cave", "ruin", "area", "garden",
                  "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower", "land"}
 POSITIONING = {"canon-map", "text-derived", "inferred"}
+UNCHECKABLE_WORKS = {"UT", "Letters"}
 ROUTE_KEYS = {"id", "name", "travellers", "color", "summary", "sources", "legs"}
 
 
@@ -34,6 +35,10 @@ def check_sources(errors, where, sources):
             err(errors, where, f"unknown work {s.get('work')!r}; use one of {sorted(WORKS)}")
         if not s.get("ref"):
             err(errors, where, "source needs a ref (book.chapter and chapter title)")
+        if "checked" in s and not isinstance(s["checked"], bool):
+            err(errors, where, "source checked must be true or false")
+        if s.get("work") in UNCHECKABLE_WORKS and s.get("checked") is not False:
+            err(errors, where, f"{s.get('work')} is not available to check against; set checked: false")
 
 
 def check_text(errors, where, obj):

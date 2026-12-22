@@ -115,7 +115,8 @@ export const WORKS = {
 
 export function formatSource(source) {
   const work = WORKS[source.work] ?? source.work;
-  return source.ref ? `${work} \u00b7 ${source.ref}` : work;
+  const text = source.ref ? `${work} \u00b7 ${source.ref}` : work;
+  return source.checked === false ? `${text} (not checked against the book)` : text;
 }
 
 export const POSITIONING = {
