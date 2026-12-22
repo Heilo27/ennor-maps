@@ -19,8 +19,8 @@ FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dik
                  "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower", "land"}
 POSITIONING = {"canon-map", "text-derived", "inferred"}
 UNCHECKABLE_WORKS = {"UT", "Letters"}
-LEG_TERRAINS = {"road", "off-road", "river", "beside-road"}
-LEG_TERRAINS_NEEDING_NOTE = {"off-road", "river", "beside-road"}
+LEG_TERRAINS = {"road", "off-road", "river", "lake", "beside-road"}
+LEG_TERRAINS_NEEDING_NOTE = {"off-road", "river", "lake", "beside-road"}
 BESIDE_SIDES = {"north", "south", "east", "west"}
 ROUTE_KEYS = {"id", "name", "travellers", "color", "summary", "sources", "legs"}
 

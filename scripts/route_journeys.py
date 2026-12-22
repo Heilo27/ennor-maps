@@ -6,8 +6,10 @@ import sys
 from pathlib import Path
 
 import networkx as nx
-from shapely.geometry import LineString, MultiLineString, Point
+from shapely.geometry import LineString, MultiLineString, Point, Polygon, shape
+from shapely.geometry.polygon import orient
 from shapely.ops import nearest_points, substring, unary_union
+from shapely.prepared import prep
 from shapely.strtree import STRtree
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -31,6 +33,9 @@ INCLUDED_TRACKS = {
     "h-carrock-to-beorn-walk", "h-beorn-gate-track", "rk5-harrowdale-gorge-path",
     "wild-sarn-gebir-portage", "wild-rauros-portage", "wild-redhorn-track",
     "fr2-caradhras-cliff-path-line", "mordor-orodruin-path", "fr1-bree-track-north-wooded",
+    "tt4-morgul-side-path", "tt4-morgul-ledge", "tt4-first-stair-flight", "tt4-stair-passage",
+    "tt4-second-stair", "tt4-lesser-cleft", "tt4-long-ravine", "tt4-shelob-tunnel",
+    "tt4-summit-path", "tt4-cleft-broad-steps",
 }
 SUPERSEDED_BY_BASE_ROAD = {
     "gondor-anorien-road", "gondor-harad-road", "rk6-ride-home-east-road",
@@ -49,6 +54,7 @@ NOT_ROADS = {
 
 SNAP_TOLERANCE_MI = 0.3
 RIVER_CORRIDOR_MI = 12.0
+LAKE_SHORE_MI = 1.5
 BRIDGE_MI = 6.0
 BRIDGE_COST = 3.0
 EDGES_PER_POINT = 3
@@ -225,6 +231,61 @@ def plan_bridges(coords, graph):
             ends.append(snapped)
         final.append(tuple(ends))
     return out, final
+
+
+class Lakes:
+    def __init__(self):
+        self.shapes = []
+        for f in json.load(open(DATA / "lakes.geojson"))["features"]:
+            geom = shape(f["geometry"])
+            for poly in getattr(geom, "geoms", [geom]):
+                flat = Polygon(
+                    [to_plane(c) for c in poly.exterior.coords],
+                    [[to_plane(c) for c in ring.coords] for ring in poly.interiors],
+                )
+                if not flat.is_valid:
+                    flat = flat.buffer(0)
+                water = Polygon(flat.exterior).buffer(LAKE_SHORE_MI, resolution=4)
+                islands = unary_union([Polygon(ring) for ring in flat.interiors])
+                shore = orient(water.difference(islands).simplify(0.05))
+                self.shapes.append((prep(shore.buffer(1e-6)), self.bends(shore)))
+
+    @staticmethod
+    def bends(poly):
+        rings = [poly.exterior] + list(poly.interiors)
+        out = []
+        for ring in rings:
+            pts = list(ring.coords)[:-1]
+            for i, b in enumerate(pts):
+                a, c = pts[i - 1], pts[(i + 1) % len(pts)]
+                if (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]) < 0:
+                    out.append(b)
+        return out
+
+    def hop(self, shore, bends, a, b):
+        nodes = [a, b] + bends
+        graph = nx.Graph()
+        for i, u in enumerate(nodes):
+            for j in range(i + 1, len(nodes)):
+                v = nodes[j]
+                if shore.covers(LineString([u, v])):
+                    graph.add_edge(i, j, weight=math.dist(u, v))
+        if 0 not in graph or 1 not in graph or not nx.has_path(graph, 0, 1):
+            return None
+        return [nodes[i] for i in nx.shortest_path(graph, 0, 1, weight="weight")]
+
+    def route(self, pts):
+        for shore, bends in self.shapes:
+            if not all(shore.covers(Point(p)) for p in pts):
+                continue
+            path = [pts[0]]
+            for a, b in zip(pts, pts[1:]):
+                hop = self.hop(shore, bends, a, b)
+                if hop is None:
+                    return None
+                path += hop[1:]
+            return path, 0.0
+        return None
 
 
 class Network:
@@ -404,7 +465,7 @@ def beside(road_pts, offset_mi, side, anchors):
     return out
 
 
-def process(doc, network, only, write, rivers=None):
+def process(doc, network, only, write, rivers=None, lakes=None):
     index = resolve_places()
     report = []
     for r in doc["routes"]:
@@ -423,12 +484,15 @@ def process(doc, network, only, write, rivers=None):
                 continue
             if terrain == "river" and rivers is None:
                 continue
+            if terrain == "lake" and lakes is None:
+                continue
             if straight < MIN_LEG_MI and terrain != "beside-road":
                 report.append((tag, leg["to"], "skip-short", straight, length_mi(original), None, None))
                 continue
             vias = [pick_place(index, n, original) for n in leg.get("via", [])]
             pts = [start] + vias + [end]
-            result = (rivers if terrain == "river" else network).route(pts)
+            router = {"river": rivers, "lake": lakes}.get(terrain, network)
+            result = router.route(pts)
             if result is None:
                 report.append((tag, leg["to"], "NO-PATH", straight, length_mi(original), None, None))
                 continue
@@ -470,7 +534,10 @@ def main():
     rivers = Network(collect_river_lines(doc)) if any(
         leg.get("terrain") == "river" for r in doc["routes"] for leg in r["legs"]
     ) else None
-    report = process(doc, network, args.only, args.write, rivers)
+    lakes = Lakes() if any(
+        leg.get("terrain") == "lake" for r in doc["routes"] for leg in r["legs"]
+    ) else None
+    report = process(doc, network, args.only, args.write, rivers, lakes)
     for tag, to, status, straight, old, new, conn in report:
         new_s = "-" if new is None else f"{new:6.1f}"
         conn_s = "-" if conn is None else f"{conn:4.1f}"

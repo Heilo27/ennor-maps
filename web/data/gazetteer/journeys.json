@@ -1253,8 +1253,8 @@
        0.83
       ],
       [
-       0.3419,
-       0.78584
+       0.39628,
+       0.78626
       ]
      ],
      "summary": "In the early morning the Eagles carry the company out over the lands and set them down on the Carrock, a great rock in a river with steps down to a stony ford. Gandalf says they are a few miles north of the path they meant to follow and that someone he knows lives not far away.",
@@ -1273,19 +1273,19 @@
      "camp": true,
      "path": [
       [
-       0.3419,
-       0.78584
+       0.39628,
+       0.78626
       ],
       [
-       0.34463,
-       0.786
-      ],
-      [
-       0.4,
+       0.44,
        0.8
       ],
       [
-       0.44714,
+       0.48776,
+       0.81229
+      ],
+      [
+       0.49214,
        0.81229
       ]
      ],
@@ -1305,24 +1305,24 @@
      "camp": true,
      "path": [
       [
-       0.44714,
+       0.49214,
        0.81229
       ],
       [
        0.5,
-       0.812
+       0.9
       ],
       [
        0.52,
        1.1
       ],
       [
-       0.43,
-       1.45
+       0.45,
+       1.4
       ],
       [
-       0.3419,
-       1.68
+       0.396,
+       1.585
       ]
      ],
      "summary": "After two nights Beorn lends ponies and a horse and gives food for weeks, and they ride off soon after midday, north and then north-west. They camp two nights in the open, reach the eaves of Mirkwood on the afternoon of the fourth day of riding, and Gandalf leaves them the next morning while the ponies go back. Position of the ride interpolated.",
@@ -1344,10 +1344,6 @@
      "to": "The Enchanted River",
      "camp": true,
      "path": [
-      [
-       0.3419,
-       1.68
-      ],
       [
        0.396,
        1.585
@@ -2035,20 +2031,36 @@
     },
     {
      "date": "TA 2941 (late autumn)",
-     "to": "Under the Mountain's southern spur",
-     "camp": true,
+     "to": "Mouth of the River Running, north end of the Long Lake",
+     "camp": false,
      "path": [
       [
        2.4501,
        1.16016
       ],
       [
-       2.46,
-       1.25
-      ],
+       2.445,
+       1.392
+      ]
+     ],
+     "summary": "After the fortnight three boats leave the town although autumn is far on. In two days they row right up the Long Lake and pass out into the River Running. Position interpolated.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "11 On the Doorstep"
+      }
+     ],
+     "terrain": "lake",
+     "terrain_note": "The boats cross the lake: \"In two days going they rowed right up the Long Lake and passed out into the River Running\"."
+    },
+    {
+     "date": "TA 2941 (late autumn)",
+     "to": "Under the Mountain's southern spur",
+     "camp": true,
+     "path": [
       [
-       2.455,
-       1.33
+       2.445,
+       1.392
       ],
       [
        2.4445,
@@ -2167,19 +2179,195 @@
        1.50011
       ],
       [
-       2.42715,
-       1.50011
+       2.43115,
+       1.50191
       ],
       [
-       2.35,
-       1.56
+       2.42936,
+       1.5037
+      ],
+      [
+       2.42936,
+       1.5055
+      ],
+      [
+       2.42756,
+       1.50729
+      ],
+      [
+       2.42756,
+       1.51807
+      ],
+      [
+       2.42576,
+       1.51987
+      ],
+      [
+       2.42576,
+       1.52167
+      ],
+      [
+       2.42217,
+       1.52526
+      ],
+      [
+       2.42217,
+       1.53245
+      ],
+      [
+       2.42397,
+       1.53424
+      ],
+      [
+       2.42217,
+       1.53604
+      ],
+      [
+       2.42217,
+       1.53783
+      ],
+      [
+       2.41858,
+       1.54143
+      ],
+      [
+       2.41858,
+       1.54322
+      ],
+      [
+       2.41319,
+       1.54861
+      ],
+      [
+       2.41139,
+       1.54861
+      ],
+      [
+       2.40421,
+       1.5558
+      ],
+      [
+       2.39702,
+       1.5558
+      ],
+      [
+       2.39522,
+       1.5576
+      ],
+      [
+       2.38444,
+       1.5576
+      ],
+      [
+       2.38265,
+       1.55939
+      ],
+      [
+       2.37906,
+       1.55939
+      ],
+      [
+       2.37726,
+       1.56119
+      ],
+      [
+       2.37546,
+       1.56119
+      ],
+      [
+       2.37367,
+       1.56299
+      ],
+      [
+       2.3539,
+       1.56299
+      ],
+      [
+       2.34852,
+       1.56837
+      ],
+      [
+       2.34672,
+       1.56837
+      ],
+      [
+       2.34313,
+       1.57197
+      ],
+      [
+       2.33953,
+       1.57197
+      ],
+      [
+       2.33774,
+       1.57376
+      ],
+      [
+       2.32875,
+       1.57376
+      ],
+      [
+       2.32696,
+       1.57556
+      ],
+      [
+       2.32516,
+       1.57556
+      ],
+      [
+       2.32337,
+       1.57736
+      ],
+      [
+       2.31977,
+       1.57736
+      ],
+      [
+       2.31798,
+       1.57915
+      ],
+      [
+       2.31618,
+       1.57915
+      ],
+      [
+       2.31438,
+       1.58095
+      ],
+      [
+       2.31259,
+       1.58095
+      ],
+      [
+       2.31079,
+       1.58275
+      ],
+      [
+       2.30899,
+       1.58275
+      ],
+      [
+       2.3054,
+       1.58634
+      ],
+      [
+       2.3054,
+       1.58814
+      ],
+      [
+       2.3036,
+       1.58993
+      ],
+      [
+       2.3036,
+       1.59532
       ],
       [
        2.27,
        1.605
       ]
      ],
-     "summary": "After the fortnight three boats leave the town although autumn is far on. In two days they row up the Long Lake into the River Running and at the end of the third day, some miles upriver, land on the western bank where the ponies wait. Next day they go north-west and make their first camp on the western side of the great southern spur ending in Ravenhill. Position interpolated.",
+     "summary": "Up the River Running against a strong stream; at the end of the third day, some miles up the river, they land on the western bank where the ponies wait. Next day they go north-west and make their first camp on the western side of the great southern spur ending in Ravenhill. Position interpolated.",
      "sources": [
       {
        "work": "H",
@@ -2187,7 +2375,7 @@
       }
      ],
      "terrain": "river",
-     "terrain_note": "The Lake-town boats go by the Long Lake and the river Running; no road is involved."
+     "terrain_note": "\"At the end of the third day, some miles up the river, they drew in to the left or western bank and disembarked.\""
     },
     {
      "date": "TA 2941 (late autumn; Durin's Day)",
@@ -2418,7 +2606,9 @@
        "work": "H",
        "ref": "18 The Return Journey"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "The company goes by the edge of the Forest: \"They intended to go along the edge of the forest, and round its northern end in the waste that lay between it and the beginning of the Grey Mountains.\" No road is named."
     },
     {
      "date": "TA 2941 (midwinter)",
@@ -2454,7 +2644,7 @@
        1.1
       ],
       [
-       0.44714,
+       0.49214,
        0.81229
       ]
      ],
@@ -2464,20 +2654,22 @@
        "work": "H",
        "ref": "18 The Return Journey"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "Gandalf and Bilbo keep to the forest's edges, not a road: \"by midwinter Gandalf and Bilbo had come all the way back, along both edges of the Forest, to the doors of Beorn’s house\"."
     },
     {
-     "date": "TA 2942 May 1",
-     "to": "Rivendell",
-     "camp": true,
+     "date": "TA 2942 (spring)",
+     "to": "The pass where the goblins had caught them",
+     "camp": false,
      "path": [
       [
-       0.44714,
+       0.49214,
        0.81229
       ],
       [
-       0.34463,
-       0.786
+       0.39628,
+       0.78626
       ],
       [
        0.3,
@@ -2490,43 +2682,68 @@
       [
        -0.09014,
        0.868
+      ]
+     ],
+     "summary": "In spring Gandalf and Bilbo leave Beorn and come to the pass where the goblins had caught them, and at morning look back on Mirkwood and the Lonely Mountain.",
+     "sources": [
+      {
+       "work": "H",
+       "ref": "18 The Return Journey"
+      }
+     ],
+     "terrain": "off-road",
+     "terrain_note": "\"At last they came up the long road, and reached the very pass where the goblins had captured them before.\" The long road is not drawn as a line east of the mountains."
+    },
+    {
+     "date": "TA 2942 May 1",
+     "to": "Rivendell",
+     "camp": true,
+     "path": [
+      [
+       -0.09014,
+       0.868
       ],
       [
-       -0.25,
-       0.77
+       -0.11643,
+       0.85924
       ],
       [
-       -0.4,
-       0.64
+       -0.21281,
+       0.82419
       ],
       [
-       -0.59,
-       0.58
+       -0.35299,
+       0.74533
       ],
       [
-       -0.8,
-       0.57
+       -0.9445,
+       0.54231
       ],
       [
-       -0.95,
-       0.53
+       -1.0146,
+       0.50726
+      ],
+      [
+       -1.06717,
+       0.48974
+      ],
+      [
+       -1.06776,
+       0.4899
       ],
       [
        -1.06805,
        0.48886
       ]
      ],
-     "summary": "In spring they leave Beorn and come to the pass where the goblins had caught them, and at morning look back on Mirkwood and the Lonely Mountain. On May the First, in the evening, they come down to Rivendell to the singing of the Elves. Gandalf tells Elrond their tale, including the council that drove the Necromancer from the south of Mirkwood, and they rest a week. Positions in the mountains interpolated.",
+     "summary": "On May the First, in the evening, they come down to Rivendell to the singing of the Elves. Gandalf tells Elrond their tale, including the council that drove the Necromancer from the south of Mirkwood, and they rest a week. Positions in the mountains interpolated.",
      "sources": [
-      {
-       "work": "H",
-       "ref": "18 The Return Journey"
-      },
       {
        "work": "H",
        "ref": "19 The Last Stage"
       }
-     ]
+     ],
+     "terrain": "road"
     },
     {
      "date": "TA 2942 (May to June)",
@@ -7382,8 +7599,8 @@
     },
     {
      "date": "TA 3019 Feb 25",
-     "to": "Parth Galen",
-     "camp": true,
+     "to": "Argonath, the northern end of Nen Hithoel",
+     "camp": false,
      "path": [
       [
        0.80298,
@@ -7696,13 +7913,9 @@
       [
        0.71395,
        -2.13734
-      ],
-      [
-       0.63876,
-       -2.283
       ]
      ],
-     "summary": "On Feb 25 they start at first light keeping close to the western side, pass the Argonath, the Pillars of the Kings, into the lake Nen Hithoel, and at nightfall land at Parth Galen on the western shore below Amon Hen. Appendix B dates the passage Feb 25.",
+     "summary": "On Feb 25 they start at first light keeping close to the western side and pass the Argonath, the Pillars of the Kings, into the lake. Appendix B dates the passage Feb 25.",
      "sources": [
       {
        "work": "App",
@@ -7718,7 +7931,39 @@
       }
      ],
      "terrain": "river",
-     "terrain_note": "The Great River to Parth Galen; the Company went by boat."
+     "terrain_note": "The Company goes by boat down the Great River: \"Behold the Argonath, the Pillars of the Kings!\""
+    },
+    {
+     "date": "TA 3019 Feb 25",
+     "to": "Parth Galen",
+     "camp": true,
+     "path": [
+      [
+       0.71395,
+       -2.13734
+      ],
+      [
+       0.63876,
+       -2.283
+      ]
+     ],
+     "summary": "Into the lake Nen Hithoel, keeping close to the western side, and at nightfall they land at Parth Galen on the western shore below Amon Hen.",
+     "sources": [
+      {
+       "work": "App",
+       "ref": "B The Tale of Years"
+      },
+      {
+       "work": "FR",
+       "ref": "II.9 The Great River"
+      },
+      {
+       "work": "FR",
+       "ref": "II.10 The Breaking of the Fellowship"
+      }
+     ],
+     "terrain": "lake",
+     "terrain_note": "They cross the lake: \"The pent waters spread out into a long oval lake, pale Nen Hithoel\"."
     },
     {
      "date": "TA 3019 Feb 26",
@@ -7730,12 +7975,8 @@
        -2.283
       ],
       [
-       0.67049,
-       -2.29543
-      ],
-      [
-       0.67542,
-       -2.30441
+       0.66363,
+       -2.27612
       ],
       [
        0.7284,
@@ -7757,8 +7998,8 @@
        "ref": "III.1 The Departure of Boromir"
       }
      ],
-     "terrain": "river",
-     "terrain_note": "Frodo and Sam paddle down the western arm of the Great River past Tol Brandir to Amon Lhaw; the leg marks the shore."
+     "terrain": "lake",
+     "terrain_note": "\"Frodo paddled away from the shore, and the River bore them swiftly away, down the western arm, and past the frowning cliffs of Tol Brandir.\""
     }
    ]
   },
@@ -7853,12 +8094,8 @@
        -2.283
       ],
       [
-       0.67049,
-       -2.29543
-      ],
-      [
-       0.67542,
-       -2.30441
+       0.66363,
+       -2.27612
       ],
       [
        0.7284,
@@ -7876,8 +8113,8 @@
        "ref": "B The Tale of Years"
       }
      ],
-     "terrain": "river",
-     "terrain_note": "Frodo and Sam cross the Great River by boat."
+     "terrain": "lake",
+     "terrain_note": "\"At length they came to land again upon the southern slopes of Amon Lhaw.\""
     },
     {
      "date": "TA 3019 Feb 27-28",
@@ -8173,7 +8410,7 @@
     },
     {
      "date": "TA 3019 Mar 8-9",
-     "to": "Near the Morgul-road",
+     "to": "The holm-oak refuge",
      "camp": true,
      "path": [
       [
@@ -8181,247 +8418,11 @@
        -2.88428
       ],
       [
-       1.30627,
-       -2.85668
-      ],
-      [
-       1.35539,
-       -2.83716
-      ],
-      [
-       1.36628,
-       -2.83337
-      ],
-      [
-       1.36923,
-       -2.84914
-      ],
-      [
-       1.37097,
-       -2.84782
-      ],
-      [
-       1.37197,
-       -2.8532
-      ],
-      [
-       1.37781,
-       -2.86952
-      ],
-      [
-       1.37843,
-       -2.88145
-      ],
-      [
-       1.37681,
-       -2.89442
-      ],
-      [
-       1.37892,
-       -2.90302
-      ],
-      [
-       1.38018,
-       -2.92116
-      ],
-      [
-       1.38161,
-       -2.92976
-      ],
-      [
-       1.38349,
-       -2.93784
-      ],
-      [
-       1.38375,
-       -2.947
-      ],
-      [
-       1.38262,
-       -2.95502
-      ],
-      [
-       1.38556,
-       -2.96353
-      ],
-      [
-       1.38515,
-       -2.97341
-      ],
-      [
-       1.38657,
-       -2.98248
-      ],
-      [
-       1.38782,
-       -2.98723
-      ],
-      [
-       1.39681,
-       -3.00361
-      ],
-      [
-       1.39915,
-       -3.01227
-      ],
-      [
-       1.40114,
-       -3.01617
-      ],
-      [
-       1.40845,
-       -3.02671
-      ],
-      [
-       1.41272,
-       -3.03365
-      ],
-      [
-       1.41344,
-       -3.04564
-      ],
-      [
-       1.41636,
-       -3.05362
-      ],
-      [
-       1.42144,
-       -3.07723
-      ],
-      [
-       1.43081,
-       -3.08728
-      ],
-      [
-       1.43539,
-       -3.09372
-      ],
-      [
-       1.43695,
-       -3.09692
-      ],
-      [
-       1.43786,
-       -3.10881
-      ],
-      [
-       1.43906,
-       -3.11776
-      ],
-      [
-       1.44025,
-       -3.12219
-      ],
-      [
-       1.44425,
-       -3.1309
-      ],
-      [
-       1.44706,
-       -3.13931
-      ],
-      [
-       1.45089,
-       -3.1464
-      ],
-      [
-       1.45222,
-       -3.15051
-      ],
-      [
-       1.45382,
-       -3.15966
-      ],
-      [
-       1.45415,
-       -3.16414
-      ],
-      [
-       1.45554,
-       -3.16832
-      ],
-      [
-       1.4634,
-       -3.17962
-      ],
-      [
-       1.46538,
-       -3.18338
-      ],
-      [
-       1.46796,
-       -3.19066
-      ],
-      [
-       1.47078,
-       -3.20223
-      ],
-      [
-       1.47146,
-       -3.21473
-      ],
-      [
-       1.47349,
-       -3.22727
-      ],
-      [
-       1.47279,
-       -3.23978
-      ],
-      [
-       1.4731,
-       -3.24243
-      ],
-      [
-       1.47796,
-       -3.24698
-      ],
-      [
-       1.46938,
-       -3.24391
-      ],
-      [
-       1.46612,
-       -3.24395
-      ],
-      [
-       1.44476,
-       -3.2532
-      ],
-      [
-       1.43247,
-       -3.25733
-      ],
-      [
-       1.4214,
-       -3.26333
-      ],
-      [
-       1.41859,
-       -3.26573
-      ],
-      [
-       1.41414,
-       -3.27839
-      ],
-      [
-       1.40903,
-       -3.27869
-      ],
-      [
-       1.40693,
-       -3.27406
-      ],
-      [
-       1.40586,
-       -3.2687
-      ],
-      [
-       1.404,
-       -3.25
+       1.385,
+       -3.222
       ]
      ],
-     "summary": "From the refuge Faramir sends them south through the woods of Ithilien. They march seven leagues or more on Mar 8, camp in the wood, and at dusk on Mar 9 reach its southern edge above the Morgul-road. Position of the camp interpolated.",
+     "summary": "From the refuge Faramir sends them straight on through the woods of Ithilien, keeping to the skirts of the forest above the western edge. They march seven leagues or more on Mar 8 and camp in the wood. On Mar 9 they come at dusk to the forest-end, where Gollum works eastward along the edge of the wood and they shelter for the night in a large holm-oak. Position of the camp interpolated.",
      "sources": [
       {
        "work": "TT",
@@ -8436,10 +8437,8 @@
        "ref": "B The Tale of Years"
       }
      ],
-     "terrain": "beside-road",
-     "offset_mi": 1.0,
-     "offset_side": "west",
-     "terrain_note": "Ithilien: \"They did not dare to take the road, but they kept it on their left, following its line as well as they could at a little distance.\""
+     "terrain": "off-road",
+     "terrain_note": "Faramir sends them through the woods away from the roads: \"Keep near to this edge and the skirts of the forest.\""
     },
     {
      "date": "TA 3019 Mar 10",
@@ -8447,23 +8446,43 @@
      "camp": true,
      "path": [
       [
-       1.404,
-       -3.25
+       1.385,
+       -3.222
       ],
       [
-       1.41024,
-       -3.27495
+       1.4,
+       -3.215
       ],
       [
-       1.43276,
-       -3.26932
+       1.425,
+       -3.2
+      ],
+      [
+       1.44,
+       -3.19
+      ],
+      [
+       1.4465,
+       -3.1895
+      ],
+      [
+       1.452,
+       -3.215
+      ],
+      [
+       1.452,
+       -3.245
+      ],
+      [
+       1.466,
+       -3.252
       ],
       [
        1.46781,
        -3.25705
       ]
      ],
-     "summary": "At sunset on Mar 10 they come into the ring of trees at the Cross-roads, where the last light shows the broken statue's head crowned with flowers. They then take the road east towards the Morgul Vale. Appendix B gives Mar 10 for passing the Cross-roads.",
+     "summary": "Soon after midnight on Mar 10 Gollum leads them eastward up the dark sloping land to a great hog-back of gorse, where they hide through the gloom of the morning. In the afternoon they go down and turn south across a long broken slope towards the Cross-roads, and at sunset come into the ring of trees there, where the last light shows the broken statue's head crowned with flowers. They then take the road east towards the Morgul Vale. Appendix B gives Mar 10 for passing the Cross-roads.",
      "sources": [
       {
        "work": "TT",
@@ -8474,7 +8493,8 @@
        "ref": "B The Tale of Years"
       }
      ],
-     "terrain": "road"
+     "terrain": "off-road",
+     "terrain_note": "From the holm-oak they climb east in the night to the gorse-covered hog-back, hide there, then go on: \"Down from their hiding-place they went, and then turning south they steered as straight a course as Gollum could find\""
     },
     {
      "date": "TA 3019 Mar 10-11",
@@ -8498,28 +8518,40 @@
        -3.25297
       ],
       [
-       1.50454,
-       -3.24648
+       1.505,
+       -3.246
       ],
       [
-       1.51728,
-       -3.25034
+       1.51598,
+       -3.24988
       ],
       [
-       1.52476,
-       -3.25705
+       1.51859,
+       -3.24727
       ],
       [
-       1.53732,
-       -3.25889
+       1.5221,
+       -3.24596
       ],
       [
-       1.56337,
-       -3.25184
+       1.5195,
+       -3.2455
       ],
       [
-       1.58105,
-       -3.25384
+       1.52385,
+       -3.24377
+      ],
+      [
+       1.5262,
+       -3.2441
+      ],
+      [
+       1.53321,
+       -3.24235
+      ],
+      [
+       1.54022,
+       -3.24147
       ],
       [
        1.58274,
@@ -8549,32 +8581,36 @@
        -3.23889
       ],
       [
-       1.58105,
-       -3.25384
+       1.58624,
+       -3.23845
       ],
       [
-       1.60076,
-       -3.25399
+       1.60903,
+       -3.23977
       ],
       [
-       1.61118,
-       -3.25154
+       1.636,
+       -3.2345
       ],
       [
-       1.62006,
-       -3.2451
-      ],
-      [
-       1.63094,
-       -3.23867
+       1.63669,
+       -3.23718
       ],
       [
        1.64044,
        -3.23621
       ],
       [
-       1.6531,
-       -3.24051
+       1.64132,
+       -3.23651
+      ],
+      [
+       1.64638,
+       -3.2345
+      ],
+      [
+       1.65076,
+       -3.2345
       ],
       [
        1.65599,
@@ -8608,16 +8644,16 @@
        -3.23202
       ],
       [
-       1.6531,
-       -3.24051
+       1.6595,
+       -3.2318
       ],
       [
-       1.6576,
-       -3.24204
+       1.6615,
+       -3.2312
       ],
       [
-       1.67368,
-       -3.24404
+       1.67431,
+       -3.2303
       ],
       [
        1.67555,
@@ -10687,7 +10723,9 @@
        "work": "App",
        "ref": "B The Tale of Years"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "Shadowfax steers straight across the plain: \"There was no sign of road or track, but Shadowfax did not stay or falter.\""
     },
     {
      "date": "TA 3019 Mar 2-3",
@@ -16523,7 +16561,9 @@
        "work": "App",
        "ref": "B The Tale of Years"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "Out of Isengard the company took no road: \"following the Isen, turned west and rode through the Gap into the waste lands beyond, and then they turned northwards, and passed over the borders of Dunland.\""
     },
     {
      "date": "TA 3019 Aug 28 - Sep 6",
@@ -16561,7 +16601,9 @@
        "work": "App",
        "ref": "B The Tale of Years"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "Through northern Dunland and Eregion no road is named: \"they rode at ease until they reached the Swanfleet river, and found the old ford, east of the falls\"."
     },
     {
      "date": "TA 3019 Sep 6-21",
@@ -16595,7 +16637,9 @@
        "work": "App",
        "ref": "B The Tale of Years"
       }
-     ]
+     ],
+     "terrain": "off-road",
+     "terrain_note": "From the camp in Eregion to Rivendell no road is named: \"At last one evening they came over the high moors, suddenly as to travellers it always seemed, to the brink of the deep valley of Rivendell\"."
     },
     {
      "date": "TA 3019 Oct 5-6",

@@ -66,8 +66,8 @@ Travellers took the road unless the text says there was none, so a leg's path fo
 
 | Field | Meaning |
 |---|---|
-| `terrain` | `road` (written by the script: shortest road path from the previous leg's end to this leg's end), `off-road` (path kept as drawn), `river` (path follows the river line), `beside-road` (path runs parallel to the road at an offset). Absent means not yet reviewed; the script leaves such a leg alone if no sensible road path exists. |
-| `terrain_note` | Required for `off-road`, `river` and `beside-road`: the text basis, quoted (30 words or fewer) or paraphrased. Optional for `road`. |
+| `terrain` | `road` (written by the script: shortest road path from the previous leg's end to this leg's end), `off-road` (path kept as drawn), `river` (path follows the river line), `lake` (path is the shortest line inside the lake polygon, so a boat crosses open water and rounds the shore), `beside-road` (path runs parallel to the road at an offset). Absent means not yet reviewed; the script leaves such a leg alone if no sensible road path exists. |
+| `terrain_note` | Required for `off-road`, `river`, `lake` and `beside-road`: the text basis, quoted (30 words or fewer) or paraphrased. Optional for `road`. |
 | `via` | Place names the road path must pass through, in order. Resolved to coordinates when the script runs; an ambiguous name resolves to the match nearest the old path. |
 | `offset_mi`, `offset_side` | `beside-road` only: distance in map miles and side (`north`, `south`, `east`, `west`) of the road the path keeps to. The offset tapers to zero at the leg's ends and at any `via` or `on_road` place. |
 | `on_road` | `beside-road` only: place names where the travellers stand on the road itself. |
