@@ -25,7 +25,21 @@ The build copies the current `web/` folder, including `data/` and `tiles/`, into
 
 ## Features
 
-Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map and Terrain modes, and a scale bar in miles and leagues.
+Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map, Terrain and Earth modes, and a scale bar in miles and leagues.
+
+## Earth mode
+
+Earth is a third base layer in the layer switcher, like Google Maps' satellite view. It shows satellite-style imagery on real 3D terrain, with the vector labels, routes and gazetteer detail on top. The 2D/3D button above the compass tilts the camera; right-drag or ctrl-drag rotates and tilts it. Map and Terrain modes are unchanged, and the Earth option appears only when `web/tiles/earth.json` exists.
+
+The terrain is a facsimile of real mountain ranges built on the original maps. `scripts/build_terrain.py` upsamples the DEM to a Web Mercator z10 grid (153 m per pixel), erodes the mountain and hill masks with a stream-power model (dendritic drainage, sharp crests), raises a summit at every gazetteer place of kind `peak`, `hill` and `beacon` (rank sets the height), carves rivers, keeps lakes flat and leaves the coastline and the range positions where they were. It then writes Terrain-RGB (terrarium) tiles to `web/tiles/terrain/` and imagery tiles to `web/tiles/imagery/` (land only; sea tiles are absent and the app treats the 404 as sea).
+
+```sh
+python3.14 scripts/build_terrain.py                      # all stages (about 15 min: erosion 12, elevation 1, tiles 2); reads the gazetteer places at build time
+python3.14 scripts/build_terrain.py elevation dem imagery  # after new peaks land in web/data/gazetteer/peaks.json (the erosion is cached)
+python3.14 scripts/build_terrain.py erode --reerode      # redo the erosion after changing its parameters
+```
+
+Stages are `erode`, `elevation`, `dem` and `imagery`. `--quant` sets the terrarium step in metres and `--quality` the WebP quality; together with the maximum zooms they keep the tiles within the size budget the Mac app bundles. Scratch files live in `build/terrain/`. The current tiles are about 134 MB (terrain z4 to z10, 59 MB; imagery z4 to z11, 77 MB), against a 350 MB budget; the Mac app bundles them (240 MB app, 208 MB zip). `web/tiles/` is gitignored.
 
 ## Data and honesty rules
 

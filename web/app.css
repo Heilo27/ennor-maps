@@ -494,6 +494,7 @@ body[data-panel="directions"] #topbar { display: none; }
 .compass-needle svg { fill: currentColor; }
 .zoom-pair { display: flex; flex-direction: column; }
 .zoom-btn { border-radius: 8px; }
+.tilt-btn { width: 40px; height: 40px; border-radius: 8px; font: 500 13px/1 var(--font); color: var(--blue); }
 .zoom-sep { height: 1px; margin: 0 8px; background: var(--line); }
 
 .scale-control { display: flex; flex-direction: column; align-items: flex-end; font-size: 11px; color: var(--text); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }

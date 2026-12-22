@@ -12,6 +12,8 @@ let mimeTypes: [String: String] = [
     "geojson": "application/json",
     "pbf": "application/x-protobuf",
     "png": "image/png",
+    "webp": "image/webp",
+    "jpg": "image/jpeg",
     "svg": "image/svg+xml",
     "txt": "text/plain; charset=utf-8",
     "ico": "image/x-icon",

@@ -10,6 +10,7 @@ import { createJourneys } from "./journeys.js";
 import { createDirections } from "./directions.js";
 import { createMeasure } from "./measure.js";
 import { createZoomControls, createScaleBar, createLayerSwitcher } from "./controls.js";
+import { createEarth, isEarthSource } from "./earth.js";
 import { createHashSync, parseHash } from "./hash.js";
 import { createAboutDialog } from "./dialogs.js";
 import { boundsOf, clamp, fmtCoord, fmtElevation, fmtMiles, nearestPlaces, sampleElevation, scaleFactor } from "./geo.js";
@@ -60,7 +61,7 @@ async function main() {
     renderWorldCopies: false,
     dragRotate: false,
     maxPitch: 0,
-    pitchWithRotate: false,
+    pitchWithRotate: true,
     doubleClickZoom: true,
     fadeDuration: 150,
   };
@@ -76,7 +77,11 @@ async function main() {
   map.touchZoomRotate.disableRotation();
   map.keyboard.disableRotation();
   registerIcons(map);
-  map.on("error", (event) => console.error("Map error", event.error ?? event));
+  const earth = createEarth(map, base);
+  map.on("error", (event) => {
+    if (isEarthSource(event.sourceId)) return;
+    console.error("Map error", event.error ?? event);
+  });
 
   const topbar = document.getElementById("topbar");
   const panelsEl = document.getElementById("panels");
@@ -327,7 +332,7 @@ async function main() {
   map.getCanvasContainer().addEventListener("contextmenu", (event) => event.preventDefault());
   map.on("contextmenu", (event) => {
     if (measure.isActive()) return;
-    showContextMenu(event.point, event.lngLat);
+    earth.guardContextMenu(() => showContextMenu(event.point, event.lngLat));
   });
 
   let pressTimer = 0;
@@ -436,7 +441,7 @@ async function main() {
     else if (panels.isVisible("card")) closeCard();
   });
 
-  const zoomControls = createZoomControls(map);
+  const zoomControls = createZoomControls(map, earth);
   const scaleBar = createScaleBar(map);
   bottomRight.append(zoomControls, scaleBar);
 
@@ -461,7 +466,7 @@ async function main() {
 
   await mapReady;
 
-  layers = createLayerSwitcher({ map, base, journeys });
+  layers = createLayerSwitcher({ map, base, journeys, earth });
   bottomLeft.append(layers.root);
   journeys.draw();
 
@@ -473,7 +478,7 @@ async function main() {
   dismissLoading();
 
   installPinchZoom(map);
-  window.__me = { map, core, directions, journeys, measure, panels, openPlace };
+  window.__me = { map, earth, core, directions, journeys, measure, panels, openPlace };
 }
 
 main().catch(showFatal);

@@ -4,13 +4,16 @@ import { loadLand } from "./data.js";
 import { POI_LAYERS, AREA_LAYERS } from "./style.js";
 const reliefOpacity = (peak) => ["interpolate", ["linear"], ["zoom"], 9.5, peak, 12, peak * 0.35, 13.5, 0];
 
-export function createZoomControls(map) {
+export function createZoomControls(map, earth) {
   const zoomIn = iconButton("add", "Zoom in", () => map.zoomIn(), "zoom-btn");
   const zoomOut = iconButton("remove", "Zoom out", () => map.zoomOut(), "zoom-btn");
   const needle = h("span", { class: "compass-needle" });
   needle.append(icon("trip", 22));
   const compass = h("button", { type: "button", class: "icon-btn compass-btn", title: "Reset north", "aria-label": "Reset north", onclick: () => map.resetNorthPitch({ duration: 300 }) }, needle);
+  const tilt = h("button", { type: "button", class: "icon-btn tilt-btn", title: "Toggle 3D tilt", "aria-label": "Toggle 3D tilt", onclick: () => earth.toggleTilt() });
+  const tiltCard = h("div", { class: "control-card", hidden: true }, tilt);
   const root = h("div", { class: "zoom-controls" },
+    tiltCard,
     h("div", { class: "control-card" }, compass),
     h("div", { class: "control-card zoom-pair" }, zoomIn, h("span", { class: "zoom-sep" }), zoomOut));
 
@@ -18,7 +21,12 @@ export function createZoomControls(map) {
     needle.style.transform = `rotate(${-map.getBearing()}deg)`;
     zoomIn.disabled = map.getZoom() >= map.getMaxZoom() - 0.01;
     zoomOut.disabled = map.getZoom() <= map.getMinZoom() + 0.01;
+    tilt.textContent = map.getPitch() > 1 ? "2D" : "3D";
   };
+  earth.onChange((active) => {
+    tiltCard.hidden = !active;
+  });
+  map.on("pitch", sync);
   map.on("zoom", sync);
   map.on("rotate", sync);
   sync();
@@ -73,7 +81,7 @@ function loadImage(src) {
   });
 }
 
-async function paintThumb(canvas, base, withRelief) {
+async function paintThumb(canvas, base, mode) {
   const size = canvas.width;
   const ctx2d = canvas.getContext("2d");
   const half = 10.5;
@@ -97,18 +105,21 @@ async function paintThumb(canvas, base, withRelief) {
     }
   }
   ctx2d.fill("evenodd");
-  if (!withRelief) return;
+  if (mode === "flat") return;
+  const folder = mode === "imagery" ? "imagery" : "relief";
+  const ext = mode === "imagery" ? "webp" : "png";
+  if (mode === "imagery") ctx2d.clip("evenodd");
   const tile = 22.5 * scale;
   const loads = [[7, 7], [8, 7], [7, 8], [8, 8]].map(async ([x, y]) => {
-    const img = await loadImage(`${base}tiles/relief/4/${x}/${y}.png`);
+    const img = await loadImage(`${base}tiles/${folder}/4/${x}/${y}.${ext}`);
     ctx2d.drawImage(img, px(-22.5 + (x - 7) * 22.5), py(0) + (y === 7 ? -tile : 0), tile, tile);
   });
   await Promise.allSettled(loads);
 }
 
 export function createLayerSwitcher(ctx) {
-  const { map, base } = ctx;
-  const state = { terrain: false, detail: true, journeys: true, labels: true };
+  const { map, base, earth } = ctx;
+  const state = { earth: false, terrain: false, detail: true, journeys: true, labels: true };
   const originalFilters = new Map();
   for (const id of [...POI_LAYERS, ...AREA_LAYERS]) originalFilters.set(id, map.getFilter(id));
   const detailLayers = () => map.getStyle().layers.filter((l) => l.id.startsWith("detail-")).map((l) => l.id);
@@ -133,30 +144,40 @@ export function createLayerSwitcher(ctx) {
     }
   };
 
-  const canvasFor = (withRelief) => {
+  const canvasFor = (mode) => {
     const canvas = h("canvas", { class: "layer-thumb-canvas", width: "112", height: "112" });
-    paintThumb(canvas, base, withRelief).catch((error) => console.error("Layer thumbnail failed", error));
+    paintThumb(canvas, base, mode).catch((error) => console.error("Layer thumbnail failed", error));
     return canvas;
   };
 
   const mapOption = h("button", { type: "button", class: "layer-option", "aria-pressed": "true" },
-    h("span", { class: "layer-thumb" }, canvasFor(false)), h("span", { class: "layer-name", text: "Map" }));
+    h("span", { class: "layer-thumb" }, canvasFor("flat")), h("span", { class: "layer-name", text: "Map" }));
   const terrainOption = h("button", { type: "button", class: "layer-option", "aria-pressed": "false" },
-    h("span", { class: "layer-thumb" }, canvasFor(true)), h("span", { class: "layer-name", text: "Terrain" }));
+    h("span", { class: "layer-thumb" }, canvasFor("relief")), h("span", { class: "layer-name", text: "Terrain" }));
+  const earthOption = h("button", { type: "button", class: "layer-option", "aria-pressed": "false", hidden: true },
+    h("span", { class: "layer-thumb" }, canvasFor("imagery")), h("span", { class: "layer-name", text: "Earth" }));
+  earth.ready.then((available) => {
+    earthOption.hidden = !available;
+  });
 
   const syncBase = () => {
-    mapOption.setAttribute("aria-pressed", String(!state.terrain));
-    terrainOption.setAttribute("aria-pressed", String(state.terrain));
+    mapOption.setAttribute("aria-pressed", String(!state.terrain && !state.earth));
+    terrainOption.setAttribute("aria-pressed", String(state.terrain && !state.earth));
+    earthOption.setAttribute("aria-pressed", String(state.earth));
     applyTerrain();
   };
-  mapOption.addEventListener("click", () => {
-    state.terrain = false;
+  const chooseBase = async (terrain, wantEarth) => {
+    state.terrain = terrain;
+    if (wantEarth) state.earth = await earth.enter();
+    else {
+      state.earth = false;
+      earth.exit();
+    }
     syncBase();
-  });
-  terrainOption.addEventListener("click", () => {
-    state.terrain = true;
-    syncBase();
-  });
+  };
+  mapOption.addEventListener("click", () => chooseBase(false, false));
+  terrainOption.addEventListener("click", () => chooseBase(true, false));
+  earthOption.addEventListener("click", () => chooseBase(false, true));
 
   const toggleRow = (key, label, onChange) => {
     const input = h("input", { type: "checkbox", checked: state[key] });
@@ -169,7 +190,7 @@ export function createLayerSwitcher(ctx) {
 
   const panel = h("div", { class: "layers-popover control-card", hidden: true },
     h("div", { class: "layers-head" }, h("span", { class: "layers-title", text: "Map type" })),
-    h("div", { class: "layer-options" }, mapOption, terrainOption),
+    h("div", { class: "layer-options" }, mapOption, terrainOption, earthOption),
     h("div", { class: "layers-head" }, h("span", { class: "layers-title", text: "Map details" })),
     toggleRow("detail", "Text-derived detail", applyDetail),
     toggleRow("journeys", "Journeys overlay", () => ctx.journeys.setOverlay(state.journeys)),

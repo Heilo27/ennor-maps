@@ -1,0 +1,744 @@
+#!/usr/bin/env python3
+import argparse
+import ctypes
+import json
+import math
+import os
+import subprocess
+import sys
+import time
+import multiprocessing
+
+import cv2
+import numpy as np
+from osgeo import gdal
+from scipy import ndimage as ndi
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+gdal.UseExceptions()
+cv2.setNumThreads(1)
+Pool = multiprocessing.get_context("fork").Pool
+
+DEM_SRC = os.path.join(ROOT, "build", "dem_sculpt.tif")
+WORK = os.path.join(ROOT, "build", "terrain")
+DATA = os.path.join(ROOT, "web", "data")
+TILES = os.path.join(ROOT, "web", "tiles")
+
+Z = 10
+TS = 256
+WORLD = TS * 2 ** Z
+R_EARTH = 6378137.0
+MPX = 2 * math.pi * R_EARTH / WORLD
+IMG_Z = 11
+IMG_ZMIN = 4
+DEM_ZMIN = 4
+
+ERODE = dict(iters=150, kd=0.03, uplift=1.5, eps=1.0, jitter=0.3, amax=2500.0, dif=0.15, kvar=0.4, noise_amp=300.0, noise_wl=60.0, halo=48, seed=7)
+HALF = 0.17
+
+P_F = ctypes.POINTER(ctypes.c_float)
+P_D = ctypes.POINTER(ctypes.c_double)
+P_B = ctypes.POINTER(ctypes.c_uint8)
+LIB = None
+BASE = None
+FIN = None
+LC = None
+CFG = None
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+def px_of(lon, lat):
+    lon = np.asarray(lon, dtype=np.float64)
+    lat = np.asarray(lat, dtype=np.float64)
+    x = (lon + 180.0) / 360.0 * WORLD
+    y = (0.5 - np.arcsinh(np.tan(np.radians(lat))) / (2 * math.pi)) * WORLD
+    return x, y
+
+
+def lonlat_of(x, y):
+    x = np.asarray(x, dtype=np.float64)
+    y = np.asarray(y, dtype=np.float64)
+    lon = x / WORLD * 360.0 - 180.0
+    lat = np.degrees(np.arctan(np.sinh((0.5 - y / WORLD) * 2 * math.pi)))
+    return lon, lat
+
+
+def load_kernel():
+    src = os.path.join(HERE, "terrain_kernel.c")
+    ext = ".dylib" if sys.platform == "darwin" else ".so"
+    out = os.path.join(WORK, "kernel" + ext)
+    if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(src):
+        subprocess.run(["clang", "-O3", "-shared", "-fPIC", "-o", out, src, "-lm"], check=True)
+    return ctypes.CDLL(out)
+
+
+def ptr(a, t):
+    return a.ctypes.data_as(t)
+
+
+def fbm(w, h, x0, y0, wavelength, octaves=4, mode=0, seed=1, gain=0.5, lac=2.0):
+    out = np.empty((h, w), np.float32)
+    LIB.fbm(ptr(out, P_F), w, h, ctypes.c_double(x0), ctypes.c_double(y0), ctypes.c_double(wavelength),
+            octaves, ctypes.c_double(gain), ctypes.c_double(lac), mode, seed)
+    return out
+
+
+def smooth(x, a, b):
+    t = np.clip((x - a) / (b - a), 0.0, 1.0)
+    return t * t * (3.0 - 2.0 * t)
+
+
+def lerp(a, b, t):
+    return a + (b - a) * t
+
+
+def extent():
+    ds = gdal.Open(DEM_SRC)
+    gt = ds.GetGeoTransform()
+    w, h = ds.RasterXSize, ds.RasterYSize
+    lon0, lon1 = gt[0], gt[0] + gt[1] * w
+    lat1, lat0 = gt[3], gt[3] + gt[5] * h
+    xa, ya = px_of(lon0, lat1)
+    xb, yb = px_of(lon1, lat0)
+    x0t, y0t = int(xa // TS), int(ya // TS)
+    x1t, y1t = int(xb // TS), int(yb // TS)
+    return x0t, y0t, x1t - x0t + 1, y1t - y0t + 1
+
+
+X0T, Y0T, NTX, NTY = 0, 0, 0, 0
+X0 = Y0 = 0
+NX = NY = 0
+
+
+def set_extent():
+    global X0T, Y0T, NTX, NTY, X0, Y0, NX, NY
+    X0T, Y0T, NTX, NTY = extent()
+    X0, Y0 = X0T * TS, Y0T * TS
+    NX, NY = NTX * TS, NTY * TS
+
+
+def merc_bounds():
+    ox = -math.pi * R_EARTH
+    return (ox + X0 * MPX, math.pi * R_EARTH - (Y0 + NY) * MPX, ox + (X0 + NX) * MPX, math.pi * R_EARTH - Y0 * MPX)
+
+
+def load_base():
+    path = os.path.join(WORK, "base.npy")
+    if os.path.exists(path) and os.path.getmtime(path) > os.path.getmtime(DEM_SRC):
+        return np.load(path)
+    log("warping DEM to web mercator z10")
+    ds = gdal.Warp("", DEM_SRC, format="MEM", dstSRS="EPSG:3857", outputBounds=merc_bounds(), width=NX, height=NY,
+                   resampleAlg="cubicspline", outputType=gdal.GDT_Float32)
+    b = ds.GetRasterBand(1).ReadAsArray().astype(np.float32)
+    b[b < 0.5] = 0.0
+    np.save(path, b)
+    return b
+
+
+def read_geojson(name):
+    with open(os.path.join(DATA, name + ".geojson")) as f:
+        return json.load(f)["features"]
+
+
+def ring_px(ring):
+    a = np.asarray(ring, dtype=np.float64)
+    x, y = px_of(a[:, 0], a[:, 1])
+    return np.stack([(x - X0) * 16.0, (y - Y0) * 16.0], axis=1).round().astype(np.int32).reshape(-1, 1, 2)
+
+
+def polygons_of(geom):
+    if geom["type"] == "Polygon":
+        return [geom["coordinates"]]
+    if geom["type"] == "MultiPolygon":
+        return geom["coordinates"]
+    return []
+
+
+def poly_mask(features, cls=None):
+    m = np.zeros((NY, NX), np.uint8)
+    for f in features:
+        if cls is not None and f["properties"].get("cls") != cls:
+            continue
+        for rings in polygons_of(f["geometry"]):
+            cv2.fillPoly(m, [ring_px(r) for r in rings], 255, lineType=cv2.LINE_8, shift=4)
+    return m
+
+
+def line_mask(features, classes):
+    m = np.zeros((NY, NX), np.uint8)
+    for f in features:
+        if f["properties"].get("cls") not in classes:
+            continue
+        g = f["geometry"]
+        lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
+        for line in lines:
+            cv2.polylines(m, [ring_px(line)], False, 255, thickness=1, lineType=cv2.LINE_8, shift=4)
+    return m
+
+
+def soft(m, sigma):
+    return cv2.GaussianBlur(m, (0, 0), sigma)
+
+
+WASTE_ASH = [
+    [(1.70, -2.62), (2.05, -2.58), (2.5, -2.62), (3.05, -2.75), (3.1, -3.3), (2.85, -3.6), (2.3, -3.65), (1.9, -3.55), (1.72, -3.35), (1.66, -3.0)],
+]
+WASTE_BARREN = [
+    [(1.2, -2.0), (1.9, -2.0), (2.0, -2.45), (1.6, -2.5), (1.25, -2.4)],
+    [(-0.25, -0.9), (0.7, -0.95), (0.8, -1.7), (0.3, -1.9), (-0.2, -1.5)],
+    [(2.2, -3.7), (3.2, -3.7), (3.3, -4.5), (2.5, -4.6), (2.1, -4.2)],
+    [(1.6, -2.45), (2.9, -2.55), (3.0, -2.75), (1.7, -2.65)],
+]
+
+
+def circle(lon, lat, r, n=36):
+    t = np.linspace(0, 2 * math.pi, n, endpoint=False)
+    return [(lon + r * math.cos(a), lat + r * math.sin(a)) for a in t]
+
+
+def region_mask(polys):
+    feats = [{"properties": {}, "geometry": {"type": "Polygon", "coordinates": [[list(p) for p in poly] + [list(poly[0])]]}} for poly in polys]
+    return poly_mask(feats)
+
+
+def build_landcover(base):
+    log("rasterizing land cover")
+    forests = read_geojson("forests")
+    lc = {
+        "forest": soft(poly_mask(forests, "forest"), 2.4),
+        "clearing": soft(poly_mask(forests, "clearing"), 1.0),
+        "wet": soft(poly_mask(read_geojson("wetlands")), 1.0),
+        "stone": soft(poly_mask(read_geojson("stonefields")), 1.0),
+        "hills": soft(poly_mask(read_geojson("hills")), 2.0),
+        "lake": poly_mask(read_geojson("lakes")),
+        "ash": soft(region_mask(WASTE_ASH), 14.0),
+        "barren": soft(region_mask(WASTE_BARREN), 16.0),
+        "cinder": soft(region_mask([circle(2.11, -3.03, 0.2)]), 18.0),
+    }
+    rivers = read_geojson("rivers")
+    lc["river"] = soft(line_mask(rivers, {"river", "major"}), 0.8)
+    lc["stream"] = soft(line_mask(rivers, {"stream"}), 0.8)
+    lc["river_raw"] = line_mask(rivers, {"river", "major"})
+    lc["stream_raw"] = line_mask(rivers, {"stream"})
+    land = (base > 0).astype(np.uint8) * 255
+    lc["land"] = land
+    lc["landblur"] = soft(land, 6.0)
+    lc["landnear"] = cv2.dilate(land, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (49, 49)))
+    return lc
+
+
+def erode_job(job):
+    ya, yb, xa, xb = job
+    b = BASE[ya:yb, xa:xb]
+    h, w = b.shape
+    e = ERODE
+    noise = fbm(w, h, xa + X0, ya + Y0, e["noise_wl"], 6, 0, e["seed"])
+    rng = np.random.default_rng(1000 + ya * 7 + xa)
+    z = (b + noise * np.clip(b / 800.0, 0, 1) * e["noise_amp"] + rng.normal(0, 1.5, b.shape)).astype(np.float64)
+    fixed = (b <= 0.01).astype(np.uint8)
+    LIB.fill_pits(ptr(z, P_D), ptr(fixed, P_B), w, h, ctypes.c_double(e["eps"]))
+    uplift = (np.clip(b, 0, None) / 1000.0 * e["uplift"]).astype(np.float32)
+    kmul = np.clip(1.0 + e["kvar"] * fbm(w, h, xa + X0, ya + Y0, 45.0, 3, 0, 19) / HALF, 0.3, 3.0).astype(np.float32)
+    LIB.stream_power(ptr(z, P_D), ptr(fixed, P_B), ptr(uplift, P_F), None, w, h, e["iters"],
+                     ctypes.c_double(e["kd"]), ctypes.c_double(0.5), ctypes.c_double(1.0), ctypes.c_double(e["jitter"]), ctypes.c_double(e["amax"]), ptr(kmul, P_F), ctypes.c_double(e["dif"]))
+    return job, z.astype(np.float32)
+
+
+def stage_erode(force):
+    global BASE
+    path = os.path.join(WORK, "eroded.npy")
+    meta = os.path.join(WORK, "eroded.json")
+    stamp = {"erode": ERODE, "base": os.path.getmtime(os.path.join(WORK, "base.npy")),
+             "kernel": os.path.getmtime(os.path.join(HERE, "terrain_kernel.c"))}
+    if not force and os.path.exists(path) and os.path.exists(meta):
+        with open(meta) as f:
+            if json.load(f) == stamp:
+                log("eroded cache is current")
+                return
+    BASE = load_base()
+    region = cv2.dilate((BASE > 150).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (61, 61)))
+    labels, n = ndi.label(region, structure=np.ones((3, 3)))
+    halo = ERODE["halo"]
+    jobs = []
+    for k, sl in enumerate(ndi.find_objects(labels), start=1):
+        ya = max(sl[0].start - halo, 0)
+        yb = min(sl[0].stop + halo, NY)
+        xa = max(sl[1].start - halo, 0)
+        xb = min(sl[1].stop + halo, NX)
+        jobs.append((k, (ya, yb, xa, xb)))
+    jobs.sort(key=lambda j: -(j[1][1] - j[1][0]) * (j[1][3] - j[1][2]))
+    log("eroding", len(jobs), "regions, largest", jobs[0][1])
+    out = BASE.copy()
+    ids = {j[1]: j[0] for j in jobs}
+    with Pool(min(len(jobs), os.cpu_count() or 4)) as pool:
+        for win, z in pool.imap_unordered(erode_job, [j[1] for j in jobs]):
+            ya, yb, xa, xb = win
+            mask = labels[ya:yb, xa:xb] == ids[win]
+            sub = out[ya:yb, xa:xb]
+            sub[mask] = z[mask]
+            log("region done", win)
+    np.save(path, out)
+    with open(meta, "w") as f:
+        json.dump(stamp, f)
+
+
+def lowpass(a, f=8, sigma=2.5):
+    h, w = a.shape
+    small = cv2.resize(a, (w // f, h // f), interpolation=cv2.INTER_AREA)
+    small = cv2.GaussianBlur(small, (0, 0), sigma, borderType=cv2.BORDER_REFLECT)
+    return cv2.resize(small, (w, h), interpolation=cv2.INTER_LINEAR)
+
+
+def place_features():
+    out = []
+    for f in read_geojson("places_all"):
+        kind = f["properties"].get("kind")
+        if kind in ("peak", "hill", "beacon"):
+            out.append((kind, f["properties"].get("rank") or 3, f["properties"]["name"], f["geometry"]["coordinates"]))
+    return out
+
+
+def raise_summits(fin, places):
+    count = {"peak": 0, "hill": 0, "beacon": 0}
+    for kind, rank, name, (lon, lat) in places:
+        cx, cy = px_of(lon, lat)
+        cx -= X0
+        cy -= Y0
+        if kind == "peak":
+            height = max(1650.0 - 190.0 * rank, 500.0)
+            radius_m = 6500.0 if rank <= 2 else 5200.0
+            power = 1.6
+            seed = 21
+        elif kind == "hill":
+            height = max(300.0 - 35.0 * rank, 120.0)
+            radius_m = 2600.0
+            power = 1.4
+            seed = 22
+        else:
+            height = 260.0
+            radius_m = 3000.0
+            power = 1.5
+            seed = 23
+        r = radius_m / MPX
+        xa, xb = int(cx - r - 2), int(cx + r + 3)
+        ya, yb = int(cy - r - 2), int(cy + r + 3)
+        if xa < 0 or ya < 0 or xb > NX or yb > NY:
+            continue
+        if fin[int(cy), int(cx)] <= 0:
+            continue
+        w, h = xb - xa, yb - ya
+        yy, xx = np.mgrid[ya:yb, xa:xb]
+        d = np.hypot(xx + 0.5 - cx, yy + 0.5 - cy)
+        t = np.clip(1.0 - d / r, 0.0, 1.0)
+        rid = fbm(w, h, xa + X0, ya + Y0, max(r * 0.45, 8.0), 4, 1, seed)
+        bump = height * t ** power * (0.65 + 0.7 * rid)
+        sub = fin[ya:yb, xa:xb]
+        land = sub > 0
+        sub[land] += bump[land]
+        count[kind] += 1
+    return count
+
+
+def carve_rivers(fin, w, lc):
+    dist_r = cv2.distanceTransform(255 - lc["river_raw"], cv2.DIST_L2, 3)
+    dist_s = cv2.distanceTransform(255 - lc["stream_raw"], cv2.DIST_L2, 3)
+    depth = 12.0 * (1.0 + 2.5 * w) * np.exp(-(dist_r / 2.4) ** 2) + 5.0 * (1.0 + 4.0 * w) * np.exp(-(dist_s / 1.6) ** 2)
+    land = fin > 0
+    fin -= np.where(land, depth, 0).astype(np.float32)
+    np.maximum(fin, np.where(land, 0.5, 0.0).astype(np.float32), out=fin)
+
+
+def flatten_lakes(fin, lake_raw):
+    lake = lake_raw > 127
+    labels, n = ndi.label(lake)
+    if n == 0:
+        return 0
+    idx = np.arange(1, n + 1)
+    level = ndi.minimum(fin, labels, idx)
+    table = np.concatenate([[0.0], level - 1.5]).astype(np.float32)
+    table = np.maximum(table, 0.5)
+    lw = table[labels]
+    fin[lake] = lw[lake]
+    return n
+
+
+def stage_elevation():
+    global BASE
+    BASE = load_base()
+    eroded = np.load(os.path.join(WORK, "eroded.npy"), mmap_mode="r")
+    lc = build_landcover(BASE)
+    log("composing elevation")
+    base = BASE
+    hp_e = np.asarray(eroded) - lowpass(np.asarray(eroded))
+    hp_b = base - lowpass(base)
+    lb = lowpass(base)
+    gyb, gxb = np.gradient(lb, MPX)
+    slope_b = np.hypot(gxb, gyb)
+    del gyb, gxb, lb
+    w = smooth(base, 200.0, 800.0) * (0.3 + 0.7 * smooth(slope_b, 0.04, 0.16))
+    del slope_b
+    fin = base + w * (hp_e - hp_b)
+    del hp_e, hp_b
+    rid = fbm(NX, NY, X0, Y0, 40.0, 5, 1, 11)
+    rid -= float(rid[::16, ::16].mean())
+    fin += w * rid * 60.0
+    hills = lc["hills"].astype(np.float32) / 255.0
+    rid2 = fbm(NX, NY, X0, Y0, 70.0, 4, 1, 12)
+    rid2 -= float(rid2[::16, ::16].mean())
+    fin += hills * (1.0 - w) * rid2 * 40.0
+    del rid, rid2, hills
+    fin[base <= 0] = 0.0
+    places = place_features()
+    log("summits", raise_summits(fin, places))
+    knee = 4600.0
+    fin[:] = np.where(fin > knee, knee + 1200.0 * np.tanh((fin - knee) / 1200.0), fin)
+    carve_rivers(fin, w, lc)
+    log("lakes flattened", flatten_lakes(fin, lc["lake"]))
+    sea = (base <= 0).astype(np.uint8)
+    log("thermal pass")
+    LIB.thermal(ptr(fin, P_F), ptr(sea, P_B), NX, NY, 6, ctypes.c_double(MPX * math.tan(math.radians(52.0))), ctypes.c_double(0.5))
+    fin[base <= 0] = 0.0
+    np.save(os.path.join(WORK, "elevation_z10.npy"), fin)
+    log("elevation max", float(fin.max()), "land px", int((fin > 0).sum()))
+
+
+def terrarium(h, q):
+    v = np.round((h.astype(np.float64) + 32768.0) / q) * q
+    r = np.floor(v / 256.0)
+    g = np.floor(v) - r * 256.0
+    b = np.floor((v - np.floor(v)) * 256.0)
+    return np.dstack([b, g, r]).astype(np.uint8)
+
+
+def write_png(job):
+    path, tile, q = job
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    ok, buf = cv2.imencode(".png", terrarium(tile, q), [cv2.IMWRITE_PNG_COMPRESSION, 9])
+    with open(path, "wb") as f:
+        f.write(buf.tobytes())
+    return len(buf)
+
+
+def halve(a, x0t, y0t):
+    pl, pt = x0t % 2, y0t % 2
+    h, w = a.shape
+    nx = (w // TS + pl)
+    ny = (h // TS + pt)
+    pr = nx % 2
+    pb = ny % 2
+    a = np.pad(a, ((pt * TS, pb * TS), (pl * TS, pr * TS)))
+    h, w = a.shape
+    a = a.reshape(h // 2, 2, w // 2, 2).mean((1, 3), dtype=np.float32)
+    return a, (x0t - pl) // 2, (y0t - pt) // 2
+
+
+def stage_dem(q, workers):
+    fin = np.load(os.path.join(WORK, "elevation_z10.npy"))
+    out = os.path.join(TILES, "terrain")
+    sizes = {}
+    a, x0t, y0t = fin, X0T, Y0T
+    with Pool(workers) as pool:
+        for z in range(Z, DEM_ZMIN - 1, -1):
+            jobs = []
+            for j in range(a.shape[0] // TS):
+                for i in range(a.shape[1] // TS):
+                    tile = a[j * TS:(j + 1) * TS, i * TS:(i + 1) * TS]
+                    if tile.max() <= 0:
+                        continue
+                    jobs.append((os.path.join(out, str(z), str(x0t + i), "%d.png" % (y0t + j)), np.ascontiguousarray(tile), q))
+            res = pool.map(write_png, jobs, chunksize=16)
+            sizes[z] = (len(res), sum(res))
+            log("dem z%d: %d tiles, %.1f MB" % (z, len(res), sum(res) / 1e6))
+            if z > DEM_ZMIN:
+                a, x0t, y0t = halve(a, x0t, y0t)
+    return sizes
+
+
+def window(arr, y0, y1, x0, x1):
+    h, w = arr.shape
+    if y0 >= 0 and x0 >= 0 and y1 <= h and x1 <= w:
+        return np.asarray(arr[y0:y1, x0:x1])
+    out = np.zeros((y1 - y0, x1 - x0), arr.dtype)
+    ya, yb = max(y0, 0), min(y1, h)
+    xa, xb = max(x0, 0), min(x1, w)
+    if ya < yb and xa < xb:
+        out[ya - y0:yb - y0, xa - x0:xb - x0] = arr[ya:yb, xa:xb]
+    return out
+
+
+def hillshade(z, res, az=315.0, alt=38.0):
+    gy, gx = np.gradient(z, res)
+    sl = np.arctan(np.hypot(gx, gy))
+    asp = np.arctan2(-gx, gy)
+    a = math.radians(az)
+    l = math.radians(alt)
+    hs = np.sin(l) * np.cos(sl) + np.cos(l) * np.sin(sl) * np.cos(a - asp)
+    return np.clip(hs, 0, 1), np.degrees(sl), gx, gy
+
+
+def col(r, g, b):
+    return np.array([r, g, b], np.float32).reshape(1, 1, 3)
+
+
+C = dict(
+    grass_lush=col(88, 116, 52), grass_mid=col(132, 128, 72), steppe=col(156, 138, 88), desert=col(196, 166, 112),
+    tundra=col(122, 114, 86), forest=col(54, 86, 42), forest_dry=col(62, 74, 38), marsh=col(76, 92, 60),
+    marsh_pool=col(52, 70, 68), stone=col(142, 134, 120), rock=col(108, 98, 88), rock_hi=col(150, 138, 122),
+    rock_dry=col(138, 108, 84), snow=col(238, 242, 250), ash=col(50, 46, 44), tuff=col(84, 78, 72),
+    cinder=col(104, 60, 40), sand=col(218, 202, 154), lake_deep=col(24, 52, 72), lake_shallow=col(58, 98, 106),
+    river=col(56, 96, 108), sea_deep=col(10, 30, 54), sea_shallow=col(34, 92, 112),
+)
+SEA_DEEP_BGR = (54, 30, 10)
+
+
+def n3(a):
+    return a[..., None]
+
+
+def render_tile(tx, ty):
+    ox = tx * 128 - X0
+    oy = ty * 128 - Y0
+    hl = 16
+    z10 = window(FIN, oy - hl, oy + 128 + hl, ox - hl, ox + 128 + hl)
+    if z10.max() <= 0 and window(LC["landnear"], oy, oy + 128, ox, ox + 128).max() == 0:
+        return None
+    S = 320
+    X0w, Y0w = tx * 256 - 32, ty * 256 - 32
+
+    def up(a, interp=cv2.INTER_LINEAR):
+        return cv2.resize(window(a, oy - hl, oy + 128 + hl, ox - hl, ox + 128 + hl), (S, S), interpolation=interp)
+
+    e = np.maximum(cv2.resize(z10, (S, S), interpolation=cv2.INTER_CUBIC), 0)
+    land = smooth(cv2.resize((z10 > 0).astype(np.float32), (S, S), interpolation=cv2.INTER_LINEAR), 0.35, 0.65)
+    e *= (land > 0.02)
+    mount = smooth(e, 250.0, 1400.0)
+    hillw = up(LC["hills"]) / 255.0
+    rid = fbm(S, S, X0w, Y0w, 26.0, 4, 1, 31)
+    rough = fbm(S, S, X0w, Y0w, 7.0, 3, 0, 32) / HALF
+    e2 = e + mount * (rid - 0.43) * 38.0 + mount * rough * 3.0 + hillw * (rid - 0.43) * 6.0
+    res = MPX / 2.0
+    hs, slope, gx, gy = hillshade(e2, res)
+    shade = np.clip(1.0 + 1.55 * (hs - math.sin(math.radians(38.0))), 0.22, 1.4)
+    cav = e2 - cv2.GaussianBlur(e2, (0, 0), 5.0)
+    shade *= np.clip(1.0 + cav / 140.0, 0.72, 1.12)
+
+    lon, lat = lonlat_of(np.array([X0w + S / 2]) / 2, np.array([Y0w + S / 2]) / 2)
+    xs = (X0w + np.arange(S)) / 2.0
+    ys = (Y0w + np.arange(S)) / 2.0
+    lon_a, _ = lonlat_of(xs, np.full(S, ys[S // 2]))
+    _, lat_a = lonlat_of(np.full(S, xs[S // 2]), ys)
+    aridity = np.maximum(smooth(-lat_a[:, None], 4.6, 7.2) * np.ones((1, S)), smooth(lon_a[None, :], 4.2, 6.6) * np.ones((S, 1)))
+    broad = fbm(S, S, X0w, Y0w, 240.0, 3, 0, 41) / HALF
+    aridity = np.clip(aridity + 0.18 * broad, 0, 1) * (1.0 - 0.55 * smooth(e, 900.0, 2200.0))
+    aridity = np.maximum(aridity, 0.85 * smooth(up(LC["barren"]) / 255.0, 0.2, 0.7))
+
+    patch = np.clip(0.5 + 0.28 * fbm(S, S, X0w, Y0w, 90.0, 3, 0, 42) / HALF, 0, 1)
+    speck = fbm(S, S, X0w, Y0w, 3.2, 2, 0, 43) / HALF
+    mid = fbm(S, S, X0w, Y0w, 14.0, 3, 0, 44) / HALF
+
+    a2 = n3(np.clip(aridity * 2.0, 0, 1))
+    a3 = n3(np.clip(aridity * 2.0 - 1.0, 0, 1))
+    ground = lerp(lerp(C["grass_lush"], C["steppe"], a2), C["desert"], a3)
+    ground = lerp(ground, C["grass_mid"], n3(patch * 0.5 * (1.0 - aridity)))
+    ground = ground * n3(0.92 + 0.14 * patch)
+    tund = n3(smooth(e, 1500.0, 2500.0))
+    ground = lerp(ground, C["tundra"], tund)
+    ground = lerp(ground, C["grass_mid"] * 0.92, n3(hillw * 0.4))
+
+    rock_edge = 31.0 + 5.0 * mid
+    rockf = np.maximum(smooth(slope, rock_edge - 6.0, rock_edge + 7.0), smooth(e, 2300.0, 3300.0) * 0.55)
+    rock_c = lerp(C["rock"], C["rock_hi"], n3(np.clip(0.5 + 0.35 * mid, 0, 1)))
+    rock_c = lerp(rock_c, C["rock_dry"], n3(aridity * 0.8))
+    ground = lerp(ground, rock_c, n3(rockf))
+
+    def lcm(key):
+        return up(LC[key]) / 255.0
+
+    forest = lcm("forest") * (1.0 - lcm("clearing"))
+    tree = smooth(forest + 0.22 * fbm(S, S, X0w, Y0w, 18.0, 2, 0, 45) / HALF * 0.5, 0.3, 0.78)
+    tree *= 1.0 - smooth(e, 2300.0, 2900.0)
+    tree *= 1.0 - smooth(np.maximum(lcm("ash"), lcm("barren")), 0.3, 0.8)
+    tree *= 1.0 - smooth(slope, 38.0, 52.0)
+    crowns = np.clip(0.72 + 0.5 * (0.7 * speck + 0.5 * mid), 0.35, 1.5)
+    fcol = lerp(C["forest"], C["forest_dry"], n3(aridity * 0.9)) * n3(crowns)
+    ground = lerp(ground, fcol, n3(tree))
+
+    wet = smooth(lcm("wet") + 0.2 * mid, 0.5, 0.62)
+    pools = smooth(fbm(S, S, X0w, Y0w, 11.0, 3, 0, 46) / HALF, 0.15, 0.5)
+    marsh_c = lerp(C["marsh"], C["marsh_pool"], n3(pools)) * n3(0.9 + 0.12 * speck)
+    ground = lerp(ground, marsh_c, n3(wet))
+
+    stone = smooth(lcm("stone") + 0.2 * mid, 0.5, 0.62)
+    stone_c = C["stone"] * n3(0.82 + 0.28 * np.clip(0.5 + 0.5 * speck, 0, 1))
+    ground = lerp(ground, stone_c, n3(stone))
+
+    ashw = lcm("ash")
+    volc = smooth(ashw + 1.2 * mid * ashw * (1.0 - ashw), 0.4, 0.6)
+    flows = fbm(S, S, X0w, Y0w, 110.0, 3, 1, 49)
+    tuff = np.clip(0.5 + 0.22 * mid + 1.1 * (flows - 0.4), 0, 1)
+    ash = lerp(C["ash"], C["tuff"], n3(tuff))
+    cind = np.clip(0.55 + 0.6 * fbm(S, S, X0w, Y0w, 70.0, 3, 0, 47) / HALF, 0, 1) * lcm("cinder")
+    ash = lerp(ash, C["cinder"], n3(cind * 0.55)) * n3(0.8 + 0.3 * np.clip(0.5 + 0.5 * speck, 0, 1))
+    ground = lerp(ground, ash, n3(volc))
+    ground = lerp(ground, ground * np.array([0.88, 1.02, 0.96], np.float32).reshape(1, 1, 3), n3(np.clip(up(LC["stream"]) / 255.0 * 0.6, 0, 0.5)))
+
+    tex = 1.0 + 0.09 * speck * (0.6 + 0.8 * rockf)
+    ground = ground * n3(tex)
+    color = ground * n3(shade)
+
+    sline = 3400.0 + 380.0 * (fbm(S, S, X0w, Y0w, 160.0, 3, 0, 48) / HALF) - 220.0 * np.clip(gy / (np.hypot(gx, gy) + 1e-6), -1, 1)
+    snow = smooth(e - sline, -120.0, 260.0) * (1.0 - smooth(slope, 40.0, 60.0) * 0.85)
+    snow *= (1.0 - volc * 0.8)
+    snow_c = C["snow"] * n3(np.clip(0.42 + 0.7 * shade, 0.3, 1.08)) * n3(1.0 + 0.03 * speck)
+    color = lerp(color, snow_c, n3(snow))
+
+    beach = (1.0 - smooth(e, 2.0, 9.0)) * smooth(land, 0.5, 1.0) * (1.0 - smooth(cv2.GaussianBlur(land, (0, 0), 4.0), 0.9, 0.99))
+    color = lerp(color, C["sand"] * n3(shade), n3(beach * 0.7 * (1.0 - tree)))
+
+    lake = smooth(cv2.GaussianBlur(up(LC["lake"]).astype(np.float32) / 255.0, (0, 0), 0.8), 0.4, 0.6)
+    lake_in = cv2.GaussianBlur(lake, (0, 0), 5.0)
+    lake_c = lerp(C["lake_shallow"], C["lake_deep"], n3(smooth(lake_in, 0.3, 0.95)))
+    lake_c = lake_c * n3(1.0 + 0.05 * mid)
+    color = lerp(color, lake_c, n3(lake))
+    riv = smooth(up(LC["river"]) / 255.0, 0.28, 0.5)
+    color = lerp(color, C["river"] * n3(1.0 + 0.05 * mid), n3(riv * (1.0 - lake)))
+
+    sb = up(LC["landblur"]) / 255.0
+    sb = cv2.GaussianBlur(sb, (0, 0), 2.0)
+    depth = np.clip(1.0 - sb * 1.7, 0, 1)
+    sea = lerp(C["sea_shallow"], C["sea_deep"], n3(depth ** 0.7))
+    waves = fbm(S, S, X0w, Y0w, 16.0, 2, 0, 49) / HALF
+    sea = sea * n3(1.0 + 0.035 * waves)
+    color = lerp(sea, color, n3(land))
+
+    img = np.clip(color, 0, 255).astype(np.uint8)[32:288, 32:288, ::-1]
+    ok, buf = cv2.imencode(".webp", np.ascontiguousarray(img), [cv2.IMWRITE_WEBP_QUALITY, CFG["quality"]])
+    return buf.tobytes()
+
+
+def tile_job(job):
+    tx, ty = job
+    data = render_tile(tx, ty)
+    if data is None:
+        return 0
+    path = os.path.join(TILES, "imagery", str(IMG_Z), str(tx), "%d.webp" % ty)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "wb") as f:
+        f.write(data)
+    return len(data)
+
+
+def pyramid_job(job):
+    z, x, y, quality = job
+    base = os.path.join(TILES, "imagery", str(z + 1))
+    canvas = np.empty((512, 512, 3), np.uint8)
+    canvas[:] = SEA_DEEP_BGR
+    any_child = False
+    for dy in range(2):
+        for dx in range(2):
+            p = os.path.join(base, str(2 * x + dx), "%d.webp" % (2 * y + dy))
+            if os.path.exists(p):
+                img = cv2.imread(p, cv2.IMREAD_COLOR)
+                canvas[dy * 256:(dy + 1) * 256, dx * 256:(dx + 1) * 256] = img
+                any_child = True
+    if not any_child:
+        return 0
+    small = cv2.resize(canvas, (256, 256), interpolation=cv2.INTER_AREA)
+    ok, buf = cv2.imencode(".webp", small, [cv2.IMWRITE_WEBP_QUALITY, quality])
+    path = os.path.join(TILES, "imagery", str(z), str(x), "%d.webp" % y)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "wb") as f:
+        f.write(buf.tobytes())
+    return len(buf)
+
+
+def only_tiles(args_tiles):
+    if not args_tiles:
+        return None
+    out = []
+    for t in args_tiles:
+        x, y = t.split(",")
+        out.append((int(x), int(y)))
+    return out
+
+
+def stage_imagery(workers, quality, subset):
+    global FIN, LC, BASE, CFG
+    CFG = {"quality": quality}
+    FIN = np.load(os.path.join(WORK, "elevation_z10.npy"), mmap_mode="r")
+    BASE = load_base()
+    LC = build_landcover(np.asarray(FIN))
+    BASE = None
+    jobs = []
+    for ty in range(2 * Y0T, 2 * (Y0T + NTY)):
+        for tx in range(2 * X0T, 2 * (X0T + NTX)):
+            jobs.append((tx, ty))
+    if subset:
+        jobs = subset
+    log("imagery z%d candidates %d" % (IMG_Z, len(jobs)))
+    sizes = {}
+    with Pool(workers) as pool:
+        res = pool.map(tile_job, jobs, chunksize=8)
+        made = [r for r in res if r]
+        sizes[IMG_Z] = (len(made), sum(made))
+        log("imagery z%d: %d tiles, %.1f MB" % (IMG_Z, len(made), sum(made) / 1e6))
+        if subset:
+            return sizes
+        coords = {(tx, ty) for (tx, ty), r in zip(jobs, res) if r}
+        for z in range(IMG_Z - 1, IMG_ZMIN - 1, -1):
+            coords = {(x // 2, y // 2) for x, y in coords}
+            res = pool.map(pyramid_job, [(z, x, y, quality) for x, y in sorted(coords)], chunksize=8)
+            made = [r for r in res if r]
+            sizes[z] = (len(made), sum(made))
+            log("imagery z%d: %d tiles, %.1f MB" % (z, len(made), sum(made) / 1e6))
+    return sizes
+
+
+def write_meta(args):
+    lon0, lat1 = lonlat_of(X0, Y0)
+    lon1, lat0 = lonlat_of(X0 + NX, Y0 + NY)
+    meta = {
+        "bounds": [round(float(lon0), 4), round(float(lat0), 4), round(float(lon1), 4), round(float(lat1), 4)],
+        "terrain": {"minzoom": DEM_ZMIN, "maxzoom": Z, "encoding": "terrarium", "tileSize": TS},
+        "imagery": {"minzoom": IMG_ZMIN, "maxzoom": IMG_Z, "tileSize": TS, "format": "webp"},
+        "seaColor": "#0a1e36",
+    }
+    os.makedirs(TILES, exist_ok=True)
+    with open(os.path.join(TILES, "earth.json"), "w") as f:
+        json.dump(meta, f)
+
+
+def main():
+    global LIB
+    ap = argparse.ArgumentParser(description="Earth mode terrain and imagery tiles")
+    ap.add_argument("stages", nargs="*", default=["erode", "elevation", "dem", "imagery"],
+                    choices=["erode", "elevation", "dem", "imagery"])
+    ap.add_argument("--reerode", action="store_true")
+    ap.add_argument("--quant", type=float, default=1.0)
+    ap.add_argument("--quality", type=int, default=72)
+    ap.add_argument("--workers", type=int, default=os.cpu_count() or 4)
+    ap.add_argument("--tiles", nargs="*", help="z11 tiles as x,y to render only (imagery stage)")
+    args = ap.parse_args()
+    os.makedirs(WORK, exist_ok=True)
+    set_extent()
+    LIB = load_kernel()
+    log("extent tiles x%d..%d y%d..%d" % (X0T, X0T + NTX - 1, Y0T, Y0T + NTY - 1))
+    if "erode" in args.stages:
+        load_base()
+        stage_erode(args.reerode)
+    if "elevation" in args.stages:
+        stage_elevation()
+    if "dem" in args.stages:
+        stage_dem(args.quant, args.workers)
+    if "imagery" in args.stages:
+        stage_imagery(args.workers, args.quality, only_tiles(args.tiles))
+    write_meta(args)
+
+
+if __name__ == "__main__":
+    main()
