@@ -267,6 +267,35 @@
    "position_note": "Taken from the pool drawn on the Shire map in the base data."
   },
   {
+   "id": "eriador-michel-delving",
+   "name": "Michel Delving",
+   "alt_names": [],
+   "kind": "town",
+   "rank": 6,
+   "coords": [
+    -4.67558,
+    0.26712
+   ],
+   "positioning": "canon-map",
+   "summary": "The chief township of the Shire, on the White Downs, seat of the Mayor of the Shire, with the Mathom-house and the Lockholes.",
+   "details": "The Mayor of Michel Delving is also Mayor of the Shire, Postmaster and First Shirriff. The Mathom-house held Bilbo's mithril-coat. In T.A. 3019 the ruffians made the old storage-tunnels, the Lockholes, into prisons.",
+   "quote": "the chief township of the Shire, Michel Delving on the White Downs",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue 1 Concerning Hobbits"
+    },
+    {
+     "work": "FR",
+     "ref": "Prologue 2 Of the Ordering of the Shire"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
    "id": "eriador-mathom-house",
    "name": "Mathom-house",
    "kind": "hall",

@@ -623,11 +623,11 @@
       "kind": "rock",
       "rank": 8,
       "coords": [
-        2.13772,
-        -3.01889
+        2.13376,
+        -3.02076
       ],
       "positioning": "inferred",
-      "position_note": "RK VI.3: where Sauron's Road bends round the foot of the Mountain, it is cut deep through a crag of old weathered stone, where Gollum attacks. Placed on the base road line at its third vertex, east of the Sammath Naur; the exact bend is a judgment.",
+      "position_note": "RK VI.3: the road climbs eastward, bends back on itself at a sharp angle and goes west; 'There at the bend it was cut deep through a crag', where Gollum drops on Sam. The crag is the bend, so it shares the point of rk6-md-mountain-road-bend. The earlier note put it on a base-road vertex, but the nearest base road line is 2.2 mi away, so that claim was wrong. The bend's position along the Mountain is a judgment.",
       "summary": "The weathered crag of old lava through which Sauron's Road is cut, where Gollum fell upon Frodo and Sam.",
       "quote": "There at the bend it was cut deep through a crag of old weathered stone once long ago vomited from the Mountain's furnaces.",
       "sources": [
@@ -1110,7 +1110,7 @@
           "name": "Great grey cliff of the Emyn Muil",
           "kind": "cliff",
           "positioning": "inferred",
-          "note": "TT IV.1: the hobbits stand on the brink of a tall cliff cut sheer down as if by a knife stroke, at the east face of the Emyn Muil. Drawn north-south through the placed undercut, 4 mi each way; the line is a judgment.",
+          "note": "TT IV.1: the hobbits stand on the brink of a tall cliff cut sheer down as if by a knife stroke, at the east face of the Emyn Muil. Drawn north-south through the placed undercut at tt4-cliff-undercut, 4 mi each way, and so extending the tt4-emyn-muil-cliff-face line; the extent is a judgment.",
           "sources": [
             {
               "work": "TT",
@@ -1123,16 +1123,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.12018,
-              -2.03495
+              1.04018,
+              -1.83491
             ],
             [
-              1.12018,
-              -2.07
+              1.04018,
+              -1.87
             ],
             [
-              1.12018,
-              -2.10505
+              1.04018,
+              -1.90509
             ]
           ]
         }

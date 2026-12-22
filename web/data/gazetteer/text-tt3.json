@@ -744,11 +744,11 @@
    "kind": "well",
    "rank": 8,
    "coords": [
-    -0.92521,
-    -2.47047
+    -0.92535,
+    -2.46948
    ],
    "positioning": "inferred",
-   "position_note": "Text: a guard went to the well at the foot of the terrace and drew water in his helm to wash the stones Wormtongue had spat on. Placed at the foot of the terrace below the stair.",
+   "position_note": "Text: a guard went to the well at the foot of the terrace and drew water in his helm to wash the stones Wormtongue had spat on. Placed at the foot of the terrace north of the hall, across the stair foot from the basin.",
    "summary": "The well at the foot of Meduseld's terrace, from which a guard drew water to cleanse the stones.",
    "quote": "went to the well at the foot of the terrace",
    "sources": [
@@ -766,7 +766,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.4699
+    -2.46979
    ],
    "positioning": "inferred",
    "position_note": "Text: on either side of the topmost step were stone-hewn seats, where guards sat with drawn swords on their knees.",
@@ -787,7 +787,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46933
+    -2.47
    ],
    "positioning": "inferred",
    "position_note": "Text: great barred doors with golden posts, opened by guards swinging them inwards; the hall's far end faces north to them. Placed on the hall's north side at the head of the stair.",
@@ -808,7 +808,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46928
+    -2.46995
    ],
    "positioning": "inferred",
    "position_note": "Text: weapons, even a staff, had to be left at the threshold with the doorwardens; Aragorn set Andúril upright against the wall, Legolas's weapons were laid by the wall. Placed at the doors.",
@@ -829,7 +829,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46959
+    -2.47026
    ],
    "positioning": "inferred",
    "position_note": "Text: mighty carved pillars upheld the lofty roof, gleaming with gold and half-seen colours. Position stated only as within the hall.",
@@ -850,7 +850,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46959
+    -2.47026
    ],
    "positioning": "inferred",
    "position_note": "Text: a clear wood-fire burned upon the long hearth in the midst of the hall; the smoke went out through a louver in the roof above.",
@@ -871,7 +871,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46959
+    -2.47026
    ],
    "positioning": "inferred",
    "position_note": "Text: through the louver in the roof, above the thin wisps of smoke, the sky showed pale and blue. Placed above the hearth.",
@@ -892,7 +892,7 @@
    "rank": 8,
    "coords": [
     -0.92508,
-    -2.46959
+    -2.47026
    ],
    "positioning": "inferred",
    "position_note": "Text: sunbeams fell in glimmering shafts from the eastern windows, high under the deep eaves; these windows darkened when Gandalf raised his staff. Placed on the hall's east wall.",
@@ -913,7 +913,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.4695
+    -2.47017
    ],
    "positioning": "inferred",
    "position_note": "Text: the floor was paved with stones of many hues, with branching runes and strange devices intertwined. Placed within the hall.",
@@ -934,7 +934,7 @@
    "rank": 8,
    "coords": [
     -0.92534,
-    -2.46959
+    -2.47026
    ],
    "positioning": "inferred",
    "position_note": "Text: many woven cloths hung on the walls, with figures of ancient legend; one showed a young man on a white horse blowing a great horn (Eorl). Placed on the west wall as the sun fell from the east.",
@@ -955,7 +955,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46981
+    -2.47048
    ],
    "positioning": "inferred",
    "position_note": "Text: at the far end of the house, beyond the hearth and facing north towards the doors, a dais with three steps and a great gilded chair.",
@@ -976,7 +976,7 @@
    "rank": 8,
    "coords": [
     -0.92521,
-    -2.46924
+    -2.46991
    ],
    "positioning": "inferred",
    "position_note": "Text: from the porch upon the top of the high terrace they saw beyond the stream Rohan's green fields fading to distant grey, the storm rolling south, and later looked east. The stream is the Snowbourn, north of the hill.",
@@ -997,7 +997,7 @@
    "rank": 8,
    "coords": [
     -0.92512,
-    -2.46924
+    -2.46991
    ],
    "positioning": "inferred",
    "position_note": "Text: Gandalf led Théoden to a stone seat and sat himself before him on the topmost stair; Théoden later sat on a seat before his doors to arm Éomund. Placed on the terrace by the doors.",
@@ -1505,11 +1505,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.7431,
-    -2.09172
+    -1.7435,
+    -2.0913
    ],
    "positioning": "inferred",
-   "position_note": "Text: the stream flowed in a gully through the midst of the wide green gore. Placed on the line of the stream between the Rock and the Dike.",
+   "position_note": "Text: the stream flowed in a gully through the midst of the wide green gore. Placed on the stream line between the Rock and the Dike.",
    "summary": "The stream ran in a gully through the middle of the gore from the Hornrock to the Dike.",
    "quote": "flowed then in a gully through the midst of a wide green gore",
    "sources": [
@@ -4523,7 +4523,7 @@
      "name": "Stream in a stone channel beside the street",
      "kind": "stream",
      "positioning": "inferred",
-     "note": "Text: beside the way a stream of clear water ran in a stone channel, fed by the spill from the basin at the horse's head, and it fed the falling stream. Drawn along the existing street.",
+     "note": "Text: beside the way a stream of clear water ran in a stone channel, fed by the spill from the basin at the horse’s head. Drawn from the basin down the east side of the street to the gate.",
      "sources": [
       {
        "work": "TT",
@@ -4535,12 +4535,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.92521,
-       -2.47039
+       -0.92505,
+       -2.46948
       ],
       [
-       -0.92451,
-       -2.47029
+       -0.9248,
+       -2.46982
+      ],
+      [
+       -0.9244,
+       -2.47018
       ],
       [
        -0.92389,
@@ -4572,12 +4576,12 @@
        -2.47055
       ],
       [
-       -0.9246,
-       -2.47029
+       -0.92468,
+       -2.47012
       ],
       [
-       -0.92521,
-       -2.47047
+       -0.925,
+       -2.4697
       ]
      ]
     }
@@ -4622,7 +4626,7 @@
      "name": "Broad stone stair up the green terrace",
      "kind": "stair",
      "positioning": "inferred",
-     "note": "Text: up the green terrace went a stair of stone, high and broad, and from its head the paved terrace led to the doors. The hall's doors face north (the dais is at the far end 'facing north towards the doors'), so the stair is drawn on the hall's north side.",
+     "note": "Text: up the green terrace went a stair of stone, high and broad, and from its head the paved terrace led to the doors. The hall doors face north (the dais is at the far end “facing north towards the doors”), so the stair climbs southward from its foot at the basin to the paved terrace north of the doors.",
      "sources": [
       {
        "work": "TT",
@@ -4636,11 +4640,11 @@
      "coordinates": [
       [
        -0.92521,
-       -2.4703
+       -2.46944
       ],
       [
        -0.92521,
-       -2.46986
+       -2.4698
       ]
      ]
     }
@@ -4667,23 +4671,23 @@
       [
        [
         -0.92508,
-        -2.46933
+        -2.47
        ],
        [
         -0.92534,
-        -2.46933
+        -2.47
        ],
        [
         -0.92534,
-        -2.46985
+        -2.47052
        ],
        [
         -0.92508,
-        -2.46985
+        -2.47052
        ],
        [
         -0.92508,
-        -2.46933
+        -2.47
        ]
       ]
      ]
@@ -5108,7 +5112,7 @@
      "name": "Causeway over the Deeping-stream",
      "kind": "causeway",
      "positioning": "inferred",
-     "note": "Text: the causeway crossed the stream before the ramp; the hosts mustered beyond the stream. Stream lies south-east of the Rock in the existing data; short span drawn across it.",
+     "note": "Text: the causeway crossed the stream before the ramp, and the host gathered beyond the stream. Short span drawn across the redrawn stream line just east of the Rock; its length is a guess.",
      "sources": [
       {
        "work": "TT",
@@ -5120,12 +5124,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.74261,
-       -2.09118
+       -1.7436,
+       -2.09122
       ],
       [
-       -1.74305,
-       -2.09118
+       -1.7436,
+       -2.09144
       ]
      ]
     }
@@ -5297,52 +5301,6 @@
    {
     "type": "Feature",
     "properties": {
-     "id": "tt3-hornrock-stream-bend",
-     "name": "Stream winding about the feet of the Hornrock",
-     "kind": "stream",
-     "positioning": "inferred",
-     "note": "Text: from the culvert the stream about the feet of the Hornrock wound, and flowed then in a gully through the middle of the green gore. Path drawn a short bend round the south and east of the Rock; the existing stream line runs straight north-east.",
-     "sources": [
-      {
-       "work": "TT",
-       "ref": "III.7 Helm's Deep"
-      }
-     ],
-     "place_id": "rohan-deeping-stream"
-    },
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -1.74468,
-       -2.09172
-      ],
-      [
-       -1.74433,
-       -2.09159
-      ],
-      [
-       -1.74432,
-       -2.09118
-      ],
-      [
-       -1.74379,
-       -2.09092
-      ],
-      [
-       -1.74336,
-       -2.09092
-      ],
-      [
-       -1.74205,
-       -2.09181
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
      "id": "tt3-helms-gore",
      "name": "Wide green gore below Helm's Gate",
      "kind": "land",
@@ -5390,7 +5348,7 @@
      "name": "Road from the Hornburg to the Dike breach",
      "kind": "road",
      "positioning": "inferred",
-     "note": "Text: the road ran down from the Hornburg beside the stream to the breach in the Dike. Drawn from the great gate across the causeway to the breach.",
+     "note": "Text: the road ran down from the Hornburg beside the stream to the breach in the Dike. Drawn from the great gate over the causeway to the breach; which bank it keeps is not stated.",
      "sources": [
       {
        "work": "TT",
@@ -5406,12 +5364,16 @@
        -2.09092
       ],
       [
-       -1.74305,
-       -2.09118
+       -1.7436,
+       -2.09122
       ],
       [
-       -1.74315,
-       -2.09121
+       -1.7436,
+       -2.09144
+      ],
+      [
+       -1.74312,
+       -2.09132
       ]
      ]
     }

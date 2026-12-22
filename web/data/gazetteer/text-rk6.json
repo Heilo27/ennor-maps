@@ -1652,7 +1652,7 @@
    "rank": 7,
    "coords": [
     -0.92521,
-    -2.46968
+    -2.47035
    ],
    "positioning": "inferred",
    "summary": "The highest feast the Golden Hall had known since the days of its building: the funeral feast of Théoden, where Éowyn bore the cup to Éomer, the loremaster named the Lords of the Mark, Éomer was hailed King of the Mark, and Faramir and Éowyn were betrothed before all the guests.",
@@ -2838,7 +2838,7 @@
    ],
    "positioning": "inferred",
    "summary": "Old storage-tunnels turned into prisons for those who stood up to the ruffians; Will Whitfoot, Lobelia and Fredegar Bolger were held there.",
-   "position_note": "Text: the old storage-tunnels at Michel Delving made into prisons. No site is given in the text; placed beside the existing Michel Delving.",
+   "position_note": "Text: the old storage-tunnels at Michel Delving made into prisons. No site within the town is given; placed beside the Michel Delving entry (eriador-michel-delving), about 0.1 mi west of it.",
    "quote": "the old storage-tunnels at Michel Delving that they’ve made into prisons",
    "sources": [
     {
@@ -3246,7 +3246,7 @@
    "quote": "it had silver bark and long leaves and burst into golden flowers in April",
    "events": [
     {
-     "date": "SR 1420 Apr",
+     "date": "SR 1420 Apr 6",
      "text": "The mallorn in the Party Field first bursts into golden flowers."
     }
    ],

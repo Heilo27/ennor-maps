@@ -37,8 +37,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        0.51371,
-        -1.64876
+        0.53362,
+        -2.0856
       ],
       "positioning": "inferred",
       "summary": "The steep escarpment on the eastern border of Rohan, where the Emyn Muil ends in a sheer cliff above a rugged shelf; the Hunters followed its top northward to a stream-cut cleft with a path like a steep stair down to the plain.",
@@ -48,7 +48,7 @@
           "ref": "III.2 The Riders of Rohan"
         }
       ],
-      "position_note": "Offset 3 mi west of the cliff point: the Wall is the escarpment below the Emyn Muil; no length or height is stated here."
+      "position_note": "Text: below the crest 'twenty fathoms or more' lay a wide and rugged shelf that ended in the brink of a sheer cliff, 'the East Wall of Rohan. So ended the Emyn Muil' (TT III.2). The Wall is that cliff, so the point sits on the tt3-east-wall-cliff line, at the midpoint of its drawn length between the crest and the cleft. The text gives no length for the Wall; the earlier point 28 mi north had no textual basis."
     },
     {
       "id": "rohan-wold",
@@ -884,7 +884,7 @@
       "rank": 5,
       "coords": [
         -0.92521,
-        -2.46959
+        -2.47026
       ],
       "positioning": "inferred",
       "summary": "The great golden-thatched hall of the Kings of the Mark, reached by a broad stair.",
@@ -894,7 +894,7 @@
           "ref": "III.6 The King of the Golden Hall"
         }
       ],
-      "position_note": "On the summit of the hill above the town; the text gives no distance."
+      "position_note": "On the summit of the hill above the town; the text gives no distance. The hall and its porch were moved 0.07 mi south of their earlier spots so that the terrace, stair and basin the text puts before the doors fall inside the wall and the thorn fence."
     },
     {
       "id": "rohan-edoras-terrace",
@@ -904,7 +904,7 @@
       "rank": 7,
       "coords": [
         -0.92521,
-        -2.46986
+        -2.46962
       ],
       "positioning": "inferred",
       "summary": "The green terrace on the crown of the hill, below the high platform; a stair of stone climbs it to the paved terrace before the doors of Meduseld.",
@@ -914,7 +914,7 @@
           "ref": "III.6 The King of the Golden Hall"
         }
       ],
-      "position_note": "At the crown of the hill below the hall: “a high platform above a green terrace”, with the stair’s head leading to a paved terrace before the doors (TT III.6 The King of the Golden Hall)."
+      "position_note": "“a high platform above a green terrace”, with the stair’s head leading to a paved terrace before the doors (TT III.6 The King of the Golden Hall). The hall doors face north (the dais is “facing north towards the doors”), so the terrace and stair lie north of the hall and the street climbs to the stair’s foot."
     },
     {
       "id": "rohan-edoras-basin",
@@ -923,8 +923,8 @@
       "kind": "well",
       "rank": 8,
       "coords": [
-        -0.92512,
-        -2.46981
+        -0.92505,
+        -2.46948
       ],
       "positioning": "inferred",
       "summary": "A carved stone horse's head pouring clear water into a basin.",
@@ -934,7 +934,7 @@
           "ref": "III.6 The King of the Golden Hall"
         }
       ],
-      "position_note": "At the foot of the green terrace below the high platform; the text says a spring gushed from a stone carved as a horse's head into a wide basin."
+      "position_note": "At the foot of the green terrace below the high platform, north of the hall and beside the street end; the text says a spring gushed from a stone carved as a horse’s head into a wide basin."
     },
     {
       "id": "rohan-edoras-gate",
@@ -1825,7 +1825,7 @@
           "name": "Gate tunnel",
           "kind": "tunnel",
           "positioning": "inferred",
-          "note": "The long tunnel hewn through the black rock of the southern wall, closed at either end by iron doors; length not stated.",
+          "note": "The long tunnel hewn through the black rock of the southern wall, closed at either end by iron doors, with the guard-room chamber on its west side. The text says 'long' and gives no length; the drawn 0.06 mi is the assumed thickness of the wall and is not a text figure.",
           "sources": [
             {
               "work": "TT",
@@ -2211,7 +2211,7 @@
           "name": "Deeping Stream",
           "kind": "stream",
           "positioning": "inferred",
-          "note": "Along the coomb floor.",
+          "note": "Text: through the culvert, about the feet of the Hornrock, in a gully through the middle of the gore, out at the breach in the Dike (Dike point on the line), then down the Deeping-coomb.",
           "sources": [
             {
               "work": "TT",
@@ -2224,8 +2224,24 @@
           "type": "LineString",
           "coordinates": [
             [
-              -1.74396,
-              -2.09138
+              -1.74468,
+              -2.09172
+            ],
+            [
+              -1.7444,
+              -2.09152
+            ],
+            [
+              -1.7439,
+              -2.0914
+            ],
+            [
+              -1.7435,
+              -2.0913
+            ],
+            [
+              -1.74315,
+              -2.09121
             ],
             [
               -1.72784,
@@ -2478,8 +2494,12 @@
               -2.47012
             ],
             [
+              -0.925,
+              -2.4697
+            ],
+            [
               -0.92521,
-              -2.46968
+              -2.46944
             ]
           ]
         }
