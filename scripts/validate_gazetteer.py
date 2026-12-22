@@ -16,7 +16,7 @@ PLACE_KINDS = {"city", "town", "village", "hamlet", "house", "inn", "farm", "mil
                "battlefield", "landmark", "region", "stone", "tree", "harbour", "hall", "well"}
 FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dike", "building", "river", "stream",
                  "bridge", "ford", "field", "wood", "marsh", "lake", "pool", "cliff", "cave", "ruin", "area", "garden",
-                 "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower"}
+                 "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower", "land"}
 POSITIONING = {"canon-map", "text-derived", "inferred"}
 ROUTE_KEYS = {"id", "name", "travellers", "color", "summary", "sources", "legs"}
 

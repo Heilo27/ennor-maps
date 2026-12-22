@@ -180,7 +180,7 @@
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "position_note": "Placed down the Hill from Bag End, south-south-west of it. The text puts the Old Grange on the west side of the Hill road, seen looking up the Hill after crossing the bridge; the exact spot is a guess.",
+   "position_note": "Text: 'The Old Grange on the west side had been knocked down' (RK VI.8), seen looking up the Hill after crossing the bridge. Checked: it lies 0.05 mi west of the Hill lane feature, about 0.7 mi up the Hill from the Water, so it stays.",
    "details": "Seen from the bridge, the Old Grange on the west side had been knocked down, and its place was taken by rows of tarred sheds; all the chestnuts were gone."
   },
   {
@@ -323,10 +323,10 @@
    "kind": "stone",
    "rank": 7,
    "coords": [
-    -4.23905,
+    -4.2627,
     0.38281
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The boundary stone of the Shire's Farthings, as near the centre of the Shire as no matter.",
    "sources": [
     {
@@ -338,8 +338,9 @@
      "ref": "VI.9 The Grey Havens"
     }
    ],
-   "position_note": "Placed on the East Road between Waymeet and Frogmorton, where the Stone is drawn on the Shire map. The text has the travellers do nearly fourteen miles from Frogmorton to the Stone, and Frogmorton is about eighteen miles from Bywater, which puts the Stone about 4 miles from Bywater; the coordinate is further.",
-   "details": "Sam cast the last of Galadriel's dust into the air here with his blessing."
+   "position_note": "Text: the travellers did 'nearly fourteen miles' from Frogmorton to the Three-Farthing Stone (RK VI.8), which is about four from Bywater. Placed per the scale survey (Move 3): 14 mi west of Frogmorton, near the East Road.",
+   "details": "Sam cast the last of Galadriel's dust into the air here with his blessing.",
+   "quote": "At the Three-Farthing Stone they gave it up."
   },
   {
    "id": "eriador-brandywine-bridge",
@@ -497,8 +498,8 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -4.25583,
-    0.2503
+    -4.18943,
+    0.29664
    ],
    "positioning": "inferred",
    "summary": "A lane in Woody End where Frodo, Sam and Pippin met Gildor Inglorion's company of Elves, who then led them some miles to a woodland hall.",
@@ -508,7 +509,7 @@
      "ref": "I.3 Three is Company"
     }
    ],
-   "position_note": "Placed in Woody End, where the text has the hobbits meet the Elves in a lane. The Elves then took them some miles to woods on the hills above Woodhall; Woodhall is not in this file.",
+   "position_note": "Text: 'For tonight we go to the woods on the hills above Woodhall. It is some miles' (FR I.3); the next day Frodo reckons 'eighteen miles to go in a straight line' to the Ferry (FR I.4). The hall stands about 17.6 mi west of the Ferry, so the lane in Woody End is placed 3 mi further west; 'some miles' gives no number.",
    "details": "The Elves took them to a hall roofed with boughs on the hills above Woodhall, where they ate, drank and slept by a wood-fire between tree-trunk pillars, and heard a song to Elbereth. Gildor said they were tarrying a while before they returned over the Great Sea, and warned Frodo that the Black Riders are servants of the Enemy."
   },
   {
@@ -517,10 +518,10 @@
    "kind": "farm",
    "rank": 6,
    "coords": [
-    -4.07658,
-    0.24888
+    -4.05352,
+    0.26265
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Farmer Maggot's farm, where the hobbits were given mushrooms and then driven in a waggon towards the Ferry.",
    "sources": [
     {
@@ -535,8 +536,9 @@
    "alt_names": [
     "Bamfurlong"
    ],
-   "position_note": "Placed in the Marish near the Brandywine. The text puts Maggot's farm in the Marish, on the Causeway road; Maggot's lane meets the Causeway after a mile or two, and he drove the hobbits five miles or more to the Ferry lane.",
-   "details": "As a boy Frodo had been afraid of the farm because of Maggot's dogs. Maggot told them a rider in black had asked for Baggins, and drove them five miles or more to the entrance of the Ferry lane."
+   "position_note": "Text: 'It was five miles or more from Maggot's lane to the Ferry' (FR I.4), after a mile or two of lane to the Causeway. Placed in the Marish about 6 mi from the Ferry on the old bearing (SW), a straight-line figure under the 6-7 mi by road.",
+   "details": "As a boy Frodo had been afraid of the farm because of Maggot's dogs. Maggot told them a rider in black had asked for Baggins, and drove them five miles or more to the entrance of the Ferry lane.",
+   "quote": "It was five miles or more from Maggot’s lane to the Ferry."
   },
   {
    "id": "eriador-bucklebury-ferry",
@@ -592,10 +594,10 @@
    "kind": "house",
    "rank": 7,
    "coords": [
-    -3.98057,
-    0.28405
+    -3.98495,
+    0.30974
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The small house in Buckland that Frodo bought, with Merry's help, as the cover for his leaving the Shire.",
    "sources": [
     {
@@ -607,8 +609,9 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed east of Bucklebury toward the Hay. Merry rode ten miles north to Brandywine Bridge from here, and the lane runs two miles from Bucklebury.",
-   "details": "Merry and Fatty Bolger moved the last cart-load in. The house lies about half a mile from the junction of its lane with the main Buckland road, two miles along the lane from Bucklebury, in an out-of-the-way corner."
+   "position_note": "Text: Merry says 'They can go ten miles north to Brandywine Bridge' (FR I.5). The house lies half a mile north along the Buckland road from Bucklebury's outskirts, then a couple of miles up a lane to the right (FR I.5). Placed 2 mi at bearing 30 from that junction; 10.2 mi from the Bridge. Bucklebury itself is the base point, 12.6 mi from the Bridge.",
+   "details": "Merry and Fatty Bolger moved the last cart-load in. The house lies about half a mile from the junction of its lane with the main Buckland road, two miles along the lane from Bucklebury, in an out-of-the-way corner.",
+   "quote": "They can go ten miles north to Brandywine Bridge"
   },
   {
    "id": "eriador-hay-gate",
@@ -616,11 +619,11 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.96217,
-    0.29106
+    -3.94685,
+    0.39085
    ],
-   "positioning": "inferred",
-   "summary": "A gate in the High Hay of Buckland, named once in the Scouring when Merry asks Hob Hayward about his post there.",
+   "positioning": "text-derived",
+   "summary": "The gate where the High Hay runs down to the Brandywine at the Bridge end, guarding Buckland's north entrance; Hob Hayward once served there.",
    "sources": [
     {
      "work": "FR",
@@ -635,8 +638,9 @@
      "ref": "App F"
     }
    ],
-   "position_note": "Placed in the middle of the High Hay on Buckland's east side. The text puts the North-gate at the Hay's northern end, by the Bridge, about ten miles from Crickhollow; this position is a midpoint, not that spot.",
-   "details": "The index of the book lists Buckland Gate, Hay Gate and North-gate under one head. The North-gate stands where the Hedge runs down to the riverbank just this side of the Brandywine Bridge."
+   "position_note": "Text: 'the North-gate, where the Hedge runs down to the riverbank, just this side of the Bridge' (FR I.5); the index equates North-gate with Hay Gate. Placed 0.15 mi east of Brandywine Bridge, on the Buckland side.",
+   "details": "The index of the book lists Buckland Gate, Hay Gate and North-gate under one head. In the Scouring Merry reminds Hob Hayward that he used to be on the Hay Gate.",
+   "quote": "where the Hedge runs down to the riverbank, just this side of the Bridge"
   },
   {
    "id": "eriador-bonfire-glade",
@@ -688,8 +692,8 @@
    "kind": "house",
    "rank": 6,
    "coords": [
-    -3.99745,
-    0.16138
+    -3.82148,
+    0.23713
    ],
    "positioning": "inferred",
    "summary": "The house of Tom Bombadil and Goldberry on a hill-slope beyond the Forest's eaves, where the hobbits rested for two nights.",
@@ -707,8 +711,9 @@
      "ref": "App B"
     }
    ],
-   "position_note": "Placed on the upper Withywindle. The text puts the house upstream, east of the Willow, at the Forest's eaves where the river is small and swift; the coordinate lies west and south of the Willow, which is a conflict.",
-   "details": "After the Willow the hobbits followed the Withywindle to the Forest's eaves, where the stream is small and swift and leaps down from the hills; the house stands beyond them, and a stream runs down the hill on the left. The hobbits stayed on the nights of 26 and 27 September."
+   "position_note": "Text: 'The river, now small and swift, was leaping merrily down to meet them' where the hobbits left the Forest (FR I.7). Placed upstream (east) of Old Man Willow at the base Withywindle's passage out of the Old Forest, on the slope just north of the river; no distance is stated.",
+   "details": "After the Willow the hobbits followed the Withywindle to the Forest's eaves, where the stream is small and swift and leaps down from the hills; the house stands beyond them, and a stream runs down the hill on the left. The hobbits stayed on the nights of 26 and 27 September.",
+   "quote": "The river, now small and swift, was leaping merrily down to meet them"
   },
   {
    "id": "eriador-standing-stones",
@@ -776,8 +781,8 @@
    "kind": "inn",
    "rank": 6,
    "coords": [
-    -3.60881,
-    0.40601
+    -3.60603,
+    0.40002
    ],
    "positioning": "inferred",
    "summary": "The large inn at Bree kept by Barliman Butterbur, down on the Road where it sweeps right round the foot of the hill.",
@@ -799,7 +804,7 @@
      "ref": "App B"
     }
    ],
-   "position_note": "Placed at the Bree marker. The text puts the inn down on the Road where it sweeps to the right to go round the foot of the hill; the spot is schematic.",
+   "position_note": "Text: 'Down on the Road, where it swept to the right to go round the foot of the hill, there was a large inn' (FR I.9). Placed on the base Great East Road at its nearest point to Bree-hill, where it rounds the hill's foot.",
    "events": [
     {
      "date": "TA 3018 Sep 29",
@@ -818,8 +823,8 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    -3.61231,
-    0.40601
+    -3.61564,
+    0.40271
    ],
    "positioning": "inferred",
    "summary": "The great gate where the Road pierced the hedge on Bree's western side, with a gatekeeper's lodge just inside; Harry the gatekeeper questioned the hobbits at night.",
@@ -833,7 +838,7 @@
      "ref": "I.10 Strider"
     }
    ],
-   "position_note": "Placed on the western side of the hedge. The text says the hobbits entered Bree through the West-gate, where they talked with the gatekeeper.",
+   "position_note": "Text: 'where it pierced the hedge it was barred by a great gate' (FR I.9). Placed where the base Great East Road crosses the dike arc on the west side.",
    "details": "The gates were closed at nightfall. The Greenway crossing lies just outside the dike at the western end of the village."
   },
   {
@@ -842,8 +847,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -3.60749,
-    0.40251
+    -3.60474,
+    0.39966
    ],
    "positioning": "inferred",
    "summary": "The gate in the southern corner of Bree, where the East Road ran out of the village.",
@@ -861,7 +866,7 @@
      "ref": "I.11 A Knife in the Dark"
     }
    ],
-   "position_note": "Placed on the south side of the hedge. The text mentions a South-gate; its exact position on the circuit is not given."
+   "position_note": "Text: 'another gate in the southern corner where the Road ran out of the village' (FR I.9). Placed where the base Great East Road leaves the dike arc at its south-east end."
   },
   {
    "id": "eriador-bree-hill",
@@ -897,8 +902,8 @@
    "kind": "house",
    "rank": 8,
    "coords": [
-    -3.60706,
-    0.40163
+    -3.60562,
+    0.40036
    ],
    "positioning": "inferred",
    "summary": "The house of Bill Ferny, the last house in Bree, a dark ill-kept place behind a thick hedge near the southern gate.",
@@ -912,7 +917,7 @@
      "ref": "I.11 A Knife in the Dark"
     }
    ],
-   "position_note": "Low confidence. Placed near the South-gate on the road leading out. The text puts Bill Ferny's house as the last in the village, behind a thick hedge, near the further gate.",
+   "position_note": "Text: Bill Ferny's was 'the last house in the village', 'a dark ill-kept house behind a thick hedge', near the further gate (FR I.10-11). Placed 0.1 mi west of the South-gate, inside the arc.",
    "details": "Bill Ferny sold a bony, underfed pony at twelve silver pennies, about three times its worth, and Butterbur paid for it himself. On the hobbits' departure Ferny sneered and spat at the party."
   },
   {
@@ -921,8 +926,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -2.93663,
-    0.44087
+    -2.94101,
+    0.44131
    ],
    "positioning": "inferred",
    "summary": "A bowl-shaped dell with grassy sides in a sheltered hollow on the western flank of Weathertop, where Strider camped the hobbits.",
@@ -936,14 +941,15 @@
      "ref": "App B"
     }
    ],
-   "position_note": "Low confidence. The text puts the dell on the western flank of Weathertop; Weathertop itself is not in this file, so the placement is schematic.",
+   "position_note": "Text: 'On the western flank of Weathertop they found a sheltered hollow, at the bottom of which there was a bowl-shaped dell' (FR I.11), half an hour's climb below the crown. Placed 0.6 mi due west of the base Weathertop point.",
    "events": [
     {
      "date": "TA 3018 Oct 6",
      "text": "The camp under Weathertop is attacked at night and Frodo is wounded (Appendix B)."
     }
    ],
-   "details": "A spring of clear water was found nearby, and the party lit a fire in the lowest, most sheltered corner of the dell."
+   "details": "A spring of clear water was found nearby, and the party lit a fire in the lowest, most sheltered corner of the dell.",
+   "quote": "On the western flank of Weathertop they found a sheltered hollow"
   },
   {
    "id": "eriador-last-bridge",
@@ -978,8 +984,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.74904,
-    0.43058
+    -1.75038,
+    0.39143
    ],
    "positioning": "inferred",
    "summary": "Three huge stone trolls in a glade in the hills north of the Road, turned to stone by sunrise as told in The Hobbit.",
@@ -993,7 +999,7 @@
      "ref": "II Roast Mutton"
     }
    ],
-   "position_note": "Placed between the Last Bridge and the Ford. The text puts the trolls north of the Road in a glade in the hills, days beyond the ravine a mile past the Last Bridge.",
+   "position_note": "Text: from the Trolls' clearing 'after a few miles' they 'came out on the top of a high bank above the Road' (FR I.12), the trolls lying north of the Road in the hills. Placed 3.5 mi due north of the base Road on the old longitude.",
    "details": "One stoops and the other two stare; a bird's nest sits behind one ear. The party rested there at midday, in the shadow of the trolls' legs."
   },
   {
@@ -1002,8 +1008,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.74728,
-    0.43146
+    -1.74862,
+    0.39231
    ],
    "positioning": "inferred",
    "summary": "The cave behind a stone door up the hill from the trolls' fire, where Thorin's company found plunder and swords.",
@@ -1017,7 +1023,7 @@
      "ref": "III A Short Rest"
     }
    ],
-   "position_note": "Placed beside the stone trolls' clearing. The text puts the cave up the hill from the trolls' fire (H II).",
+   "position_note": "Text: a 'big door of stone leading to a cave' up the hill from the trolls' fire (H II). Kept beside the stone trolls' clearing, moved with them by the same offset.",
    "details": "The door was opened with a key Bilbo found at the fight. Inside were bones, food, pots of gold and swords; Gandalf and Thorin each took one of two fine blades, Glamdring and Orcrist, named later at Rivendell, and Bilbo took a knife that served him as a short sword."
   },
   {
@@ -1140,59 +1146,15 @@
    "details": "The name occurs in The Hobbit; The Lord of the Rings has the same wild lands without it."
   },
   {
-   "id": "eriador-moria-west-gate",
-   "name": "The West-gate of Moria",
-   "kind": "gate",
-   "rank": 7,
-   "coords": [
-    -1.48817,
-    -0.81368
-   ],
-   "positioning": "inferred",
-   "summary": "The West-door of Moria, the Doors of Durin, on the cliff at the end of the Elvenway from Hollin.",
-   "sources": [
-    {
-     "work": "FR",
-     "ref": "II.4 A Journey in the Dark"
-    }
-   ],
-   "position_note": "Anchored at the east end of the base-map Sirannon, below the Misty Mountains cliffs. The text puts the Doors on the cliff on the far shore of the drowned valley, where the Elvenway from Hollin ended.",
-   "details": "Designs in ithildin, an anvil and hammer under a crown, two trees with crescent moons and the Star of the House of Feanor, show on the rock in moonlight beside the inscription 'Speak, friend, and enter'; the doors open to the word 'Mellon'. Two great holly trees stand by it."
-  },
-  {
-   "id": "eriador-moria-lake",
-   "name": null,
-   "kind": "lake",
-   "rank": 8,
-   "coords": [
-    -1.49167,
-    -0.81368
-   ],
-   "positioning": "inferred",
-   "summary": "The dark still lake filling the valley before the Walls of Moria after the Sirannon was dammed, in which the Watcher in the Water dwelt.",
-   "sources": [
-    {
-     "work": "FR",
-     "ref": "II.4 A Journey in the Dark"
-    },
-    {
-     "work": "FR",
-     "ref": "II.5 The Bridge of Khazad-dûm"
-    }
-   ],
-   "position_note": "Placed a little west of the gate. The text says the Sirannon was dammed and filled the valley before the Doors, with a mile of shore southwards to the holly trees.",
-   "details": "A many-armed creature seized Frodo by the ankle as the Company reached the Doors; its tentacles then slammed the doors shut behind the Company. The name Watcher in the Water appears in Balin's book."
-  },
-  {
    "id": "eriador-battle-of-bywater",
    "name": "Battle of Bywater",
    "kind": "battlefield",
    "rank": 6,
    "coords": [
     -4.2981,
-    0.39748
+    0.3888
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The last battle fought in the Shire, in which Merry and Pippin led the hobbits against Sharkey's ruffians on the Bywater Road.",
    "sources": [
     {
@@ -1204,7 +1166,7 @@
      "ref": "App B"
     }
    ],
-   "position_note": "Placed at Bywater village. The text puts the fight on the Bywater Road about a furlong from the East Road, so the village is not the site.",
+   "position_note": "Text: the ruffians 'turned up the Bywater Road ... Round a bend, about a furlong from the main road, they met a stout barrier' (RK VI.8). Placed one furlong (0.125 mi) north of the base East Road on the line south of Bywater.",
    "events": [
     {
      "date": "TA 3019 Nov 2",
@@ -1215,7 +1177,8 @@
      "text": "Battle of Bywater, and Passing of Saruman (Appendix B)."
     }
    ],
-   "details": "The ruffians were trapped in the road a furlong from the East Road behind a barrier of upturned carts. Nearly seventy of them died and nineteen hobbits; the Men were buried in the Battle Pit, an old sand-pit nearby, and the hobbits in a hill-side grave."
+   "details": "The ruffians were trapped in the road a furlong from the East Road behind a barrier of upturned carts. Nearly seventy of them died and nineteen hobbits; the Men were buried in the Battle Pit, an old sand-pit nearby, and the hobbits in a hill-side grave.",
+   "quote": "Round a bend, about a furlong from the main road, they met a stout barrier of old farm-carts upturned."
   },
   {
    "id": "eriador-buckland",
@@ -1272,6 +1235,181 @@
    ],
    "position_note": "Placed at Tuckborough. The text gives no bounds; the hobbits enter the Tookland after crossing the East Road south of Hobbiton.",
    "details": "Frodo and his friends crossed into it south of Hobbiton and bent south-eastwards towards the Green Hill Country. In the Scouring the Tooks closely guarded it."
+  },
+  {
+   "id": "eriador-woodhall",
+   "name": "Woodhall",
+   "kind": "village",
+   "rank": 6,
+   "coords": [
+    -4.15789,
+    0.29051
+   ],
+   "positioning": "text-derived",
+   "summary": "A village of the Shire that lies west of Bucklebury Ferry, with woods on the hills above it where Gildor's company took the hobbits for the night.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "position_note": "Text: 'The Ferry is east from Woodhall' (FR I.4); the hobbits' course 'had been chosen to leave Woodhall to their left' and they had eighteen miles to go in a straight line. Placed 17 mi due west of Bucklebury Ferry, with the Elves' hall on the hills 0.9 mi north-west.",
+   "details": "The hobbits later admitted to Farmer Maggot that they had lost their way in the woods back near Woodhall while trying to take a short cut to the Ferry.",
+   "quote": "For tonight we go to the woods on the hills above Woodhall."
+  },
+  {
+   "id": "eriador-frogmorton",
+   "name": "Frogmorton",
+   "kind": "village",
+   "rank": 5,
+   "coords": [
+    -4.14048,
+    0.39059
+   ],
+   "positioning": "text-derived",
+   "summary": "A village right on the East Road in the Shire, where the Shirriffs arrested Frodo and his friends on their return.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: Frogmorton is 'about twenty-two miles from the Bridge' (RK VI.8); and 'nearly fourteen miles' on to the Three-Farthing Stone, about eighteen from Bywater. The scale survey (S3, S4) puts it at 19.7 mi from the Bridge and 20.3 from Bywater on the 1.65 scale; this replaces the base point.",
+   "details": "The inn there was the Floating Log, and the Shirriff-house was one storey of ugly pale bricks with narrow windows, as bad as the Bridge-house.",
+   "quote": "a village right on the Road, about twenty-two miles from the Bridge",
+   "events": [
+    {
+     "date": "TA 3019 Nov 1",
+     "text": "The travellers are arrested at Frogmorton (Appendix B)."
+    }
+   ]
+  },
+  {
+   "id": "eriador-floating-log",
+   "name": "The Floating Log",
+   "kind": "inn",
+   "rank": 7,
+   "coords": [
+    -4.14136,
+    0.39059
+   ],
+   "positioning": "inferred",
+   "summary": "The good inn at Frogmorton where the travellers had meant to stay the night on their way home.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: 'The Floating Log at Frogmorton was a good inn' (RK VI.8). Placed in Frogmorton, a little west of the village point, since the Shirriffs' barrier stood at the east end.",
+   "quote": "The Floating Log at Frogmorton was a good inn."
+  },
+  {
+   "id": "eriador-battle-pit",
+   "name": "The Battle Pit",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.30073,
+    0.39011
+   ],
+   "positioning": "inferred",
+   "summary": "The old sand-pit near Bywater where the ruffians killed in the Battle of Bywater were buried.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: the dead ruffians were hauled 'to an old sand-pit nearby' (RK VI.8); no distance is given. Placed a few hundred yards north-west of the battlefield.",
+   "details": "Nearly seventy of the ruffians died. The nineteen fallen hobbits were laid in a grave on the hill-side, later marked by a great stone with a garden.",
+   "quote": "in the Battle Pit, as it was afterwards called"
+  },
+  {
+   "id": "eriador-hobbiton-bridge",
+   "name": "The bridge at Hobbiton",
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    -4.33121,
+    0.4071
+   ],
+   "positioning": "inferred",
+   "summary": "The bridge over the Water at the foot of the Hill, from which the travellers first saw the ruin of Hobbiton in the Scouring.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: 'As they crossed the bridge and looked up the Hill they gasped' (RK VI.8), the village lying 'across the Water'. Placed where the Hill lane meets the Water; Hobbiton's own point lies 0.4 mi east on the same stream. The text names no bridge.",
+   "quote": "As they crossed the bridge and looked up the Hill they gasped."
+  },
+  {
+   "id": "eriador-bridge-house",
+   "name": "Bridge-house",
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -3.94991,
+    0.39085
+   ],
+   "positioning": "inferred",
+   "summary": "The guard-house of the Shirriffs at Brandywine Bridge in the Scouring, a bare ugly building with narrow windows and a mean little grate.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: at 'either end of the Bridge there was a great spiked gate' and, on the further side of the river for travellers from Bree, new two-storeyed houses (RK VI.8). Placed 0.2 mi west of Brandywine Bridge on the Shire bank.",
+   "details": "Frodo and his friends spent a night in its upper rooms, where little rows of hard beds had been set out; the Shirriff-house at Frogmorton was said to be as bad.",
+   "quote": "At either end of the Bridge there was a great spiked gate"
+  },
+  {
+   "id": "eriador-forsaken-inn",
+   "name": "The Forsaken Inn",
+   "kind": "inn",
+   "rank": 7,
+   "coords": [
+    -3.40766,
+    0.3999
+   ],
+   "positioning": "text-derived",
+   "summary": "An inn on the East Road a day's journey east of Bree, beyond which, as Strider says, the Road has perhaps never been measured in miles.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "position_note": "Text: the Forsaken Inn is 'a day's journey east of Bree' (FR I.11), and Strider's walking time from Bree to the Ford of Bruinen is twelve days. Placed one twelfth of the base Road length from Bree to the Ford (284 mi), 23.7 mi east of Bree along the Great East Road.",
+   "quote": "the Forsaken Inn, a day’s journey east of Bree"
+  },
+  {
+   "id": "eriador-barrow-downs-north-gate",
+   "name": "North-gate of the Barrow-downs",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -3.6616,
+    0.20132
+   ],
+   "positioning": "inferred",
+   "summary": "The gap in the hills at the north end of the Barrow-downs, marked by two huge standing stones leaning towards each other like the pillars of a headless door.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "position_note": "Text: Frodo guessed 'they were at last approaching the gap in the hills, the north-gate of the Barrow-downs' (FR I.8). Placed at the middle of the gap feature, on the northern edge of the Downs; no distance is given.",
+   "details": "Frodo passed between the stones almost before he knew it, and darkness fell round him; his pony reared and snorted.",
+   "quote": "like the pillars of a headless door, two huge standing stones"
   }
  ],
  "features": {
@@ -1520,12 +1658,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.07658,
-       0.24888
+       -4.05352,
+       0.26265
       ],
       [
-       -4.07483,
-       0.248
+       -4.05177,
+       0.26177
       ],
       [
        -4.00894,
@@ -1541,7 +1679,7 @@
      "name": "The High Hay",
      "kind": "hedge",
      "positioning": "inferred",
-     "note": "Schematic. The text says the Hedge ran from Brandywine Bridge, in a big loop curving away from the river, to Haysend, well over twenty miles from end to end; the real course is not given.",
+     "note": "Schematic. The text says the Hedge ran from Brandywine Bridge, in a big loop curving away from the river, to Haysend, well over twenty miles from end to end; the real course is not given. Drawn from Haysend round the Old Forest side and back to the river at the North-gate.",
      "sources": [
       {
        "work": "FR",
@@ -1573,8 +1711,20 @@
        0.30508
       ],
       [
-       -4.00061,
-       0.29883
+       -3.9662,
+       0.336
+      ],
+      [
+       -3.9618,
+       0.364
+      ],
+      [
+       -3.954,
+       0.383
+      ],
+      [
+       -3.94685,
+       0.39085
       ]
      ]
     }
@@ -1969,7 +2119,7 @@
      "name": "The Hedge of Bree",
      "kind": "hedge",
      "positioning": "inferred",
-     "note": "Schematic ring round Bree-hill. The text has a thick hedge on the inner side of the dike, running in more than half a circle from the hill and back to it on the west; the Road is barred by a great gate where it pierces the hedge, with another gate in the southern corner.",
+     "note": "Schematic. The thick hedge lies on the inner side of the dike (FR I.9) and runs the same more-than-half-circle arc from the hill round the west and back to it; the Road is barred by a great gate where it pierces the hedge.",
      "sources": [
       {
        "work": "FR",
@@ -1982,128 +2132,168 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.6018,
-       0.40601
+       -3.6031,
+       0.41123
       ],
       [
-       -3.60191,
-       0.40666
+       -3.60368,
+       0.41185
       ],
       [
-       -3.60222,
-       0.40728
+       -3.60433,
+       0.4124
       ],
       [
-       -3.60272,
-       0.40785
+       -3.60504,
+       0.41287
       ],
       [
-       -3.6034,
-       0.40834
+       -3.60579,
+       0.41325
       ],
       [
-       -3.60421,
-       0.40872
+       -3.60658,
+       0.41355
       ],
       [
-       -3.60513,
-       0.40899
+       -3.60741,
+       0.41376
       ],
       [
-       -3.60612,
-       0.40913
+       -3.60825,
+       0.41387
       ],
       [
-       -3.60712,
-       0.40913
+       -3.60909,
+       0.41389
       ],
       [
-       -3.60811,
-       0.40899
+       -3.60994,
+       0.41381
+      ],
+      [
+       -3.61077,
+       0.41363
+      ],
+      [
+       -3.61157,
+       0.41336
+      ],
+      [
+       -3.61234,
+       0.413
+      ],
+      [
+       -3.61306,
+       0.41256
+      ],
+      [
+       -3.61373,
+       0.41204
+      ],
+      [
+       -3.61433,
+       0.41144
+      ],
+      [
+       -3.61486,
+       0.41078
+      ],
+      [
+       -3.61532,
+       0.41007
+      ],
+      [
+       -3.61569,
+       0.4093
+      ],
+      [
+       -3.61597,
+       0.4085
+      ],
+      [
+       -3.61615,
+       0.40768
+      ],
+      [
+       -3.61625,
+       0.40683
+      ],
+      [
+       -3.61624,
+       0.40599
+      ],
+      [
+       -3.61614,
+       0.40515
+      ],
+      [
+       -3.61595,
+       0.40432
+      ],
+      [
+       -3.61566,
+       0.40352
+      ],
+      [
+       -3.61528,
+       0.40276
+      ],
+      [
+       -3.61482,
+       0.40205
+      ],
+      [
+       -3.61429,
+       0.4014
+      ],
+      [
+       -3.61368,
+       0.40081
+      ],
+      [
+       -3.61301,
+       0.40029
+      ],
+      [
+       -3.61228,
+       0.39985
+      ],
+      [
+       -3.61151,
+       0.3995
+      ],
+      [
+       -3.6107,
+       0.39924
+      ],
+      [
+       -3.60987,
+       0.39907
       ],
       [
        -3.60903,
-       0.40872
+       0.399
       ],
       [
-       -3.60984,
-       0.40834
+       -3.60818,
+       0.39902
       ],
       [
-       -3.61052,
-       0.40785
+       -3.60734,
+       0.39914
       ],
       [
-       -3.61102,
-       0.40728
+       -3.60652,
+       0.39936
       ],
       [
-       -3.61133,
-       0.40666
+       -3.60573,
+       0.39966
       ],
       [
-       -3.61144,
-       0.40601
-      ],
-      [
-       -3.61133,
-       0.40536
-      ],
-      [
-       -3.61102,
-       0.40474
-      ],
-      [
-       -3.61052,
-       0.40417
-      ],
-      [
-       -3.60984,
-       0.40368
-      ],
-      [
-       -3.60903,
-       0.4033
-      ],
-      [
-       -3.60811,
-       0.40303
-      ],
-      [
-       -3.60712,
-       0.40289
-      ],
-      [
-       -3.60612,
-       0.40289
-      ],
-      [
-       -3.60513,
-       0.40303
-      ],
-      [
-       -3.60421,
-       0.4033
-      ],
-      [
-       -3.6034,
-       0.40368
-      ],
-      [
-       -3.60272,
-       0.40417
-      ],
-      [
-       -3.60222,
-       0.40474
-      ],
-      [
-       -3.60191,
-       0.40536
-      ],
-      [
-       -3.6018,
-       0.40601
+       -3.60498,
+       0.40006
       ]
      ]
     }
@@ -2115,7 +2305,7 @@
      "name": "The Dike of Bree",
      "kind": "dike",
      "positioning": "inferred",
-     "note": "Schematic. The text has a deep dike running in more than half a circle from the hill and back to it on the west; the Road crosses it by a causeway.",
+     "note": "Schematic. Text: 'running in more than half a circle from the hill and back to it, there was a deep dike with a thick hedge on the inner side' on the west side of the village (FR I.9). Drawn as a 285-degree arc open towards Bree-hill, crossed by the Road at the West-gate and ending at the South-gate.",
      "sources": [
       {
        "work": "FR",
@@ -2128,128 +2318,168 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.60136,
-       0.40601
+       -3.60277,
+       0.41151
       ],
       [
-       -3.60148,
-       0.40678
+       -3.60338,
+       0.41217
       ],
       [
-       -3.60182,
-       0.40751
+       -3.60407,
+       0.41275
       ],
       [
-       -3.60237,
-       0.40817
+       -3.60482,
+       0.41324
       ],
       [
-       -3.6031,
-       0.40874
+       -3.60561,
+       0.41365
       ],
       [
-       -3.60399,
-       0.4092
+       -3.60645,
+       0.41397
       ],
       [
-       -3.605,
-       0.40951
+       -3.60732,
+       0.41419
       ],
       [
-       -3.60607,
-       0.40967
+       -3.60821,
+       0.41431
       ],
       [
-       -3.60717,
-       0.40967
+       -3.60911,
+       0.41432
       ],
       [
-       -3.60824,
-       0.40951
+       -3.61,
+       0.41424
       ],
       [
-       -3.60925,
-       0.4092
+       -3.61088,
+       0.41405
       ],
       [
-       -3.61014,
-       0.40874
+       -3.61173,
+       0.41377
       ],
       [
-       -3.61087,
-       0.40817
+       -3.61255,
+       0.41339
       ],
       [
-       -3.61142,
-       0.40751
+       -3.61331,
+       0.41292
       ],
       [
-       -3.61176,
-       0.40678
+       -3.61402,
+       0.41237
       ],
       [
-       -3.61188,
-       0.40601
+       -3.61466,
+       0.41174
       ],
       [
-       -3.61176,
-       0.40524
+       -3.61522,
+       0.41104
       ],
       [
-       -3.61142,
-       0.40451
+       -3.6157,
+       0.41028
       ],
       [
-       -3.61087,
-       0.40385
+       -3.61609,
+       0.40947
       ],
       [
-       -3.61014,
-       0.40328
+       -3.61639,
+       0.40862
       ],
       [
-       -3.60925,
-       0.40282
+       -3.61659,
+       0.40775
       ],
       [
-       -3.60824,
-       0.40251
+       -3.61668,
+       0.40686
       ],
       [
-       -3.60717,
-       0.40235
+       -3.61668,
+       0.40596
       ],
       [
-       -3.60607,
-       0.40235
+       -3.61657,
+       0.40507
       ],
       [
-       -3.605,
-       0.40251
+       -3.61637,
+       0.4042
       ],
       [
-       -3.60399,
-       0.40282
+       -3.61606,
+       0.40335
       ],
       [
-       -3.6031,
-       0.40328
+       -3.61566,
+       0.40255
       ],
       [
-       -3.60237,
-       0.40385
+       -3.61518,
+       0.40179
       ],
       [
-       -3.60182,
-       0.40451
+       -3.61461,
+       0.4011
       ],
       [
-       -3.60148,
-       0.40524
+       -3.61396,
+       0.40048
       ],
       [
-       -3.60136,
-       0.40601
+       -3.61325,
+       0.39993
+      ],
+      [
+       -3.61248,
+       0.39947
+      ],
+      [
+       -3.61167,
+       0.39909
+      ],
+      [
+       -3.61081,
+       0.39882
+      ],
+      [
+       -3.60993,
+       0.39864
+      ],
+      [
+       -3.60904,
+       0.39856
+      ],
+      [
+       -3.60814,
+       0.39859
+      ],
+      [
+       -3.60725,
+       0.39871
+      ],
+      [
+       -3.60639,
+       0.39894
+      ],
+      [
+       -3.60555,
+       0.39926
+      ],
+      [
+       -3.60475,
+       0.39968
       ]
      ]
     }

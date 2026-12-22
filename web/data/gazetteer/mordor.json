@@ -184,10 +184,10 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.60011,
-    -2.51754
+    1.6297,
+    -2.49407
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "A hollow delved in the side of a low hill, at some little height above a long trench-like valley, where Frodo and Sam lay hidden while watching the Black Gate and deciding what to do.",
    "sources": [
     {
@@ -195,7 +195,7 @@
      "ref": "IV.3 The Black Gate is Closed"
     }
    ],
-   "position_note": "Text puts their hiding place under the northmost buttress of the Ephel Dúath, south-west of the Gate; the black foundations of the western tower stand in the valley below, and the summit of the nearer tower is but a furlong off as the crow flies. Placed about 5 mi from the Gate."
+   "position_note": "TT IV.3: \"a crow, maybe, would have flown but a furlong from their hiding-place to the black summit of the nearer tower.\" A furlong (0.125 mi) west-south-west of Carchost, the tower on the Ephel Dúath side under whose northmost buttress the hollow lies; the text does not say which tower is nearer."
   },
   {
    "id": "mordor-desolation-morannon",
@@ -230,8 +230,8 @@
    "kind": "bridge",
    "rank": 6,
    "coords": [
-    1.4985,
-    -3.2565
+    1.51728,
+    -3.25034
    ],
    "positioning": "inferred",
    "summary": "The white bridge by which the Morgul road crosses the Morgulduin, the polluted stream flowing from the Valley of the Wraiths, before climbing to the city gate. Pale luminous flowers with a sickening charnel-smell grew by the stream.",
@@ -241,7 +241,7 @@
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
    ],
-   "position_note": "Placed at the base river's Morgulduin course where the base Morgul road passes the stream west of Minas Morgul; the text puts the bridge at the foot of the vale below the city.",
+   "position_note": "TT IV.8: \"the white bridge. Here the road, gleaming faintly, passed over the stream in the midst of the valley\". Placed where the base Morgul road crosses the base Morgulduin, about 0.8 mi north-west of the city, in the valley bottom below the gate.",
    "details": "Carven figures stood at the bridge's head, in forms human and bestial. The water ran silent and steamed with a deadly cold vapour. Frodo staggered onto the threshold of the bridge, and Sam and Gollum pulled him back; they left by a gap in the wall beside the road, near the near bank, onto a narrow path. The Morgul-host crossed the bridge."
   },
   {
@@ -287,10 +287,10 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    1.51775,
-    -3.25705
+    1.52476,
+    -3.25442
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The city's gate, a black mouth opening in the outer circle of the northward walls, later shaped like an open mouth with gleaming teeth.",
    "sources": [
     {
@@ -298,7 +298,7 @@
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
    ],
-   "position_note": "The Morgul road reaches the city from the west; gate placed 0.8 mi west of the city centre on that road."
+   "position_note": "TT IV.8: \"a black mouth opening in the outer circle of the northward walls.\" Placed 0.3 mi due north of the city point, on the north wall facing the valley and the bridge."
   },
   {
    "id": "mordor-morgul-tower",
@@ -349,8 +349,8 @@
    "kind": "stair",
    "rank": 6,
    "coords": [
-    1.6186,
-    -3.22818
+    1.52604,
+    -3.24421
    ],
    "positioning": "inferred",
    "summary": "The first of the Stairs of Cirith Ungol, cut into the mountain between walls almost as steep as a ladder and ending in a dark sloping passage, on the north side of the valley opposite Minas Morgul.",
@@ -360,7 +360,7 @@
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
    ],
-   "position_note": "Text puts the stairs' foot in the upper vale east of the city; foot placed 6.5 mi west of base Cirith Ungol point, climbing east.",
+   "position_note": "TT IV.8: \"a narrow path … climbing above the meads of deadly flowers … winding its crooked way up into the northern sides of the valley.\" Foot placed on the north side of the vale, about 1.5 mi north of the city and 1.2 mi from the bridge, across the narrow valley from the city.",
    "details": "Gollum names it: the hobbits have climbed the Straight Stair, and next comes the Winding Stair."
   },
   {
@@ -369,8 +369,8 @@
    "kind": "stair",
    "rank": 6,
    "coords": [
-    1.64488,
-    -3.22818
+    1.58274,
+    -3.23889
    ],
    "positioning": "inferred",
    "summary": "The much longer second stair, where the cliff-face sloped backwards and the path wound to and fro across it like a snake; it ends in a lesser cleft rather than at the Cleft itself.",
@@ -380,7 +380,7 @@
      "ref": "IV.8 The Stairs of Cirith Ungol"
     }
    ],
-   "position_note": "Between the Straight Stair top and the Cleft; placed midway between them. In the text the lesser cleft with its horn-tower, and then the tunnel, lie between the Winding Stair and the Cleft."
+   "position_note": "TT IV.8: \"Hobbits have climbed the Straight Stair. Next comes the Winding Stair.\" The passage after the first stair \"seemed to go on for miles\"; foot placed 6.5 mi east of the Straight Stair on the line to the Cleft; the distance is a judgment."
   },
   {
    "id": "mordor-cleft-pass",
@@ -388,10 +388,10 @@
    "kind": "pass",
    "rank": 6,
    "coords": [
-    1.65978,
-    -3.22906
+    1.67431,
+    -3.2303
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The notch in the ridge reached by a long flight of broad shallow steps, a couple of hundred yards or less beyond the mouth of the tunnel of Torech Ungol, with the orc-tower right above it.",
    "sources": [
     {
@@ -403,7 +403,7 @@
      "ref": "IV.10 The Choices of Master Samwise"
     }
    ],
-   "position_note": "Directly west of the Tower on the line of the stairs."
+   "position_note": "TT IV.10: \"The tunnel was some way behind; the Cleft a couple of hundred yards ahead, or less.\" RK VI.1: the tower's \"topmost horn was now right above him, on the left hand of the Cleft.\" Placed 0.2 mi south-west of the tower; the tunnel exit is 0.1 mi before it."
   },
   {
    "id": "mordor-torech-ungol",
@@ -411,8 +411,8 @@
    "kind": "cave",
    "rank": 6,
    "coords": [
-    1.66241,
-    -3.22906
+    1.65599,
+    -3.23202
    ],
    "positioning": "inferred",
    "summary": "Torech Ungol, Shelob's Lair, a foul cave opening at the foot of a great grey wall about a mile up a ravine; its tunnel is high and wide with a smooth floor and climbs at a stiff slope.",
@@ -425,7 +425,7 @@
    "alt_names": [
     "Shelob's Lair"
    ],
-   "position_note": "At the head of the stairs, west of the Tower.",
+   "position_note": "TT IV.9: \"Some way ahead, a mile or so, perhaps, was a great grey wall\". The cave stands at its foot; placed 2 mi west-south-west of the tunnel exit; the length of the tunnel is not stated.",
    "events": [
     {
      "date": "TA 3019 Mar 12",
@@ -447,8 +447,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    1.66942,
-    -3.22906
+    1.66472,
+    -3.2312
    ],
    "positioning": "inferred",
    "summary": "Passages that the hobbits climbed through, whose outlet was blocked by a vast web of Shelob's making; the orcs had side-passages of their own and a stone door in the orc-passage.",
@@ -462,7 +462,7 @@
      "ref": "VI.1 The Tower of Cirith Ungol"
     }
    ],
-   "position_note": "Inside the ridge between lair entrance and the Tower; no distance given."
+   "position_note": "TT IV.9: the tunnel \"going ever up at the same stiff slope\". Placed midway between the cave mouth and the tunnel exit; length not stated."
   },
   {
    "id": "mordor-cirith-ungol-tower",
@@ -496,18 +496,25 @@
    "kind": "gate",
    "rank": 7,
    "coords": [
-    1.67205,
-    -3.22906
+    1.6771,
+    -3.23061
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The tower gate on the near south-eastern side, opening on the broad road, flanked by two Watchers sitting upon thrones, each with three joined bodies and three vulture-faced heads, carved from huge blocks of stone.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.1 The Tower of Cirith Ungol"
+    },
+    {
+     "work": "TT",
+     "ref": "IV.10 The Choices of Master Samwise"
     }
    ],
-   "position_note": "West side of the tower, facing the approach; offset 0.4 mi west."
+   "position_note": "RK VI.1: \"Its gate, upon the near south-eastern side, opened on a broad road\". Placed 0.25 mi south-east of the tower point, on its south-eastern side facing the road.",
+   "alt_names": [
+    "Silent Watchers"
+   ]
   },
   {
    "id": "mordor-under-gate",
@@ -515,8 +522,8 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    1.67905,
-    -3.22906
+    1.67418,
+    -3.22827
    ],
    "positioning": "inferred",
    "summary": "The tower's lower gate on the mountain side, with brazen doors; orc-passages and tunnels lead from it back to Shelob's tunnel.",
@@ -530,7 +537,7 @@
      "ref": "IV.10 The Choices of Master Samwise"
     }
    ],
-   "position_note": "East side facing Mordor; text names it but not its orientation; placed on the opposite side from the Watchers.",
+   "position_note": "RK VI.1: Sam stands \"in the deep dark outside the under-gate of the orcs' stronghold; its brazen doors were shut\", reached by orc-passages from Shelob's tunnel; the tower's back is to a great cliff on the west. Placed 0.18 mi north-west of the tower, on the mountain side.",
    "details": "The inner side lies at the end of the long passage from the main door. The orcs went back to it through a side-passage."
   },
   {
@@ -578,8 +585,8 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    1.70184,
-    -3.23344
+    1.67678,
+    -3.22275
    ],
    "positioning": "inferred",
    "summary": "A cleft in the cliff, so narrow it looked axe-cloven, where a trickle of water crossed the orc-path beside the valley; Sam found it and the hobbits drank.",
@@ -589,7 +596,7 @@
      "ref": "VI.2 The Land of Shadow"
     }
    ],
-   "position_note": "Text puts it after the descent from the pass; placed a few miles east of the Tower.",
+   "position_note": "RK VI.2: \"They had trudged for more than an hour when they heard a sound … Water trickling.\" Placed 2.5 mi north of the flying bridge on the west side of the trough; the pace is a judgment.",
    "details": "The hobbits hid under a bramble curtain in a ravine."
   },
   {
@@ -643,10 +650,10 @@
    "kind": "fortress",
    "rank": 6,
    "coords": [
-    1.49243,
-    -2.67456
+    1.5877,
+    -2.7245
    ],
-   "positioning": "canon-map",
+   "positioning": "text-derived",
    "summary": "The old castle of Durthang, now one of the many orc-holds clustered about the dale of Udûn, high up in the angle where the western spur branched away from the main range.",
    "sources": [
     {
@@ -661,7 +668,8 @@
      "work": "App",
      "ref": "App B"
     }
-   ]
+   ],
+   "position_note": "RK VI.2: \"A few miles north, high up in the angle where the western spur branched away from the main range, stood the old castle of Durthang\"; the road reaches the Isenmouthe \"twenty miles away\". Placed 20 mi west by north of the Isenmouthe, 2.5 mi north of the road-turn; the map point lay 32 mi from the Isenmouthe."
   },
   {
    "id": "mordor-isenmouthe",
@@ -690,19 +698,19 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    1.75351,
-    -2.74853
+    1.69277,
+    -2.74241
    ],
-   "positioning": "inferred",
-   "summary": "The area where the hobbits joined the road at the point where it swung east towards the Isenmouthe, twenty miles away, and were overtaken by the orc column after some twelve miles; later the road ran down a long slope into the plain with the Isenmouthe near.",
+   "positioning": "text-derived",
+   "summary": "The halt, some twelve miles along the orc-road from the point where the hobbits joined it, where the orc column came up behind them and swept them into its ranks.",
    "sources": [
     {
      "work": "RK",
      "ref": "VI.2 The Land of Shadow"
     }
    ],
-   "position_note": "The text puts the camp near the road but gives no distance; placed 1 mi SW of the Isenmouthe on the base road.",
-   "details": "They finally hid in a shallow pit about a furlong south of the Isenmouthe wall."
+   "position_note": "RK VI.2: \"After doing some twelve miles, they halted.\" The road-turn is 20 mi west of the Isenmouthe, so the halt lies 12 mi along it, 8 mi west of the Isenmouthe.",
+   "details": "They joined the road at the point where it swung east towards the Isenmouthe twenty miles away. The column marched them some miles further, down a long slope into the plain."
   },
   {
    "id": "mordor-gorgoroth",
@@ -822,10 +830,10 @@
    "kind": "cave",
    "rank": 4,
    "coords": [
-    2.11175,
-    -3.032
+    2.11792,
+    -3.02825
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The Chambers of Fire, a door on the mountain side leading to the Crack of Doom.",
    "sources": [
     {
@@ -833,7 +841,7 @@
      "ref": "VI.3 Mount Doom"
     }
    ],
-   "position_note": "Text puts it high on the mountain; the door faces east, a dark entrance gazing back straight to the Window of the Eye. Placed on the cone."
+   "position_note": "RK VI.3: \"a dark entrance that gazed back east straight to the Window of the Eye in Sauron's shadow-mantled fortress.\" Placed 1 mi from the summit on the flank facing Barad-dûr (bearing 65 degrees)."
   },
   {
    "id": "mordor-crack-of-doom",
@@ -961,8 +969,8 @@
    "kind": "pass",
    "rank": 5,
    "coords": [
-    1.66679,
-    -3.22906
+    1.622,
+    -3.23521
    ],
    "positioning": "inferred",
    "summary": "The high pass above the Stairs, whose name is usually glossed as the Pass of the Spider, closed at its head by the orc tower.",
@@ -980,7 +988,7 @@
     "Pass of the Spider",
     "Spider's Pass"
    ],
-   "position_note": "Placed between the Cleft and the Tower; the base map's Cirith Ungol point is the tower."
+   "position_note": "TT IV.8: the path \"followed its own perilous course at the bottom of a lesser cleft among the higher regions of the Ephel Dúath\". Placed in the lesser cleft between the Winding Stair and the grey wall; the base Cirith Ungol point, at the tower, is replaced."
   },
   {
    "id": "mordor-isenmouthe-gate",
@@ -989,9 +997,9 @@
    "rank": 7,
    "coords": [
     1.76227,
-    -2.73977
+    -2.73714
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The gate at the bridge-end of the Isenmouthe, the entrance to Udûn.",
    "sources": [
     {
@@ -999,7 +1007,7 @@
      "ref": "VI.2 The Land of Shadow"
     }
    ],
-   "position_note": "Text names a gate in the barrier; placed at the Isenmouthe point."
+   "position_note": "RK VI.2: \"the gate at the bridge-end\". Placed on the earth-wall and trench across the gap, at the middle of the wall drawn as the Isenmouthe fence feature."
   },
   {
    "id": "mordor-morgai-trench",
@@ -1026,8 +1034,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.798,
-    -3.202
+    1.67506,
+    -3.24422
    ],
    "positioning": "inferred",
    "summary": "The way-meeting where the cutting from the Tower road joins the Morgul-road; a short way beyond it a flying bridge of stone crosses the chasm into the Morgai, and the road continues through a jagged rift to Gorgoroth and Barad-dûr.",
@@ -1041,7 +1049,7 @@
      "ref": "VI.2 The Land of Shadow"
     }
    ],
-   "position_note": "Text puts the way-meeting where the cutting from the Tower road joins the Morgul-road; position taken from the junction in the base road network."
+   "position_note": "RK VI.2: \"they plunged down between high rock-walls in a cutting that fell steeply to join the Morgul-road. They came to the way-meeting.\" Placed on the base Morgul road at its nearest point to the Watchers' gate, 1.6 mi from it; the base junction 14 mi east is not the text's."
   },
   {
    "id": "mordor-orodruin-foot",
@@ -1049,10 +1057,10 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    2.13629,
-    -3.032
+    2.10665,
+    -3.01302
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The foot of the mountain where Sauron's Road ended and the climbing path began.",
    "sources": [
     {
@@ -1060,7 +1068,203 @@
      "ref": "VI.3 Mount Doom"
     }
    ],
-   "position_note": "Judgment placement 3 mi east of the cone."
+   "position_note": "RK VI.3: \"They had reached the Mountain's foot on its northern side, and a little to the westward\". Placed 2.2 mi from the cone, on bearing 350 degrees."
+  },
+  {
+   "id": "mordor-flying-bridge",
+   "name": null,
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    1.67853,
+    -3.24465
+   ],
+   "positioning": "text-derived",
+   "position_note": "RK VI.2: \"A short way beyond the way-meeting, after another steep incline, a flying bridge of stone leapt over the chasm\". Placed 0.4 mi along the base Morgul road beyond the way-meeting.",
+   "summary": "A flying bridge of stone that leaps the chasm between the Ephel Dúath and the Morgai and bears the road across into the tumbled slopes and glens of the Morgai; its western end is a stair down to a path in the trough.",
+   "details": "The hobbits scrambled onto its low parapet and dropped about a dozen feet into a tangle of thorny bushes.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-morgai-orc-hold",
+   "name": null,
+   "kind": "fortress",
+   "rank": 8,
+   "coords": [
+    1.67328,
+    -3.1877
+   ],
+   "positioning": "inferred",
+   "position_note": "RK VI.2: \"After a mile or more they saw, huddled in a hollow at the cliff's foot, the orc-hold\". Placed on the west side of the trough about 4 mi north of the gully, a mile beyond the ravine the hobbits climbed; the miles are a judgment.",
+   "summary": "An orc-hold huddled in a hollow at the foot of the western cliff: a wall and a cluster of stone huts set about the dark mouth of a cave.",
+   "details": "The hobbits crept past it along the thorn-brakes on either side of the old water-course.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-morgai-orc-camp",
+   "name": null,
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    1.68904,
+    -3.19646
+   ],
+   "positioning": "text-derived",
+   "position_note": "RK VI.2: \"Barely a mile out into the plain it clustered like some huge nest of insects\". Placed 1 mi east of the point on the Morgai crest above the ravine the hobbits climbed.",
+   "summary": "One of the largest of the camps along the skirts of the Morgai, right below the crest where the hobbits looked out, clustered barely a mile out into the plain.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-window-of-the-eye",
+   "name": "Window of the Eye",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.27426,
+    -2.95392
+   ],
+   "positioning": "inferred",
+   "position_note": "RK VI.3: \"a dark entrance that gazed back east straight to the Window of the Eye in Sauron's shadow-mantled fortress.\" Placed 0.1 mi west of the Barad-dûr point, on its mountain-facing side.",
+   "summary": "The great window, immeasurably high in the topmost tower of Barad-dûr, from which the Eye gazes out; the door of the Sammath Naur faces it.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "mordor-barad-dur-iron-bridge",
+   "name": null,
+   "kind": "bridge",
+   "rank": 8,
+   "coords": [
+    2.27076,
+    -2.95392
+   ],
+   "positioning": "inferred",
+   "position_note": "RK VI.3: \"Out from the Dark Tower's huge western gate it came over a deep abyss by a vast bridge of iron\". Placed 0.3 mi west of the western gate; its length is not stated.",
+   "summary": "The vast iron bridge over a deep abyss by which Sauron's Road leaves the western gate of Barad-dûr.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "mordor-two-smoking-chasms",
+   "name": null,
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.1496,
+    -3.01327
+   ],
+   "positioning": "text-derived",
+   "position_note": "RK VI.3: \"passing into the plain it ran for a league between two smoking chasms, and so reached a long sloping causeway\". The league (3 mi) is measured back from the causeway; placed at its midpoint on the line to Barad-dûr.",
+   "summary": "The two smoking chasms between which Sauron's Road runs for a league across the plain, ending at the causeway that climbs the eastern side of the Mountain.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "mordor-slag-mire",
+   "name": null,
+   "kind": "marsh",
+   "rank": 7,
+   "coords": [
+    1.61668,
+    -2.48428
+   ],
+   "positioning": "inferred",
+   "position_note": "RK V.10: \"Before them towards Mordor lay like a moat a great mire of reeking mud and foul-smelling pools.\" Placed 0.6 mi east of the slag-mounds, between them and the Gate.",
+   "summary": "A great mire of reeking mud and foul-smelling pools that lay like a moat before the two hills where the host of the West was drawn up; the orcs were hindered in it when the first assault came.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.10 The Black Gate Opens"
+    }
+   ]
+  },
+  {
+   "id": "mordor-orc-road-turn",
+   "name": null,
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.5877,
+    -2.7464
+   ],
+   "positioning": "text-derived",
+   "position_note": "RK VI.2: \"only a mile or two from where the hobbits lay it turned east\", at \"the point where it swung east towards the Isenmouthe twenty miles away\". Placed 20 mi west of the Isenmouthe and 2.5 mi south of Durthang.",
+   "summary": "The point where the road from Durthang turned east along a shelf cut in the side of the spur, and where the hobbits joined it at nightfall; the Isenmouthe lay twenty miles away.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-isenmouthe-road-meeting",
+   "name": null,
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.76227,
+    -2.73828
+   ],
+   "positioning": "inferred",
+   "position_note": "RK VI.2: \"Some way in front of it, before the gate at the bridge-end, the road from the west converged with others coming from the south\". Placed about a furlong south of the wall, in the plain.",
+   "summary": "The road-meeting on the plain before the gate at the bridge-end, where the road from the west joined those from the south and from Barad-dûr and several companies came together in the dark.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "mordor-shallow-pit",
+   "name": null,
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    1.76217,
+    -2.73828
+   ],
+   "positioning": "text-derived",
+   "position_note": "RK VI.3: Sam feared the watchful eyes \"on the wall of the Isenmouthe, no more than a furlong away northward\". Placed one furlong south of the wall, 20 yards off the road-meeting.",
+   "summary": "The shallow pit that opened unexpectedly before the hobbits where they lay hidden after escaping the orc column.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
   }
  ],
  "features": {
@@ -1073,7 +1277,7 @@
      "name": null,
      "kind": "road",
      "positioning": "inferred",
-     "note": "Base Morgul road west of the city; in the text the road passes the white bridge and winds up to the gate in the north walls.",
+     "note": "The road passes the white bridge in the valley and winds up to the gate in the north walls; the western leg follows the base Morgul road.",
      "sources": [
       {
        "work": "TT",
@@ -1086,20 +1290,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.49847,
-       -3.25705
+       1.485,
+       -3.253
       ],
       [
-       1.51162,
-       -3.25705
+       1.505,
+       -3.246
       ],
       [
-       1.51775,
-       -3.25705
+       1.51728,
+       -3.25034
       ],
       [
        1.52476,
-       -3.25705
+       -3.25442
       ]
      ]
     }
@@ -1111,7 +1315,7 @@
      "name": null,
      "kind": "stair",
      "positioning": "inferred",
-     "note": "The Straight Stair and the Winding Stair, then a lesser cleft, the tunnel and the Cleft; sketch only.",
+     "note": "The Straight Stair foot, the Winding Stair foot and its head; the passage, shelf, lesser cleft, ravine and tunnel between are not traced.",
      "sources": [
       {
        "work": "TT",
@@ -1124,16 +1328,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.6186,
-       -3.22818
+       1.52604,
+       -3.24421
       ],
       [
-       1.64488,
-       -3.22818
+       1.58274,
+       -3.23889
       ],
       [
-       1.65978,
-       -3.22906
+       1.59147,
+       -3.23807
       ]
      ]
     }
@@ -1189,7 +1393,7 @@
      "name": null,
      "kind": "path",
      "positioning": "inferred",
-     "note": "Over the flying bridge, down the thorn-brake drop, then north up the trough along the stream-bed and orc-path; text gives no distances.",
+     "note": "From the Watchers' gate down to the way-meeting, over the flying bridge, down the thorn-brake drop, then north up the trough along the stream-bed to the road-turn; the miles are judgments.",
      "sources": [
       {
        "work": "RK",
@@ -1202,20 +1406,32 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.67993,
-       -3.23081
+       1.6771,
+       -3.23061
       ],
       [
-       1.70184,
-       -3.23344
+       1.67506,
+       -3.24422
       ],
       [
-       1.7106,
-       -3.2203
+       1.67853,
+       -3.24465
       ],
       [
-       1.73598,
-       -2.75291
+       1.67678,
+       -3.22275
+      ],
+      [
+       1.68028,
+       -3.19646
+      ],
+      [
+       1.67328,
+       -3.1877
+      ],
+      [
+       1.5877,
+       -2.7464
       ]
      ]
     }
@@ -1227,7 +1443,7 @@
      "name": null,
      "kind": "road",
      "positioning": "inferred",
-     "note": "The road into Udûn.",
+     "note": "The road from the turn east of Durthang along the spur, past the halt twelve miles on, to the road-meeting and the gate at the bridge-end, then into Udûn.",
      "sources": [
       {
        "work": "RK",
@@ -1240,12 +1456,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.75351,
-       -2.74853
+       1.5877,
+       -2.7464
+      ],
+      [
+       1.69277,
+       -2.74241
       ],
       [
        1.76227,
-       -2.73977
+       -2.73828
+      ],
+      [
+       1.76227,
+       -2.73714
       ],
       [
        1.64948,
@@ -1291,7 +1515,7 @@
      "name": null,
      "kind": "causeway",
      "positioning": "inferred",
-     "note": "From Barad-dûr's huge western gate over a vast iron bridge, a league between two smoking chasms, to a long sloping causeway up the Mountain's east side; the second leg is an inferred straight link.",
+     "note": "From Barad-dûr's huge western gate over a vast iron bridge, a league (3 mi) between two smoking chasms, then a long sloping causeway to the Mountain's eastern foot; the causeway length is a judgment.",
      "sources": [
       {
        "work": "RK",
@@ -1304,16 +1528,20 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.27514,
+       2.27339,
        -2.95392
       ],
       [
-       2.23133,
-       -2.96268
+       2.16148,
+       -3.00766
       ],
       [
-       2.11,
-       -3.032
+       2.13772,
+       -3.01889
+      ],
+      [
+       2.12584,
+       -3.02451
       ]
      ]
     }
@@ -1325,7 +1553,7 @@
      "name": null,
      "kind": "path",
      "positioning": "inferred",
-     "note": "Climbs like a rising girdle, encircling the cone from south to north, with a short cutting along its face to the door in the east; sketch.",
+     "note": "Climbs \"like a rising girdle\", encircling the cone from south to north from the eastern foot, to the door facing east; the turns are a sketch.",
      "sources": [
       {
        "work": "RK",
@@ -1338,16 +1566,40 @@
      "type": "LineString",
      "coordinates": [
       [
-       2.12752,
-       -3.032
+       2.12584,
+       -3.02451
       ],
       [
-       2.11876,
-       -3.02937
+       2.12547,
+       -3.03754
       ],
       [
-       2.11175,
-       -3.032
+       2.11655,
+       -3.04586
+      ],
+      [
+       2.1052,
+       -3.04541
+      ],
+      [
+       2.09812,
+       -3.03762
+      ],
+      [
+       2.09866,
+       -3.02794
+      ],
+      [
+       2.10532,
+       -3.0221
+      ],
+      [
+       2.11332,
+       -3.02272
+      ],
+      [
+       2.11792,
+       -3.02825
       ]
      ]
     }

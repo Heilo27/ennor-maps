@@ -141,8 +141,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        -0.06377,
-        0.87786
+        0.2,
+        0.88
       ],
       "positioning": "inferred",
       "summary": "The eagles carried the company first to an eyrie and then set them on a wide shelf of rock on the mountain-side, reachable only by flying; the eagles brought rabbits, hares and a small sheep, and bore the company off next morning. The Lord of the Eagles sat on a lonely pinnacle at the mountains' eastern edge.",
@@ -152,7 +152,7 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "Placed 13 mi east-south-east of Goblin-town. The text puts the Lord of the Eagles on the eastern edge of the mountains and the Carrock a good many miles away."
+      "position_note": "“a lonely pinnacle of rock at the eastern edge of the mountains” (H 6 Out of the Frying-Pan into the Fire). Moved from the crest to the eastern foot of the range at this latitude, where the base elevation grid falls away to the plain; 19 mi from the Carrock, which fits “a good many miles”."
     },
     {
       "id": "wild-carrock-steps",
@@ -215,7 +215,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "Shown on the Wilderland map east of the Great River, north of the Old Forest Road. The company reached it the same day they crossed the Carrock ford; the ride from the house to the forest-gate was about four days. 12 mi east and 3 mi north of the Carrock is an estimate."
+      "position_note": "“Beorn had said that they should reach the forest-gate early on the fourth-day” (H 7). The forest-gate is 100 mi from the house on the map, about three and a half days at a good riding pace. The house lies east of the Carrock ford past the bee-pastures, oak belt and thorn-hedge; the text gives no mileage. Coordinate unchanged."
     },
     {
       "id": "wild-beorns-pastures",
@@ -224,8 +224,8 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        0.42962,
-        0.8079
+        0.41647,
+        0.81229
       ],
       "positioning": "inferred",
       "summary": "Wide stretches of clover with great bees on the approach to Beorn's house, before a belt of ancient oaks and a high thorn-hedge; the hives stood inside the hedge on the south side.",
@@ -235,7 +235,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "Centred slightly west of the house; the text puts the clover fields on the approach, outside the hedge."
+      "position_note": "“We are on the edge of his bee-pastures” (H 7 Queer Lodgings). The clover fields begin before the oak belt and the hedge, on the approach from the Carrock ford; placed 3.5 mi west of the house, since the text gives no distance."
     },
     {
       "id": "wild-beorns-oak-wood",
@@ -244,8 +244,8 @@
       "kind": "wood",
       "rank": 7,
       "coords": [
-        0.46028,
-        0.82105
+        0.434,
+        0.81229
       ],
       "positioning": "inferred",
       "summary": "Gandalf says Beorn lives in an oak-wood; a belt of tall, very ancient oaks lay before the high thorn-hedge around his house.",
@@ -255,7 +255,7 @@
           "ref": "7 Queer Lodgings"
         }
       ],
-      "position_note": "Placed to the north-east of the house as an estimate; the text puts the oaks on the approach side, before the hedge."
+      "position_note": "“a belt of tall and very ancient oaks, and beyond these to a high thorn-hedge” (H 7 Queer Lodgings). The oaks come before the hedge on the approach from the Carrock, so the belt is placed 1.5 mi west of the house; the text gives no distance."
     },
     {
       "id": "wild-forest-gate",
@@ -264,10 +264,10 @@
       "kind": "gate",
       "rank": 5,
       "coords": [
-        0.79761,
-        0.76848
+        0.3419,
+        1.68
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "The gate of a little-known path through Mirkwood toward the Lonely Mountain, a few days' ride due north of the Carrock; the path begins under an arch made by two great trees that lean together.",
       "sources": [
         {
@@ -279,7 +279,7 @@
           "ref": "8 Flies and Spiders"
         }
       ],
-      "position_note": "Beorn sent the company by a northward route to the gate; the text says it lies a few days' ride due north of the Carrock. Placed about 52 mi east of the Carrock; the offset does not match the text."
+      "position_note": "“at a place a few days’ ride due north of the Carrock was the gate of a little-known pathway through Mirkwood” (H 7 Queer Lodgings). Placed on the meridian of the base Carrock point, 102 mi north (lookup.py dist) where the base Mirkwood edge comes within about 3 mi of that line; the text gives no mileage, only days of riding (Beorn’s party left after midday and reached the gate early on the fourth day)."
     },
     {
       "id": "wild-enchanted-river-crossing",
@@ -288,10 +288,10 @@
       "kind": "ford",
       "rank": 6,
       "coords": [
-        1.72515,
-        0.77592
+        1.87981,
+        1.40131
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "A black, fast-flowing river across the path, crossed in a small boat drawn over by rope and hook; Beorn warned against drinking from it, as its water carries enchantment, drowsiness and forgetfulness, and Bombur fell in and slept.",
       "sources": [
         {
@@ -303,7 +303,7 @@
           "ref": "8 Flies and Spiders"
         }
       ],
-      "position_note": "The base Enchanted River passes through the forest between the path's edge and the Forest River; near its southern end where the Old Forest Road region lies; the text gives no location along the river."
+      "position_note": "The path leads “almost straight towards the Lonely Mountain” (H 7 Queer Lodgings) from the forest-gate to the Elvenking's halls, 198 mi on the map. The crossing lies where that line meets the base Enchanted River (lookup.py, 178 mi from the gate and 20 mi short of the halls); a crossing must lie on the river. The text counts days, not miles: eight or more days of walking separate the stream from the halls, which the map's 20 mi cannot hold, so the base river's course governs here."
     },
     {
       "id": "wild-spiders-place",
@@ -312,8 +312,8 @@
       "kind": "wood",
       "rank": 6,
       "coords": [
-        1.7602,
-        0.9862
+        2.02868,
+        1.37433
       ],
       "positioning": "inferred",
       "summary": "A dark part of Mirkwood beyond the Enchanted River where the company left the path and giant spiders bound the dwarves in webs until Bilbo freed them with his sword.",
@@ -323,7 +323,7 @@
           "ref": "8 Flies and Spiders"
         }
       ],
-      "position_note": "They went astray for days beyond the river; the text gives no distance. Placed mid-way between the crossing and the Elvenking's halls."
+      "position_note": "Bilbo wandered from the feast glade toward the cries; the dwarves then fled back toward the elf-fires, and the king's halls were reached a day after the battle (H 9). Placed 88% of the way from the crossing to the halls, a few miles east of the feast glade, east of the crossing and west of the halls; the map gives no room for the text's day-counts."
     },
     {
       "id": "wild-elvenking-bridge-gate",
@@ -376,8 +376,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        2.0503,
-        1.36897
+        2.08088,
+        1.36893
       ],
       "positioning": "inferred",
       "summary": "Empty barrels were cast through trapdoors in the cellars into an underground stream running beneath the palace, out through a water-gate with a portcullis to join the Forest River some way east of the main gates; the dwarves escaped in barrels.",
@@ -387,7 +387,7 @@
           "ref": "9 Barrels Out of Bond"
         }
       ],
-      "position_note": "Snapped from the halls to the nearest point of the base Forest River; the text puts the water-gate some way further east of the main gates."
+      "position_note": "“joined the Forest River some way further to the east, beyond the steep slope out of which the main mouth opened” (H 9 Barrels out of Bond). Placed on the base Forest River 3.6 mi east of the main gates, downstream of them; the text gives no distance."
     },
     {
       "id": "wild-forest-river-landing",
@@ -396,8 +396,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        2.44091,
-        1.15534
+        2.16691,
+        1.3724
       ],
       "positioning": "inferred",
       "summary": "A place far down the Forest River where the bank jutted out, near the very eastern edge of Mirkwood, where the floated barrels were collected, tied together and sent on as a raft; the raft took a full day to reach the Long Lake.",
@@ -411,7 +411,7 @@
           "ref": "10 A Warm Welcome"
         }
       ],
-      "position_note": "End of the base Forest River line; the text puts the landing a day's rafting above the lake, so the coordinate is placed too far east.",
+      "position_note": "“a place far down the river where the bank jutted out, near to the very eastern edge of Mirkwood” (H 9 Barrels out of Bond). The raft was made up on the grey morning after the barrels landed and reached the lake after sunset. Placed on the base Forest River about 53 river-miles above the lake, 4 mi from the base forest edge and a day’s rafting from Lake-town; the text gives no mileage.",
       "details": "The bay lay on the north bank with a shingle shore and a jutting rock cape; the dwarves went on the barrel raft to Lake-town."
     },
     {
@@ -421,8 +421,8 @@
       "kind": "bridge",
       "rank": 6,
       "coords": [
-        2.43949,
-        1.16175
+        2.4443,
+        1.16016
       ],
       "positioning": "inferred",
       "summary": "A great bridge made of wood ran from the shore out to the town on its huge piles; the townsmen threw the bridge down and destroyed it when Smaug came.",
@@ -436,7 +436,7 @@
           "ref": "14 Fire and Water"
         }
       ],
-      "position_note": "Drawn as joining the town to the nearer shore; direction to the west is an estimate from the lake outline."
+      "position_note": "Midpoint of the great bridge from the western shore of the base Long Lake to the town; the text gives no length."
     },
     {
       "id": "wild-lake-town-market",
@@ -445,8 +445,8 @@
       "kind": "pool",
       "rank": 7,
       "coords": [
-        2.45088,
-        1.16
+        2.4501,
+        1.16016
       ],
       "positioning": "inferred",
       "summary": "The market-place, a wide circle of quiet water surrounded by tall piles carrying the greater houses and by long wooden quays with steps and ladders down to the lake.",
@@ -456,7 +456,7 @@
           "ref": "10 A Warm Welcome"
         }
       ],
-      "position_note": "Inside the town; the text gives it as the town's market-place."
+      "position_note": "Centre of the town, which stands out on the lake in the calm bay north of the Forest River's mouth ('Not far from the mouth of the Forest River', H 10)."
     },
     {
       "id": "wild-lake-town-masters-house",
@@ -465,8 +465,8 @@
       "kind": "house",
       "rank": 7,
       "coords": [
-        2.45131,
-        1.16088
+        2.450789,
+        1.160849
       ],
       "positioning": "inferred",
       "summary": "The Master's great hall, where the Master sat in a great chair and the dwarves were feasted; the Great House's roof crumbled under Smaug's attack.",
@@ -480,17 +480,19 @@
           "ref": "14 Fire and Water"
         }
       ],
-      "position_note": "Placed within the town outline."
+      "position_note": "On the market-pool, its great steps going down to the lake (H 10); which side of the pool is not stated."
     },
     {
       "id": "wild-dale-ruins",
       "name": "Ruins of Dale",
-      "alt_names": [],
+      "alt_names": [
+        "Dale"
+      ],
       "kind": "ruin",
       "rank": 5,
       "coords": [
-        2.31926,
-        1.6215
+        2.322,
+        1.601
       ],
       "positioning": "text-derived",
       "summary": "The broken town of Dale in the valley before the Mountain, destroyed by Smaug; after the Battle of Five Armies Bard rebuilt it and the valley was tilled again.",
@@ -508,7 +510,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed within the base Dale point; the text puts Dale in the valley south of the Front Gate, so the coordinate lies slightly too far north.",
+      "position_note": "“in the wide valley shadowed by the Mountain’s arms the grey ruins of ancient houses, towers, and walls” (H 11 On the Doorstep). The Front Gate opens between the arms and Dale lies in the valley south of it, with the river looping “east across Dale in front of the ruined town” (H 13). Placed 2.1 mi due south of the Front Gate on the left (east) bank of the base River Running, which contradicts the base Dale point north of the gate.",
       "events": [
         {
           "date": "TA 2770",
@@ -546,8 +548,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        2.32516,
-        1.58801
+        2.2915,
+        1.5885
       ],
       "positioning": "inferred",
       "summary": "A height at the end of the great southern spur of the Mountain, with an old watch-post and guard-chamber; ravens of the old friendship with Thror's people once nested above it. In the Battle of Five Armies the Elvenking and his host stood near it, with Bilbo and Gandalf.",
@@ -565,7 +567,7 @@
           "ref": "17 The Clouds Burst"
         }
       ],
-      "position_note": "The text and Thror's map put it on a spur south of the gate; the offset is estimated."
+      "position_note": "“the great southern spur, which ended in a height called Ravenhill” (H 11 On the Doorstep); Balin calls it “the old look-out post at the South-West corner of the Mountain” (H 13). Placed 5.2 mi south-west of the Front Gate, on the right (west) bank at the western bend of the base River Running, where the text has the river turn “from the Mountain on its road to the Lake”."
     },
     {
       "id": "wild-hidden-door",
@@ -624,8 +626,8 @@
       "kind": "battlefield",
       "rank": 5,
       "coords": [
-        2.32714,
-        1.6031
+        2.33067,
+        1.59233
       ],
       "positioning": "inferred",
       "summary": "The goblins and wargs came into Dale between the arms of the Mountain; Elves held the southern spur and men and dwarves the eastern spur, and the fighting ran across Dale, the spurs and Ravenhill until Beorn and the eagles turned it.",
@@ -639,7 +641,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "The text places the fighting in the valley between the southern and eastern spurs (Dale) and on the spurs, with Thorin sallying from the Gate and Ravenhill held by the elves. Placed south-east of Dale.",
+      "position_note": "The goblins and wargs “came rushing into Dale” (H 17) between the southern and eastern spurs. Placed 1.4 mi south-east of the new Dale point, across the valley floor between the two spurs.",
       "events": [
         {
           "date": "TA 2941",
@@ -760,8 +762,8 @@
       "kind": "falls",
       "rank": 6,
       "coords": [
-        -0.90545,
-        -0.91306
+        -0.85515,
+        -0.84741
       ],
       "positioning": "inferred",
       "summary": "The stream Nimrodel falls among the shadows of the trees, where the Silvan Elves long sang of the rainbow on its falls; Legolas sang the lay of the elf-maid Nimrodel to the company beside it.",
@@ -775,7 +777,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the base Nimrodel line a quarter of its length from the source. The text gives no distance, but puts the falls within earshot of the crossing and the flet, to the west up the stream from the path.",
+      "position_note": "“They heard it splashing over a fall away among the shadows on their right.” (FR II.6 Lothlórien). Heard from the path at the crossing, so placed on the base Nimrodel 0.9 mi up the stream from the crossing, replacing a point 8.5 mi away; the text gives no distance.",
       "details": "Legolas says the Silvan Elves made many songs of the stream and still sing them in the North, remembering the rainbow on its falls and the golden flowers that floated in its foam. Nimrodel flows into the Silverlode (Celebrant), which flows into Anduin. The maiden Nimrodel, whose name the stream bears, was lost in the passes of the White Mountains and never reached the ship where Amroth waited; in spring the echo of her voice may still be heard by the falls. It is told that she had a house built in the branches of a tree near the falls. The company heard the falls from the far bank and from the mallorn where they slept.",
       "quote": "the echo of her voice may still be heard by the falls that bear her name",
       "events": [
@@ -792,8 +794,8 @@
       "kind": "ford",
       "rank": 6,
       "coords": [
-        -0.85966,
-        -0.85379
+        -0.85156,
+        -0.84014
       ],
       "positioning": "inferred",
       "summary": "The company waded the Nimrodel, which ran across the path to join the Silverlode; Frodo felt the stain of travel and weariness washed from his limbs. They rested on the far bank, where Legolas told tales and sang the song of Nimrodel.",
@@ -807,7 +809,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the lower end of the base Nimrodel near its meeting with the Celebrant. The text puts the crossing on the path beside the Silverlode, at the stream's junction with it.",
+      "position_note": "“They had gone little more than a mile into the forest when they came upon another stream” (FR II.6 Lothlórien), which “joined the Silverlode in a swirl of dim pools”. Placed on the base Nimrodel 0.35 mi above its meeting with the Silverlode; the text gives no distance.",
       "details": "The stream was met a little more than a mile into the forest, flowing swiftly down from the slopes to the west and running across the path into dim pools among tree roots at the Silverlode. Legolas says the Bridge of Nimrodel is broken down and that the water is said to be healing to the weary; the water was not deep and came to Frodo's knees. The Elves watching from the trees heard Legolas's voice across the Nimrodel and did not hinder the crossing. Haldir later reports that the Orcs crossed the Nimrodel and went on down the old road beside the river.",
       "quote": "The water is not deep. Let us wade across!",
       "events": [
@@ -824,8 +826,8 @@
       "kind": "tree",
       "rank": 7,
       "coords": [
-        -0.85708,
-        -0.84853
+        -0.85513,
+        -0.84567
       ],
       "positioning": "inferred",
       "summary": "A talan, or flet, high in a great mallorn near the falls of Nimrodel, reached by a silver-grey rope ladder through a round hole; Haldir and his brothers sheltered the hobbits there on the company's first night in Lórien.",
@@ -835,7 +837,7 @@
           "ref": "II.6 Lothlórien"
         }
       ],
-      "position_note": "Placed beside the crossing. The text puts the flet not far from the falls, in trees along the Nimrodel to the west of the crossing, on the same bank as the path, away from the Silverlode.",
+      "position_note": "“Not far from the falls of Nimrodel they found a cluster of trees, some of which overhung the stream.” (FR II.6 Lothlórien). The Company went “westward along the mountain-stream away from Silverlode”, so the flet is up the Nimrodel from the crossing; placed on the base Nimrodel 0.8 mi from the crossing and 0.2 mi below the falls.",
       "details": "The company went from the path westward along the mountain-stream, away from the Silverlode, and not far from the falls found a cluster of mellyrn, some overhanging the stream, with great grey trunks of mighty girth. The Elves spoke from above, and Legolas climbed up with Frodo and Sam; Merry and Pippin joined them later. The flet was built among the boughs near the top, had no walls or rail, only a plaited screen on one side that could be moved, and was cold in winter. Haldir spoke of Rúmil and Orophin as his brothers; there was another talan in the next tree for the others. In the night Frodo heard Orcs pass below, going south.",
       "quote": "flet as such things were called in those days: the Elves called it a talan"
     },
@@ -846,10 +848,10 @@
       "kind": "harbour",
       "rank": 6,
       "coords": [
-        -0.20471,
-        -0.79372
+        -0.23359,
+        -0.77676
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "The Elves' landing on the Silverlode, of white stones and white wood, some way up from where it meets Anduin; the Company took three grey boats here and the Lady Galadriel stood near the point of the Tongue as they passed out onto the Great River.",
       "sources": [
         {
@@ -861,7 +863,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on Anduin at the end of the base Celebrant line. The text puts the hythe on the bank of the Silverlode, some way up from its meeting with Anduin, about ten miles south and east of Caras Galadhon.",
+      "position_note": "“They had gone some ten miles and noon was at hand” (FR II.8 Farewell to Lórien), going “southwards and eastwards, towards the shores of the River”; the hythe is “On the bank of the Silverlode, at some distance up from the meeting of the streams”. Placed on the base Silverlode 9.5 mi from the Caras gate in a straight line (the walked path winds to about ten) and 3.8 mi above the mouth.",
       "details": "Haldir led them from Caras Galadhon south and east through woods, some ten miles, to a high green wall and an opening that led to a long lawn running out into a narrow tongue, with the Silverlode on the right (west) and Anduin on the left (east). Many boats and barges were moored at the hythe; the Elves stowed the travellers' goods in three small grey boats, with three coils of rope in each. The parting feast was held on the green grass in the last end of Egladil, gifts were given, and at noon the Elves thrust the boats out with long grey poles.",
       "quote": "On the bank of the Silverlode, at some distance up from the meeting of the streams, there was a hythe of white stones and white wood.",
       "events": [
@@ -881,8 +883,8 @@
       "kind": "region",
       "rank": 5,
       "coords": [
-        -0.24,
-        -0.75
+        -0.2934,
+        -0.6865
       ],
       "positioning": "text-derived",
       "summary": "The land of Lórien that lies like a spearhead between the arms of the Silverlode and Anduin, where Caras Galadhon and the Elves' dwellings lie; strangers were not allowed to spy out its secrets.",
@@ -896,7 +898,7 @@
           "ref": "II.8 Farewell to Lórien"
         }
       ],
-      "position_note": "One point for the whole region, placed between the base Celebrant and Anduin. The text makes the Naith the entire spearhead of land from the Silverlode crossing to the point of the Tongue, with Caras Galadhon inside it, and names Egladil, the Angle, for its southern end.",
+      "position_note": "The Naith is the whole spearhead of land between the Silverlode and the Anduin, with Caras Galadhon inside it and Cerin Amroth north of the city (FR II.6, II.8). One label point at the mean of Caras Galadhon, base Cerin Amroth and the hythe, so it falls inside the wedge.",
       "details": "Haldir said the Naith was the Gore, and the Elves' dwellings were down in Egladil, in the Angle between the waters. The company entered it by crossing the Silverlode on ropes and Gimli was blindfolded on its far bank. Frodo felt as if he had stepped over a bridge of time into a corner of the Elder Days. Cerin Amroth lay within it, and the Lady Galadriel stood near the very point of the Tongue at the departure.",
       "quote": "the land that lies like a spearhead between the arms of Silverlode and Anduin the Great"
     },
@@ -907,10 +909,10 @@
       "kind": "gate",
       "rank": 6,
       "coords": [
-        -0.276,
-        -0.71264
+        -0.28264,
+        -0.70943
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "The great gates of the City of the Trees, set between the overlapping ends of the encircling green wall; they faced south-west, were tall and strong and hung with many lamps, and were reached by a white bridge over the fosse.",
       "sources": [
         {
@@ -922,7 +924,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the wall south of the city point. The text says the gates faced south-west and lay on the southern side, reached by going west round the fosse from the north.",
+      "position_note": "“they faced south-west, set between the ends of the encircling wall that here overlapped” (FR II.7 The Mirror of Galadriel). Placed on the wall ring (radius 1.1 mi about the base Caras Galadhon point) at bearing 225 degrees (lookup.py bearing). The wall and fosse rings stay centred on the city.",
       "details": "Haldir said the gates did not look northward, so the company went round the city by a road paved with white stone along the outer brink of the fosse, westward with the city on their left. Haldir knocked and spoke and the gates opened soundlessly; no guards could be seen. Within, a deep lane between the wall's ends led into the City of the Trees.",
       "quote": "they faced south-west, set between the ends of the encircling wall that here overlapped",
       "events": [
@@ -1080,8 +1082,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.614,
-        -2.192
+        0.62912,
+        -2.283
       ],
       "positioning": "text-derived",
       "summary": "The Hill of Sight, called the Hill of the Eye of the Men of Númenor, on the west side of the River at the southern end of Nen Hithoel; Aragorn said high seats were built on it and on Amon Lhaw in the days of the great kings, where watch was kept.",
@@ -1099,7 +1101,7 @@
           "ref": "III.1 The Departure of Boromir"
         }
       ],
-      "position_note": "Placed on the west shore of the base Nen Hithoel polygon. The text puts Amon Hen on the right, west of the River, at the southern end of the lake, with the lawn of Parth Galen at its foot.",
+      "position_note": "“Upon the left stands Amon Lhaw, and upon the right is Amon Hen” (FR II.9 The Great River), seen pointing south at the lake’s “far southern end” where “rose three peaks”. Placed 0.8 mi west of the Parth Galen lawn, behind it, on the west shore.",
       "details": "Parth Galen lies at its feet. A path, the ruin of an old road with stairs hewn in the steep places, climbs through the trees; a little spring crosses it near the top. The summit is a wide flat circle paved with mighty flags, ringed by a crumbling battlement, with a high seat in the middle. Frodo wore the Ring on the seat and felt the Eye.",
       "quote": "the Hill of the Eye of the Men of Númenor"
     },
@@ -1110,8 +1112,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        0.605,
-        -2.198
+        0.62012,
+        -2.289
       ],
       "positioning": "inferred",
       "summary": "A high seat on the summit of Amon Hen, upon four carven pillars and reached by a stair of many steps, standing in a paved circle with a crumbling battlement; from it Frodo saw the lands in every direction.",
@@ -1129,7 +1131,7 @@
           "ref": "III.1 The Departure of Boromir"
         }
       ],
-      "position_note": "Near the crown of the hill. The text puts it at the centre of a paved circle on the summit.",
+      "position_note": "The high seat stands on the summit of Amon Hen, reached by a path and many steps from the lawn at its foot (FR II.10 The Breaking of the Fellowship). Kept at its previous offset from Amon Hen, about 1 mi north-west of the hill point.",
       "details": "Frodo, wearing the Ring, saw east into wide uncharted lands, north the Great River like a ribbon and the Misty Mountains, west the pastures of Rohan and Orthanc, and south the falls of Rauros and the Ethir Anduin. The Eye of Mordor became aware of him. Aragorn later sat in the high seat to look out, but the sun seemed darkened and the world dim and remote.",
       "quote": "set upon four carven pillars, was a high seat, reached by a stair of many steps"
     },
@@ -1140,8 +1142,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.779,
-        -2.223
+        0.7284,
+        -2.28007
       ],
       "positioning": "text-derived",
       "summary": "The Hill of Hearing, on the east side of the River at the southern end of Nen Hithoel, opposite Amon Hen across Tol Brandir; Frodo and Sam landed on its southern slopes after leaving the company.",
@@ -1159,7 +1161,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the east shore of the base Nen Hithoel polygon. The text puts Amon Lhaw on the left looking south, at the southern end of the lake.",
+      "position_note": "“Upon the left stands Amon Lhaw, and upon the right is Amon Hen” (FR II.9 The Great River): looking south over Nen Hithoel with Tol Brandir ahead, Lhaw lies on the east and Hen on the west. Placed 1 mi inland (lookup.py bearing 135 degrees) from the east shore of the base Nen Hithoel polygon, level with Amon Hen across the lake; Frodo and Sam “came to land again upon the southern slopes of Amon Lhaw” (FR II.10 The Breaking of the Fellowship), so the hill rises inland of that south-east shore.",
       "details": "Aragorn said that in the days of the great kings there were high seats on Amon Lhaw and Amon Hen, and watch was kept there. After crossing at the southern end of Tol Brandir, Frodo and Sam drew their boat out on a shelving shore high above the water and hid it behind a great boulder before seeking a path over the Emyn Muil.",
       "quote": "Upon the left stands Amon Lhaw, and upon the right is Amon Hen, the Hills of Hearing and of Sight.",
       "events": [
@@ -1176,10 +1178,10 @@
       "kind": "field",
       "rank": 5,
       "coords": [
-        0.632,
-        -2.258
+        0.63876,
+        -2.283
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "A green lawn on the western side of the right arm of the River, running down to the water from the feet of Amon Hen under the shadow of Tol Brandir, where the company camped the last night and where the Fellowship broke up.",
       "sources": [
         {
@@ -1191,7 +1193,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the west shore of Nen Hithoel. The text puts it at the foot of Amon Hen on the west side of the right arm of the River, under Tol Brandir.",
+      "position_note": "“Here upon its western side under the shadow of Tol Brandir a green lawn ran down to the water from the feet of Amon Hen.” (FR II.9 The Great River). Placed on the west shore of the base Nen Hithoel at the latitude of the south end, 0.3 mi inland, west of Tol Brandir.",
       "events": [
         {
           "date": "TA 3019 Feb 25",
@@ -1342,10 +1344,10 @@
       "kind": "tree",
       "rank": 7,
       "coords": [
-        -1.38296,
-        -0.70862
+        -1.3742,
+        -0.7091
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "Two tall living hollies stand close under the cliff either side of the doors, among rotting stumps of older thickets; holly was the token of the people of Hollin, planted to mark the end of their domain.",
       "sources": [
         {
@@ -1353,7 +1355,7 @@
           "ref": "II.4 A Journey in the Dark"
         }
       ],
-      "position_note": "A mile south along the shore from the lake's northern end, close under the cliff by the Doors; the coordinate lies west of the lake."
+      "position_note": "“A mile southwards along the shore they came upon holly trees.” (FR II.4 A Journey in the Dark). Gandalf stands “between the two trees” before the cliff face where the Doors are hidden, so the trees flank the Doors; the base Doors point lies 0.65 mi south of the base lake’s northern end, on its east shore, which agrees with the text."
     },
     {
       "id": "wild-stair-falls",
@@ -1362,10 +1364,10 @@
       "kind": "falls",
       "rank": 7,
       "coords": [
-        -1.38209,
-        -0.713
+        -1.38187,
+        -0.70606
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "A low cliff about five fathoms high with a broken top and a wide cleft over which water trickled; a flight of steps is cut beside it and the road looped up to the level ground above.",
       "sources": [
         {
@@ -1373,7 +1375,7 @@
           "ref": "II.4 A Journey in the Dark"
         }
       ],
-      "position_note": "At the foot of the dammed Gate-stream valley, before the lake."
+      "position_note": "“its northern end was no more than half a mile from where they stood” (FR II.4 A Journey in the Dark), said from the top of the stair beside the falls. Placed 0.45 mi south-west of the northern end of the base Lake of Moria, on the west side of the valley."
     },
     {
       "id": "wild-moria-twenty-first-hall",
@@ -1552,8 +1554,8 @@
       "kind": "glade",
       "rank": 7,
       "coords": [
-        1.04294,
-        0.75972
+        2.00669,
+        1.37831
       ],
       "positioning": "inferred",
       "summary": "A clearing of felled trees beyond the enchanted stream, where wood-elves sat on sawn tree-rings round a fire to feast; the lights went out whenever the dwarves stepped in, and it happened at three feasts.",
@@ -1563,7 +1565,7 @@
           "ref": "8 Flies and Spiders"
         }
       ],
-      "position_note": "The text puts the feasts beyond the enchanted stream, days further east; placed about 28 mi east of the Forest Gate."
+      "position_note": "“About four days from the enchanted stream they came to a part where most of the trees were beeches” (H 8 Flies and Spiders). Placed 75% of the way from the crossing to the Elvenking's halls on the same line (lookup.py dist), east of the crossing; the base map leaves only 20 mi between the stream and the halls, fewer than four days' walking, so the order of places is kept and the day-count cannot be met."
     },
     {
       "id": "wild-smaugs-fall",
@@ -1572,8 +1574,8 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        2.44299,
-        1.15825
+        2.451,
+        1.158601
       ],
       "positioning": "inferred",
       "summary": "Bard's black arrow struck Smaug in the hollow by his left breast; he crashed down full on Lake-town, his last throes splintered it, and the lake roared in.",
@@ -1583,7 +1585,7 @@
           "ref": "14 Fire and Water"
         }
       ],
-      "position_note": "Over the town itself.",
+      "position_note": "'Full on the town he fell' (H 14); afterwards his bones lay 'amid the ruined piles of the old town' in the shallows (H 14). Which part of the town is not stated.",
       "events": [
         {
           "date": "TA 2941",
@@ -1598,10 +1600,10 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        0.62149,
-        -2.24048
+        0.63256,
+        -2.2768
       ],
-      "positioning": "inferred",
+      "positioning": "text-derived",
       "summary": "A little glade by the lake, about a mile from Parth Galen, where Aragorn found Boromir sitting against a great tree, pierced with arrows, his sword broken and his horn cloven, with twenty or more slain Orcs about him.",
       "sources": [
         {
@@ -1617,7 +1619,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed in the woods west of Parth Galen. The text puts the glade a mile, maybe, from Parth Galen, not far from the lake, in the woodlands on the west side of the River.",
+      "position_note": "“A mile, maybe, from Parth Galen in a little glade not far from the lake he found Boromir.” (TT III.1 The Departure of Boromir). Placed 1.0 mi at bearing 315 degrees from the Parth Galen lawn, up the slope.",
       "events": [
         {
           "date": "TA 3019 Feb 26",
@@ -1650,6 +1652,232 @@
         }
       ],
       "position_note": "Roughly between the front gate and the hidden door; the text gives no distances."
+    },
+    {
+      "id": "wild-forest-gate-spring",
+      "name": "Spring near the forest-gate",
+      "alt_names": [],
+      "kind": "spring",
+      "rank": 7,
+      "coords": [
+        0.3384,
+        1.68
+      ],
+      "positioning": "inferred",
+      "position_note": "“fill their water-skins at a clear spring they found close to the forest-gate” (H 7 Queer Lodgings). Placed 0.4 mi west of the forest-gate on the approach side; the text gives no distance.",
+      "summary": "Close to the forest-gate the company found a clear spring and filled their water-skins there before unpacking the ponies and sending them back.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "7 Queer Lodgings"
+        }
+      ]
+    },
+    {
+      "id": "wild-beorns-hedge-gate",
+      "name": "The thorn-hedge and gate of Beorn’s land",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        0.44276,
+        0.81229
+      ],
+      "positioning": "inferred",
+      "position_note": "“a high thorn-hedge through which you could neither see nor scramble” (H 7 Queer Lodgings). The hedge lies beyond the oak belt on the approach, and a high wooden gate stands somewhere along it; placed 0.5 mi west of the house.",
+      "summary": "A high thorn-hedge surrounds Beorn’s fenced lands, with a heavy wooden gate through which a wide track runs to the house; the hives stand inside it on the southward side. The company left by the hedge on the east side.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "7 Queer Lodgings"
+        }
+      ]
+    },
+    {
+      "id": "wild-beorns-hall",
+      "name": "Beorn’s hall",
+      "alt_names": [],
+      "kind": "hall",
+      "rank": 8,
+      "coords": [
+        0.44758,
+        0.81229
+      ],
+      "positioning": "inferred",
+      "position_note": "“Following him they found themselves in a wide hall with a fire-place in the middle.” (H 7 Queer Lodgings). It lies inside the long wooden house, past the courtyard; placed beside the house point.",
+      "summary": "A wide hall in the middle of Beorn’s long wooden house, with a central hearth, smoke escaping through a roof opening, tall pillars like forest trees and low tables and logs for seats. A smaller door leads to a south-facing veranda over the garden.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "7 Queer Lodgings"
+        }
+      ]
+    },
+    {
+      "id": "wild-carrock-cave",
+      "name": "The little cave at the foot of the Carrock steps",
+      "alt_names": [],
+      "kind": "cave",
+      "rank": 7,
+      "coords": [
+        0.34494,
+        0.78631
+      ],
+      "positioning": "inferred",
+      "position_note": "“There was a little cave (a wholesome one with a pebbly floor) at the foot of the steps and near the end of the stony ford.” (H 7 Queer Lodgings). Placed beside the steps and ford point.",
+      "summary": "A wholesome little cave with a pebbly floor at the foot of the Carrock steps, near the end of the stony ford, where the party gathered and Gandalf explained his plan to leave them.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "7 Queer Lodgings"
+        }
+      ]
+    },
+    {
+      "id": "wild-egladil",
+      "name": "Egladil",
+      "alt_names": [
+        "the Angle"
+      ],
+      "kind": "region",
+      "rank": 5,
+      "coords": [
+        -0.21922,
+        -0.78079
+      ],
+      "positioning": "inferred",
+      "position_note": "“our dwellings, down in Egladil, in the Angle between the waters” (FR II.6 Lothlórien); the parting feast was held “in the last end of Egladil upon the green grass” beside the hythe (FR II.8). Placed on the Tongue, midway between the hythe and the mouth of the Silverlode, 0.5 mi north of the river.",
+      "summary": "The Angle between the Silverlode and the Anduin, where the dwellings of the Galadhrim lie; its last end is the green Tongue, where the hythe stands and the parting feast was held.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.6 Lothlórien"
+        },
+        {
+          "work": "FR",
+          "ref": "II.8 Farewell to Lórien"
+        }
+      ]
+    },
+    {
+      "id": "wild-silverlode-rope-crossing",
+      "name": "The rope crossing of the Silverlode",
+      "alt_names": [],
+      "kind": "ford",
+      "rank": 7,
+      "coords": [
+        -0.83723,
+        -0.84207
+      ],
+      "positioning": "inferred",
+      "position_note": "“Haldir skilfully cast over the stream a coil of grey rope” (FR II.6 Lothlórien). They went back to the path along the west side of the Silverlode and followed it southward “for some way”; placed on the base Silverlode 2 mi below the Nimrodel junction.",
+      "summary": "Haldir’s elves crossed the strong, deep, cold Silverlode on three ropes, one for the feet and two as hand-rails, tied to trees on either bank, and the Company walked over to the east bank one by one.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.6 Lothlórien"
+        }
+      ]
+    },
+    {
+      "id": "wild-sarn-gebir-south-landing",
+      "name": "The pool at the south end of the Sarn Gebir portage",
+      "alt_names": [],
+      "kind": "pool",
+      "rank": 7,
+      "coords": [
+        0.80298,
+        -1.94302
+      ],
+      "positioning": "inferred",
+      "position_note": "“the portage-way, turning back to the water-side, ran gently down to the shallow edge of a little pool” (FR II.9 The Great River). Placed at the south end of the portage line.",
+      "summary": "A little pool scooped out of the river-side by water swirling down from Sarn Gebir against a low pier of rock, where the portage-way ended and the boats were launched again; beyond it the shore rose in a grey cliff.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.9 The Great River"
+        }
+      ]
+    },
+    {
+      "id": "wild-limlight-mouth",
+      "name": "The mouth of the Limlight",
+      "alt_names": [],
+      "kind": "landmark",
+      "rank": 6,
+      "coords": [
+        0.07721,
+        -1.27684
+      ],
+      "positioning": "inferred",
+      "position_note": "“Ere long we shall come to the mouth of the Limlight that runs down from Fangorn to join the Great River.” (FR II.9 The Great River). Placed at the downstream end of the base Limlight line.",
+      "summary": "Where the Limlight, running down from Fangorn, joins the Great River; it is the north boundary of Rohan.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.9 The Great River"
+        }
+      ]
+    },
+    {
+      "id": "wild-long-lake-falls",
+      "name": "The falls at the southern end of the Long Lake",
+      "alt_names": [],
+      "kind": "falls",
+      "rank": 6,
+      "coords": [
+        2.47859,
+        1.06722
+      ],
+      "positioning": "inferred",
+      "position_note": "“At the southern end the doubled waters poured out again over high waterfalls and ran away hurriedly to unknown lands.” (H 10 A Warm Welcome). Placed where the base River Running leaves the south end of the Long Lake.",
+      "summary": "Where the waters of the River Running and the Forest River pour out of the Long Lake over high waterfalls, whose roar can be heard from Lake-town on a still evening.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "10 A Warm Welcome"
+        }
+      ]
+    },
+    {
+      "id": "wild-lake-town-gate",
+      "name": "The gates of Lake-town",
+      "alt_names": [],
+      "kind": "gate",
+      "rank": 7,
+      "coords": [
+        2.4477,
+        1.16016
+      ],
+      "positioning": "inferred",
+      "position_note": "At the town end of the great bridge: the dwarves were led 'over the bridge through the gates and into the market-place' (H 10).",
+      "summary": "The gates at the town end of the great bridge, through which the captain of the guard led the dwarves into the market-place.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "10 A Warm Welcome"
+        }
+      ]
+    },
+    {
+      "id": "wild-lake-town-new",
+      "name": "The new town",
+      "alt_names": [],
+      "kind": "town",
+      "rank": 6,
+      "coords": [
+        2.4385,
+        1.1745
+      ],
+      "positioning": "inferred",
+      "position_note": "The Lake-men built anew 'not in the same place. They removed northward higher up the shore' (H 14); no distance is given.",
+      "summary": "After Smaug destroyed Esgaroth the Lake-men planned a new town, fairer and larger, north of the old one, for they dreaded the water where the dragon lay.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "14 Fire and Water"
+        }
+      ]
     }
   ],
   "features": {
@@ -1662,7 +1890,7 @@
           "name": null,
           "kind": "path",
           "positioning": "inferred",
-          "note": "The path through Mirkwood, entered by an arch of two great trees at the Forest Gate and running to the black river; the company strayed from it beyond the river.",
+          "note": "The forest path runs east from the forest-gate toward the Lonely Mountain; this stretch ends at the enchanted stream, where it meets the base Enchanted River. Course is a straight line between the gate and the crossing.",
           "sources": [
             {
               "work": "H",
@@ -1679,20 +1907,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.79761,
-              0.76848
+              0.3419,
+              1.68
             ],
             [
-              0.90276,
-              0.7641
+              1.11086,
+              1.54065
             ],
             [
-              1.65506,
-              0.77154
-            ],
-            [
-              1.72515,
-              0.77592
+              1.87981,
+              1.40131
             ]
           ]
         }
@@ -1749,86 +1973,8 @@
               1.6575
             ],
             [
-              2.29495,
-              1.63033
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "wild-lake-town-outline",
-          "name": "Lake-town",
-          "kind": "area",
-          "positioning": "inferred",
-          "note": "Footprint of the town on huge piles in the Long Lake, sheltered by a promontory of rock forming a calm bay at the Forest River's mouth; size is an estimate.",
-          "sources": [
-            {
-              "work": "H",
-              "ref": "10 A Warm Welcome"
-            }
-          ],
-          "place_id": "wild-lake-town-market"
-        },
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                2.4465,
-                1.16263
-              ],
-              [
-                2.4535,
-                1.16263
-              ],
-              [
-                2.4535,
-                1.15737
-              ],
-              [
-                2.4465,
-                1.15737
-              ],
-              [
-                2.4465,
-                1.16263
-              ]
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "wild-lake-town-bridge",
-          "name": null,
-          "kind": "bridge",
-          "positioning": "inferred",
-          "note": "The great wooden bridge between the town and the shore.",
-          "sources": [
-            {
-              "work": "H",
-              "ref": "10 A Warm Welcome"
-            },
-            {
-              "work": "H",
-              "ref": "14 Fire and Water"
-            }
-          ],
-          "place_id": "wild-lake-town-bridge"
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              2.4465,
-              1.16088
-            ],
-            [
-              2.42897,
-              1.16175
+              2.28442,
+              1.6575
             ]
           ]
         }
@@ -2513,16 +2659,16 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.632,
-              -2.258
+              0.63876,
+              -2.283
             ],
             [
-              0.628,
-              -2.285
+              0.63476,
+              -2.31
             ],
             [
-              0.64,
-              -2.33
+              0.64676,
+              -2.355
             ]
           ]
         }
@@ -2547,12 +2693,12 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.619,
-              -2.215
+              0.63412,
+              -2.306
             ],
             [
-              0.607,
-              -2.2
+              0.62212,
+              -2.291
             ]
           ]
         }
@@ -2739,6 +2885,4524 @@
               2.31202,
               1.61605
             ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.318,
+              1.642
+            ],
+            [
+              2.2915,
+              1.5885
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-erebor-spur-south",
+          "name": "Southern spur of Erebor",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "The great spur flung out southwards from the Mountain, west of the Front Gate, ending in Ravenhill with its old watch-post. The Elves held it in the Battle of Five Armies.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "11 On the Doorstep"
+            },
+            {
+              "work": "H",
+              "ref": "17 The Clouds Burst"
+            }
+          ],
+          "place_id": "wild-ravenhill"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451338,
+                1.160334
+              ],
+              [
+                2.451306,
+                1.160491
+              ],
+              [
+                2.451253,
+                1.160642
+              ],
+              [
+                2.451183,
+                1.160785
+              ],
+              [
+                2.450758,
+                1.16054
+              ],
+              [
+                2.450801,
+                1.160453
+              ],
+              [
+                2.450833,
+                1.160361
+              ],
+              [
+                2.450853,
+                1.160266
+              ],
+              [
+                2.451338,
+                1.160334
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-1",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449926,
+                1.161398
+              ],
+              [
+                2.449769,
+                1.161366
+              ],
+              [
+                2.449618,
+                1.161313
+              ],
+              [
+                2.449475,
+                1.161243
+              ],
+              [
+                2.44972,
+                1.160818
+              ],
+              [
+                2.449807,
+                1.160861
+              ],
+              [
+                2.449899,
+                1.160893
+              ],
+              [
+                2.449994,
+                1.160913
+              ],
+              [
+                2.449926,
+                1.161398
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-2",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449419,
+                1.161208
+              ],
+              [
+                2.449291,
+                1.161113
+              ],
+              [
+                2.449176,
+                1.161002
+              ],
+              [
+                2.449076,
+                1.160877
+              ],
+              [
+                2.449477,
+                1.160596
+              ],
+              [
+                2.449538,
+                1.160672
+              ],
+              [
+                2.449608,
+                1.160739
+              ],
+              [
+                2.449686,
+                1.160797
+              ],
+              [
+                2.449419,
+                1.161208
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-3",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.44904,
+                1.160822
+              ],
+              [
+                2.448964,
+                1.160682
+              ],
+              [
+                2.448907,
+                1.160532
+              ],
+              [
+                2.448869,
+                1.160377
+              ],
+              [
+                2.449352,
+                1.160292
+              ],
+              [
+                2.449375,
+                1.160386
+              ],
+              [
+                2.449409,
+                1.160477
+              ],
+              [
+                2.449455,
+                1.160563
+              ],
+              [
+                2.44904,
+                1.160822
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-4",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448862,
+                1.159986
+              ],
+              [
+                2.448894,
+                1.159829
+              ],
+              [
+                2.448947,
+                1.159678
+              ],
+              [
+                2.449017,
+                1.159535
+              ],
+              [
+                2.449442,
+                1.15978
+              ],
+              [
+                2.449399,
+                1.159867
+              ],
+              [
+                2.449367,
+                1.159959
+              ],
+              [
+                2.449347,
+                1.160054
+              ],
+              [
+                2.448862,
+                1.159986
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-5",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449052,
+                1.159479
+              ],
+              [
+                2.449147,
+                1.159351
+              ],
+              [
+                2.449258,
+                1.159236
+              ],
+              [
+                2.449383,
+                1.159136
+              ],
+              [
+                2.449664,
+                1.159537
+              ],
+              [
+                2.449588,
+                1.159598
+              ],
+              [
+                2.449521,
+                1.159668
+              ],
+              [
+                2.449463,
+                1.159746
+              ],
+              [
+                2.449052,
+                1.159479
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-6",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449438,
+                1.1591
+              ],
+              [
+                2.449578,
+                1.159024
+              ],
+              [
+                2.449728,
+                1.158967
+              ],
+              [
+                2.449883,
+                1.158929
+              ],
+              [
+                2.449968,
+                1.159412
+              ],
+              [
+                2.449874,
+                1.159435
+              ],
+              [
+                2.449783,
+                1.159469
+              ],
+              [
+                2.449697,
+                1.159515
+              ],
+              [
+                2.449438,
+                1.1591
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-7",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450274,
+                1.158922
+              ],
+              [
+                2.450431,
+                1.158954
+              ],
+              [
+                2.450582,
+                1.159007
+              ],
+              [
+                2.450725,
+                1.159077
+              ],
+              [
+                2.45048,
+                1.159502
+              ],
+              [
+                2.450393,
+                1.159459
+              ],
+              [
+                2.450301,
+                1.159427
+              ],
+              [
+                2.450206,
+                1.159407
+              ],
+              [
+                2.450274,
+                1.158922
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-8",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450781,
+                1.159112
+              ],
+              [
+                2.450909,
+                1.159207
+              ],
+              [
+                2.451024,
+                1.159318
+              ],
+              [
+                2.451124,
+                1.159443
+              ],
+              [
+                2.450723,
+                1.159724
+              ],
+              [
+                2.450662,
+                1.159648
+              ],
+              [
+                2.450592,
+                1.159581
+              ],
+              [
+                2.450514,
+                1.159523
+              ],
+              [
+                2.450781,
+                1.159112
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-9",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.45116,
+                1.159498
+              ],
+              [
+                2.451236,
+                1.159638
+              ],
+              [
+                2.451293,
+                1.159788
+              ],
+              [
+                2.451331,
+                1.159943
+              ],
+              [
+                2.450848,
+                1.160028
+              ],
+              [
+                2.450825,
+                1.159934
+              ],
+              [
+                2.450791,
+                1.159843
+              ],
+              [
+                2.450745,
+                1.159757
+              ],
+              [
+                2.45116,
+                1.159498
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-inner-10",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "One of the greater houses on tall piles round the market-pool.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448155,
+                1.160024
+              ],
+              [
+                2.448169,
+                1.159885
+              ],
+              [
+                2.448194,
+                1.159748
+              ],
+              [
+                2.448585,
+                1.159832
+              ],
+              [
+                2.448565,
+                1.159942
+              ],
+              [
+                2.448554,
+                1.160052
+              ],
+              [
+                2.448155,
+                1.160024
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-1",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.447706,
+                1.159993
+              ],
+              [
+                2.447724,
+                1.159822
+              ],
+              [
+                2.447754,
+                1.159653
+              ],
+              [
+                2.448116,
+                1.159731
+              ],
+              [
+                2.44809,
+                1.159874
+              ],
+              [
+                2.448075,
+                1.160018
+              ],
+              [
+                2.447706,
+                1.159993
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-2",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448205,
+                1.159701
+              ],
+              [
+                2.448242,
+                1.159567
+              ],
+              [
+                2.448289,
+                1.159436
+              ],
+              [
+                2.448661,
+                1.159584
+              ],
+              [
+                2.448623,
+                1.159689
+              ],
+              [
+                2.448593,
+                1.159796
+              ],
+              [
+                2.448205,
+                1.159701
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-3",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.447767,
+                1.159596
+              ],
+              [
+                2.447814,
+                1.15943
+              ],
+              [
+                2.447872,
+                1.159269
+              ],
+              [
+                2.448215,
+                1.159406
+              ],
+              [
+                2.448166,
+                1.159543
+              ],
+              [
+                2.448127,
+                1.159683
+              ],
+              [
+                2.447767,
+                1.159596
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-4",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448308,
+                1.159392
+              ],
+              [
+                2.448367,
+                1.159266
+              ],
+              [
+                2.448436,
+                1.159144
+              ],
+              [
+                2.448777,
+                1.159352
+              ],
+              [
+                2.448723,
+                1.159449
+              ],
+              [
+                2.448675,
+                1.159549
+              ],
+              [
+                2.448308,
+                1.159392
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-5",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.447894,
+                1.159215
+              ],
+              [
+                2.447967,
+                1.159059
+              ],
+              [
+                2.448051,
+                1.15891
+              ],
+              [
+                2.448367,
+                1.159102
+              ],
+              [
+                2.448296,
+                1.159229
+              ],
+              [
+                2.448234,
+                1.15936
+              ],
+              [
+                2.447894,
+                1.159215
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-6",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448606,
+                1.158907
+              ],
+              [
+                2.4487,
+                1.158803
+              ],
+              [
+                2.4488,
+                1.158706
+              ],
+              [
+                2.449067,
+                1.159005
+              ],
+              [
+                2.448987,
+                1.159081
+              ],
+              [
+                2.448913,
+                1.159164
+              ],
+              [
+                2.448606,
+                1.158907
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-7",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448261,
+                1.158617
+              ],
+              [
+                2.448376,
+                1.15849
+              ],
+              [
+                2.4485,
+                1.158371
+              ],
+              [
+                2.448747,
+                1.158647
+              ],
+              [
+                2.448642,
+                1.158747
+              ],
+              [
+                2.448545,
+                1.158855
+              ],
+              [
+                2.448261,
+                1.158617
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-8",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448836,
+                1.158675
+              ],
+              [
+                2.448946,
+                1.158588
+              ],
+              [
+                2.449061,
+                1.15851
+              ],
+              [
+                2.449274,
+                1.158848
+              ],
+              [
+                2.449182,
+                1.158911
+              ],
+              [
+                2.449095,
+                1.15898
+              ],
+              [
+                2.448836,
+                1.158675
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-9",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448545,
+                1.158332
+              ],
+              [
+                2.448679,
+                1.158226
+              ],
+              [
+                2.448821,
+                1.158129
+              ],
+              [
+                2.449018,
+                1.158442
+              ],
+              [
+                2.448898,
+                1.158524
+              ],
+              [
+                2.448784,
+                1.158614
+              ],
+              [
+                2.448545,
+                1.158332
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-10",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449102,
+                1.158485
+              ],
+              [
+                2.449224,
+                1.158418
+              ],
+              [
+                2.449351,
+                1.15836
+              ],
+              [
+                2.449504,
+                1.158729
+              ],
+              [
+                2.449404,
+                1.158775
+              ],
+              [
+                2.449306,
+                1.158829
+              ],
+              [
+                2.449102,
+                1.158485
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-11",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448871,
+                1.158098
+              ],
+              [
+                2.449022,
+                1.158016
+              ],
+              [
+                2.449178,
+                1.157944
+              ],
+              [
+                2.44932,
+                1.158286
+              ],
+              [
+                2.449188,
+                1.158346
+              ],
+              [
+                2.449061,
+                1.158416
+              ],
+              [
+                2.448871,
+                1.158098
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-12",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449628,
+                1.158268
+              ],
+              [
+                2.449765,
+                1.158239
+              ],
+              [
+                2.449903,
+                1.15822
+              ],
+              [
+                2.449943,
+                1.158618
+              ],
+              [
+                2.449834,
+                1.158633
+              ],
+              [
+                2.449725,
+                1.158656
+              ],
+              [
+                2.449628,
+                1.158268
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-13",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449519,
+                1.157831
+              ],
+              [
+                2.449687,
+                1.157796
+              ],
+              [
+                2.449857,
+                1.157772
+              ],
+              [
+                2.449895,
+                1.15814
+              ],
+              [
+                2.449751,
+                1.15816
+              ],
+              [
+                2.449609,
+                1.15819
+              ],
+              [
+                2.449519,
+                1.157831
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-14",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.44995,
+                1.158216
+              ],
+              [
+                2.45009,
+                1.15821
+              ],
+              [
+                2.450229,
+                1.158214
+              ],
+              [
+                2.450203,
+                1.158613
+              ],
+              [
+                2.450092,
+                1.15861
+              ],
+              [
+                2.449981,
+                1.158615
+              ],
+              [
+                2.44995,
+                1.158216
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-15",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449916,
+                1.157767
+              ],
+              [
+                2.450087,
+                1.15776
+              ],
+              [
+                2.450259,
+                1.157765
+              ],
+              [
+                2.450235,
+                1.158134
+              ],
+              [
+                2.450089,
+                1.15813
+              ],
+              [
+                2.449944,
+                1.158136
+              ],
+              [
+                2.449916,
+                1.157767
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-16",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450277,
+                1.158218
+              ],
+              [
+                2.450415,
+                1.158236
+              ],
+              [
+                2.450552,
+                1.158263
+              ],
+              [
+                2.450459,
+                1.158652
+              ],
+              [
+                2.45035,
+                1.15863
+              ],
+              [
+                2.45024,
+                1.158616
+              ],
+              [
+                2.450277,
+                1.158218
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-17",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450318,
+                1.15777
+              ],
+              [
+                2.450488,
+                1.157792
+              ],
+              [
+                2.450656,
+                1.157825
+              ],
+              [
+                2.45057,
+                1.158185
+              ],
+              [
+                2.450428,
+                1.158157
+              ],
+              [
+                2.450284,
+                1.158138
+              ],
+              [
+                2.450318,
+                1.15777
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-18",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.45083,
+                1.158352
+              ],
+              [
+                2.450958,
+                1.158409
+              ],
+              [
+                2.451081,
+                1.158475
+              ],
+              [
+                2.45088,
+                1.15882
+              ],
+              [
+                2.450782,
+                1.158768
+              ],
+              [
+                2.450681,
+                1.158723
+              ],
+              [
+                2.45083,
+                1.158352
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-19",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450999,
+                1.157935
+              ],
+              [
+                2.451156,
+                1.158005
+              ],
+              [
+                2.451307,
+                1.158086
+              ],
+              [
+                2.451121,
+                1.158406
+              ],
+              [
+                2.450993,
+                1.158337
+              ],
+              [
+                2.45086,
+                1.158278
+              ],
+              [
+                2.450999,
+                1.157935
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-20",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451122,
+                1.158499
+              ],
+              [
+                2.451238,
+                1.158576
+              ],
+              [
+                2.451348,
+                1.158662
+              ],
+              [
+                2.451092,
+                1.158969
+              ],
+              [
+                2.451004,
+                1.158901
+              ],
+              [
+                2.450912,
+                1.15884
+              ],
+              [
+                2.451122,
+                1.158499
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-21",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451358,
+                1.158116
+              ],
+              [
+                2.4515,
+                1.158211
+              ],
+              [
+                2.451636,
+                1.158316
+              ],
+              [
+                2.451399,
+                1.1586
+              ],
+              [
+                2.451285,
+                1.158511
+              ],
+              [
+                2.451164,
+                1.158431
+              ],
+              [
+                2.451358,
+                1.158116
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-22",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451384,
+                1.158693
+              ],
+              [
+                2.451486,
+                1.158788
+              ],
+              [
+                2.451581,
+                1.158891
+              ],
+              [
+                2.451277,
+                1.159151
+              ],
+              [
+                2.451202,
+                1.15907
+              ],
+              [
+                2.451121,
+                1.158994
+              ],
+              [
+                2.451384,
+                1.158693
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-23",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451681,
+                1.158354
+              ],
+              [
+                2.451806,
+                1.158472
+              ],
+              [
+                2.451922,
+                1.158598
+              ],
+              [
+                2.451641,
+                1.158839
+              ],
+              [
+                2.451543,
+                1.158732
+              ],
+              [
+                2.451437,
+                1.158633
+              ],
+              [
+                2.451681,
+                1.158354
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-24",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451754,
+                1.159127
+              ],
+              [
+                2.451823,
+                1.159248
+              ],
+              [
+                2.451884,
+                1.159373
+              ],
+              [
+                2.451518,
+                1.159535
+              ],
+              [
+                2.45147,
+                1.159435
+              ],
+              [
+                2.451414,
+                1.159339
+              ],
+              [
+                2.451754,
+                1.159127
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-25",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452135,
+                1.158888
+              ],
+              [
+                2.452221,
+                1.159037
+              ],
+              [
+                2.452296,
+                1.159191
+              ],
+              [
+                2.451957,
+                1.159341
+              ],
+              [
+                2.451894,
+                1.15921
+              ],
+              [
+                2.451822,
+                1.159084
+              ],
+              [
+                2.452135,
+                1.158888
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-26",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451903,
+                1.159417
+              ],
+              [
+                2.451951,
+                1.159548
+              ],
+              [
+                2.45199,
+                1.159682
+              ],
+              [
+                2.451603,
+                1.15978
+              ],
+              [
+                2.451572,
+                1.159673
+              ],
+              [
+                2.451533,
+                1.159569
+              ],
+              [
+                2.451903,
+                1.159417
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-27",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452319,
+                1.159245
+              ],
+              [
+                2.452379,
+                1.159406
+              ],
+              [
+                2.452427,
+                1.159571
+              ],
+              [
+                2.452068,
+                1.159662
+              ],
+              [
+                2.452027,
+                1.159523
+              ],
+              [
+                2.451977,
+                1.159386
+              ],
+              [
+                2.452319,
+                1.159245
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-28",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452002,
+                1.159728
+              ],
+              [
+                2.452028,
+                1.159865
+              ],
+              [
+                2.452044,
+                1.160004
+              ],
+              [
+                2.451645,
+                1.160036
+              ],
+              [
+                2.451632,
+                1.159926
+              ],
+              [
+                2.451611,
+                1.159817
+              ],
+              [
+                2.452002,
+                1.159728
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-29",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.45244,
+                1.159628
+              ],
+              [
+                2.452472,
+                1.159797
+              ],
+              [
+                2.452492,
+                1.159968
+              ],
+              [
+                2.452123,
+                1.159997
+              ],
+              [
+                2.452107,
+                1.159853
+              ],
+              [
+                2.45208,
+                1.15971
+              ],
+              [
+                2.45244,
+                1.159628
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-30",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452045,
+                1.160296
+              ],
+              [
+                2.452031,
+                1.160435
+              ],
+              [
+                2.452006,
+                1.160572
+              ],
+              [
+                2.451615,
+                1.160488
+              ],
+              [
+                2.451635,
+                1.160378
+              ],
+              [
+                2.451646,
+                1.160268
+              ],
+              [
+                2.452045,
+                1.160296
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-31",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452494,
+                1.160327
+              ],
+              [
+                2.452476,
+                1.160498
+              ],
+              [
+                2.452446,
+                1.160667
+              ],
+              [
+                2.452084,
+                1.160589
+              ],
+              [
+                2.45211,
+                1.160446
+              ],
+              [
+                2.452125,
+                1.160302
+              ],
+              [
+                2.452494,
+                1.160327
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-32",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451995,
+                1.160619
+              ],
+              [
+                2.451958,
+                1.160753
+              ],
+              [
+                2.451911,
+                1.160884
+              ],
+              [
+                2.451539,
+                1.160736
+              ],
+              [
+                2.451577,
+                1.160631
+              ],
+              [
+                2.451607,
+                1.160524
+              ],
+              [
+                2.451995,
+                1.160619
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-33",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452433,
+                1.160724
+              ],
+              [
+                2.452386,
+                1.16089
+              ],
+              [
+                2.452328,
+                1.161051
+              ],
+              [
+                2.451985,
+                1.160914
+              ],
+              [
+                2.452034,
+                1.160777
+              ],
+              [
+                2.452073,
+                1.160637
+              ],
+              [
+                2.452433,
+                1.160724
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-34",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451892,
+                1.160928
+              ],
+              [
+                2.451833,
+                1.161054
+              ],
+              [
+                2.451764,
+                1.161176
+              ],
+              [
+                2.451423,
+                1.160968
+              ],
+              [
+                2.451477,
+                1.160871
+              ],
+              [
+                2.451525,
+                1.160771
+              ],
+              [
+                2.451892,
+                1.160928
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-35",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.452306,
+                1.161105
+              ],
+              [
+                2.452233,
+                1.161261
+              ],
+              [
+                2.452149,
+                1.16141
+              ],
+              [
+                2.451833,
+                1.161218
+              ],
+              [
+                2.451904,
+                1.161091
+              ],
+              [
+                2.451966,
+                1.16096
+              ],
+              [
+                2.452306,
+                1.161105
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-36",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451594,
+                1.161413
+              ],
+              [
+                2.4515,
+                1.161517
+              ],
+              [
+                2.4514,
+                1.161614
+              ],
+              [
+                2.451133,
+                1.161315
+              ],
+              [
+                2.451213,
+                1.161239
+              ],
+              [
+                2.451287,
+                1.161156
+              ],
+              [
+                2.451594,
+                1.161413
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-37",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451939,
+                1.161703
+              ],
+              [
+                2.451824,
+                1.16183
+              ],
+              [
+                2.4517,
+                1.161949
+              ],
+              [
+                2.451453,
+                1.161673
+              ],
+              [
+                2.451558,
+                1.161573
+              ],
+              [
+                2.451655,
+                1.161465
+              ],
+              [
+                2.451939,
+                1.161703
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-38",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451364,
+                1.161645
+              ],
+              [
+                2.451254,
+                1.161732
+              ],
+              [
+                2.451139,
+                1.16181
+              ],
+              [
+                2.450926,
+                1.161472
+              ],
+              [
+                2.451018,
+                1.161409
+              ],
+              [
+                2.451105,
+                1.16134
+              ],
+              [
+                2.451364,
+                1.161645
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-39",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451655,
+                1.161988
+              ],
+              [
+                2.451521,
+                1.162094
+              ],
+              [
+                2.451379,
+                1.162191
+              ],
+              [
+                2.451182,
+                1.161878
+              ],
+              [
+                2.451302,
+                1.161796
+              ],
+              [
+                2.451416,
+                1.161706
+              ],
+              [
+                2.451655,
+                1.161988
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-40",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451098,
+                1.161835
+              ],
+              [
+                2.450976,
+                1.161902
+              ],
+              [
+                2.450849,
+                1.16196
+              ],
+              [
+                2.450696,
+                1.161591
+              ],
+              [
+                2.450796,
+                1.161545
+              ],
+              [
+                2.450894,
+                1.161491
+              ],
+              [
+                2.451098,
+                1.161835
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-41",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451329,
+                1.162222
+              ],
+              [
+                2.451178,
+                1.162304
+              ],
+              [
+                2.451022,
+                1.162376
+              ],
+              [
+                2.45088,
+                1.162034
+              ],
+              [
+                2.451012,
+                1.161974
+              ],
+              [
+                2.451139,
+                1.161904
+              ],
+              [
+                2.451329,
+                1.162222
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-42",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450572,
+                1.162052
+              ],
+              [
+                2.450435,
+                1.162081
+              ],
+              [
+                2.450297,
+                1.1621
+              ],
+              [
+                2.450257,
+                1.161702
+              ],
+              [
+                2.450366,
+                1.161687
+              ],
+              [
+                2.450475,
+                1.161664
+              ],
+              [
+                2.450572,
+                1.162052
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-43",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450681,
+                1.162489
+              ],
+              [
+                2.450513,
+                1.162524
+              ],
+              [
+                2.450343,
+                1.162548
+              ],
+              [
+                2.450305,
+                1.16218
+              ],
+              [
+                2.450449,
+                1.16216
+              ],
+              [
+                2.450591,
+                1.16213
+              ],
+              [
+                2.450681,
+                1.162489
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-44",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.45025,
+                1.162104
+              ],
+              [
+                2.45011,
+                1.16211
+              ],
+              [
+                2.449971,
+                1.162106
+              ],
+              [
+                2.449997,
+                1.161707
+              ],
+              [
+                2.450108,
+                1.16171
+              ],
+              [
+                2.450219,
+                1.161705
+              ],
+              [
+                2.45025,
+                1.162104
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-45",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.450284,
+                1.162553
+              ],
+              [
+                2.450113,
+                1.16256
+              ],
+              [
+                2.449941,
+                1.162555
+              ],
+              [
+                2.449965,
+                1.162186
+              ],
+              [
+                2.450111,
+                1.16219
+              ],
+              [
+                2.450256,
+                1.162184
+              ],
+              [
+                2.450284,
+                1.162553
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-46",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449923,
+                1.162102
+              ],
+              [
+                2.449785,
+                1.162084
+              ],
+              [
+                2.449648,
+                1.162057
+              ],
+              [
+                2.449741,
+                1.161668
+              ],
+              [
+                2.44985,
+                1.16169
+              ],
+              [
+                2.44996,
+                1.161704
+              ],
+              [
+                2.449923,
+                1.162102
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-47",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449882,
+                1.16255
+              ],
+              [
+                2.449712,
+                1.162528
+              ],
+              [
+                2.449544,
+                1.162495
+              ],
+              [
+                2.44963,
+                1.162135
+              ],
+              [
+                2.449772,
+                1.162163
+              ],
+              [
+                2.449916,
+                1.162182
+              ],
+              [
+                2.449882,
+                1.16255
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-48",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.44937,
+                1.161968
+              ],
+              [
+                2.449242,
+                1.161911
+              ],
+              [
+                2.449119,
+                1.161845
+              ],
+              [
+                2.44932,
+                1.1615
+              ],
+              [
+                2.449418,
+                1.161552
+              ],
+              [
+                2.449519,
+                1.161597
+              ],
+              [
+                2.44937,
+                1.161968
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-49",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449201,
+                1.162385
+              ],
+              [
+                2.449044,
+                1.162315
+              ],
+              [
+                2.448893,
+                1.162234
+              ],
+              [
+                2.449079,
+                1.161914
+              ],
+              [
+                2.449207,
+                1.161983
+              ],
+              [
+                2.44934,
+                1.162042
+              ],
+              [
+                2.449201,
+                1.162385
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-50",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.449078,
+                1.161821
+              ],
+              [
+                2.448962,
+                1.161744
+              ],
+              [
+                2.448852,
+                1.161658
+              ],
+              [
+                2.449108,
+                1.161351
+              ],
+              [
+                2.449196,
+                1.161419
+              ],
+              [
+                2.449288,
+                1.16148
+              ],
+              [
+                2.449078,
+                1.161821
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-51",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448842,
+                1.162204
+              ],
+              [
+                2.4487,
+                1.162109
+              ],
+              [
+                2.448564,
+                1.162004
+              ],
+              [
+                2.448801,
+                1.16172
+              ],
+              [
+                2.448915,
+                1.161809
+              ],
+              [
+                2.449036,
+                1.161889
+              ],
+              [
+                2.448842,
+                1.162204
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-52",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448816,
+                1.161627
+              ],
+              [
+                2.448714,
+                1.161532
+              ],
+              [
+                2.448619,
+                1.161429
+              ],
+              [
+                2.448923,
+                1.161169
+              ],
+              [
+                2.448998,
+                1.16125
+              ],
+              [
+                2.449079,
+                1.161326
+              ],
+              [
+                2.448816,
+                1.161627
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-53",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448519,
+                1.161966
+              ],
+              [
+                2.448394,
+                1.161848
+              ],
+              [
+                2.448278,
+                1.161722
+              ],
+              [
+                2.448559,
+                1.161481
+              ],
+              [
+                2.448657,
+                1.161588
+              ],
+              [
+                2.448763,
+                1.161687
+              ],
+              [
+                2.448519,
+                1.161966
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-54",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448446,
+                1.161193
+              ],
+              [
+                2.448377,
+                1.161072
+              ],
+              [
+                2.448316,
+                1.160947
+              ],
+              [
+                2.448682,
+                1.160785
+              ],
+              [
+                2.44873,
+                1.160885
+              ],
+              [
+                2.448786,
+                1.160981
+              ],
+              [
+                2.448446,
+                1.161193
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-55",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448065,
+                1.161432
+              ],
+              [
+                2.447979,
+                1.161283
+              ],
+              [
+                2.447904,
+                1.161129
+              ],
+              [
+                2.448243,
+                1.160979
+              ],
+              [
+                2.448306,
+                1.16111
+              ],
+              [
+                2.448378,
+                1.161236
+              ],
+              [
+                2.448065,
+                1.161432
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-56",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448297,
+                1.160903
+              ],
+              [
+                2.448249,
+                1.160772
+              ],
+              [
+                2.44821,
+                1.160638
+              ],
+              [
+                2.448597,
+                1.16054
+              ],
+              [
+                2.448628,
+                1.160647
+              ],
+              [
+                2.448667,
+                1.160751
+              ],
+              [
+                2.448297,
+                1.160903
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-57",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.447881,
+                1.161075
+              ],
+              [
+                2.447821,
+                1.160914
+              ],
+              [
+                2.447773,
+                1.160749
+              ],
+              [
+                2.448132,
+                1.160658
+              ],
+              [
+                2.448173,
+                1.160797
+              ],
+              [
+                2.448223,
+                1.160934
+              ],
+              [
+                2.447881,
+                1.161075
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-58",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.448198,
+                1.160592
+              ],
+              [
+                2.448172,
+                1.160455
+              ],
+              [
+                2.448156,
+                1.160316
+              ],
+              [
+                2.448555,
+                1.160284
+              ],
+              [
+                2.448568,
+                1.160394
+              ],
+              [
+                2.448589,
+                1.160503
+              ],
+              [
+                2.448198,
+                1.160592
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-59",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.44776,
+                1.160692
+              ],
+              [
+                2.447728,
+                1.160523
+              ],
+              [
+                2.447708,
+                1.160352
+              ],
+              [
+                2.448077,
+                1.160323
+              ],
+              [
+                2.448093,
+                1.160467
+              ],
+              [
+                2.44812,
+                1.16061
+              ],
+              [
+                2.44776,
+                1.160692
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-house-60",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "Houses of the wooden town built on huge piles of forest trees out on the lake; the text gives no street plan, so the blocks and the water lanes between them are a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4508,
+              1.16016
+            ],
+            [
+              2.450776,
+              1.160341
+            ],
+            [
+              2.450706,
+              1.16051
+            ],
+            [
+              2.450595,
+              1.160655
+            ],
+            [
+              2.45045,
+              1.160766
+            ],
+            [
+              2.450281,
+              1.160836
+            ],
+            [
+              2.4501,
+              1.16086
+            ],
+            [
+              2.449919,
+              1.160836
+            ],
+            [
+              2.44975,
+              1.160766
+            ],
+            [
+              2.449605,
+              1.160655
+            ],
+            [
+              2.449494,
+              1.16051
+            ],
+            [
+              2.449424,
+              1.160341
+            ],
+            [
+              2.4494,
+              1.16016
+            ],
+            [
+              2.449424,
+              1.159979
+            ],
+            [
+              2.449494,
+              1.15981
+            ],
+            [
+              2.449605,
+              1.159665
+            ],
+            [
+              2.44975,
+              1.159554
+            ],
+            [
+              2.449919,
+              1.159484
+            ],
+            [
+              2.4501,
+              1.15946
+            ],
+            [
+              2.450281,
+              1.159484
+            ],
+            [
+              2.45045,
+              1.159554
+            ],
+            [
+              2.450595,
+              1.159665
+            ],
+            [
+              2.450706,
+              1.15981
+            ],
+            [
+              2.450776,
+              1.159979
+            ],
+            [
+              2.4508,
+              1.16016
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-quays",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "Long wooden quays round the market-pool, with many steps and ladders down to the surface of the lake.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4508,
+              1.16016
+            ],
+            [
+              2.4525,
+              1.16016
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-walk-1",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "A bridge over the water lanes between the pile-houses. The text speaks of the town's bridges ('Cut the bridges!', H 14) but gives no street plan, so the layout is a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            },
+            {
+              "work": "H",
+              "ref": "14 Fire and Water"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4501,
+              1.16086
+            ],
+            [
+              2.4501,
+              1.16256
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-walk-2",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "A bridge over the water lanes between the pile-houses. The text speaks of the town's bridges ('Cut the bridges!', H 14) but gives no street plan, so the layout is a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            },
+            {
+              "work": "H",
+              "ref": "14 Fire and Water"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4494,
+              1.16016
+            ],
+            [
+              2.4477,
+              1.16016
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-walk-3",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "A bridge over the water lanes between the pile-houses. The text speaks of the town's bridges ('Cut the bridges!', H 14) but gives no street plan, so the layout is a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            },
+            {
+              "work": "H",
+              "ref": "14 Fire and Water"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4501,
+              1.15946
+            ],
+            [
+              2.4501,
+              1.15776
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-walk-4",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "A bridge over the water lanes between the pile-houses. The text speaks of the town's bridges ('Cut the bridges!', H 14) but gives no street plan, so the layout is a sketch.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            },
+            {
+              "work": "H",
+              "ref": "14 Fire and Water"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4515,
+              1.16016
+            ],
+            [
+              2.451479,
+              1.160403
+            ],
+            [
+              2.451416,
+              1.160639
+            ],
+            [
+              2.451312,
+              1.16086
+            ],
+            [
+              2.451172,
+              1.16106
+            ],
+            [
+              2.451,
+              1.161232
+            ],
+            [
+              2.4508,
+              1.161372
+            ],
+            [
+              2.450579,
+              1.161476
+            ],
+            [
+              2.450343,
+              1.161539
+            ],
+            [
+              2.4501,
+              1.16156
+            ],
+            [
+              2.449857,
+              1.161539
+            ],
+            [
+              2.449621,
+              1.161476
+            ],
+            [
+              2.4494,
+              1.161372
+            ],
+            [
+              2.4492,
+              1.161232
+            ],
+            [
+              2.449028,
+              1.16106
+            ],
+            [
+              2.448888,
+              1.16086
+            ],
+            [
+              2.448784,
+              1.160639
+            ],
+            [
+              2.448721,
+              1.160403
+            ],
+            [
+              2.4487,
+              1.16016
+            ],
+            [
+              2.448721,
+              1.159917
+            ],
+            [
+              2.448784,
+              1.159681
+            ],
+            [
+              2.448888,
+              1.15946
+            ],
+            [
+              2.449028,
+              1.15926
+            ],
+            [
+              2.4492,
+              1.159088
+            ],
+            [
+              2.4494,
+              1.158948
+            ],
+            [
+              2.449621,
+              1.158844
+            ],
+            [
+              2.449857,
+              1.158781
+            ],
+            [
+              2.4501,
+              1.15876
+            ],
+            [
+              2.450343,
+              1.158781
+            ],
+            [
+              2.450579,
+              1.158844
+            ],
+            [
+              2.4508,
+              1.158948
+            ],
+            [
+              2.451,
+              1.159088
+            ],
+            [
+              2.451172,
+              1.15926
+            ],
+            [
+              2.451312,
+              1.15946
+            ],
+            [
+              2.451416,
+              1.159681
+            ],
+            [
+              2.451479,
+              1.159917
+            ],
+            [
+              2.4515,
+              1.16016
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-ring-walk",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "A walk of planks between the inner and outer houses; a sketch of the town's bridges, whose layout the text does not give.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-market"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.4409,
+              1.16016
+            ],
+            [
+              2.4477,
+              1.16016
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-bridge",
+          "name": null,
+          "kind": "bridge",
+          "positioning": "inferred",
+          "note": "The great wooden bridge from the shore to the town's gates; the townsmen threw it down when Smaug came.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            },
+            {
+              "work": "H",
+              "ref": "14 Fire and Water"
+            }
+          ],
+          "place_id": "wild-lake-town-bridge"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.451275,
+                1.160588
+              ],
+              [
+                2.4512,
+                1.160753
+              ],
+              [
+                2.451103,
+                1.160906
+              ],
+              [
+                2.450984,
+                1.161044
+              ],
+              [
+                2.450846,
+                1.161163
+              ],
+              [
+                2.450693,
+                1.16126
+              ],
+              [
+                2.450528,
+                1.161335
+              ],
+              [
+                2.45036,
+                1.160874
+              ],
+              [
+                2.450461,
+                1.160829
+              ],
+              [
+                2.450554,
+                1.16077
+              ],
+              [
+                2.450637,
+                1.160697
+              ],
+              [
+                2.45071,
+                1.160614
+              ],
+              [
+                2.450769,
+                1.160521
+              ],
+              [
+                2.450814,
+                1.16042
+              ],
+              [
+                2.451275,
+                1.160588
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-hall",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "The great hall where the Master feasted the dwarves; its great steps go down to the lake.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-masters-house"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.450637,
+              1.160697
+            ],
+            [
+              2.450524,
+              1.160584
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-hall-steps",
+          "name": null,
+          "kind": "stair",
+          "positioning": "inferred",
+          "note": "The great steps of the town-hall that went down to the lake.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ],
+          "place_id": "wild-lake-town-masters-house"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.4395,
+                1.1572
+              ],
+              [
+                2.4432,
+                1.1568
+              ],
+              [
+                2.4455,
+                1.1571
+              ],
+              [
+                2.4468,
+                1.1578
+              ],
+              [
+                2.4464,
+                1.1584
+              ],
+              [
+                2.4448,
+                1.1581
+              ],
+              [
+                2.4428,
+                1.158
+              ],
+              [
+                2.4395,
+                1.1584
+              ],
+              [
+                2.4395,
+                1.1572
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-promontory",
+          "name": null,
+          "kind": "land",
+          "positioning": "inferred",
+          "note": "A promontory of rock that shelters the town from the swirl of the Forest River where it enters the lake, forming a calm bay.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.44,
+                1.16076
+              ],
+              [
+                2.44022,
+                1.16076
+              ],
+              [
+                2.44022,
+                1.1609800000000001
+              ],
+              [
+                2.44,
+                1.1609800000000001
+              ],
+              [
+                2.44,
+                1.16076
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-shore-hut-1",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "A few huts and buildings stood on the shore; the town itself was not built there.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.4398,
+                1.1597600000000001
+              ],
+              [
+                2.44002,
+                1.1597600000000001
+              ],
+              [
+                2.44002,
+                1.1599800000000002
+              ],
+              [
+                2.4398,
+                1.1599800000000002
+              ],
+              [
+                2.4398,
+                1.1597600000000001
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-shore-hut-2",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "A few huts and buildings stood on the shore; the town itself was not built there.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                2.4392,
+                1.16036
+              ],
+              [
+                2.43942,
+                1.16036
+              ],
+              [
+                2.43942,
+                1.1605800000000002
+              ],
+              [
+                2.4392,
+                1.1605800000000002
+              ],
+              [
+                2.4392,
+                1.16036
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "id": "wild-lake-town-shore-hut-3",
+          "name": null,
+          "kind": "building",
+          "positioning": "inferred",
+          "note": "A few huts and buildings stood on the shore; the town itself was not built there.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "10 A Warm Welcome"
+            }
           ]
         }
       }

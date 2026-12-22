@@ -37,7 +37,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 
 ## Feature (GeoJSON)
 
-Lines and polygons for site-scale detail: lanes, walls, hedges, stairs, buildings, fields, small streams, cliffs.
+Lines and polygons for site-scale detail: lanes, walls, hedges, stairs, buildings, fields, small streams, cliffs. Kind `land` is a polygon of dry ground drawn over water, such as a rock promontory or an islet; other area kinds draw under lakes.
 
 Properties: `id`, `name` (nullable), `kind` (see `FEATURE_KINDS`), `positioning`, `note`, `sources`, `place_id` (optional link to a Place).
 

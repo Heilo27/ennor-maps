@@ -88,6 +88,7 @@ export function buildStyle(base) {
       { id: "lakes", type: "fill", source: "lakes", paint: { "fill-color": COLORS.water } },
       { id: "detail-water", type: "fill", source: "detail", filter: ["all", ["in", ["get", "kind"], ["literal", ["lake", "pool"]]], ["==", ["geometry-type"], "Polygon"]],
         minzoom: 9, paint: { "fill-color": COLORS.water } },
+      { id: "detail-land", type: "fill", source: "detail", filter: ["all", ["==", ["get", "kind"], "land"], ["==", ["geometry-type"], "Polygon"]], minzoom: 9, paint: { "fill-color": COLORS.land, "fill-outline-color": "#cfc6b8" } },
       { id: "streams", type: "line", source: "rivers", filter: ["==", ["get", "cls"], "stream"], minzoom: 5.5,
         layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": COLORS.river, "line-width": ["interpolate", ["exponential", 1.6], ["zoom"], 5.5, 0.4, 9, 1.2, 13, 3] } },

@@ -377,10 +377,10 @@
    "kind": "harbour",
    "rank": 3,
    "coords": [
-    1.09149,
-    -3.46562
+    1.10506,
+    -3.44414
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Quays and landings on the Anduin below the south-east end of the Rammas Echor, for craft that came upstream from the southern fiefs.",
    "sources": [
     {
@@ -396,7 +396,7 @@
      "ref": "V.9 The Last Debate"
     }
    ],
-   "position_note": "The text puts the Harlond at the nearest point of the Rammas Echor, little more than one league (about 3 miles) south-eastward of the City, at the river bend. The placed point is about 5 miles due south and does not satisfy that.",
+   "position_note": "\"At its nearest point the wall was little more than one league from the City, and that was south-eastward\" (RK V.1 Minas Tirith). Placed 3.3 miles at bearing 135 from Minas Tirith (lookup.py bearing). The base Anduin runs about 2.4 miles further south here, so the point follows the text, not the base river.",
    "details": "The out-wall rises on the river brink where the Anduin bends sharply west, and the quays lie beneath it. The Harlond is forty-two leagues from Pelargir. The ships of Aragorn's fleet landed there.",
    "events": [
     {
@@ -411,10 +411,10 @@
    "kind": "landmark",
    "rank": 3,
    "coords": [
-    1.08461,
-    -3.38689
+    1.08943,
+    -3.38163
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Outer wall around the Pelennor fields, ten leagues or more round, built with great labour after Ithilien fell under the Enemy's shadow.",
    "sources": [
     {
@@ -426,7 +426,7 @@
      "ref": "V.4 The Siege of Gondor"
     }
    ],
-   "position_note": "Label point on the northern wall; the ring itself is a schematic polygon in features.",
+   "position_note": "\"For ten leagues or more it ran from the mountains’ feet and so back again\" (RK V.1 Minas Tirith). The ring in the features is drawn to ten leagues or more, 4 leagues at its furthest and 1 league at its nearest; this label sits on its northern wall.",
    "details": "The wall ran from the mountains' feet and back again. At its furthest from the City Gate, about four leagues north-east, it has a guarded gate between embattled towers; at its nearest, about one league south-east, it rises on the Anduin's brink above the Harlond."
   },
   {
@@ -435,10 +435,10 @@
    "kind": "fortress",
    "rank": 3,
    "coords": [
-    1.17311,
-    -3.36003
+    1.16378,
+    -3.34934
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Fortified gate and towers where the road to Osgiliath pierces the Rammas Echor; Faramir fell back here.",
    "sources": [
     {
@@ -454,7 +454,7 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "At the Rammas Echor's furthest point from the City, about four leagues north-east of the Great Gate on the road to Osgiliath (RK V.1).",
+   "position_note": "\"At its furthest point from the Great Gate of the City, north-eastward, the wall was four leagues distant\" (RK V.1 Minas Tirith). Placed 12 miles at bearing 45 from the Great Gate (lookup.py bearing), at the wall gate where the causeway from Osgiliath comes in.",
    "details": "Wains of wounded men saved from the wreck of the Causeway Forts were brought to the City in the middle morning, with Gandalf riding as escort.",
    "events": [
     {
@@ -522,7 +522,7 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "Text: in the middle of the great curve of the Anduin, east of the City (RK V.1). The base point is about 4 miles east of the lower river line, so snapped to it.",
+   "position_note": "\"pointing down to the middle of the great curve of the Anduin\" (RK V.1 Minas Tirith). Pippin looks eastward from the City; the point lies on the base Anduin at the middle of its curve east of the City, about 6 miles beyond the Causeway Forts gate. Not moved.",
    "details": "The ruin lies on both banks of the Anduin. Gondor won it back in the youth of Denethor as an outpost, intending to rebuild the bridge. The Fell Riders won back the crossings less than a year before the war; Boromir drove the enemy back from the western shore, and Gondor held still the near half.",
    "events": [
     {
@@ -600,9 +600,9 @@
    "rank": 3,
    "coords": [
     1.0478,
-    -3.22487
+    -3.18106
    ],
-   "positioning": "canon-map",
+   "positioning": "text-derived",
    "summary": "First of the beacon-hills in Gandalf's list of those lit as he and Pippin rode to the City.",
    "sources": [
     {
@@ -618,7 +618,8 @@
      "ref": "VI.6 Many Partings"
     }
    ],
-   "details": "Gandalf's list, running west from Amon Dîn, is Eilenach, Nardol, Erelas, Min-Rimmon, Calenhad and Halifirien. The Grey Wood lies under Amon Dîn; an enemy host was camped three miles west of Amon Dîn on the night of 13 March."
+   "details": "Gandalf's list, running west from Amon Dîn, is Eilenach, Nardol, Erelas, Min-Rimmon, Calenhad and Halifirien. The Grey Wood lies under Amon Dîn; an enemy host was camped three miles west of Amon Dîn on the night of 13 March.",
+   "position_note": "\"wide grey thickets stretching beyond the eastward side of Amon Dîn\" (RK V.5 The Ride of the Rohirrim). The Grey Wood is fixed 7 leagues from the wall (see its note) and Amon Dîn lies 3 miles west of it at the same latitude (offset schematic). That is 5 miles north of the base-map point, which would be only about 18 miles from the wall; the text's 7 leagues takes precedence."
   },
   {
    "id": "gondor-eilenach",
@@ -845,8 +846,8 @@
    "kind": "valley",
    "rank": 3,
    "coords": [
-    0.95,
-    -3.28
+    0.98787,
+    -3.18636
    ],
    "positioning": "inferred",
    "summary": "Hidden valley by which the Wild Men guided the Rohirrim from the Eilenach camp toward the Grey Wood and the road to the City.",
@@ -856,7 +857,7 @@
      "ref": "V.5 The Ride of the Rohirrim"
     }
    ],
-   "position_note": "South of the Eilenach camp (RK V.5); it ends at the Grey Wood east of Amon Dîn. Not mapped; offset schematic.",
+   "position_note": "\"Wild Man could walk from here to Dîn between sunrise and noon\" (RK V.5 The Ride of the Rohirrim). The valley runs from the hills behind the camp at Eilenach to the Grey Wood; the point is the midpoint of Eilenach and the Grey Wood. Not mapped; offset schematic.",
    "details": "Ghân-buri-Ghân called it wide enough for four horses, narrow at its beginning and its end, and said a Wild Man could walk from the camp to Amon Dîn between sunrise and noon."
   },
   {
@@ -865,10 +866,10 @@
    "kind": "wood",
    "rank": 4,
    "coords": [
-    1.055,
-    -3.295
+    1.07409,
+    -3.18106
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Wide grey thickets stretching east of Amon Dîn, masking a great gap in the line of hills where the forgotten wain-road runs down to the horse-way from the City.",
    "sources": [
     {
@@ -884,7 +885,7 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "Text: east of Amon Dîn in the gap in the line of hills from Nardol to Dîn, about seven leagues from the wall of the townlands along the road (RK V.5). The placed point is near the City and does not satisfy that.",
+   "position_note": "\"When we come to the road it will veer south, and there will lie before us still seven leagues ere we reach the wall of the townlands\" (RK V.5 The Ride of the Rohirrim). Placed east of Amon Dîn so the nearest point of the Rammas Echor ring is 21 miles away (lookup.py dist).",
    "details": "The Rohirrim reached it late in the afternoon of 14 March, after the passage of the Stonewain Valley. Aragorn's company later came to the Grey Wood under Amon Dîn.",
    "events": [
     {
@@ -1459,10 +1460,10 @@
    "kind": "glade",
    "rank": 5,
    "coords": [
-    1.34,
-    -2.83
+    1.32928,
+    -2.83732
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "Sheltered place with a fern-brake below a bank, among cedar and cypress woods in the north of Ithilien, where Sam stewed Gollum's two rabbits with bay, thyme and sage.",
    "sources": [
     {
@@ -1474,7 +1475,7 @@
      "ref": "B The Tale of Years"
     }
    ],
-   "position_note": "In the north marches of Ithilien, on the morning of 6 March by App B dates (Frodo left the Morannon at dusk on 5 March), the day before Faramir took them to Henneth Annûn on 7 March; position within the forest is a guess.",
+   "position_note": "\"We are going now to a secret place we have, somewhat less than ten miles from here\" (TT IV.5 The Window on the West), said by Faramir at the place where he took the hobbits. Placed 9.5 miles from Henneth Annûn along the bearing of the earlier point (lookup.py bearing); the hobbits were \"had not come very far from the road\" (TT IV.4).",
    "details": "Sam made a small fire in a hole cut in the turf at the foot of the bank, with fuel from a fallen cedar branch, and let the rabbits simmer close on an hour."
   },
   {
@@ -1658,18 +1659,18 @@
    "kind": "landmark",
    "rank": 4,
    "coords": [
-    1.012,
-    -3.489
+    1.07311,
+    -3.44451
    ],
    "positioning": "inferred",
-   "summary": "The road by which the Captains of the Outlands come up to the Great Gate of Minas Tirith across the paved space where all ways to the City meet.",
+   "summary": "The road by which the Captains of the Outlands come up to the Great Gate of Minas Tirith across the paved space where all ways to the City meet; the chief highway out of the City turns south, then bends swiftly to skirt the hills.",
    "sources": [
     {
      "work": "RK",
      "ref": "V.1 Minas Tirith"
     }
    ],
-   "position_note": "Text: people at the Great Gate watched it southward, and Forlong came up it (RK V.1). The placed point lies south-west of the City and does not fit that."
+   "position_note": "\"All eyes were turned southwards\" at the paved space beyond the Great Gate as Forlong came up the road (RK V.1 Minas Tirith); the chief highway turns south from the City. Placed on the base road about 3 miles south-west of the Great Gate, inside the Rammas Echor."
   },
   {
    "id": "gondor-emyn-muil",
@@ -1828,7 +1829,10 @@
     }
    ],
    "position_note": "In the seventh wall, the gate before the Court of the Fountain; the texts give no bearing.",
-   "details": "The livery was a blossoming white tree under a silver crown and stars on a black surcoat. The Guards of Minas Tirith wore silver and sable on later state occasions."
+   "details": "The livery was a blossoming white tree under a silver crown and stars on a black surcoat. The Guards of Minas Tirith wore silver and sable on later state occasions.",
+   "alt_names": [
+    "Seventh Gate"
+   ]
   },
   {
    "id": "gondor-prow-battlement",
@@ -1872,6 +1876,139 @@
     }
    ],
    "position_note": "On the long slopes and terraces below the City falling to the Anduin (RK V.1); exact location not given."
+  },
+  {
+   "id": "gondor-southward-road",
+   "name": "Southward Road",
+   "kind": "landmark",
+   "rank": 5,
+   "coords": [
+    1.37274,
+    -2.83046
+   ],
+   "positioning": "inferred",
+   "position_note": "\"They had not come very far from the road\" (TT IV.4 Of Herbs and Stewed Rabbit). The hobbits rested near the Southward Road in the north of Ithilien; the point is the nearest point of the base road to the rabbit glade, about 5.0 miles away. The road's course is the base road.",
+   "summary": "The old road running south from the Morannon through Ithilien, in the shadow of the Ephel Dúath, to the Cross-roads above Osgiliath.",
+   "details": "The Men of old made it straight and level; it was newly repaired for perhaps thirty miles below the Morannon, and further south the wild encroached on it. Frodo and Sam followed it by night under Gollum's guidance, and the Haradrim marched up it to the Dark Tower.",
+   "quote": "Gollum led them down on to the southward road",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.4 Of Herbs and Stewed Rabbit"
+    },
+    {
+     "work": "TT",
+     "ref": "IV.7 Journey to the Cross-roads"
+    }
+   ]
+  },
+  {
+   "id": "gondor-rath-celerdain",
+   "name": "Rath Celerdain",
+   "alt_names": [
+    "Lampwrights’ Street"
+   ],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    1.08893,
+    -3.42253
+   ],
+   "positioning": "inferred",
+   "position_note": "\"the lowest and widest circle, and there he was directed to the Lampwrights’ Street, a broad way running towards the Great Gate\" (RK V.1 Minas Tirith). Placed in the first circle north of the Great Gate; exact line schematic.",
+   "summary": "Broad street in the lowest circle of the City, running towards the Great Gate, where the Old Guesthouse stood and Bergil and the other boys who stayed in the City gathered.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "RK",
+     "ref": "Index of Names"
+    }
+   ]
+  },
+  {
+   "id": "gondor-old-guesthouse",
+   "name": "Old Guesthouse",
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    1.08875,
+    -3.42202
+   ],
+   "positioning": "inferred",
+   "position_note": "\"go down to the lowest circle and ask for the Old Guesthouse in the Rath Celerdain, the Lampwrights’ Street\" (RK V.1 Minas Tirith). Placed in the first circle on that street; exact spot schematic.",
+   "summary": "Large, many-windowed house of grey weathered stone in the Lampwrights' Street, where Bergil and other boys of the City waited with Beregond's son.",
+   "details": "Two wings ran back from the street, enclosing a narrow greensward, and the house stood behind them with a pillared porch and a flight of steps down to the grass.",
+   "quote": "In it he found the Old Guesthouse, a large building of grey weathered stone with two wings running back from the street",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    }
+   ]
+  },
+  {
+   "id": "gondor-house-of-the-stewards",
+   "name": "House of the Stewards",
+   "alt_names": [
+    "House of Húrin"
+   ],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    1.08365,
+    -3.4243
+   ],
+   "positioning": "inferred",
+   "position_note": "\"they entered into the House of the Stewards\" (RK V.4 The Siege of Gondor), at the end of Rath Dínen. Placed beside Rath Dínen on the Mindolluin side; offset schematic.",
+   "summary": "Domed house of the dead Stewards at the end of Rath Dínen, where Denethor laid Faramir and where he burned himself.",
+   "details": "It was called the House of Húrin after Húrin of Emyn Arnen, from whose descendants the kings always chose their stewards. It loomed in the twilight under its great dome.",
+   "quote": "hastened towards the House of the Stewards, looming in the twilight under its great dome",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.4 The Siege of Gondor"
+    },
+    {
+     "work": "RK",
+     "ref": "V.7 The Pyre of Denethor"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  {
+   "id": "gondor-crossings-of-erui",
+   "name": "Crossings of Erui",
+   "kind": "ford",
+   "rank": 5,
+   "coords": [
+    0.90217,
+    -3.67549
+   ],
+   "positioning": "inferred",
+   "position_note": "\"There was a great battle in Lebennin at the Crossings of Erui\" (App A.I(iv)). Placed where the base road from Pelargir to the City crosses the base Erui; the text gives no further position.",
+   "summary": "Crossing-places of the river Erui in Lebennin, where Eldacar's northern army defeated the forces of the usurper Castamir and Eldacar killed him in single combat.",
+   "events": [
+    {
+     "date": "TA 1447",
+     "text": "Battle of the Crossings of Erui; Eldacar slays Castamir."
+    }
+   ],
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
   }
  ],
  "features": {
@@ -7439,8 +7576,8 @@
      "id": "gondor-rammas-echor-ring",
      "name": "Rammas Echor",
      "kind": "wall",
-     "positioning": "inferred",
-     "note": "Schematic closed line. The text gives a circuit of ten leagues or more, furthest from the City about four leagues north-east at the Osgiliath road and nearest about one league south-east at the Anduin; the drawn ring does not satisfy all three figures.",
+     "positioning": "text-derived",
+     "note": "Schematic closed line drawn to the stated figures: about 38 miles (12.7 leagues) round, against ten leagues or more; its furthest point is exactly 4 leagues (12 miles) north-east of the Great Gate, where the Osgiliath road gate stands; its nearest point to the City is 3.3 miles (a little over one league) south-eastward, at the Harlond. Between those points the outline is interpolated.",
      "sources": [
       {
        "work": "RK",
@@ -7457,52 +7594,160 @@
      "type": "LineString",
      "coordinates": [
       [
-       1.06293,
-       -3.44385
+       1.08943,
+       -3.38163
       ],
       [
-       1.05996,
-       -3.41969
+       1.0978,
+       -3.37623
       ],
       [
-       1.07351,
-       -3.40277
+       1.10801,
+       -3.37264
       ],
       [
-       1.10353,
-       -3.38434
+       1.12537,
+       -3.36144
       ],
       [
-       1.13673,
-       -3.37009
+       1.15389,
+       -3.34686
       ],
       [
-       1.17311,
-       -3.36003
+       1.16378,
+       -3.34934
       ],
       [
-       1.1537,
-       -3.3924
+       1.166,
+       -3.35944
       ],
       [
-       1.13218,
-       -3.42199
+       1.14969,
+       -3.3889
       ],
       [
-       1.11702,
-       -3.45995
+       1.13718,
+       -3.40631
       ],
       [
-       1.1024,
-       -3.47547
+       1.13344,
+       -3.41593
       ],
       [
-       1.06293,
-       -3.44385
+       1.12798,
+       -3.42369
       ],
       [
-       1.06293,
-       -3.44385
+       1.12481,
+       -3.42993
+      ],
+      [
+       1.12001,
+       -3.43482
+      ],
+      [
+       1.11658,
+       -3.43937
+      ],
+      [
+       1.111,
+       -3.44179
+      ],
+      [
+       1.10605,
+       -3.44349
+      ],
+      [
+       1.10506,
+       -3.44414
+      ],
+      [
+       1.1029,
+       -3.44702
+      ],
+      [
+       1.09972,
+       -3.45196
+      ],
+      [
+       1.0948,
+       -3.45414
+      ],
+      [
+       1.08943,
+       -3.45608
+      ],
+      [
+       1.08365,
+       -3.45648
+      ],
+      [
+       1.07799,
+       -3.45513
+      ],
+      [
+       1.07251,
+       -3.45299
+      ],
+      [
+       1.06749,
+       -3.44983
+      ],
+      [
+       1.06325,
+       -3.44565
+      ],
+      [
+       1.05984,
+       -3.44078
+      ],
+      [
+       1.05732,
+       -3.43538
+      ],
+      [
+       1.05578,
+       -3.42962
+      ],
+      [
+       1.05526,
+       -3.42369
+      ],
+      [
+       1.05537,
+       -3.41769
+      ],
+      [
+       1.05596,
+       -3.41151
+      ],
+      [
+       1.05756,
+       -3.40529
+      ],
+      [
+       1.06065,
+       -3.39954
+      ],
+      [
+       1.06513,
+       -3.39473
+      ],
+      [
+       1.07004,
+       -3.39011
+      ],
+      [
+       1.07566,
+       -3.38587
+      ],
+      [
+       1.08222,
+       -3.38278
+      ],
+      [
+       1.08943,
+       -3.38163
       ]
      ]
     }
@@ -7514,7 +7759,7 @@
      "name": null,
      "kind": "causeway",
      "positioning": "text-derived",
-     "note": "Straight line from the Great Gate to Osgiliath via the Causeway Forts; the text puts the Osgiliath road gate at the furthest point of the Rammas Echor, about four leagues north-east.",
+     "note": "Straight line from the Great Gate to Osgiliath via the Causeway Forts; the text puts the Osgiliath road gate at the furthest point of the Rammas Echor, 4 leagues north-east of the Great Gate.",
      "sources": [
       {
        "work": "RK",
@@ -7534,8 +7779,8 @@
        -3.42369
       ],
       [
-       1.1731065329191126,
-       -3.3600267129275463
+       1.16378,
+       -3.34934
       ],
       [
        1.21436,

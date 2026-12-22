@@ -87,15 +87,15 @@
   },
   {
    "id": "rohan-eomer-down",
-   "name": "Down where Eomer met Aragorn",
+   "name": "The most northerly of the downs",
    "alt_names": [],
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -0.73138,
-    -1.84471
+    -0.55934,
+    -1.80484
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The round, smooth, bare hill, the most northerly of the downs, where the Hunters waited and Eomer's Riders found them.",
    "sources": [
     {
@@ -103,7 +103,7 @@
      "ref": "III.2 The Riders of Rohan"
     }
    ],
-   "position_note": "Placed on the plain east of the orc-field; the text names no feature but gives the hill as the north end of the downs, ten leagues from the eaves of Fangorn.",
+   "position_note": "“North-westward stalked the dark forest of Fangorn; still ten leagues away stood its shadowy eaves” (TT III.2 The Riders of Rohan). 30 mi from the nearest base Fangorn edge along the line to the cliff of the Emyn Muil (lookup.py bearing). The hill is the round bare hill of III.2.",
    "events": [
     {
      "date": "TA 3019 Feb 30",
@@ -113,16 +113,16 @@
   },
   {
    "id": "rohan-orc-battlefield",
-   "name": "Field of the orc-slaying",
+   "name": "Hillock by the eaves of Fangorn",
    "alt_names": [],
    "kind": "battlefield",
    "rank": 5,
    "coords": [
-    -0.84529,
-    -1.86224
+    -0.81604,
+    -1.84333
    ],
-   "positioning": "inferred",
-   "summary": "Where the Rohirrim surrounded the orcs at dawn on the edge of Fangorn.",
+   "positioning": "text-derived",
+   "summary": "The hillock where the Rohirrim surrounded the orcs and destroyed them at dawn, very near the eaves of Fangorn.",
    "sources": [
     {
      "work": "TT",
@@ -133,7 +133,7 @@
      "ref": "III.3 The Uruk-hai"
     }
    ],
-   "position_note": "Near the base Entwash line at the east edge of Fangorn; text puts the slaying at the forest eaves.",
+   "position_note": "“The eaves of the forest were very near, probably no more than three furlongs away” (TT III.3 The Uruk-hai). 0.375 mi (three furlongs) from the nearest base Fangorn edge, toward the Emyn Muil.",
    "events": [
     {
      "date": "TA 3019 Feb 29",
@@ -143,23 +143,23 @@
   },
   {
    "id": "rohan-orc-pyre",
-   "name": "Mound of the burned orcs",
+   "name": "Place of the great burning",
    "alt_names": [],
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    -0.84529,
-    -1.86574
+    -0.82179,
+    -1.84021
    ],
    "positioning": "inferred",
-   "summary": "The place in an open glade among the first trees of Fangorn where the Riders piled and burned the slain orcs, with a heap of their gear and a stake bearing a goblin head.",
+   "summary": "The place in an open glade among the first trees of Fangorn where the Riders burned the slain orcs, with a heap of their gear and a stake bearing a goblin head.",
    "sources": [
     {
      "work": "TT",
      "ref": "III.2 The Riders of Rohan"
     }
    ],
-   "position_note": "Beside the field; the text only says the pyre burned there."
+   "position_note": "“in an open glade among the first trees they found the place of the great burning” (TT III.2 The Riders of Rohan). 0.5 mi inside the nearest base Fangorn edge from the battlefield."
   },
   {
    "id": "rohan-entwash-source",
@@ -190,11 +190,11 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -1.44148,
-    -1.56124
+    -0.83426,
+    -1.82221
    ],
    "positioning": "inferred",
-   "summary": "The steep end of Treebeard's Hill, a rock-wall with rough steps up to a high shelf facing south and east, where Treebeard met Merry and Pippin and where Gandalf later met the three Hunters.",
+   "summary": "The steep end of Treebeard's Hill, a rock-wall with rough steps up to a high shelf facing south and east, where Treebeard met Merry and Pippin and where Gandalf the White met the three Hunters.",
    "sources": [
     {
      "work": "TT",
@@ -205,7 +205,13 @@
      "ref": "III.5 The White Rider"
     }
    ],
-   "position_note": "Placed in Fangorn near Wellinghall, but the text puts the shelf near the eastern eaves, with trees descending in ranks to the plain."
+   "position_note": "“They came at length to the steep abrupt end of Treebeard’s Hill, and looked up at the rock-wall with its rough steps leading to the high shelf.” (TT III.5 The White Rider). The Hunters entered at the eastern eaves and followed the stream: placed 3 mi inside the base Fangorn edge on the line from the eaves.",
+   "events": [
+    {
+     "date": "TA 3019 Mar 1",
+     "text": "Aragorn meets Gandalf the White and sets out for Edoras."
+    }
+   ]
   },
   {
    "id": "rohan-wellinghall",
@@ -258,32 +264,6 @@
    ]
   },
   {
-   "id": "rohan-gandalf-hill",
-   "name": "High shelf of Treebeard's Hill",
-   "alt_names": [],
-   "kind": "hill",
-   "rank": 6,
-   "coords": [
-    -0.88909,
-    -1.86224
-   ],
-   "positioning": "inferred",
-   "summary": "The high shelf on Treebeard's Hill, at the edge of Fangorn, where Gandalf the White met Aragorn, Legolas and Gimli; the same place where Treebeard had met Merry and Pippin.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.5 The White Rider"
-    }
-   ],
-   "position_note": "The text identifies this shelf with Treebeard's Hill; it duplicates rohan-treebeards-hill and is placed at the east eaves.",
-   "events": [
-    {
-     "date": "TA 3019 Mar 1",
-     "text": "Aragorn meets Gandalf the White and sets out for Edoras."
-    }
-   ]
-  },
-  {
    "id": "rohan-isengard",
    "name": "Isengard",
    "alt_names": [
@@ -311,7 +291,7 @@
      "ref": "III.10 The Voice of Saruman"
     }
    ],
-   "details": "The Ring is a wall of living rock, pierced on the south side by a single arched gate and tunnel. Inside lay a great shallow bowl, once green with avenues and groves, which Saruman filled with paved roads, pillars, houses cut into the wall, and shafts leading to smithies and furnaces. The Ents gathered the waters of the Isen and other streams behind dams and loosed them through a gap in the northern wall at about midnight on the night after they broke the walls.",
+   "details": "The Ring is a wall of living rock like towering cliffs, pierced on the south side by a single great arch and a long tunnel closed at either end by iron doors. Inside lay a great shallow bowl a mile from rim to rim, once green with avenues and fruit groves, which Saruman filled with stone-flagged roads between long lines of pillars of marble, copper and iron joined by heavy chains, houses cut into the inner wall, and shafts under low mounds and domes that led down to smithies and furnaces and breathed vapour from vents at night. In the afternoon before the flood the Ents and Huorns dug pools and dams, gathering the waters of the Isen and every other stream they could find; at about midnight they broke the dams and poured the waters through a gap in the northern wall into the bowl.",
    "events": [
     {
      "date": "TA 3019 Mar 2",
@@ -349,50 +329,6 @@
    "details": "The Ents later hurled the doors to the ground and left the arch standing above a roofless chasm."
   },
   {
-   "id": "rohan-isengard-road",
-   "name": "Road of the pillars",
-   "alt_names": [],
-   "kind": "landmark",
-   "rank": 6,
-   "coords": [
-    -1.74292,
-    -1.68656
-   ],
-   "positioning": "inferred",
-   "summary": "The paved roads of Isengard, which ran to the tower at the centre between long lines of pillars of marble, copper and iron joined by heavy chains.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.8 The Road to Isengard"
-    }
-   ],
-   "position_note": "Between gate and Orthanc; the text gives no length."
-  },
-  {
-   "id": "rohan-isengard-plain",
-   "name": "Plain of the pits and vents",
-   "alt_names": [],
-   "kind": "landmark",
-   "rank": 6,
-   "coords": [
-    -1.74117,
-    -1.68306
-   ],
-   "positioning": "inferred",
-   "summary": "The great shallow bowl inside the Ring, once green with avenues and fruit groves, in Saruman's day bored with shafts covered by low mounds and domes, from which vapour steamed at night.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.8 The Road to Isengard"
-    },
-    {
-     "work": "TT",
-     "ref": "III.9 Flotsam and Jetsam"
-    }
-   ],
-   "position_note": "Within the Ring; the text gives the bowl as a mile from rim to rim."
-  },
-  {
    "id": "rohan-orthanc",
    "name": "Orthanc",
    "alt_names": [],
@@ -415,7 +351,7 @@
     }
    ],
    "position_note": "At the centre of the Ring of Isengard as the text shows it.",
-   "details": "Its only entrance is a great door high on the east side, reached by 27 broad stairs. Above the door is a shuttered window opening on an iron-railed balcony, from which Saruman spoke.",
+   "details": "Its only entrance is a great door high on the east side, in the angle of two piers, reached by a flight of twenty-seven broad stairs. Above the door is a shuttered window opening on a balcony hedged with iron bars, from which Saruman spoke. When he fell back, a crystal ball came hurtling down from a window far above and smote the stair; Gandalf said it was not thrown by Saruman and fancied it a parting shot from Wormtongue.",
    "events": [
     {
      "date": "TA 3019 Mar 5",
@@ -424,48 +360,8 @@
    ]
   },
   {
-   "id": "rohan-orthanc-stair",
-   "name": "Stair of Orthanc",
-   "alt_names": [],
-   "kind": "stair",
-   "rank": 7,
-   "coords": [
-    -1.74292,
-    -1.68455
-   ],
-   "positioning": "inferred",
-   "summary": "Twenty-seven broad stairs of black stone climbing on the east side to the door of Orthanc.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.10 The Voice of Saruman"
-    }
-   ],
-   "position_note": "At the foot of the tower on its east side, in the angle of two piers."
-  },
-  {
-   "id": "rohan-orthanc-window",
-   "name": "Window and balcony of Orthanc",
-   "alt_names": [],
-   "kind": "landmark",
-   "rank": 8,
-   "coords": [
-    -1.74292,
-    -1.68428
-   ],
-   "positioning": "inferred",
-   "summary": "The shuttered window above Orthanc's door, opening on an iron-railed balcony, from which Saruman spoke; the crystal ball was thrown from a window far above, which Gandalf guessed to be Wormtongue's act.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.10 The Voice of Saruman"
-    }
-   ],
-   "position_note": "Above the door on the east side of the tower; the text puts the thrower's window higher still."
-  },
-  {
    "id": "rohan-isen-diversion",
-   "name": "Isen diversion and flood",
+   "name": "Great pools and dams",
    "alt_names": [],
    "kind": "landmark",
    "rank": 6,
@@ -485,7 +381,7 @@
      "ref": "III.8 The Road to Isengard"
     }
    ],
-   "position_note": "North of Isengard in the head of the valley; the text says the waters were loosed through a gap in the northern wall.",
+   "position_note": "North of Isengard at the head of the valley: “making great pools and dams, gathering all the waters of the Isen” (TT III.9 Flotsam and Jetsam); the waters were loosed through a gap in the northern wall.",
    "events": [
     {
      "date": "TA 3019 Mar 2",
@@ -562,44 +458,24 @@
    ]
   },
   {
-   "id": "rohan-isen-eyot",
-   "name": "Eyot of the Fords",
+   "id": "rohan-riders-mound",
+   "name": "Mound of the Men of the Mark",
    "alt_names": [],
-   "kind": "island",
+   "kind": "tomb",
    "rank": 6,
    "coords": [
     -1.7657,
     -1.95607
    ],
-   "positioning": "inferred",
-   "summary": "A bare eyot in the midst of the Isen at the Fords, to which the stepping-stones and horse fords run from either bank; the mound of the fallen Riders stands on it.",
+   "positioning": "text-derived",
+   "summary": "A mound ringed with stones and set about with many spears, piled on the eyot in the midst of the Fords for the Men of the Mark who fell near the place.",
    "sources": [
     {
      "work": "TT",
      "ref": "III.8 The Road to Isengard"
     }
    ],
-   "position_note": "Mid-river in the ford; the text says there is a small island in the middle of the Isen."
-  },
-  {
-   "id": "rohan-riders-mound",
-   "name": "Mound of the Riders",
-   "alt_names": [],
-   "kind": "tomb",
-   "rank": 6,
-   "coords": [
-    -1.76833,
-    -1.9545
-   ],
-   "positioning": "inferred",
-   "summary": "A mound ringed with stones and set about with spears on the eyot of the Fords, piled by Gandalf's helpers over the Men of the Mark who fell near the place.",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "III.8 The Road to Isengard"
-    }
-   ],
-   "position_note": "Placed beside the ford on the east bank; the text puts it on the eyot in the midst of the river."
+   "position_note": "“in the midst of the eyot a mound was piled, ringed with stones, and set about with many spears” (TT III.8 The Road to Isengard). On the bare eyot in the midst of the crossings, at the Fords of Isen point."
   },
   {
    "id": "rohan-gap-of-rohan",
@@ -678,10 +554,10 @@
    "kind": "region",
    "rank": 4,
    "coords": [
-    -0.97865,
-    -2.41463
+    -0.3,
+    -2.2
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The easterly region of the Rohirrim's realm, where they once kept many herds and studs; the chief northward track lies there, across the Entwash from the line Gandalf took south to Edoras.",
    "sources": [
     {
@@ -693,7 +569,7 @@
      "ref": "III.5 The White Rider"
     }
    ],
-   "position_note": "Placed east of Edoras; the text puts it across the Entwash on the Emyn Muil side."
+   "position_note": "“The ground is firmer in the Eastemnet, where the chief northward track lies, across the river” (TT III.5 The White Rider). Gandalf waded the Entwash and rode due south from it; the Eastemnet lies across the river, so it is placed north of the base Entwash (about 33 mi north of the line at this longitude). The Riders' herds were withdrawn “beyond Entwash” (TT III.2)."
   },
   {
    "id": "rohan-helms-deep",
@@ -705,9 +581,9 @@
    "rank": 3,
    "coords": [
     -1.74799,
-    -2.26309
+    -2.09309
    ],
-   "positioning": "canon-map",
+   "positioning": "text-derived",
    "summary": "A gorge and green coomb in the White Mountains, named for Helm, who took refuge in the Hornburg and the ravine behind it in 2758.",
    "sources": [
     {
@@ -736,7 +612,8 @@
      "date": "TA 2758",
      "text": "Helm of Rohan takes refuge in Helm's Deep."
     }
-   ]
+   ],
+   "position_note": "“five from the mouth of Deeping-coomb to the Fords; and ten more from there to the gates of Isengard” (TT III.8 The Road to Isengard), which Gandalf calls about fifteen leagues in all. Cluster moved 0.17 deg north so Helm's Deep is about 46.6 mi (text 45) from Isengard and the Dike about 15.6 mi from the Fords. Terrain checked against web/data/elevation.json: the new point sits on the northern flank of the White Mountains, rising from about 350 m at the plain edge to 1400 m a few miles south."
   },
   {
    "id": "rohan-hornburg",
@@ -746,7 +623,7 @@
    "rank": 4,
    "coords": [
     -1.74597,
-    -2.26224
+    -2.09224
    ],
    "positioning": "inferred",
    "summary": "The walled fastness with a lofty tower on a spur of rock thrust out from the northern cliff before the mouth of the Deep.",
@@ -766,7 +643,7 @@
    "rank": 5,
    "coords": [
     -1.74517,
-    -2.26189
+    -2.09189
    ],
    "positioning": "inferred",
    "summary": "The entrance to the Deep before its mouth, barred by the wall running from the Hornburg to the southern cliff.",
@@ -786,7 +663,7 @@
    "rank": 6,
    "coords": [
     -1.74477,
-    -2.26172
+    -2.09172
    ],
    "positioning": "inferred",
    "summary": "The wall from the Hornburg to the southern cliff barring the gorge, twenty feet high and thick enough for four men to walk abreast.",
@@ -796,7 +673,7 @@
      "ref": "III.7 Helm's Deep"
     }
    ],
-   "position_note": "Across the mouth of the gorge, at Helm's Gate."
+   "position_note": "Across the mouth of the gorge, at Helm's Gate; moved with the Helm's Deep cluster."
   },
   {
    "id": "rohan-culvert",
@@ -806,7 +683,7 @@
    "rank": 7,
    "coords": [
     -1.74468,
-    -2.26172
+    -2.09172
    ],
    "positioning": "inferred",
    "summary": "The water-gate under the Deeping Wall where the stream flows out.",
@@ -831,18 +708,18 @@
    "kind": "valley",
    "rank": 5,
    "coords": [
-    -1.73832,
-    -2.25899
+    -1.71411,
+    -2.07871
    ],
-   "positioning": "inferred",
-   "summary": "The green coomb below Helm's Dike, which opens out into the Westfold Vale.",
+   "positioning": "text-derived",
+   "summary": "The green coomb below Helm's Dike, which opens out into the Westfold Vale; its mouth is five leagues from the Fords of Isen.",
    "sources": [
     {
      "work": "TT",
      "ref": "III.7 Helm's Deep"
     }
    ],
-   "position_note": "Down the coomb from the Dike, following the base stream's ENE line."
+   "position_note": "“five from the mouth of Deeping-coomb to the Fords” (TT III.8 The Road to Isengard). Point at the mouth, 3.6 mi below the Dike along the coomb line: the point on that line nearest the Fords, 15.2 mi from them (text 15)."
   },
   {
    "id": "rohan-deeping-stream",
@@ -852,7 +729,7 @@
    "rank": 6,
    "coords": [
     -1.74074,
-    -2.26001
+    -2.09001
    ],
    "positioning": "inferred",
    "summary": "The stream that flows out of the Deep down the coomb.",
@@ -871,10 +748,10 @@
    "kind": "landmark",
    "rank": 6,
    "coords": [
-    -1.73026,
-    -2.25557
+    -1.74315,
+    -2.09103
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "An ancient trench and rampart scored across the coomb two furlongs below Helm's Gate, a mile long or more, with a breach where the stream and road pass.",
    "sources": [
     {
@@ -882,7 +759,7 @@
      "ref": "III.7 Helm's Deep"
     }
    ],
-   "position_note": "Across the coomb below the Wall; distance not stated."
+   "position_note": "“Helm’s Dike, an ancient trench and rampart scored across the coomb, two furlongs below Helm’s Gate.” (TT III.7 Helm's Deep). 0.25 mi from Helm's Gate along the ENE line of the base Deeping Stream (lookup.py bearing 67); the line runs across the coomb and is a mile long (“a mile long or more”)."
   },
   {
    "id": "rohan-glittering-caves",
@@ -894,7 +771,7 @@
    "rank": 5,
    "coords": [
     -1.75444,
-    -2.26582
+    -2.09582
    ],
    "positioning": "inferred",
    "summary": "The caves of Helm's Deep, the Glittering Caves of Aglarond, where the Westfold folk sheltered and whose beauty Gimli praised the next day.",
@@ -917,10 +794,10 @@
    "kind": "wood",
    "rank": 5,
    "coords": [
-    -1.71978,
-    -2.24237
+    -1.74113,
+    -2.09017
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The wood of huorns that stood in the coomb two furlongs below the Dike at dawn and took the fleeing orcs.",
    "sources": [
     {
@@ -928,7 +805,7 @@
      "ref": "III.7 Helm's Deep"
     }
    ],
-   "position_note": "Below the Dike; the text gives two open furlongs between the Dike and the eaves.",
+   "position_note": "“Between the Dike and the eaves of that nameless wood only two open furlongs lay.” (TT III.7 Helm's Deep). 0.25 mi below the Dike along the same line (lookup.py bearing 67).",
    "events": [
     {
      "date": "TA 3019 Mar 4",
@@ -943,10 +820,10 @@
    "kind": "hill",
    "rank": 6,
    "coords": [
-    -1.71575,
-    -2.23628
+    -1.73508,
+    -2.08761
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The hill of piled stones a mile below the Dike over a great pit, where men believed the slain orcs were buried; no grass would grow on it.",
    "sources": [
     {
@@ -954,7 +831,7 @@
      "ref": "III.8 The Road to Isengard"
     }
    ],
-   "position_note": "The text puts it a mile below the Dike."
+   "position_note": "“a mile below the Dike a huge pit had been delved in the earth, and over it stones were piled into a hill” (TT III.8 The Road to Isengard). 1.0 mi below the Dike along the same line (lookup.py bearing 67)."
   },
   {
    "id": "rohan-edoras",
@@ -963,10 +840,10 @@
    "kind": "city",
    "rank": 2,
    "coords": [
-    -1.22398,
-    -2.48472
+    -0.92521,
+    -2.47047
    ],
-   "positioning": "canon-map",
+   "positioning": "text-derived",
    "summary": "The seat of the Kings of Rohan, a walled town on a green hill under the White Mountains.",
    "sources": [
     {
@@ -984,7 +861,8 @@
      "date": "TA 3019 Mar 2",
      "text": "Gandalf heals Theoden at Edoras."
     }
-   ]
+   ],
+   "position_note": "“In the willow-thickets where Snowbourn flowed into Entwash, twelve leagues east of Edoras, they camped that night.” (RK V.3 The Muster of Rohan). Placed on the south bank of the base Snowbourn line 0.5 mi from the stream, at 36 mi (12 leagues) west of the Snowbourn–Entwash confluence by lookup.py dist; moved east from the base-map position so the confluence distance and the 40-league ride to the Fords of Isen (TT III.7) are met as far as the base river allows."
   },
   {
    "id": "rohan-edoras-meduseld",
@@ -993,8 +871,8 @@
    "kind": "hall",
    "rank": 5,
    "coords": [
-    -1.22398,
-    -2.48384
+    -0.92521,
+    -2.46959
    ],
    "positioning": "inferred",
    "summary": "The great golden-thatched hall of the Kings of the Mark, reached by a broad stair.",
@@ -1013,18 +891,18 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.22398,
-    -2.48411
+    -0.92521,
+    -2.46986
    ],
    "positioning": "inferred",
-   "summary": "The green terrace before the doors of Meduseld.",
+   "summary": "The green terrace on the crown of the hill, below the high platform; a stair of stone climbs it to the paved terrace before the doors of Meduseld.",
    "sources": [
     {
      "work": "TT",
      "ref": "III.6 The King of the Golden Hall"
     }
    ],
-   "position_note": "Below the hall doors, on the green terrace."
+   "position_note": "At the crown of the hill below the hall: “a high platform above a green terrace”, with the stair’s head leading to a paved terrace before the doors (TT III.6 The King of the Golden Hall)."
   },
   {
    "id": "rohan-edoras-basin",
@@ -1033,8 +911,8 @@
    "kind": "well",
    "rank": 8,
    "coords": [
-    -1.22389,
-    -2.48406
+    -0.92512,
+    -2.46981
    ],
    "positioning": "inferred",
    "summary": "A carved stone horse's head pouring clear water into a basin.",
@@ -1053,8 +931,8 @@
    "kind": "gate",
    "rank": 6,
    "coords": [
-    -1.22275,
-    -2.48498
+    -0.92398,
+    -2.47073
    ],
    "positioning": "inferred",
    "summary": "The gate in the wall, reached by a road winding up the hill.",
@@ -1075,8 +953,8 @@
    "kind": "tomb",
    "rank": 5,
    "coords": [
-    -1.22748,
-    -2.48472
+    -0.92871,
+    -2.47047
    ],
    "positioning": "inferred",
    "summary": "The green mounds of the Kings of the Mark, grown with white simbelmyne.",
@@ -1095,8 +973,8 @@
    "kind": "landmark",
    "rank": 5,
    "coords": [
-    -1.22702,
-    -2.47507
+    -0.9274,
+    -2.46827
    ],
    "positioning": "inferred",
    "summary": "The stream that issues from the vale of Harrowdale and flows at the foot of the hill of Edoras.",
@@ -1110,7 +988,7 @@
      "ref": "V.3 The Muster of Rohan"
     }
    ],
-   "position_note": "Nearest point of the base Snowbourn line to Edoras (1.15 mi); the text puts the stream at the foot of the hill."
+   "position_note": "Nearest point of the base Snowbourn line to Edoras (0.5 mi): “a white stream that comes down from the snows” runs at the foot of the hill (TT III.5, III.6)."
   },
   {
    "id": "rohan-harrowdale",
@@ -1119,8 +997,8 @@
    "kind": "valley",
    "rank": 4,
    "coords": [
-    -1.25386,
-    -2.68733
+    -1.05892,
+    -2.54481
    ],
    "positioning": "inferred",
    "summary": "The mountain valley of the upper Snowbourn.",
@@ -1134,7 +1012,7 @@
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "The upper Snowbourn valley below Dunharrow; extent not stated."
+   "position_note": "The upper Snowbourn valley below Dunharrow; extent not stated. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-underharrow",
@@ -1143,8 +1021,8 @@
    "kind": "hamlet",
    "rank": 6,
    "coords": [
-    -1.25999,
-    -2.70048
+    -1.06505,
+    -2.55796
    ],
    "positioning": "inferred",
    "summary": "A hamlet on the road along the Snowbourn below Dunharrow, passed with Upbourn by the host riding out.",
@@ -1154,7 +1032,7 @@
      "ref": "V.3 The Muster of Rohan"
     }
    ],
-   "position_note": "On the road beside the Snowbourn below Dunharrow; the text gives no distance."
+   "position_note": "On the road beside the Snowbourn below Dunharrow; the text gives no distance. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-dunharrow",
@@ -1163,8 +1041,8 @@
    "kind": "fortress",
    "rank": 4,
    "coords": [
-    -1.27576,
-    -2.72676
+    -1.08082,
+    -2.58424
    ],
    "positioning": "inferred",
    "summary": "The Hold of Dunharrow, an ancient work of forgotten men on the Firienfeld, a refuge of the Rohirrim in time of need.",
@@ -1182,7 +1060,7 @@
      "ref": "A.II The House of Eorl"
     }
    ],
-   "position_note": "At the head of Harrowdale on the road to the high field.",
+   "position_note": "At the head of Harrowdale on the road to the high field. Cluster moved rigidly so Dunharrow lies 22 mi up the Snowbourn valley from Edoras (bearing 234 degrees, lookup.py bearing): the Grey Company reached Edoras in the afternoon, halted briefly and “came to Dunharrow as darkness fell” (RK V.2 The Passing of the Grey Company), and Théoden's host left Dunharrow in the morning and reached Edoras “but noon by the hour” (RK V.3 The Muster of Rohan). The base map's Snowbourn source differs; the text's ride times govern.",
    "events": [
     {
      "date": "TA 3019 Mar 7",
@@ -1205,8 +1083,8 @@
    "kind": "field",
    "rank": 5,
    "coords": [
-    -1.28452,
-    -2.73552
+    -1.08958,
+    -2.593
    ],
    "positioning": "inferred",
    "summary": "The green mountain-field of grass and heath high above the Snowbourn, split by a double line of standing stones, where the king and his household were lodged.",
@@ -1220,7 +1098,7 @@
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "The upland field above the switchbacks; no distance given."
+   "position_note": "The upland field above the switchbacks; no distance given. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-dwimorberg",
@@ -1229,18 +1107,22 @@
    "kind": "peak",
    "rank": 5,
    "coords": [
-    -1.29767,
-    -2.74867
+    -1.01949,
+    -2.593
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The Haunted Mountain, a black wall rising out of steep slopes of sombre pines at the end of the line of standing stones, with the Door of the Dead in it.",
    "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    },
     {
      "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "Placed at the south end of the Firienfeld; the text puts it east of the camp, facing the riders, with the sun rising behind it."
+   "position_note": "“between which there faced the riders, the grim black wall of the Dwimorberg, the Haunted Mountain rising out of steep slopes of sombre pines” (RK V.3 The Muster of Rohan). Starkhorn is south and Írensaga north of it, so the Dwimorberg lies due east of the Firienfeld, facing the riders who came in from the west; placed 8 mi east of the Firienfeld point (distance inferred; base elevation rises there). Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-dimholt",
@@ -1249,8 +1131,8 @@
    "kind": "wood",
    "rank": 6,
    "coords": [
-    -1.29504,
-    -2.74691
+    -1.03263,
+    -2.593
    ],
    "positioning": "inferred",
    "summary": "The dark wood under the mountain before the Dark Door.",
@@ -1260,7 +1142,7 @@
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "At the foot of the mountain, at the avenue's end."
+   "position_note": "1.5 mi west of the Dwimorberg, at the end of the avenue: “Those who dared to follow that road came soon to the black Dimholt under Dwimorberg” (RK V.3 The Muster of Rohan). Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-dark-door",
@@ -1269,8 +1151,8 @@
    "kind": "gate",
    "rank": 6,
    "coords": [
-    -1.29679,
-    -2.74954
+    -1.02825,
+    -2.593
    ],
    "positioning": "inferred",
    "summary": "The door of the Paths of the Dead.",
@@ -1280,7 +1162,7 @@
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "At the foot of the Dwimorberg, where the Paths of the Dead begin.",
+   "position_note": "At the foot of the Dwimorberg, 1 mi west of the peak point, where the Paths of the Dead begin (RK V.3 The Muster of Rohan). Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow).",
    "events": [
     {
      "date": "TA 3019 Mar 8",
@@ -1295,18 +1177,22 @@
    "kind": "stone",
    "rank": 6,
    "coords": [
-    -1.29153,
-    -2.74341
+    -1.0611,
+    -2.593
    ],
    "positioning": "inferred",
    "summary": "The avenue of standing stones leading to Dimholt.",
    "sources": [
     {
      "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "RK",
      "ref": "V.2 The Passing of the Grey Company"
     }
    ],
-   "position_note": "Between the field and Dimholt."
+   "position_note": "Midway between the Firienfeld and Dimholt: “a double line of unshaped standing stones that dwindled into the dusk and vanished in the trees” (RK V.3 The Muster of Rohan). Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow)."
   },
   {
    "id": "rohan-firien-wood",
@@ -1381,10 +1267,10 @@
    "kind": "marsh",
    "rank": 5,
    "coords": [
-    0.30448,
-    -2.55648
+    -0.415,
+    -2.494
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The region between the Folde and the Firienwood, with oakwoods under Halifirien on the right of the road and mist-laid marshes fed by the mouths of the Entwash on the left.",
    "sources": [
     {
@@ -1392,7 +1278,7 @@
      "ref": "V.3 The Muster of Rohan"
     }
    ],
-   "position_note": "Near the Entwash's mouth; the text puts it west of the Firienwood on the road east."
+   "position_note": "“And then on again through the Folde; and through the Fenmarch, where to their right great oakwoods climbed on the skirts of the hills” (RK V.3 The Muster of Rohan). The Folde, Fenmarch and Firienwood come in that order eastward, so Fenmarch lies west of the Firienwood; placed on the base wetland the Entwash crosses, the marshes fed by its mouths."
   },
   {
    "id": "rohan-riders-camp-min-rimmon",
@@ -1469,6 +1355,170 @@
     }
    ],
    "position_note": "On the base Limlight line."
+  },
+  {
+   "id": "rohan-starkhorn",
+   "name": "Starkhorn",
+   "alt_names": [],
+   "kind": "peak",
+   "rank": 5,
+   "coords": [
+    -1.06329,
+    -2.68062
+   ],
+   "positioning": "inferred",
+   "position_note": "“the Starkhorn southwards, and northwards the saw-toothed mass of Írensaga” (RK V.3 The Muster of Rohan). South of the Dwimorberg and the Firienfeld, at the head of Harrowdale; distance inferred, on high ground in the base elevation. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow).",
+   "summary": "The mighty peak at the head of Harrowdale, south of the Firienfeld, its jagged summit white with everlasting snow above vast buttresses.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    },
+    {
+     "work": "RK",
+     "ref": "V.2 The Passing of the Grey Company"
+    }
+   ]
+  },
+  {
+   "id": "rohan-irensaga",
+   "name": "Írensaga",
+   "alt_names": [],
+   "kind": "peak",
+   "rank": 5,
+   "coords": [
+    -1.06329,
+    -2.48786
+   ],
+   "positioning": "inferred",
+   "position_note": "“the Starkhorn southwards, and northwards the saw-toothed mass of Írensaga” (RK V.3 The Muster of Rohan). North of the Dwimorberg and the Firienfeld; distance inferred. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow).",
+   "summary": "The saw-toothed mountain mass north of the Firienfeld, one of the three great heights behind the Hold of Dunharrow.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "rohan-thrihyrne",
+   "name": "Thrihyrne",
+   "alt_names": [],
+   "kind": "peak",
+   "rank": 5,
+   "coords": [
+    -1.77468,
+    -2.11234
+   ],
+   "positioning": "inferred",
+   "position_note": "“Ever steeper and narrower it wound inward from the north under the shadow of the Thrihyrne” (TT III.7 Helm's Deep). In the mountains above the Deep, 4 mi south-west of the Hornburg (lookup.py bearing 235); the distance is inferred.",
+   "summary": "The northernmost arm of the White Mountains, three jagged horns that stand above Helm's Deep and the Westfold Vale.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "rohan-westfold-vale",
+   "name": "Westfold Vale",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 5,
+   "coords": [
+    -1.70512,
+    -2.05401
+   ],
+   "positioning": "inferred",
+   "position_note": "“on the far side of the Westfold Vale, a great bay in the mountains, lay a green coomb” (TT III.7 Helm's Deep). Beyond the mouth of the Deeping-coomb, 3 mi from it toward the road to the Fords; extent not stated.",
+   "summary": "The great bay in the White Mountains below Helm's Deep, into which the Deeping-coomb opens.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.7 Helm's Deep"
+    }
+   ]
+  },
+  {
+   "id": "rohan-upbourn",
+   "name": "Upbourn",
+   "alt_names": [],
+   "kind": "hamlet",
+   "rank": 6,
+   "coords": [
+    -1.06082,
+    -2.51579
+   ],
+   "positioning": "inferred",
+   "position_note": "“through the hamlets of Underharrow and Upbourn” (RK V.3 The Muster of Rohan). Beside the Snowbourn road below Underharrow; placed on the base Snowbourn line 5 mi downstream of Underharrow, the distance inferred. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the base map's Snowbourn source differs, and the text's ride times govern (see Dunharrow).",
+   "summary": "A hamlet on the grey road beside the Snowbourn, below Underharrow, passed by the Riders as they set out on the great ride.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "rohan-snowbourn-entwash-camp",
+   "name": "Willow-thickets where Snowbourn flowed into Entwash",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 6,
+   "coords": [
+    -0.62341,
+    -2.38165
+   ],
+   "positioning": "text-derived",
+   "position_note": "“In the willow-thickets where Snowbourn flowed into Entwash, twelve leagues east of Edoras, they camped that night.” (RK V.3 The Muster of Rohan). At the meeting of the base Snowbourn and Entwash lines, 36 mi east of Edoras (lookup.py dist).",
+   "summary": "The camp of the Riders in the willow-thickets at the meeting of the Snowbourn and the Entwash, twelve leagues east of Edoras, on the first night of the ride.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "rohan-folde",
+   "name": "Folde",
+   "alt_names": [],
+   "kind": "region",
+   "rank": 5,
+   "coords": [
+    -0.51921,
+    -2.43783
+   ],
+   "positioning": "inferred",
+   "position_note": "“And then on again through the Folde; and through the Fenmarch” (RK V.3 The Muster of Rohan). Between the Snowbourn–Entwash confluence and the Fenmarch, which follow in that order; extent not stated.",
+   "summary": "The region the Riders crossed after their camp at the meeting of the Snowbourn and Entwash, before the Fenmarch.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.3 The Muster of Rohan"
+    }
+   ]
+  },
+  {
+   "id": "rohan-white-hand-pillar",
+   "name": "Pillar of the White Hand",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.70627
+   ],
+   "positioning": "inferred",
+   "position_note": "“Suddenly a tall pillar loomed up before them. It was black; and set upon it was a great stone, carved and painted in the likeness of a long White Hand.” (TT III.8 The Road to Isengard). On the highway south of the gates, which are “not far now”; placed 2 mi south of the gate, distance inferred.",
+   "summary": "The black pillar on the highway to Isengard, topped by a great stone carved and painted as a long White Hand with its finger pointing north; after the flood its nails appeared red.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.8 The Road to Isengard"
+    }
+   ]
   }
  ],
  "features": {
@@ -1651,14 +1701,14 @@
      "name": "Isengard road",
      "kind": "road",
      "positioning": "inferred",
-     "note": "Paved road with pillars from the gate to Orthanc; length inferred.",
+     "note": "The paved road from the gate to Orthanc between long lines of pillars joined by chains; length inferred from the mile-wide ring.",
      "sources": [
       {
        "work": "TT",
        "ref": "III.8 The Road to Isengard"
       }
      ],
-     "place_id": "rohan-isengard-road"
+     "place_id": "rohan-isengard"
     },
     "geometry": {
      "type": "LineString",
@@ -1681,7 +1731,7 @@
      "name": "Gate tunnel",
      "kind": "tunnel",
      "positioning": "inferred",
-     "note": "Short tunnel through the wall at the gate; length not stated.",
+     "note": "The long tunnel hewn through the black rock of the southern wall, closed at either end by iron doors; length not stated.",
      "sources": [
       {
        "work": "TT",
@@ -1711,8 +1761,12 @@
      "name": "Orthanc",
      "kind": "building",
      "positioning": "text-derived",
-     "note": "500 ft tower; footprint inferred.",
+     "note": "Summit floor five hundred feet above the plain; footprint inferred.",
      "sources": [
+      {
+       "work": "TT",
+       "ref": "III.8 The Road to Isengard"
+      },
       {
        "work": "TT",
        "ref": "III.10 The Voice of Saruman"
@@ -1787,7 +1841,7 @@
      "name": "Flooded Isengard",
      "kind": "lake",
      "positioning": "inferred",
-     "note": "The Ents' flooding; extent inferred.",
+     "note": "The pools and the flood released by the Ents; extent inferred.",
      "sources": [
       {
        "work": "TT",
@@ -1935,7 +1989,7 @@
      "name": "Deeping Wall",
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Across the gorge mouth; length inferred.",
+     "note": "From the Hornburg across the mouth of the gorge to the southern cliff; length inferred.",
      "sources": [
       {
        "work": "TT",
@@ -1948,12 +2002,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.744423944136826,
-       -2.2625292442868714
+       -1.74442,
+       -2.09253
       ],
       [
-       -1.745107365162201,
-       -2.2609170716116282
+       -1.74511,
+       -2.09092
       ]
      ]
     }
@@ -1964,8 +2018,8 @@
      "id": "rohan-helms-dike",
      "name": "Helm's Dike",
      "kind": "dike",
-     "positioning": "inferred",
-     "note": "Across the coomb; length inferred.",
+     "positioning": "text-derived",
+     "note": "Across the coomb, a mile long or more; the line is 1 mi long and sits 0.25 mi below Helm's Gate.",
      "sources": [
       {
        "work": "TT",
@@ -1978,12 +2032,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.728547548008889,
-       -2.2596028004089845
+       -1.74144,
+       -2.09506
       ],
       [
-       -1.7319646531357622,
-       -2.2515419370327687
+       -1.74485,
+       -2.087
       ]
      ]
     }
@@ -2009,48 +2063,48 @@
      "coordinates": [
       [
        [
-        -1.7455366937550647,
-        -2.2622357237182813
+        -1.74554,
+        -2.09224
        ],
        [
-        -1.745620361576561,
-        -2.2619782206414727
+        -1.74562,
+        -2.09198
        ],
        [
-        -1.7458394067770013,
-        -2.261819074987797
+        -1.74584,
+        -2.09182
        ],
        [
-        -1.7461101615348913,
-        -2.261819074987797
+        -1.74611,
+        -2.09182
        ],
        [
-        -1.7463292067353318,
-        -2.2619782206414727
+        -1.74633,
+        -2.09198
        ],
        [
-        -1.746412874556828,
-        -2.2622357237182813
+        -1.74641,
+        -2.09224
        ],
        [
-        -1.7463292067353318,
-        -2.26249322679509
+        -1.74633,
+        -2.09249
        ],
        [
-        -1.7461101615348913,
-        -2.2626523724487657
+        -1.74611,
+        -2.09265
        ],
        [
-        -1.7458394067770013,
-        -2.2626523724487657
+        -1.74584,
+        -2.09265
        ],
        [
-        -1.745620361576561,
-        -2.26249322679509
+        -1.74562,
+        -2.09249
        ],
        [
-        -1.7455366937550647,
-        -2.2622357237182813
+        -1.74554,
+        -2.09224
        ]
       ]
      ]
@@ -2076,12 +2130,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.7439595683118927,
-       -2.261381447436563
+       -1.74396,
+       -2.09138
       ],
       [
-       -1.727837841559461,
-       -2.2545472371828144
+       -1.72784,
+       -2.08455
       ]
      ]
     }
@@ -2093,8 +2147,12 @@
      "name": "Wall of Edoras",
      "kind": "wall",
      "positioning": "inferred",
-     "note": "Radius inferred.",
+     "note": "The wide wind-swept walls of the town; radius inferred.",
      "sources": [
+      {
+       "work": "TT",
+       "ref": "III.5 The White Rider"
+      },
       {
        "work": "TT",
        "ref": "III.6 The King of the Golden Hall"
@@ -2106,88 +2164,88 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.2226657287973566,
-       -2.48472
+       -0.9239,
+       -2.47047
       ],
       [
-       -1.222730053808547,
-       -2.4843138678631647
+       -0.92396,
+       -2.47006
       ],
       [
-       -1.2229167322618435,
-       -2.4839474907695727
+       -0.92415,
+       -2.4697
       ],
       [
-       -1.2232074907695734,
-       -2.483656732261843
+       -0.92444,
+       -2.46941
       ],
       [
-       -1.2235738678631654,
-       -2.4834700538085466
+       -0.9248,
+       -2.46922
       ],
       [
-       -1.2239800000000005,
-       -2.483405728797356
+       -0.92521,
+       -2.46916
       ],
       [
-       -1.2243861321368354,
-       -2.4834700538085466
+       -0.92562,
+       -2.46922
       ],
       [
-       -1.2247525092304274,
-       -2.483656732261843
+       -0.92598,
+       -2.46941
       ],
       [
-       -1.2250432677381573,
-       -2.4839474907695727
+       -0.92627,
+       -2.4697
       ],
       [
-       -1.2252299461914538,
-       -2.4843138678631647
+       -0.92646,
+       -2.47006
       ],
       [
-       -1.2252942712026442,
-       -2.48472
+       -0.92652,
+       -2.47047
       ],
       [
-       -1.2252299461914538,
-       -2.485126132136835
+       -0.92646,
+       -2.47088
       ],
       [
-       -1.2250432677381573,
-       -2.485492509230427
+       -0.92627,
+       -2.47124
       ],
       [
-       -1.2247525092304274,
-       -2.4857832677381566
+       -0.92598,
+       -2.47153
       ],
       [
-       -1.2243861321368354,
-       -2.485969946191453
+       -0.92562,
+       -2.47172
       ],
       [
-       -1.2239800000000005,
-       -2.4860342712026435
+       -0.92521,
+       -2.47178
       ],
       [
-       -1.2235738678631654,
-       -2.485969946191453
+       -0.9248,
+       -2.47172
       ],
       [
-       -1.2232074907695734,
-       -2.4857832677381566
+       -0.92444,
+       -2.47153
       ],
       [
-       -1.2229167322618435,
-       -2.485492509230427
+       -0.92415,
+       -2.47124
       ],
       [
-       -1.222730053808547,
-       -2.485126132136835
+       -0.92396,
+       -2.47088
       ],
       [
-       -1.2226657287973566,
-       -2.48472
+       -0.9239,
+       -2.47047
       ]
      ]
     }
@@ -2199,11 +2257,11 @@
      "name": "Dike of Edoras",
      "kind": "dike",
      "positioning": "inferred",
-     "note": "Radius inferred.",
+     "note": "The dike that, with the wall and a thorny fence, encircles the hill; radius inferred.",
      "sources": [
       {
        "work": "TT",
-       "ref": "III.6 The King of the Golden Hall"
+       "ref": "III.5 The White Rider"
       }
      ],
      "place_id": "rohan-edoras"
@@ -2212,88 +2270,88 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.222227638396475,
-       -2.48472
+       -0.92346,
+       -2.47047
       ],
       [
-       -1.2223134050780626,
-       -2.484178490484221
+       -0.92354,
+       -2.46993
       ],
       [
-       -1.222562309682458,
-       -2.483689987692764
+       -0.92379,
+       -2.46944
       ],
       [
-       -1.2229499876927648,
-       -2.4833023096824576
+       -0.92418,
+       -2.46905
       ],
       [
-       -1.2234384904842215,
-       -2.4830534050780617
+       -0.92467,
+       -2.4688
       ],
       [
-       -1.2239800000000005,
-       -2.4829676383964743
+       -0.92521,
+       -2.46872
       ],
       [
-       -1.2245215095157795,
-       -2.4830534050780617
+       -0.92575,
+       -2.4688
       ],
       [
-       -1.225010012307236,
-       -2.4833023096824576
+       -0.92624,
+       -2.46905
       ],
       [
-       -1.2253976903175428,
-       -2.483689987692764
+       -0.92663,
+       -2.46944
       ],
       [
-       -1.2256465949219384,
-       -2.484178490484221
+       -0.92688,
+       -2.46993
       ],
       [
-       -1.2257323616035258,
-       -2.48472
+       -0.92696,
+       -2.47047
       ],
       [
-       -1.2256465949219384,
-       -2.485261509515779
+       -0.92688,
+       -2.47101
       ],
       [
-       -1.2253976903175428,
-       -2.4857500123072356
+       -0.92663,
+       -2.4715
       ],
       [
-       -1.225010012307236,
-       -2.486137690317542
+       -0.92624,
+       -2.47189
       ],
       [
-       -1.2245215095157795,
-       -2.4863865949219375
+       -0.92575,
+       -2.47214
       ],
       [
-       -1.2239800000000005,
-       -2.4864723616035254
+       -0.92521,
+       -2.47222
       ],
       [
-       -1.2234384904842215,
-       -2.4863865949219375
+       -0.92467,
+       -2.47214
       ],
       [
-       -1.2229499876927648,
-       -2.486137690317542
+       -0.92418,
+       -2.47189
       ],
       [
-       -1.222562309682458,
-       -2.4857500123072356
+       -0.92379,
+       -2.4715
       ],
       [
-       -1.2223134050780626,
-       -2.485261509515779
+       -0.92354,
+       -2.47101
       ],
       [
-       -1.222227638396475,
-       -2.48472
+       -0.92346,
+       -2.47047
       ]
      ]
     }
@@ -2305,7 +2363,7 @@
      "name": "Street of Edoras",
      "kind": "road",
      "positioning": "inferred",
-     "note": "Gate to Meduseld; course inferred.",
+     "note": "The paved path winding up the hill in short flights of steps, with a stone channel of clear water beside it; course inferred.",
      "sources": [
       {
        "work": "TT",
@@ -2318,16 +2376,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.2227533468775333,
-       -2.484982854240529
+       -0.92398,
+       -2.47073
       ],
       [
-       -1.223454291518943,
-       -2.484369527679295
+       -0.92468,
+       -2.47012
       ],
       [
-       -1.2239800000000005,
-       -2.483931437278413
+       -0.92521,
+       -2.46968
       ]
      ]
     }
@@ -2339,11 +2397,11 @@
      "name": "Dunharrow zig-zag road",
      "kind": "road",
      "positioning": "inferred",
-     "note": "Switchbacks; course inferred.",
+     "note": "The road coiling up the sheer slope, steep as a stair, with a carved Púkel-man at each turn; course inferred.",
      "sources": [
       {
        "work": "RK",
-       "ref": "V.2 The Passing of the Grey Company"
+       "ref": "V.3 The Muster of Rohan"
       }
      ],
      "place_id": "rohan-dunharrow"
@@ -2352,24 +2410,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.2634952767929497,
-       -2.710990553585901
+       -1.06855,
+       -2.56847
       ],
       [
-       -1.2687523616035252,
-       -2.715371457594713
+       -1.07381,
+       -2.57285
       ],
       [
-       -1.264371457594712,
-       -2.7197523616035264
+       -1.06943,
+       -2.57723
       ],
       [
-       -1.271380904008813,
-       -2.723257084810576
+       -1.07644,
+       -2.58073
       ],
       [
-       -1.2757618080176254,
-       -2.7267618080176264
+       -1.08082,
+       -2.58424
       ]
      ]
     }
@@ -2381,11 +2439,11 @@
      "name": "Avenue of standing stones",
      "kind": "road",
      "positioning": "inferred",
-     "note": "Line between field and Dimholt; inferred.",
+     "note": "The double line of unshaped standing stones that runs from the Firienfeld to Dimholt; ends inferred.",
      "sources": [
       {
        "work": "RK",
-       "ref": "V.2 The Passing of the Grey Company"
+       "ref": "V.3 The Muster of Rohan"
       }
      ],
      "place_id": "rohan-stone-avenue"
@@ -2394,12 +2452,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -1.284523616035251,
-       -2.735523616035252
+       -1.08958,
+       -2.593
       ],
       [
-       -1.2932854240528764,
-       -2.7451616048546406
+       -1.03263,
+       -2.593
       ]
      ]
     }
