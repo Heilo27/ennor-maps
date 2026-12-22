@@ -234,7 +234,7 @@
     0.4105
    ],
    "positioning": "inferred",
-   "position_note": "Hobbits crossed the Water west of Hobbiton by a narrow plank-bridge after following the lane west and turning left across fields; placed on the Water west of the Hobbiton point per the route leg.",
+   "position_note": "Hobbits crossed the Water west of Hobbiton by a narrow plank-bridge after following the lane west and turning left across fields; placed on the Water west of the Hobbiton point per the route leg. Conflict, unsettled: text puts the Great East Road crossing \"a mile or two further south\" of the plank bridge; the base map has the Water at lat 0.41 and the Road at lat 0.376, 3.9 mi apart. Neither is moved: the Water and Road are base-map lines and no stretch of the Water lies nearer the Road. Logged in audit-crossfile.md.",
    "summary": "The narrow plank-bridge west of Hobbiton where the hobbits crossed the Water, a winding black ribbon between leaning alders.",
    "sources": [
     {
@@ -750,11 +750,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -3.993,
-    0.2975
+    -3.9916,
+    0.2998
    ],
    "positioning": "inferred",
-   "position_note": "Half a mile north along the main road of Buckland, a lane opens on the right toward Crickhollow; placed half a mile north of Bucklebury.",
+   "position_note": "On the Buckland road half a mile north of the point where the hobbits struck it on the outskirts of Bucklebury (the south end of the drawn road, at the Bucklebury base point); the lane opens on the right (east) of the road going north.",
    "summary": "The lane opening on the right half a mile north along the Buckland main road, leading to Crickhollow.",
    "sources": [
     {
@@ -910,11 +910,11 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.9,
-    0.24
+    -3.9104,
+    0.204
    ],
    "positioning": "inferred",
-   "position_note": "From the hill-top the mists lay in a deep fold cutting right across the Forest to the south, which Merry names as the line of the Withywindle valley; placed along the river upstream of the willow.",
+   "position_note": "The fold the hobbits see to the south from the hill-top is the Withywindle valley itself (Merry: \"that is the line of the Withywindle\"); placed on the base river line, which flows south-west through the Forest.",
    "summary": "The deep fold cutting right across the Forest, out of which fog rose like steam: the valley of the Withywindle.",
    "sources": [
     {
@@ -930,11 +930,11 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -3.925,
-    0.238
+    -3.922,
+    0.2135
    ],
    "positioning": "inferred",
-   "position_note": "They followed a brook leaping downhill into a deep gully overarched by trees, then out through a cleft in a high bank; the Withywindle lies south-east of the Hay by the willow, so the gully is placed north-west of the willow.",
+   "position_note": "They followed the brook down a deep gully into the river valley, \"some way\" before the cleft; placed on the brook about a mile and a half north-west of the cleft, above the Withywindle.",
    "summary": "The deep dim-lit gully where the brook leaped swiftly downhill under high arching trees.",
    "sources": [
     {
@@ -950,11 +950,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -3.915,
-    0.223
+    -3.9135,
+    0.2085
    ],
    "positioning": "inferred",
-   "position_note": "The brook ran out through a cleft in a high steep bank almost a cliff, at whose feet lay a wide space of grass and reeds and the river; placed on the bank north-west of the willow.",
+   "position_note": "The brook ran out through a cleft in a high bank with a wide space of grass and reeds at its foot and then the river; placed on the north bank about half a mile from the base Withywindle, not the two miles it was before the audit.",
    "summary": "The cleft in a high steep bank, almost a cliff, through which the hobbits came down to the Withywindle valley.",
    "sources": [
     {
@@ -970,11 +970,11 @@
    "kind": "marsh",
    "rank": 8,
    "coords": [
-    -3.91,
-    0.216
+    -3.9115,
+    0.2065
    ],
    "positioning": "inferred",
-   "position_note": "Wide space of grass and reeds lies between the cliff and the river, with another steep bank in the distance; placed south of the cleft.",
+   "position_note": "Wide grass-and-reed flat between the cliff-foot and the river, with firm ground to the water; placed on the north bank between the cleft and the Withywindle, about 0.3 mile from the river.",
    "summary": "The wide space of grass and reeds at the foot of the cliff, with another bank almost as steep in the distance.",
    "sources": [
     {
@@ -990,11 +990,11 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    -3.903,
-    0.21
+    -3.906,
+    0.2065
    ],
    "positioning": "inferred",
-   "position_note": "The footpath passes over rills running into the Withywindle, with tree-trunks or brushwood laid carefully across; placed on the path between the cleft and the willow.",
+   "position_note": "Footpath crosses rills running down gullies into the Withywindle; placed on the footpath between the reed flat and the willow, on the river bank.",
    "summary": "Tree-trunks or bundles of brushwood laid across the rills that run down gullies into the Withywindle.",
    "sources": [
     {
@@ -1394,7 +1394,7 @@
     0.392
    ],
    "positioning": "inferred",
-   "position_note": "They rode north of the northern gap towards the dark line they took for trees: a line of bushes on the edge of a deep dike with a steep wall on the further side. The Road lies about 1.5 miles further north in the day-journey to Bree; placed on leg 8 just south of the Road.",
+   "position_note": "They rode north of the northern gap towards the dark line they took for trees: a line of bushes on the edge of a deep dike with a steep wall on the further side. The text gives no distance from the dike to the Road; placed on leg 8 just south of the Road, inferred.",
    "summary": "Line of bushes growing on the edge of a deep dike with a steep wall on the further side, between the Downs and the Road.",
    "sources": [
     {
@@ -1910,11 +1910,11 @@
    "kind": "hill",
    "rank": 7,
    "coords": [
-    -3.596,
-    0.409
+    -3.5985,
+    0.4046
    ],
    "positioning": "text-derived",
-   "position_note": "Staddle houses and hobbit-holes stand on the gentler south-eastern slopes, seen on the left of travellers going east; placed between Bree-hill and Staddle.",
+   "position_note": "Text: Staddle's houses and hobbit-holes are seen on the left of travellers going east, 'on the gentler south-eastern slopes' of Bree-hill, north of the Road (FR I.10). Placed south-east of the Bree-hill point and about half a mile north of the Road. The base-map Staddle point lies north-east of the hill, which the text does not support; see audit-crossfile.",
    "summary": "The gentler south-eastern slopes of Bree-hill, dotted with the houses and hobbit-holes of Staddle, seen to the left from the Road.",
    "sources": [
     {
@@ -2470,11 +2470,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -2.12,
-    0.425
+    -2.0857,
+    0.4288
    ],
    "positioning": "inferred",
-   "position_note": "Next day early they came down to the borders of the Road, under the shadow of the hills where it had rained; a mile or two before the Last Bridge on leg 12.",
+   "position_note": "Text (FR II.1 'Flight to the Ford'): next morning 'they hurried along with all the speed they could make, and after a mile or two they saw the Last Bridge ahead', then took cover in the thicket. Placed about 1.5 miles before the thicket (which is 2 miles before the Bridge) on the Road; previously 5.4 miles away.",
    "summary": "The edge of the Road under the shadow of the hills where there had been rain, a mile or two west of the Last Bridge.",
    "sources": [
     {
@@ -3810,7 +3810,7 @@
      "name": "Lane to Crickhollow",
      "kind": "lane",
      "positioning": "inferred",
-     "note": "A lane from the main road leads a couple of miles up and down to the narrow gate; drawn on the existing Crickhollow point.",
+     "note": "A lane leaves the main road half a mile north of Bucklebury's outskirts and runs \"a couple of miles as it climbed up and down\" to the narrow gate; drawn winding (about two miles) to the existing Crickhollow point.",
      "sources": [
       {
        "work": "FR",
@@ -3822,16 +3822,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.993,
-       0.2975
+       -3.9916,
+       0.2998
       ],
       [
-       -3.989,
-       0.302
+       -3.9935,
+       0.3035
+      ],
+      [
+       -3.99,
+       0.3075
+      ],
+      [
+       -3.9885,
+       0.304
       ],
       [
        -3.987,
-       0.307
+       0.3075
       ],
       [
        -3.9856,
@@ -4374,16 +4382,16 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.92,
-       0.229
+       -3.918,
+       0.2105
       ],
       [
-       -3.915,
-       0.223
+       -3.9135,
+       0.2085
       ],
       [
-       -3.907,
-       0.22
+       -3.908,
+       0.2075
       ]
      ]
     }
@@ -4407,12 +4415,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       -3.915,
-       0.22
+       -3.9115,
+       0.2065
       ],
       [
-       -3.903,
-       0.21
+       -3.905,
+       0.2058
       ],
       [
        -3.8905,
@@ -4457,19 +4465,19 @@
      "coordinates": [
       [
        -3.935,
-       0.252
+       0.226
       ],
       [
-       -3.93,
-       0.245
+       -3.928,
+       0.219
       ],
       [
-       -3.925,
-       0.238
+       -3.922,
+       0.2135
       ],
       [
-       -3.915,
-       0.223
+       -3.9135,
+       0.2085
       ]
      ]
     }

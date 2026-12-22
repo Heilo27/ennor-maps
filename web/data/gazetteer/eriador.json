@@ -616,7 +616,7 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed at the Brandywine nearest to Bucklebury, on the Marish side. The text puts the ferry on the river between the Marish and Buckland.",
+   "position_note": "Placed at the Brandywine nearest to Bucklebury, on the Marish side. The text puts the ferry on the river between the Marish and Buckland. FR I.5 has the ferry ten miles south of Brandywine Bridge; the map has it 13.4 mi straight-line. Not moved: shifting it would drag the Maggot causeway and the whole Buckland chain and contradict the hour's ride from Crickhollow to the Hay.",
    "details": "The Ferry lane runs about a hundred yards from posts at the Causeway to the landing-stage. Merry waited there with the boat, and a black shape had been seen on the landing-stage."
   },
   {
@@ -625,8 +625,8 @@
    "kind": "hall",
    "rank": 6,
    "coords": [
-    -3.98845,
-    0.29149
+    -4.0035,
+    0.2925
    ],
    "positioning": "inferred",
    "summary": "The huge smial of the Brandybucks on a low hill in Buckland, with three large front-doors and about a hundred windows.",
@@ -640,7 +640,7 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Placed on Buck Hill beside Bucklebury. The text puts Brandy Hall on a low hill with Bucklebury clustering in the banks and slopes behind it.",
+   "position_note": "Moved to sit on the low Buck Hill right above the far landing: from the Ferry the hobbits see the Buck Hill loom up behind the winding path from the landing, with the windows of Brandy Hall in it, and they then pass Buck Hill and Brandy Hall on their left on the way to the Buckland road. Bucklebury clusters in the banks and slopes behind the Hall (the base-map Bucklebury point lies about a mile and a quarter further east). Positioning inferred; the text gives no distance.",
    "details": "Gorhendad Oldbuck crossed the river and built and excavated it; Bucklebury, the chief village of Buckland, clusters in the banks and slopes behind it."
   },
   {
@@ -664,7 +664,7 @@
      "ref": "I.5 A Conspiracy Unmasked"
     }
    ],
-   "position_note": "Text: Merry says 'They can go ten miles north to Brandywine Bridge' (FR I.5). The house lies half a mile north along the Buckland road from Bucklebury's outskirts, then a couple of miles up a lane to the right (FR I.5). Placed 2 mi at bearing 30 from that junction; 10.2 mi from the Bridge. Bucklebury itself is the base point, 12.6 mi from the Bridge.",
+   "position_note": "Text: the house lies half a mile north along the Buckland road from Bucklebury's outskirts, then a couple of miles up a lane to the right (FR I.5). The lane turn is fr1-bucklebury-main-road-lane-turn; the point is at the gate end of the winding lane (about 2 mi). Merry's 'ten miles north to Brandywine Bridge' does not fit the map: the Bridge is about 10.2 mi from this point in a straight line, but about 12.6 mi along the road from Bucklebury (map ferry to Bridge 13.4 mi). Left as is; see audit notes.",
    "details": "Merry and Fatty Bolger moved the last cart-load in. The house lies about half a mile from the junction of its lane with the main Buckland road, two miles along the lane from Bucklebury, in an out-of-the-way corner.",
    "quote": "They can go ten miles north to Brandywine Bridge"
   },
@@ -1067,7 +1067,7 @@
      "ref": "II Roast Mutton"
     }
    ],
-   "position_note": "Text: from the Trolls' clearing 'after a few miles' they 'came out on the top of a high bank above the Road' (FR I.12), the trolls lying north of the Road in the hills. Placed 3.5 mi due north of the base Road on the old longitude.",
+   "position_note": "Text: from the Trolls' clearing 'after a few miles' they 'came out on the top of a high bank above the Road' (FR I.12), the trolls lying north of the Road in the hills. Placed 3.5 mi due north of the base Road on the old longitude. Conflict the text cannot settle: The Hobbit puts the stone-trolls' fire the same night as the Last Bridge, while The Fellowship puts it about 10 days out from Weathertop and the trolls at the Road near dusk, then roughly 2.5 days to the Ford. The map has the Last Bridge 35 mi west of the trolls and the Ford 64 mi east. Coordinates left; an eastward shift of 15-20 mi is the option if the Hobbit timing is preferred.",
    "details": "One stoops and the other two stare; a bird's nest sits behind one ear. The party rested there at midday, in the shadow of the trolls' legs."
   },
   {
@@ -1091,7 +1091,7 @@
      "ref": "III A Short Rest"
     }
    ],
-   "position_note": "Text: a 'big door of stone leading to a cave' up the hill from the trolls' fire (H II); in FR I.12 the troll-made path runs from the hill-top down to the glade, and the cave door is 'not far' above it. Placed about 0.3 mi up the path, north-west of the stone trolls' glade.",
+   "position_note": "Text: a 'big door of stone leading to a cave' up the hill from the trolls' fire (H II); in FR I.12 the troll-made path runs from the hill-top down to the glade, and the cave door is 'not far' above it. Placed about 0.3 mi up the path, north-west of the stone trolls' glade. Conflict the text cannot settle: The Hobbit puts the stone-trolls' fire the same night as the Last Bridge, while The Fellowship puts it about 10 days out from Weathertop and the trolls at the Road near dusk, then roughly 2.5 days to the Ford. The map has the Last Bridge 35 mi west of the trolls and the Ford 64 mi east. Coordinates left; an eastward shift of 15-20 mi is the option if the Hobbit timing is preferred.",
    "details": "The door was opened with a key Bilbo found at the fight. Inside were bones, food, pots of gold and swords; Gandalf and Thorin each took one of two fine blades, Glamdring and Orcrist, named later at Rivendell, and Bilbo took a knife that served him as a short sword."
   },
   {

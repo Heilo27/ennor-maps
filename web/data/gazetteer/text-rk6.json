@@ -608,12 +608,12 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.58639,
-    -2.74903
+    1.5875,
+    -2.75428
    ],
    "positioning": "inferred",
    "summary": "The broken steps of rock where the water-course ended, once the fall of a spring. Below them the trough had dwindled to a shelf in the faces of the Ephel Dúath.",
-   "position_note": "Text: the water-course ended in broken steps of rock where a spur sprang from the main range; Sam followed it up from the hobbits' hollow to the spring, a little way below the point where the road swung east. Placed just south-west of the existing orc-road turn.",
+   "position_note": "Text: Sam followed the water-course north from the hollow until it ended in broken steps of rock; the spring is a little way above, below the road-turn. Placed about 0.9 mi south of the road-turn, 0.6 mi north of the hollow (inferred; no distance is given).",
    "quote": "Ahead the water-course came to an end in broken steps of rock",
    "sources": [
     {
@@ -629,12 +629,12 @@
    "kind": "spring",
    "rank": 8,
    "coords": [
-    1.58665,
-    -2.74859
+    1.5876,
+    -2.75341
    ],
    "positioning": "inferred",
    "summary": "A tiny stream of dark water out of the hill-side that filled a little bare pool and then vanished under the barren stones. Sam filled the bottle here.",
-   "position_note": "Text: Sam climbed a few steps above the rock-steps and found a tiny stream that came from the hill-side into a bare pool, then vanished under the stones; afterwards they went first to the spring and then climbed to the road at the point where it swung east. So it lies below the road turn, in the head of the trough.",
+   "position_note": "Text: Sam climbed a few steps above the rock-steps and found a tiny stream; later the hobbits went first to the spring and then climbed to the road at the point where it swung east. Placed about 0.8 mi south of the road-turn, just above the steps (inferred; no distance is given).",
    "quote": "a tiny stream of dark water that came out from the hill-side and filled a little bare pool",
    "events": [
     {
@@ -656,12 +656,12 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    1.58463,
-    -2.75034
+    1.5877,
+    -2.75954
    ],
    "positioning": "inferred",
    "summary": "The hollow under an overhanging stone where the hobbits hid at dawn, from which they saw the dead end of the trough and the Isenmouthe beyond.",
-   "position_note": "Text: before dawn the hobbits hid in a dark hollow under an overhanging stone, from where they saw the end of the valley. Placed in the trough south-west of the road turn, since Sam went down to the water-course and followed it north to the rock-steps.",
+   "position_note": "Text: the road \"only a mile or two from where the hobbits lay it turned east and ran along a shelf\"; the hobbits lay in the hollow at the dwindled head of the trough, and Sam went from it to the water-course and followed it north to the rock-steps. Placed 1.5 mi south of the road-turn (inferred; the earlier point was 0.57 mi away, short of the text's mile or two).",
    "quote": "they hid themselves again in a dark hollow under an overhanging stone",
    "sources": [
     {
@@ -1608,12 +1608,12 @@
    "kind": "tomb",
    "rank": 6,
    "coords": [
-    -0.92871,
-    -2.46994
+    -0.92433,
+    -2.4693
    ],
    "positioning": "inferred",
    "summary": "The great mound raised over Théoden after the feast of his funeral, covered with green turves of grass and of white evermind. He lay in a house of stone with his arms and many other fair things. It was the eighth mound on the east-side of the Barrowfield; nine stood on the west-side, ending with Helm, and the east-side began with Fréaláf and ended with Théoden the latest.",
-   "position_note": "Text: Théoden was laid in a house of stone under a great mound, the eighth mound on the east-side of the Barrowfield, the latest. Placed with the existing barrow-mounds of the Kings at Edoras, at the end of the east row; the exact spot is not given.",
+   "position_note": "Text: Théoden was laid in a house of stone under a great mound, the eighth and latest mound on the east-side of the Barrowfield (RK VI.6); the road runs between the east and west rows at the foot of the hill (TT III.6). Placed at the south end of the east row, 0.1 mi east of the road; the exact spot is not given.",
    "details": "The Riders of the King's House upon white horses rode round about the barrow singing the song of Théoden Thengel's son that Gléowine his minstrel made. Merry stood at the foot of the green mound and wept.",
    "quote": "he was laid in a house of stone with his arms and many other fair things that he had possessed",
    "sources": [
@@ -1630,12 +1630,12 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.92871,
-    -2.47012
+    -0.92433,
+    -2.46955
    ],
    "positioning": "inferred",
    "summary": "Where Merry stood and wept, and cried farewell to Théoden King when the Riders' song ended.",
-   "position_note": "Text: Merry stood at the foot of the green mound. Placed at the base of the new mound.",
+   "position_note": "Text: Merry stood at the foot of the green mound. Placed at its base, on the road side.",
    "quote": "Merry stood at the foot of the green mound, and he wept",
    "sources": [
     {
@@ -2119,12 +2119,12 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    -3.5916,
-    0.40755
+    -3.58858,
+    0.4029
    ],
    "positioning": "inferred",
    "summary": "The Chetwood after the western wind and rain: the boughs almost bare, the yellow leaves whirling like birds, and a great curtain of rain hiding Bree-hill.",
-   "position_note": "Text: when they came to the Chetwood the boughs were almost bare and a curtain of rain veiled Bree-hill. The Road is approached from the east; placed on the Road about a mile and a half east of Bree where it passes the Chetwood side of Bree-land.",
+   "position_note": "Text: on the ride home from Weathertop 'when they came to the Chetwood' the boughs were almost bare and rain veiled Bree-hill (RK VI.7); the travellers approach from the east along the Road. No distance is given. Placed on the Road about 2.3 mi east of Bree, where it runs down into the wooded country; the mapped Chetwood forest lies about 1.3 mi to the north.",
    "quote": "a great curtain of rain veiled Bree-hill from their sight",
    "events": [
     {
@@ -3473,6 +3473,27 @@
     {
      "work": "RK",
      "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-gaffer-new-house",
+   "name": "The Gaffer's new house",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.2975,
+    0.4055
+   ],
+   "positioning": "inferred",
+   "summary": "One of the ugly new houses the Chief's Men built, where the Gaffer lived after Bagshot Row was dug up, a short way up the road from Bywater.",
+   "position_note": "Text: Farmer Cotton says the Gaffer is 'in one of them new houses that the Chief's Men used to build', not above a mile from the end of Bywater; no direction is given (RK VI.8). The only line of new houses named near Bywater is along Pool Side on the Hobbiton Road. Placed there, about 0.9 mi north of the end of Bywater.",
+   "quote": "not above a mile from the end of Bywater",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
     }
    ]
   }
