@@ -17,6 +17,7 @@ Each file in `web/data/gazetteer/<region>.json` adds detail drawn from Tolkien's
 - One Tolkien mile is `1609.344 / 1.65` ME-GIS metres. The factor 1.65 calibrates the ME-GIS frame to the distances Tolkien states (Shire 40 leagues, Pelargir–Harlond 42 leagues by river, Edoras–Minas Tirith). `scripts/geo.py` holds the one copy of this rule; `scripts/lookup.py` applies it.
 - A league is 3 miles.
 - The map is the ME-GIS frame after a smooth displacement (the text-distance warp, at most 0.32 degrees) that fits the distances the books state between places, so positions are not on the raw ME-GIS grid. `scripts/warp.py` holds the field and `scripts/apply_warp.py` applies it; `build/scale/applied.json` records which field is in the data.
+- Rivers never run over a ridge: each line falls from its source to its mouth on the map's terrain. `scripts/fix_rivers.py` applies the corrections to the base river layer (`scripts/river_fixes.json`); run it after `apply_warp.py`. The Snowbourn rises below the Starkhorn and runs down Harrowdale past the ford to Edoras (RK V.3); the Nimrodel comes down from the mountains on the west to the Silverlode (FR II.6).
 
 ## Place
 
