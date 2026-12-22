@@ -941,8 +941,8 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        1.00575,
-        -3.44998
+        0.88,
+        -3.45
       ],
       "positioning": "inferred",
       "summary": "Province of the high vales of the mountain-borders, ruled by Forlong the Fat; its woods and fields are full of flowers in spring.",
@@ -956,7 +956,7 @@
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
       ],
-      "position_note": "South-west of the City toward the Ered Nimrais, within a few leagues; the exact centre is not given.",
+      "position_note": "The text gives no distance or bearing. RK V.1 has the road from the Gate lead on to the vales of Tumladen and Lossarnach and the mountain-villages, beyond the Rammas Echor, so it is set about 20 miles west of the City in the mountain-borders, near the head of the Erui; the centre is approximate.",
       "details": "The road from the City leads to the vales of Tumladen and Lossarnach. Forlong, Lord of Lossarnach, came to the muster with two hundreds of axe-bearing men."
     },
     {
@@ -965,10 +965,10 @@
       "kind": "region",
       "rank": 3,
       "coords": [
-        0.2,
-        -3.95
+        0.5,
+        -3.85
       ],
-      "positioning": "text-derived",
+      "positioning": "inferred",
       "summary": "Southern province of Gondor between the mountains and the sea, fair, with five swift streams, whose folk are of mingled blood.",
       "sources": [
         {
@@ -978,10 +978,15 @@
         {
           "work": "RK",
           "ref": "V.9 The Last Debate"
+        },
+        {
+          "work": "App",
+          "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "South of Lossarnach toward the sea; the text gives no more. Centre inferred.",
-      "details": "The rivers named in the texts are the Erui, the Celos and the Gilrain (at Linhir). Men of Lebennin and the Ethir gathered at Pelargir once the fleet was taken."
+      "position_note": "The text gives no centre. RK V.1 puts Lebennin further south than Lossarnach, between the mountains and the sea, and the Tale of Years (App B) has Aragorn reach Linhir and cross into Lebennin; the region is therefore set midway between the Gilrain on the west and the Erui on the east, north of Pelargir. Approximate.",
+      "details": "The rivers named in the texts are the Erui, the Celos and the Gilrain (at Linhir). Men of Lebennin and the Ethir gathered at Pelargir once the fleet was taken.",
+      "quote": "fair Lebennin with its five swift streams"
     },
     {
       "id": "gondor-ringlo-vale",
@@ -1023,8 +1028,8 @@
       "kind": "pass",
       "rank": 4,
       "coords": [
-        -0.45,
-        -3.1
+        -0.88,
+        -3.03
       ],
       "positioning": "inferred",
       "summary": "Pass the Company rode through into Lamedon after leaving Erech.",
@@ -1034,7 +1039,7 @@
           "ref": "V.2 The Passing of the Grey Company"
         }
       ],
-      "position_note": "On the Company's ride from Erech into Lamedon (RK V.2); no position is stated, approximate.",
+      "position_note": "The text gives no position. RK V.2 puts the Neck on the Company's ride before Lamedon and Calembel (\"They passed Tarlang’s Neck and came into Lamedon\"), so it is set between Erech and Calembel, about 33 miles from Erech and 37 from Calembel, on the line of the ride.",
       "details": "The Shadow Host pressed behind and fear went on before, as far as Calembel upon Ciril.",
       "quote": "They passed Tarlang’s Neck and came into Lamedon"
     },
@@ -1236,8 +1241,8 @@
       "kind": "valley",
       "rank": 4,
       "coords": [
-        -1.37861,
-        -3.20623
+        -1.19357,
+        -2.92957
       ],
       "positioning": "text-derived",
       "summary": "Vale at the uprising of the Morthond, which made a great bay against the sheer southern faces of the mountains; the Company descended into it from the Paths of the Dead.",
@@ -1251,7 +1256,7 @@
           "ref": "V.2 The Passing of the Grey Company"
         }
       ],
-      "position_note": "At the uprising of the Morthond, where the Company came down from the mountains (RK V.2); snapped to the river.",
+      "position_note": "RK V.2 has the Company come down from the Paths of the Dead into the vale at the uprising of the Morthond, whose great bay beats up against the southern faces of the mountains; set on the river's upper course about 6 miles from Erech. The vale runs down-river from here; the text gives no limits.",
       "details": "The Morthond is the long chill river that flows at last to the sea washing the walls of Dol Amroth. Duinhir led five hundred bowmen of the upland Blackroot Vale to the muster."
     },
     {
@@ -1626,7 +1631,7 @@
       ],
       "details": "The name means Ship of Long-foam. Túrin II fortified it again. Faramir lay there the night before he rode to the City, and horses were kept on its western bank. An army from the Morannon took it on 10 March. From the Field of Cormallen the Captains saw a broad river from which rose \"a long wooded isle\", with many ships by its shores; the text does not name it there, but the host later sailed from Cair Andros down the Anduin, so it is taken to be this isle.",
       "position_note": "The base-map point lay 7.9 miles inland of the Anduin, but Cair Andros is an isle in the River. RK VI.4 says the stream from the falls of Henneth Annûn passes through the meads of Cormallen \"into the tides of Anduin by the Isle of Cair Andros\", so the isle is placed on the river just south of that stream mouth, which puts it about 2.7 miles from the mouth. The text gives no distance; the isle is a point, though the text calls it long.",
-      "quote": "a long wooded isle, and many ships lay by its shores"
+      "quote": "the long isle in the River northward which we hold in defence"
     },
     {
       "id": "gondor-field-of-cormallen",
@@ -2097,6 +2102,27 @@
         {
           "work": "App",
           "ref": "B The Tale of Years"
+        }
+      ]
+    },
+    {
+      "id": "gondor-tumladen",
+      "name": "Tumladen",
+      "kind": "valley",
+      "rank": 4,
+      "coords": [
+        0.95,
+        -3.47
+      ],
+      "positioning": "inferred",
+      "position_note": "The text names no position. RK V.1 has Beregond point to the road from the Gate that leads to the vales of Tumladen and Lossarnach and then on to Lebennin, so Tumladen lies in the mountain-borders along that road; set between the City and Lossarnach, approximate.",
+      "summary": "A vale on the road from the City toward Lossarnach and Lebennin, along which the aged, the children and the women were sent to refuge.",
+      "details": "Beregond names Tumladen with Lossarnach and the mountain-villages when the last wains leave the Gate before the siege.",
+      "quote": "That is the road to the vales of Tumladen and Lossarnach, and the mountain-villages, and then on to Lebennin",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "V.1 Minas Tirith"
         }
       ]
     }
