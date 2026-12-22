@@ -11460,8 +11460,8 @@
     },
     {
      "date": "TA 3019 Mar 9-10",
-     "to": "Ringló Vale",
-     "camp": true,
+     "to": "Ethring",
+     "camp": false,
      "path": [
       [
        -1.112,
@@ -11684,6 +11684,14 @@
        -3.21572
       ],
       [
+       -0.60468,
+       -3.20664
+      ],
+      [
+       -0.61734,
+       -3.21572
+      ],
+      [
        -0.61044,
        -3.22675
       ],
@@ -11788,8 +11796,12 @@
        -3.36097
       ],
       [
-       -0.46242,
-       -3.4739
+       -0.37602,
+       -3.36603
+      ],
+      [
+       -0.36455,
+       -3.37252
       ]
      ],
      "summary": "The Grey Company rides from Erech on Mar 9 over Tarlang's Neck into Lamedon and comes at sunset to Calembel on the Ciril, with the Shadow Host behind them. On Mar 10, the day without dawn, they cross the Ciril and the Ringló (Appendix B). Positions interpolated.",
@@ -11807,7 +11819,10 @@
        "ref": "B The Tale of Years"
       }
      ],
-     "terrain": "road"
+     "terrain": "road",
+     "via": [
+      "Calembel"
+     ]
     },
     {
      "date": "TA 3019 Mar 11",
@@ -11815,16 +11830,8 @@
      "camp": true,
      "path": [
       [
-       -0.46242,
-       -3.4739
-      ],
-      [
-       -0.38843,
-       -3.36097
-      ],
-      [
-       -0.37602,
-       -3.36603
+       -0.36455,
+       -3.37252
       ],
       [
        -0.36002,
