@@ -552,12 +552,12 @@
     },
     {
       "id": "gondor-osgiliath-bridge",
-      "name": null,
+      "name": "Great Bridge",
       "kind": "bridge",
       "rank": 3,
       "coords": [
-        1.30332,
-        -3.29821
+        1.30297,
+        -3.3139
       ],
       "positioning": "text-derived",
       "summary": "The great stone bridge that once joined the two halves of Osgiliath, broken in TA 2475.",
@@ -579,7 +579,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "At the middle of Osgiliath where the two halves face each other across the Anduin. The name is descriptive, not Tolkien's.",
+      "position_note": "Set where the road from Minas Tirith crosses the Anduin, at the middle of Osgiliath where the two halves face each other. The name is descriptive, not Tolkien's.",
       "details": "The Gondorians intended to rebuild it when they recovered the ruin. In March 3019 the crossings were boats and ferries of the enemy."
     },
     {

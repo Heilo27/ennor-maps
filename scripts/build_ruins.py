@@ -33,11 +33,15 @@ SUBKIND = {
     "ruinwall": "wall", "ruinblock": "ruin", "ruinstump": "tower", "ruintower": "tower",
     "ruinmound": "earthwork", "ruinbank": "dike", "ruinstone": "ruin", "ruinglobe": "ruin",
     "ruinpave": "area", "ruinstep": "stair", "ruinpier": "bridge", "ruintree": "area", "ruinpit": "area",
+    "ruindeck": "bridge", "ruincolumn": "ruin", "ruindrum": "tower", "ruinfloor": "area", "ruinyard": "area",
+    "ruinframe": "tower", "ruinburnt": "wall",
 }
 SUBH = {
     "ruinwall": 3.5, "ruinblock": 1.6, "ruinstump": 12, "ruintower": 30, "ruinmound": 4,
     "ruinbank": 1.5, "ruinstone": 4.5, "ruinglobe": 2.5, "ruinpave": 0.3, "ruinstep": 1.0,
     "ruinpier": 3, "ruintree": 14, "ruinpit": 0,
+    "ruindeck": 5.2, "ruincolumn": 7, "ruindrum": 30, "ruinfloor": 0.15, "ruinyard": 1.2,
+    "ruinframe": 16, "ruinburnt": 5,
 }
 
 FEATS = []
@@ -98,7 +102,7 @@ def clean(g):
     return g
 
 
-def F(site, fid, sub, geom, note, sources, place_id=None, state=None, h=None, positioning="inferred", name=None, kind=None):
+def F(site, fid, sub, geom, note, sources, place_id=None, state=None, h=None, positioning="inferred", name=None, kind=None, b=None, extra=None):
     geom = clean(geom)
     if geom.is_empty:
         return
@@ -106,8 +110,12 @@ def F(site, fid, sub, geom, note, sources, place_id=None, state=None, h=None, po
     if gg.is_empty:
         return
     props = {"id": fid, "kind": kind or SUBKIND[sub], "positioning": positioning, "note": note, "sources": sources, "sub": sub}
-    hh = SUBH[sub] if h is None else h
-    props["h"] = hh
+    if h is not False:
+        props["h"] = SUBH[sub] if h is None else h
+    if b:
+        props["b"] = b
+    if extra:
+        props.update(extra)
     if name:
         props["name"] = name
     if place_id:
@@ -387,56 +395,8 @@ def houses_from_boxes(boxes, t=0.0035, keep=0.6):
     return out
 
 
-def build_osgiliath():
-    c = at("gondor-osgiliath")
-    s = Site(c)
-    fs = S("II2", "V1", "IV7")
-    hw = 0.06
-    streets = []
-    for sd in (-1, 1):
-        streets.append([(sd * 0.11, -0.5), (sd * 0.11, 0.5)])
-        for y in (0.29, -0.18, 0.08):
-            streets.append([(sd * 0.065, y), (sd * 0.62, y)])
-    zone = street_zone(streets, 0.014)
-    river = box(-hw, -0.7, hw, 0.7)
-    for sd, side in ((-1, "west"), (1, "east")):
-        def samp(sd=sd):
-            u = math.sqrt(rnd.random())
-            return (sd * (0.07 + u * 0.58), rnd.uniform(-0.5, 0.5) * (1 - 0.35 * u))
-        boxes = town_houses(30, samp, unary_union([zone, river]))
-        F(s, "ruins-osgiliath-houses-" + side, "ruinwall", tile(houses_from_boxes(boxes)), "Broken house walls on the %s bank of the Anduin; the text says only that the city is in ruins on either side of the river, so the footprints are invented." % side, fs, place_id="gondor-osgiliath", state="ruined", h=2.8)
-        rubble = scatter(26, lambda sd=sd: (sd * (0.07 + math.sqrt(rnd.random()) * 0.62), rnd.uniform(-0.5, 0.5)), (0.003, 0.008), (1.0, 2.0), avoid=zone)
-        F(s, "ruins-osgiliath-rubble-" + side, "ruinblock", tile(rubble), "Fallen stones scattered between the houses.", fs, place_id="gondor-osgiliath", h=0.9)
-        st = []
-        for i in range(5):
-            u = (i + 0.5) / 5
-            st.append(blob(sd * (0.18 + 0.4 * rnd.random()), -0.46 + 0.92 * u + rnd.uniform(-0.04, 0.04), 0.011, 8, 0.25))
-        F(s, "ruins-osgiliath-tower-stumps-" + side, "ruinstump", tile(st), "Stumps of towers of the old city, broken off short; the text speaks of its broken pinnacles and towers but gives no count or height.", fs, place_id="gondor-osgiliath", h=16, positioning="inferred")
-        pave = [g for p in streets if (p[0][0] > 0) == (sd > 0) for g in broken_line(p, seg=(0.08, 0.2), gap=(0.01, 0.03), gapfrac=0.2)]
-        F(s, "ruins-osgiliath-streets-" + side, "ruinpave", bank(pave, 0.014), "Paved streets of the dead city, broken and overgrown; their layout is invented.", fs, place_id="gondor-osgiliath", h=0.3)
-        quay = broken_line([(sd * (hw + 0.006), -0.55), (sd * (hw + 0.006), 0.55)], seg=(0.05, 0.14), gap=(0.01, 0.04), gapfrac=0.3)
-        F(s, "ruins-osgiliath-quay-" + side, "ruinwall", bank(quay, 0.01), "Broken quay wall along the %s bank." % side, fs, place_id="gondor-osgiliath", h=2.0)
-    by = 0.29
-    deck_w = 0.022
-    piers = [rect(x, by, 0.014, 0.024) for x in (-0.042, 0.0, 0.042)]
-    F(s, "ruins-osgiliath-bridge-piers", "ruinpier", tile(piers), "Piers of the last bridge standing in the stream; the text gives neither length nor number of spans, so three piers are drawn.", fs, place_id="gondor-osgiliath-bridge", h=3.0, positioning="inferred")
-    decks = [box(-0.075, by - deck_w / 2, -0.012, by + deck_w / 2), box(0.016, by - deck_w / 2, 0.075, by + deck_w / 2)]
-    decks[0] = decks[0].difference(Point(-0.02, by + 0.012).buffer(0.008))
-    F(s, "ruins-osgiliath-bridge-deck-stubs", "ruinpier", tile(decks), "The two stubs of the broken bridge, reaching out from each bank with a gap between them.", fs, place_id="gondor-osgiliath-bridge", h=2.2)
-    fallen = scatter(7, lambda: (rnd.uniform(-0.03, 0.04), by + rnd.uniform(-0.04, 0.04)), (0.005, 0.01), (1.0, 1.6), avoid=unary_union(piers))
-    F(s, "ruins-osgiliath-bridge-fallen-stones", "ruinblock", tile(fallen), "Stones of the bridge fallen into the river.", fs, place_id="gondor-osgiliath-bridge", h=0.6)
-    dome = ring_pieces(-0.2, -0.06, 0.04, 0.008, gapfrac=0.2, seg=(20, 60), gap=(8, 22), wob=0.03)
-    F(s, "ruins-osgiliath-dome-of-stars", "ruinwall", dome, "Broken foundation ring of the Dome of Stars; the text names the Dome but does not say where it stood, so it is placed by the old centre of the city.", S("III11"), place_id="ruins-osgiliath-dome-of-stars", h=3.0)
-    P("ruins-osgiliath-dome-of-stars", "Dome of Stars of Osgiliath", "ruin", 6, s.fwd(-0.2, -0.06), "inferred",
-      "The text names the Dome of Stars at Osgiliath and says nothing of where it stood in the city; it is set near the old middle, by the river.",
-      "The ruined Dome of Stars of Osgiliath, in which the palantír of the city was kept.",
-      S("III11"), details="Gandalf says that the chief and master of the seven Stones was under the Dome of Stars at Osgiliath before its ruin. Drawn here as a broken ring of foundation walls.")
-
-
-build_osgiliath()
-
-
 RIVERS = json.load(open(ROOT / 'web' / 'data' / 'rivers.geojson'))
+ROADS = json.load(open(ROOT / 'web' / 'data' / 'roads.geojson'))
 
 
 def river_near(pt, name_part, miles):
@@ -447,6 +407,679 @@ def river_near(pt, name_part, miles):
             if g.distance(Point(pt)) / K <= miles:
                 best = g
     return best
+
+
+def chaikin(pts, n):
+    for _ in range(n):
+        out = [pts[0]]
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            out.append((0.75 * x0 + 0.25 * x1, 0.75 * y0 + 0.25 * y1))
+            out.append((0.25 * x0 + 0.75 * x1, 0.25 * y0 + 0.75 * y1))
+        out.append(pts[-1])
+        pts = out
+    return pts
+
+
+class Spine:
+    def __init__(self, line):
+        self.line = line
+        self.length = line.length
+
+    def pos(self, v):
+        p = self.line.interpolate(min(max(v, 0.0), self.length))
+        return p.x, p.y
+
+    def tan(self, v):
+        x0, y0 = self.pos(v - 0.012)
+        x1, y1 = self.pos(v + 0.012)
+        n = math.hypot(x1 - x0, y1 - y0) or 1.0
+        return (x1 - x0) / n, (y1 - y0) / n
+
+    def cpt(self, v, u):
+        x, y = self.pos(v)
+        tx, ty = self.tan(v)
+        return (x - ty * u, y + tx * u)
+
+    def ok(self, v, u):
+        if v < 0 or v > self.length:
+            return False
+        return self.line.distance(Point(self.cpt(v, u))) >= 0.86 * abs(u)
+
+    def v_at_y(self, y):
+        n = int(self.length / 0.01)
+        for i in range(n + 1):
+            if self.pos(i * 0.01)[1] <= y:
+                return i * 0.01
+        return self.length
+
+    def uline(self, u, v0, v1, step=0.03):
+        runs, cur = [], []
+        n = max(2, int(abs(v1 - v0) / step))
+        for i in range(n + 1):
+            v = v0 + (v1 - v0) * i / n
+            if self.ok(v, u):
+                cur.append(self.cpt(v, u))
+            else:
+                if len(cur) > 1:
+                    runs.append(cur)
+                cur = []
+        if len(cur) > 1:
+            runs.append(cur)
+        return runs
+
+    def vline(self, v, u0, u1, step=0.05):
+        runs, cur = [], []
+        n = max(2, int(abs(u1 - u0) / step))
+        for i in range(n + 1):
+            u = u0 + (u1 - u0) * i / n
+            if self.ok(v, u):
+                cur.append(self.cpt(v, u))
+            else:
+                if len(cur) > 1:
+                    runs.append(cur)
+                cur = []
+        if len(cur) > 1:
+            runs.append(cur)
+        return runs
+
+    def quad(self, v0, v1, u0, u1, n=3):
+        pts = [self.cpt(v0 + (v1 - v0) * i / n, u0) for i in range(n + 1)]
+        pts += [self.cpt(v1, u0 + (u1 - u0) * j / n) for j in range(1, n + 1)]
+        pts += [self.cpt(v1 - (v1 - v0) * i / n, u1) for i in range(1, n + 1)]
+        pts += [self.cpt(v0, u1 - (u1 - u0) * j / n) for j in range(1, n)]
+        return Polygon(pts)
+
+    def quad_ok(self, v0, v1, u0, u1):
+        return all(self.ok(v, u) for v in (v0, v1) for u in (u0, u1))
+
+
+def osg_spine(s):
+    best = None
+    for f in RIVERS['features']:
+        if (f['properties'].get('name') or '').startswith('Anduin'):
+            g = shape(f['geometry'])
+            if g.distance(Point(s.c)) / K <= 0.5:
+                best = g
+    lg = frame_geom(s, mapping(best))
+    clip = lg.intersection(box(-4, -3.4, 4, 1.4))
+    if clip.geom_type != 'LineString':
+        clip = max(clip.geoms, key=lambda g: g.length)
+    pts = list(clip.coords)
+    if pts[0][1] < pts[-1][1]:
+        pts.reverse()
+    pts = list(LineString(pts).simplify(0.01).coords)
+    return Spine(LineString(chaikin(pts, 3)))
+
+
+def osg_road(s, sp):
+    best = None
+    for f in ROADS['features']:
+        if f['properties'].get('cls') != 'primary':
+            continue
+        g = shape(f['geometry'])
+        if g.distance(Point(s.c)) / K > 3:
+            continue
+        lg = frame_geom(s, mapping(g))
+        it = lg.intersection(sp.line)
+        for p in (it.geoms if hasattr(it, 'geoms') else [it]):
+            if p.geom_type != 'Point':
+                continue
+            dd = p.distance(Point(0, 0))
+            if best is None or dd < best[0]:
+                best = (dd, p, lg)
+    _, p, lg = best
+    part = min(lg.geoms, key=lambda g: g.distance(p)) if hasattr(lg, 'geoms') else lg
+    t0 = part.project(p)
+    a, b = part.interpolate(max(0.0, t0 - 0.1)), part.interpolate(t0 + 0.1)
+    n = math.hypot(b.x - a.x, b.y - a.y)
+    d = ((b.x - a.x) / n, (b.y - a.y) / n)
+    if d[0] < 0:
+        d = (-d[0], -d[1])
+    return (p.x, p.y), d
+
+
+def place_frame(cx, cy, ang):
+    return lambda g: affinity.translate(affinity.rotate(g, ang, origin=(0, 0)), cx, cy)
+
+
+def shell(poly, t, ncut=2, rmin=0.006, rmax=0.016):
+    inner = poly.buffer(-t, join_style=2)
+    wall = poly.difference(inner) if not inner.is_empty else poly
+    cuts = []
+    for _ in range(ncut):
+        px, py = poly.exterior.interpolate(rnd.uniform(0, poly.exterior.length)).coords[0]
+        cuts.append(Point(px, py).buffer(rnd.uniform(rmin, rmax), quad_segs=1))
+    if cuts:
+        wall = wall.difference(unary_union(cuts))
+    return wall, inner
+
+
+def cols(pts, size=0.005, keep=0.8):
+    return [box(x - size / 2, y - size / 2, x + size / 2, y + size / 2) for x, y in pts if rnd.random() < keep]
+
+
+def axis_span(P, d, water):
+    ln = LineString([(P[0] - 0.5 * d[0], P[1] - 0.5 * d[1]), (P[0] + 0.5 * d[0], P[1] + 0.5 * d[1])])
+    it = ln.intersection(water)
+    parts = [g for g in (it.geoms if hasattr(it, 'geoms') else [it]) if g.geom_type == 'LineString' and not g.is_empty]
+    best = min(parts, key=lambda g: g.distance(Point(P)))
+    ts = [(x - P[0]) * d[0] + (y - P[1]) * d[1] for x, y in best.coords]
+    return min(ts), max(ts)
+
+
+def span_bridge(P, d, water, spacing, deckw, pierw, lead, keep_water, pier_hi=4.0, pier_lo=2.4, gone=()):
+    t0, t1 = axis_span(P, d, water)
+    n = int(math.ceil((t1 - t0 + 2 * lead) / spacing)) + 1
+    start = (t0 + t1) / 2 - (n - 1) * spacing / 2
+    ts = [start + k * spacing for k in range(n)]
+    nd = (-d[1], d[0])
+    ang = math.degrees(math.atan2(d[1], d[0]))
+    out = {"hi": [], "lo": [], "deck": [], "par": [], "gap": [], "t": (t0, t1), "ts": ts}
+    for k, t in enumerate(ts):
+        if k in gone:
+            continue
+        r = rect(P[0] + d[0] * t, P[1] + d[1] * t, 0.008, pierw, ang)
+        (out["lo"] if rnd.random() < 0.22 else out["hi"]).append(r)
+    water_idx = [k for k in range(n - 1) if t0 <= (ts[k] + ts[k + 1]) / 2 <= t1]
+    keep_idx = {water_idx[i] for i in keep_water if -len(water_idx) <= i < len(water_idx)}
+    for k in range(n - 1):
+        tm = (ts[k] + ts[k + 1]) / 2
+        in_water = k in water_idx
+        if in_water and k not in keep_idx:
+            out["gap"].append(rect(P[0] + d[0] * tm, P[1] + d[1] * tm, spacing, deckw * 1.4, ang))
+            continue
+        out["deck"].append(rect(P[0] + d[0] * tm, P[1] + d[1] * tm, spacing - 0.004, deckw, ang))
+        for sg in (-1, 1):
+            if rnd.random() < 0.3:
+                continue
+            ln = (spacing - 0.004) * rnd.uniform(0.5, 1.0)
+            off = rnd.uniform(-0.5, 0.5) * (spacing - 0.004 - ln)
+            w = sg * (deckw / 2 - 0.0016)
+            out["par"].append(rect(P[0] + d[0] * (tm + off) + nd[0] * w, P[1] + d[1] * (tm + off) + nd[1] * w, ln, 0.003, ang))
+    return out
+
+
+def osg_boat(sp, v, u, ln, wd, along_u):
+    if along_u:
+        shape_pts = [(-wd / 2, 0), (wd / 2, 0), (wd / 2 * 1.1, ln * 0.7), (0, ln), (-wd / 2 * 1.1, ln * 0.7)]
+        return Polygon([sp.cpt(v + a, u + b) for a, b in shape_pts])
+    shape_pts = [(0, -wd / 2), (ln * 0.7, -wd / 2 * 1.1), (ln, 0), (ln * 0.7, wd / 2 * 1.1), (0, wd / 2)]
+    return Polygon([sp.cpt(v + a, u + b) for a, b in shape_pts])
+
+
+from shapely.prepared import prep
+
+
+def hollow(poly, t):
+    inner = poly.buffer(-t, join_style=2)
+    return poly.difference(inner) if not inner.is_empty else poly
+
+
+def notch(g, n, rmin, rmax):
+    if g.is_empty:
+        return g
+    cuts = []
+    for _ in range(n):
+        px, py = g.exterior.interpolate(rnd.uniform(0, g.exterior.length)).coords[0] if g.geom_type == 'Polygon' else g.representative_point().coords[0]
+        cuts.append(Point(px, py).buffer(rnd.uniform(rmin, rmax), quad_segs=1))
+    return g.difference(unary_union(cuts))
+
+
+def sq(x, y, w, h=None):
+    h = w if h is None else h
+    return box(x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+
+
+def valid_union(gs):
+    return unary_union([g if g.is_valid else g.buffer(0) for g in gs])
+
+
+def build_osgiliath():
+    unary_union = valid_union
+    saved = rnd.getstate()
+    rnd.seed(1204)
+    c = at("gondor-osgiliath")
+    s = Site(c)
+    fs = S("II2", "V1", "IV7")
+    sp = osg_spine(s)
+    B, d = osg_road(s, sp)
+    nd = (-d[1], d[0])
+    angd = math.degrees(math.atan2(d[1], d[0]))
+    vB = sp.line.project(Point(B))
+    water = sp.line.buffer(0.065)
+    vN, vS = sp.v_at_y(0.5), sp.v_at_y(-2.55)
+    core = substring(sp.line, vN, vS).buffer(0.72, cap_style=2)
+    print("osgiliath B", B, "d", d, "spine", round(sp.length, 2), "vN", round(vN, 2), "vB", round(vB, 2), "vS", round(vS, 2))
+
+    def E(fid, sub, g, note, place="gondor-osgiliath", **kw):
+        F(s, fid, sub, g, note, fs, place_id=place, **kw)
+
+    def line_runs(runs, w):
+        return unary_union([LineString(r).buffer(w / 2, cap_style=2, join_style=2) for r in runs]) if runs else Polygon()
+
+    def at_b(t, b=0.0):
+        return (B[0] + d[0] * t + nd[0] * b, B[1] + d[1] * t + nd[1] * b)
+
+    reserved = [water.buffer(0.02)]
+    pave = []
+    for u, w in ((0.105, 0.014), (-0.105, 0.014), (0.30, 0.026), (-0.30, 0.026), (0.50, 0.014), (-0.50, 0.014), (0.68, 0.012), (-0.68, 0.012)):
+        pave.append(line_runs(sp.uline(u, vN, vS), w))
+    ks = [k for k in range(-12, 13) if k != 0 and vN + 0.06 < vB + 0.19 * k < vS - 0.06]
+    for k in ks:
+        v = vB + 0.19 * k
+        w = 0.02 if k % 3 == 0 else 0.011
+        for sg in (-1, 1):
+            pave.append(line_runs(sp.vline(v, sg * 0.085, sg * 0.686), w))
+    avenue = LineString([at_b(-0.95), at_b(0.95)]).buffer(0.0175, cap_style=2).intersection(core).difference(water)
+    pave.append(avenue)
+    reserved.append(avenue.buffer(0.021))
+    ph = math.radians(16.3)
+    P0 = sp.line.interpolate(sp.line.project(Point(0, 0)))
+    P0 = (P0.x, P0.y)
+    cw = LineString([(P0[0] - 0.7 * math.cos(ph), P0[1] - 0.7 * math.sin(ph)), (P0[0] + 0.45 * math.cos(ph), P0[1] + 0.45 * math.sin(ph))])
+    pave.append(cw.buffer(0.01, cap_style=2).difference(water))
+    reserved.append(cw.buffer(0.013))
+
+    yards = []
+    for ya, yb in ((-0.30, -1.20), (-1.75, -2.25)):
+        va, vb = sp.v_at_y(ya), sp.v_at_y(yb)
+        yards.append((va, vb))
+    yard_zone = unary_union([sp.quad(va, vb, 0.0, 0.29) for va, vb in yards])
+    reserved.append(yard_zone)
+
+    pal_c = at_b(-0.45, 0.25)
+    tf = place_frame(pal_c[0], pal_c[1], angd)
+    palace_zone = tf(box(-0.15, -0.11, 0.15, 0.11)).buffer(0.01)
+    reserved.append(palace_zone)
+    forum_c = [at_b(-0.26), at_b(0.26)]
+    forum_zones = []
+    for fc in forum_c:
+        ft = place_frame(fc[0], fc[1], angd)
+        forum_zones.append(ft(box(-0.12, -0.13, 0.12, 0.13)))
+    reserved += forum_zones
+    v_dome = sp.v_at_y(-0.62)
+    Dc = sp.cpt(v_dome, -0.19)
+    reserved.append(Point(Dc).buffer(0.13))
+
+    civic, plazas = [], []
+    for sg in (-1, 1):
+        for dv0, dv1 in ((-1.2, -0.95), (-0.78, -0.52), (0.22, 0.46), (0.66, 0.9), (1.05, 1.3)):
+            for ua, ub in ((0.32, 0.49),):
+                q = sp.quad(vB + dv0, vB + dv1, sg * ua, sg * ub)
+                if sp.quad_ok(vB + dv0, vB + dv1, sg * ua, sg * ub) and not any(q.intersects(r) for r in reserved) and vN < vB + dv0 and vB + dv1 < vS:
+                    civic.append((sg, dv0, dv1, ua, ub))
+                    reserved.append(q.buffer(0.004))
+        for dv in (-0.36, 0.6, -0.62):
+            q = sp.quad(vB + dv - 0.065, vB + dv + 0.065, sg * 0.13, sg * 0.26)
+            if sp.quad_ok(vB + dv - 0.065, vB + dv + 0.065, sg * 0.13, sg * 0.26) and not any(q.intersects(r) for r in reserved) and len([p for p in plazas if p[0] == sg]) < 2:
+                plazas.append((sg, dv))
+                reserved.append(q.buffer(0.004))
+    print("civic", len(civic), "plazas", len(plazas))
+
+    ruined = unary_union(reserved)
+    pp = prep(ruined)
+    edges = sorted([vN + 0.03] + [vB + 0.19 * k for k in ks] + [vS - 0.03])
+    hs_tiers = [4, 6, 8, 10, 12]
+    walls = {sg: {t: [] for t in range(5)} for sg in (-1, 1)}
+    floors = {-1: [], 1: []}
+    towers = {-1: [], 1: []}
+    tcount = {-1: 0, 1: 0}
+    tcap = {-1: 9, 1: 5}
+    for sg in (-1, 1):
+        for ua0, ua1 in ((0.118, 0.287), (0.313, 0.493), (0.507, 0.674)):
+            for i in range(len(edges) - 1):
+                va, vb = edges[i] + 0.012, edges[i + 1] - 0.012
+                v = va
+                while v < vb - 0.03:
+                    lw = rnd.uniform(0.034, 0.058)
+                    if v + lw > vb:
+                        lw = vb - v
+                    u = ua0
+                    while u < ua1 - 0.03:
+                        ud = rnd.uniform(0.034, 0.05)
+                        if u + ud > ua1:
+                            ud = ua1 - u
+                        v0, v1 = v, v + lw - 0.004
+                        a, b = sg * u, sg * (u + ud - 0.004)
+                        u += ud
+                        if not sp.quad_ok(v0, v1, a, b):
+                            continue
+                        poly = sp.quad(v0, v1, a, b, n=2)
+                        if not poly.is_valid or poly.is_empty or pp.intersects(poly):
+                            continue
+                        dc = min(1.0, math.hypot((v0 - vB) / 1.6, a / 0.7))
+                        keep = 0.9 - 0.3 * dc - (0.04 if sg < 0 else 0)
+                        if rnd.random() > keep:
+                            continue
+                        if tcount[sg] < tcap[sg] and rnd.random() < 0.03:
+                            cx, cy = poly.centroid.x, poly.centroid.y
+                            sz = rnd.uniform(0.014, 0.022)
+                            tw = box(cx - sz / 2, cy - sz / 2, cx + sz / 2, cy + sz / 2)
+                            tw = hollow(tw, 0.004).difference(Point(cx + sz / 2, cy + sz / 2).buffer(sz * 0.35, quad_segs=1))
+                            towers[sg].append((rnd.choice([25, 32, 38, 45]), tw))
+                            tcount[sg] += 1
+                            continue
+                        t = max(0.0035, min(0.005, 0.1 * math.sqrt(poly.area)))
+                        inner = poly.buffer(-t, join_style=2)
+                        if inner.is_empty:
+                            continue
+                        wall = poly.difference(inner)
+                        wall = notch(wall, rnd.randint(1, 2), 0.006, 0.012) if wall.geom_type == 'Polygon' else wall
+                        if rnd.random() < 0.35:
+                            cx, cy = sp.cpt(v0 + (v1 - v0) * rnd.random(), a if rnd.random() < 0.5 else b)
+                            wall = wall.difference(Point(cx, cy).buffer(rnd.uniform(0.008, 0.013), quad_segs=1))
+                        tier = int((0.6 * rnd.random() + 0.4 * (1 - dc)) * 5)
+                        walls[sg][min(tier, 4)].append(wall)
+                        floors[sg].append(inner.buffer(-0.001, join_style=2))
+                    v += lw
+    nh = {sg: sum(len(x) for x in walls[sg].values()) for sg in (-1, 1)}
+    print("houses", nh, "towers", tcount)
+
+    E("ruins-osgiliath-streets", "ruinpave", unary_union(pave).difference(unary_union([water, yard_zone.buffer(0.0), palace_zone.buffer(-0.01)])), "Paved avenues, cross streets and the ring street of the dead city on both banks; the layout is invented around the road that crosses the Great Bridge.", h=0.3)
+    E("ruins-osgiliath-quay-street-yards", "ruinfloor", yard_zone.difference(water), "Trampled yard ground behind the East Osgiliath barge-yards.", place="ruins-osgiliath-barge-yards", h=0.15)
+
+    for sg, side in ((-1, "west"), (1, "east")):
+        pl = "ruins-osgiliath-" + side
+        for t in range(5):
+            if not walls[sg][t]:
+                continue
+            sub = "ruinwall" if sg < 0 else "ruinburnt"
+            E("ruins-osgiliath-houses-%s-%d" % (side, hs_tiers[t]), sub, unary_union(walls[sg][t]), "Broken house walls on the %s bank, %d m high; the text says only that the city is in ruins on either side of the river, so every footprint is invented." % (side, hs_tiers[t]), place=pl, h=hs_tiers[t])
+        E("ruins-osgiliath-floors-" + side, "ruinfloor", unary_union(floors[sg]), "Roofless interiors of the %s bank houses." % side, place=pl, h=0.15)
+        for h in (25, 32, 38, 45):
+            tw = [g for hh, g in towers[sg] if hh == h]
+            if tw:
+                E("ruins-osgiliath-towers-%s-%d" % (side, h), "ruintower", unary_union(tw), "Broken towers of the %s bank, snapped off at %d m; the text mentions the ruined towers of the city but gives no count or height." % (side, h), place=pl, h=h)
+
+    wall_lines = broken_line(list(core.exterior.coords), seg=(0.08, 0.25), gap=(0.02, 0.06), gapfrac=0.2)
+    wall_g = bank(wall_lines, 0.012).difference(water.buffer(0.06)).difference(avenue.buffer(0.03))
+    E("ruins-osgiliath-outer-wall", "ruinwall", wall_g, "Broken remnants of the city's outer wall; the text does not describe walls, so the circuit is invented.", place="gondor-osgiliath", h=6)
+    gts = []
+    ring = core.exterior
+    for sgn in (-1, 1):
+        ln = LineString([at_b(0.0), at_b(sgn * 0.95)])
+        it = ln.intersection(ring)
+        pts = [g for g in (it.geoms if hasattr(it, 'geoms') else [it]) if g.geom_type == 'Point']
+        if pts:
+            p = max(pts, key=lambda g: g.distance(Point(B)))
+            for off in (-0.03, 0.03):
+                gx, gy = p.x + nd[0] * off, p.y + nd[1] * off
+                gts.append(hollow(sq(gx, gy, 0.02), 0.005))
+    E("ruins-osgiliath-gate-towers", "ruintower", unary_union(gts), "Broken towers flanking the two ends of the Great Avenue where it met the city wall.", h=34)
+
+    quays = []
+    for sg in (-1, 1):
+        for r in sp.uline(sg * 0.074, vN, vS):
+            quays += broken_line(r, seg=(0.05, 0.14), gap=(0.01, 0.04), gapfrac=0.3)
+    E("ruins-osgiliath-quays", "ruinwall", bank(quays, 0.008).difference(yard_zone.buffer(0.0)), "Broken quay walls along both banks of the Anduin.", h=2.2)
+    lands = []
+    v = vN + 0.07
+    while v < vS - 0.07:
+        for sg in (-1, 1):
+            if sp.quad_ok(v, v + 0.012, sg * 0.045, sg * 0.075) and not (sg > 0 and yard_zone.intersects(sp.quad(v, v + 0.012, 0.045, 0.075))):
+                lands.append(sp.quad(v, v + 0.012, sg * 0.045, sg * 0.075, n=1))
+        v += rnd.uniform(0.11, 0.17)
+    E("ruins-osgiliath-landings", "ruinpier", unary_union(lands), "Stone landing stages reaching into the Anduin from the quays; the text speaks of the landings held by the Enemy.", h=1.4)
+
+    bridge_note = "The great stone bridge of Osgiliath on the line of the road that crosses the Anduin, with its piers standing in the stream and several spans fallen; the number and length of the spans are invented."
+    br = span_bridge(B, d, water, 0.0185, 0.022, 0.034, 0.037, (0, 1, 4, 8), pier_hi=4)
+    print("great bridge piers", len(br["hi"]) + len(br["lo"]), "decks", len(br["deck"]), "gaps", len(br["gap"]))
+    E("ruins-osgiliath-bridge-piers", "ruinpier", unary_union(br["hi"]), bridge_note, place="gondor-osgiliath-bridge", h=4)
+    E("ruins-osgiliath-bridge-piers-broken", "ruinpier", unary_union(br["lo"]), bridge_note, place="gondor-osgiliath-bridge", h=2.4)
+    E("ruins-osgiliath-bridge-deck", "ruindeck", unary_union(br["deck"]), bridge_note, place="gondor-osgiliath-bridge", h=5.2, b=4)
+    E("ruins-osgiliath-bridge-parapets", "ruinwall", unary_union(br["par"]), bridge_note, place="gondor-osgiliath-bridge", h=6.2, b=5.2)
+    bn = unary_union(br["gap"]).buffer(0.0) if br["gap"] else Polygon()
+    fall = scatter(14, lambda: (B[0] + d[0] * rnd.uniform(-0.07, 0.07) + nd[0] * rnd.uniform(-0.025, 0.025), B[1] + d[1] * rnd.uniform(-0.07, 0.07) + nd[1] * rnd.uniform(-0.025, 0.025)), (0.004, 0.009), (1.0, 1.8))
+    E("ruins-osgiliath-bridge-fallen", "ruinblock", tile(fall), "Stones of the Great Bridge fallen into the river.", place="gondor-osgiliath-bridge", h=0.8)
+
+    lesser = []
+    v1 = sp.v_at_y(0.35)
+    p1 = sp.pos(v1)
+    t1 = sp.tan(v1)
+    v3 = sp.v_at_y(-2.42)
+    p3 = sp.pos(v3)
+    t3 = sp.tan(v3)
+    for P_, dd in ((P0, (math.cos(ph), math.sin(ph))), (p1, (-t1[1], t1[0])), (p3, (-t3[1], t3[0]))):
+        lb = span_bridge(P_, dd, water, 0.02, 0.016, 0.024, 0.02, (0, -1), pier_hi=4)
+        lesser.append(lb)
+        reserved_strip = LineString([(P_[0] - 0.4 * dd[0], P_[1] - 0.4 * dd[1]), (P_[0] + 0.4 * dd[0], P_[1] + 0.4 * dd[1])]).buffer(0.008, cap_style=2).difference(water)
+        pave.append(reserved_strip)
+    lnote = "A lesser bridge of Osgiliath, broken in the middle with only its piers and the stubs from each bank left; the text says the bridges of Osgiliath are broken down, and the positions are invented."
+    E("ruins-osgiliath-lesser-piers", "ruinpier", unary_union([g for lb in lesser for g in lb["hi"] + lb["lo"]]), lnote, place="ruins-osgiliath-lesser-bridges", h=3.2)
+    E("ruins-osgiliath-lesser-decks", "ruindeck", unary_union([g for lb in lesser for g in lb["deck"]]), lnote, place="ruins-osgiliath-lesser-bridges", h=4.5, b=3.5)
+    E("ruins-osgiliath-lesser-stones", "ruinblock", tile(scatter(12, lambda: (P0[0] + rnd.uniform(-0.05, 0.05), P0[1] + rnd.uniform(-0.03, 0.03)), (0.004, 0.008), (1.0, 1.6))), "Stones fallen from the broken lesser bridges.", place="ruins-osgiliath-lesser-bridges", h=0.7)
+
+    pal = {"pave": [], "wall": [], "tw": [], "tw2": [], "cols": [], "hall": [], "wing": [], "rear": [], "floor": [], "basin": []}
+    pal["pave"].append(box(-0.14, -0.10, 0.14, 0.10))
+    pw = hollow(box(-0.14, -0.10, 0.14, 0.10), 0.006).difference(box(-0.016, -0.11, 0.016, -0.088))
+    pw = pw.difference(unary_union([Point(rnd.uniform(-0.14, 0.14), rnd.choice([-0.1, 0.1])).buffer(rnd.uniform(0.01, 0.02), quad_segs=1) for _ in range(4)]))
+    pal["wall"].append(pw)
+    for sx in (-1, 1):
+        pal["tw"].append(hollow(sq(sx * 0.022, -0.097, 0.016), 0.004))
+        for sy in (-1, 1):
+            pal["tw2"].append(hollow(sq(sx * 0.14, sy * 0.10, 0.022), 0.005))
+    for bb in (-0.08, -0.062):
+        pal["cols"] += cols([(-0.12 + 0.02 * i, bb) for i in range(13)], 0.005, 0.75)
+    gh = box(-0.07, -0.03, 0.07, 0.035)
+    ghw, ghi = shell(gh, 0.006, 3, 0.008, 0.018)
+    pal["hall"].append(ghw)
+    pal["floor"].append(ghi)
+    for bb in (-0.008, 0.016):
+        pal["cols"] += cols([(-0.06 + 0.02 * i, bb) for i in range(7)], 0.005, 0.8)
+    for sx in (-1, 1):
+        wg = box(sx * 0.085 if sx > 0 else -0.13, -0.03, 0.13 if sx > 0 else -0.085, 0.07)
+        ww, wi = shell(wg, 0.005, 2, 0.006, 0.014)
+        pal["wing"].append(ww)
+        pal["floor"].append(wi)
+    rr = box(-0.05, 0.062, 0.05, 0.092)
+    rw, ri = shell(rr, 0.005, 2, 0.006, 0.014)
+    pal["rear"].append(rw)
+    pal["floor"].append(ri)
+    pal["cols"] += cols([(-0.12 + 0.02 * i, 0.047) for i in range(13)], 0.005, 0.7)
+    pal["basin"].append(box(-0.02, 0.050, 0.02, 0.058))
+    pn = "Royal palace of Osgiliath, drawn as a walled precinct with a gate court, a great hall, wings and a rear court; the text says Osgiliath was the seat of the kings and its building is invented."
+    pp_ = "ruins-osgiliath-palace"
+    E("ruins-osgiliath-palace-court", "ruinpave", tf(unary_union(pal["pave"])), pn, place=pp_, h=0.3)
+    E("ruins-osgiliath-palace-floors", "ruinfloor", tf(unary_union(pal["floor"])), pn, place=pp_, h=0.15)
+    E("ruins-osgiliath-palace-basin", "ruinpit", tf(unary_union(pal["basin"])), pn, place=pp_, h=0)
+    E("ruins-osgiliath-palace-wall", "ruinwall", tf(unary_union(pal["wall"])), pn, place=pp_, h=5)
+    E("ruins-osgiliath-palace-gate-towers", "ruintower", tf(unary_union(pal["tw"])), pn, place=pp_, h=32)
+    E("ruins-osgiliath-palace-corner-towers", "ruintower", tf(unary_union(pal["tw2"])), pn, place=pp_, h=38)
+    E("ruins-osgiliath-palace-hall", "ruinwall", tf(unary_union(pal["hall"])), pn, place=pp_, h=22)
+    E("ruins-osgiliath-palace-wings", "ruinwall", tf(unary_union(pal["wing"] + pal["rear"])), pn, place=pp_, h=16)
+    E("ruins-osgiliath-palace-columns", "ruincolumn", tf(unary_union(pal["cols"])), pn, place=pp_, h=6)
+
+    for fc, ft, nm, ffid in ((forum_c[0], forum_zones[0], "west", "west"), (forum_c[1], forum_zones[1], "east", "east")):
+        tfm = place_frame(fc[0], fc[1], angd)
+        pv = box(-0.11, -0.085, 0.11, 0.085)
+        fl = {"cols": [], "stoa": [], "floor": []}
+        for bb in (-0.075, 0.075):
+            fl["cols"] += cols([(-0.10 + 0.02 * i, bb) for i in range(11)], 0.005, 0.8)
+        for aa in (-0.10, 0.10):
+            fl["cols"] += cols([(aa, -0.06 + 0.02 * i) for i in range(7)], 0.005, 0.7)
+        for bb in (-0.1, 0.1):
+            sw, si = shell(box(-0.085, bb - 0.013, 0.085, bb + 0.013), 0.004, 2, 0.006, 0.012)
+            fl["stoa"].append(sw)
+            fl["floor"].append(si)
+        fn = "Colonnaded forum at the %s end of the Great Bridge; the text names no squares in Osgiliath, so this is invented from the city's rank." % nm
+        pid = "ruins-osgiliath-%s-forum" % nm
+        E("ruins-osgiliath-%s-forum-pave" % nm, "ruinpave", tfm(pv), fn, place=pid, h=0.3)
+        E("ruins-osgiliath-%s-forum-floors" % nm, "ruinfloor", tfm(unary_union(fl["floor"])), fn, place=pid, h=0.15)
+        E("ruins-osgiliath-%s-forum-basins" % nm, "ruinpit", tfm(unary_union([box(-0.055, -0.01, -0.025, 0.01), box(0.025, -0.01, 0.055, 0.01)])), fn, place=pid, h=0)
+        E("ruins-osgiliath-%s-forum-plinth" % nm, "ruinstone", tfm(sq(0, 0, 0.02)), fn, place=pid, h=4.5)
+        E("ruins-osgiliath-%s-forum-colonnade" % nm, "ruincolumn", tfm(unary_union(fl["cols"])), fn, place=pid, h=6)
+        E("ruins-osgiliath-%s-forum-stoas" % nm, "ruinwall", tfm(unary_union(fl["stoa"])), fn, place=pid, h=9)
+
+    cv = {"pave": [], "floor": [], "hall": [], "wall": [], "cols": []}
+    for sg, dv0, dv1, ua, ub in civic:
+        a0, a1 = vB + dv0, vB + dv1
+        q = sp.quad(a0, a1, sg * ua, sg * ub)
+        cv["pave"].append(q)
+        wl, wi = shell(q, 0.005, 3, 0.006, 0.014)
+        cv["wall"].append(wl)
+        um = sg * (ua + 0.45 * (ub - ua)) if False else sg * (ua + 0.5 * (ub - ua))
+        hq = sp.quad(a0 + 0.01, a1 - 0.01, sg * (ua + 0.01), sg * (ua + 0.075), n=2)
+        hw, hi = shell(hq, 0.006, 2, 0.006, 0.014)
+        cv["hall"].append(hw)
+        cv["floor"].append(hi)
+        cp = [sp.cpt(a0 + 0.02 + 0.02 * i, sg * (ua + 0.1)) for i in range(int((a1 - a0 - 0.04) / 0.02) + 1)]
+        cv["cols"] += cols(cp, 0.005, 0.75)
+    cn = "Large civic hall with a colonnaded court on the %s; the text says Osgiliath was a great city of the kings, so the halls are invented."
+    E("ruins-osgiliath-civic-courts", "ruinpave", tile(cv["pave"]), cn % "city grid", place="ruins-osgiliath-west", h=0.3)
+    E("ruins-osgiliath-civic-floors", "ruinfloor", tile(cv["floor"]), cn % "city grid", place="ruins-osgiliath-west", h=0.15)
+    E("ruins-osgiliath-civic-walls", "ruinwall", tile(cv["wall"]), cn % "city grid", place="ruins-osgiliath-west", h=5)
+    E("ruins-osgiliath-civic-halls", "ruinwall", tile(cv["hall"]), cn % "city grid", place="ruins-osgiliath-west", h=17)
+    E("ruins-osgiliath-civic-colonnades", "ruincolumn", tile(cv["cols"]), cn % "city grid", place="ruins-osgiliath-west", h=6)
+    pz = {"pave": [], "stone": [], "basin": []}
+    for sg, dv in plazas:
+        q = sp.quad(vB + dv - 0.065, vB + dv + 0.065, sg * 0.13, sg * 0.26)
+        pz["pave"].append(q)
+        cx, cy = sp.cpt(vB + dv, sg * 0.195)
+        pz["stone"].append(sq(cx, cy, 0.012))
+        bx, by = sp.cpt(vB + dv + 0.03, sg * 0.195)
+        pz["basin"].append(sq(bx, by, 0.015))
+    pzn = "A market plaza with a central plinth and a basin; the text names no squares in Osgiliath, so these are invented."
+    E("ruins-osgiliath-plazas", "ruinpave", tile(pz["pave"]), pzn, h=0.3)
+    E("ruins-osgiliath-plaza-basins", "ruinpit", tile(pz["basin"]), pzn, h=0)
+    E("ruins-osgiliath-plaza-plinths", "ruinstone", tile(pz["stone"]), pzn, h=3)
+
+    dn = "Ruined Tower of the Dome of Stars on the west bank, its great drum broken down and fallen toward the river; the text says it was destroyed and the palantir lost in the waters, and the place by the river is invented."
+    dpl = "ruins-osgiliath-dome-of-stars"
+    nearest = sp.line.interpolate(sp.line.project(Point(Dc)))
+    thr = math.atan2(nearest.y - Dc[1], nearest.x - Dc[0])
+    sect = {"hi": [], "mid": [], "lo": []}
+    nsec = 72
+    for i in range(nsec):
+        a0 = thr + 2 * math.pi * i / nsec
+        a1 = a0 + 2 * math.pi / nsec
+        am = (a0 + a1) / 2
+        dl = abs((math.degrees(am - thr) + 180) % 360 - 180)
+        r0, r1 = 0.0425, 0.0575
+        wedge = Polygon([(Dc[0] + r0 * math.cos(a), Dc[1] + r0 * math.sin(a)) for a in (a0, a0 + (a1 - a0) / 2, a1)] + [(Dc[0] + r1 * math.cos(a), Dc[1] + r1 * math.sin(a)) for a in (a1, a0 + (a1 - a0) / 2, a0)])
+        if dl > 100:
+            if rnd.random() > 0.05:
+                sect["hi"].append(wedge)
+        elif dl > 70:
+            if rnd.random() > 0.1:
+                sect["mid"].append(wedge)
+        elif rnd.random() > 0.35:
+            sect["lo"].append(wedge)
+    E("ruins-osgiliath-dome-terrace", "ruinpave", Point(Dc).buffer(0.1), dn, place=dpl, h=0.3)
+    E("ruins-osgiliath-dome-floor", "ruinfloor", Point(Dc).buffer(0.0425), dn, place=dpl, h=0.15)
+    E("ruins-osgiliath-dome-drum-high", "ruindrum", unary_union(sect["hi"]), dn, place=dpl, h=30)
+    E("ruins-osgiliath-dome-drum-mid", "ruindrum", unary_union(sect["mid"]), dn, place=dpl, h=18)
+    E("ruins-osgiliath-dome-drum-low", "ruindrum", unary_union(sect["lo"]), dn, place=dpl, h=4)
+    dcols = []
+    for i in range(16):
+        a = 2 * math.pi * i / 16
+        if abs((math.degrees(a - thr) + 180) % 360 - 180) < 60:
+            continue
+        dcols.append(sq(Dc[0] + 0.072 * math.cos(a), Dc[1] + 0.072 * math.sin(a), 0.006))
+    E("ruins-osgiliath-dome-colonnade", "ruincolumn", unary_union(dcols), dn, place=dpl, h=7)
+    ribs = []
+    for _ in range(9):
+        a = thr + math.radians(rnd.uniform(-45, 45))
+        curve = rnd.uniform(-2.5, 2.5)
+        r0 = rnd.uniform(0.05, 0.08)
+        ln = rnd.uniform(0.04, 0.11)
+        pts = [(Dc[0] + (r0 + ln * k / 6) * math.cos(a + curve * ln * k / 6), Dc[1] + (r0 + ln * k / 6) * math.sin(a + curve * ln * k / 6)) for k in range(7)]
+        ribs.append(LineString(pts).buffer(0.0035, cap_style=2))
+    fb = scatter(10, lambda: (Dc[0] + (0.06 + 0.1 * rnd.random()) * math.cos(thr + math.radians(rnd.uniform(-50, 50))), Dc[1] + (0.06 + 0.1 * rnd.random()) * math.sin(thr + math.radians(rnd.uniform(-50, 50)))), (0.005, 0.01), (1.0, 1.5))
+    E("ruins-osgiliath-dome-fallen-ribs", "ruinblock", unary_union(ribs), dn, place=dpl, h=1.6)
+    E("ruins-osgiliath-dome-fallen-stones", "ruinstone", tile(fb), dn, place=dpl, h=2.2)
+
+    yn = "Barge-yards on the east shore of East Osgiliath, with slips, timber piers, hulls, long sheds and siege-tower frames; the text says the Enemy built floats, barges and siege-towers in East Osgiliath, and the layout is invented."
+    yp = "ruins-osgiliath-barge-yards"
+    ysl, ytm, yhl, ysh, yfr = [], [], [], [], []
+    for va, vb in yards:
+        v = va + 0.02
+        while v < vb - 0.05:
+            if sp.quad_ok(v, v + 0.02, 0.045, 0.2):
+                ysl.append(sp.quad(v, v + 0.02, 0.045, 0.2, n=2))
+                ytm.append(sp.quad(v + 0.0225, v + 0.0275, 0.045, 0.2, n=2))
+                if rnd.random() < 0.7:
+                    yhl.append(osg_boat(sp, v + 0.01, 0.05 + rnd.uniform(0, 0.09), 0.07, 0.014, True))
+            v += 0.045
+        v = va + 0.03
+        while v < vb - 0.1:
+            if rnd.random() < 0.28:
+                yhl.append(osg_boat(sp, v, 0.045, 0.07, 0.016, False))
+            if rnd.random() < 0.8:
+                ysh.append(sp.quad(v, v + 0.08, 0.225, 0.245, n=2))
+            v += 0.11
+    nfr = 0
+    for va, vb in yards:
+        for _ in range(3):
+            v = rnd.uniform(va + 0.05, vb - 0.05)
+            fq = sp.quad(v, v + 0.014, 0.205, 0.219, n=1)
+            yfr.append(hollow(fq, 0.003))
+            nfr += 1
+    E("ruins-osgiliath-yard-slips", "ruinpit", unary_union(ysl), yn, place=yp, h=0)
+    E("ruins-osgiliath-yard-timbers", "ruinyard", unary_union(ytm), yn, place=yp, h=1.2)
+    E("ruins-osgiliath-yard-hulls", "ruinyard", unary_union(yhl), yn, place=yp, h=1.4)
+    E("ruins-osgiliath-yard-sheds", "ruinyard", unary_union(ysh), yn, place=yp, h=6)
+    E("ruins-osgiliath-yard-siege-frames", "ruinframe", unary_union(yfr), yn, place=yp, h=17)
+    print("yards slips", len(ysl), "hulls", len(yhl), "sheds", len(ysh), "frames", nfr)
+
+    nW = sp.cpt(sp.v_at_y(-0.95), -0.42)
+    nE = sp.cpt(sp.v_at_y(-0.95), 0.42)
+    bridgeP = s.fwd(*B)
+    OS = {"B": bridgeP, "W": s.fwd(*nW), "E": s.fwd(*nE), "palace": s.fwd(*pal_c), "dome": s.fwd(*Dc),
+          "fw": s.fwd(*forum_c[0]), "fe": s.fwd(*forum_c[1]), "lesser": s.fwd(*p1),
+          "yard": s.fwd(*sp.cpt((yards[0][0] + yards[0][1]) / 2, 0.15))}
+    print("osgiliath places", OS)
+    rnd.setstate(saved)
+    return OS, fs
+
+
+OSG, OSG_FS = build_osgiliath()
+
+
+def emit_osgiliath_places():
+    RK4 = ("RK", "V.4 The Siege of Gondor")
+    RK6 = ("RK", "V.6 The Battle of the Pelennor Fields")
+    FR8 = ("FR", "II.8 Farewell to Lórien")
+    OS, _ = OSG, OSG_FS
+    P("ruins-osgiliath-west", "West Osgiliath", "ruin", 6, OS["W"], "inferred",
+      "The text puts the ruin of Osgiliath on both sides of the Anduin; the west bank, facing Minas Tirith, is drawn as the half still held by Gondor's patrols, set at the middle of its streets.",
+      "The ruined western half of Osgiliath, the bank toward Minas Tirith.",
+      S("V1", "II2", "AppA"), quote="For that is the ruin of Osgiliath on either side of Anduin, which our enemies took and burned long ago.", state="ruined",
+      details="Both halves of the old capital lie in ruin along the Anduin. The map draws the west bank as a dense grid of roofless houses, broken towers, courts and a royal palace; every footprint is invented.")
+    P("ruins-osgiliath-east", "East Osgiliath", "ruin", 6, OS["E"], "inferred",
+      "The text names East Osgiliath as the place where the Enemy built his floats and barges; the east bank is drawn as the half he holds, set at the middle of its streets.",
+      "East Osgiliath, held by the Enemy, with barge-yards on its shore.",
+      S(RK4, "V1", "AppA"), quote="building floats and barges in great number in East Osgiliath.", state="ruined",
+      details="Before the siege of Gondor the Enemy gathered boats and siege-towers here. The map draws the east bank as burnt walls and darkened courts, with barge-yards along the water.")
+    P("ruins-osgiliath-palace", "Royal Palace of Osgiliath", "ruin", 8, OS["palace"], "inferred",
+      "The text says only that the kings dwelt in Osgiliath until the House was moved to Minas Anor; the palace is drawn on the west bank beside the bridge road and its plan is invented.",
+      "The ruined royal palace of the kings of Gondor at Osgiliath, a walled precinct of courts and great halls.",
+      S("AppA", "II2"), quote="He it was who removed the King's house permanently to Minas Anor, for Osgiliath was now partly deserted, and began to fall into ruin.", state="ruined",
+      details="The kings of Gondor kept their house at Osgiliath until Tarondor moved it to Minas Anor. The map draws a walled precinct with gate towers, a great hall, wings and colonnaded courts.")
+    P("ruins-osgiliath-dome-of-stars", "Dome of Stars of Osgiliath", "ruin", 7, OS["dome"], "inferred",
+      "The text names the Dome of Stars and says it was destroyed and the palantír lost in the waters; the tower is set on the west bank by the river, where its fall could reach the water.",
+      "The ruined Tower of the Dome of Stars, whose great drum was broken down by the river; its palantír was lost in the waters.",
+      S("III11", "AppA"), quote="The chief and master of these was under the Dome of Stars at Osgiliath before its ruin.", state="ruined",
+      details="The Appendices say that in the siege and burning the Tower of the Dome of Osgiliath was destroyed and the palantír was lost in the waters. The map draws a broken drum, highest on the landward side, with its fallen dome ribs lying toward the river.")
+    P("ruins-osgiliath-barge-yards", "Barge-yards of East Osgiliath", "harbour", 8, OS["yard"], "inferred",
+      "The text says barges, floats and siege-towers were built in East Osgiliath without placing the yards; they are set on the east shore where the Enemy could launch them.",
+      "The Enemy's barge-yards and siege-tower works on the east shore of Osgiliath.",
+      S(RK4, RK6), quote="the great siege-towers built in Osgiliath", state="standing",
+      details="Here the Enemy built floats, barges and siege-towers for the assault on Gondor. The map draws slips, hulls, long sheds and tower frames.")
+    P("ruins-osgiliath-west-forum", "West Forum of Osgiliath", "ruin", 8, OS["fw"], "inferred",
+      "The text names no squares in Osgiliath; a colonnaded forum is drawn at the west end of the Great Bridge as befits a capital.",
+      "The ruined colonnaded forum at the west bridgehead of Osgiliath.",
+      S("II2"), quote="Their chief city was Osgiliath, Citadel of the Stars, through the midst of which the River flowed.", state="ruined")
+    P("ruins-osgiliath-east-forum", "East Forum of Osgiliath", "ruin", 8, OS["fe"], "inferred",
+      "The text names no squares in Osgiliath; a colonnaded forum is drawn at the east end of the Great Bridge as befits a capital.",
+      "The ruined colonnaded forum at the east bridgehead of Osgiliath.",
+      S("II2"), quote="Their chief city was Osgiliath, Citadel of the Stars, through the midst of which the River flowed.", state="ruined")
+    P("ruins-osgiliath-lesser-bridges", "Lesser Bridges of Osgiliath", "bridge", 8, OS["lesser"], "inferred",
+      "The text says the bridges of Osgiliath are broken down without placing them; three lesser bridges are drawn up and down the river from the Great Bridge.",
+      "The lesser bridges of Osgiliath, all broken.",
+      S(FR8), quote="And are not the bridges of Osgiliath broken down and all the landings held now by the Enemy?", state="ruined")
+
+
+emit_osgiliath_places()
 
 
 def build_crossroads():
