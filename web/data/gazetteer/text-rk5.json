@@ -21,7 +21,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-gate-3",
@@ -42,7 +43,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-gate-4",
@@ -63,7 +65,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-gate-5",
@@ -84,7 +87,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-gate-6",
@@ -105,7 +109,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-rock-pier",
@@ -127,7 +132,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-minas-tirith-wide-court",
@@ -136,7 +142,7 @@
       "kind": "field",
       "rank": 7,
       "coords": [
-        1.08899,
+        1.08908,
         -3.42369
       ],
       "positioning": "inferred",
@@ -148,7 +154,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-minas-tirith-citadel-slope",
@@ -158,7 +165,7 @@
       "rank": 8,
       "coords": [
         1.08549,
-        -3.42369
+        -3.42443
       ],
       "positioning": "inferred",
       "position_note": "Text: the Citadel entrance looked east and was delved in the heart of the rock; a long lamp-lit slope ran up to the seventh gate. Placed on the east axis between the sixth and seventh walls, within the pier.",
@@ -169,7 +176,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-high-court",
@@ -190,7 +198,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-prow-embrasure",
@@ -210,7 +219,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-shoulder",
@@ -219,11 +229,11 @@
       "kind": "landmark",
       "rank": 6,
       "coords": [
-        1.08321,
+        1.0769,
         -3.42369
       ],
       "positioning": "inferred",
-      "position_note": "Text: a narrow shoulder joined the Hill of Guard to the mountain mass, rising to the height of the fifth wall and hedged with ramparts to the precipice at its western end; the tombs lay on it. Placed west of the Citadel on the axis toward Mindolluin, where the existing Hallows and Rath Dinen sit.",
+      "position_note": "Text: a narrow shoulder joined the Hill of Guard to the mountain mass, rising to the height of the fifth wall and hedged with ramparts to the precipice at its western end; the tombs lay on it. Placed west of the Citadel on the axis toward Mindolluin, where the existing Hallows and Rath Dinen sit. The text puts the tombs on the shoulder at the height of the fifth wall (RK V.1, line 247) and Rath Dinen on the narrow land under the precipice (RK V.4, lines 1612 to 1614); both are modelled on one strip west of the Fen Hollen door.",
       "summary": "The narrow shoulder joining the Hill of Guard to Mindolluin rose to the height of the fifth wall, hedged with great ramparts right up to the precipice at its western end.",
       "details": "The only way a foe could come behind the Citadel, by scaling the lower skirts of Mindolluin. In that space stood the houses and domed tombs of bygone kings and lords.",
       "quote": "the narrow shoulder that joined the Hill of Guard to the mountain mass",
@@ -241,11 +251,11 @@
       "kind": "tomb",
       "rank": 7,
       "coords": [
-        1.08286,
-        -3.42369
+        1.07813,
+        -3.42334
       ],
       "positioning": "inferred",
-      "position_note": "Text: on the shoulder stood the houses and domed tombs of bygone kings and lords, between the mountain and the tower. Placed on the shoulder beside the existing Hallows.",
+      "position_note": "Text: on the shoulder stood the houses and domed tombs of bygone kings and lords, between the mountain and the tower. Placed on the shoulder beside the existing Hallows. The text puts the tombs on the shoulder at the height of the fifth wall (RK V.1, line 247) and Rath Dinen on the narrow land under the precipice (RK V.4, lines 1612 to 1614); both are modelled on one strip west of the Fen Hollen door.",
       "summary": "The houses and domed tombs of bygone kings and lords stood on the shoulder, for ever silent between the mountain and the tower.",
       "quote": "for ever silent between the mountain and the tower",
       "sources": [
@@ -253,7 +263,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-minas-tirith-citadel-arch",
@@ -273,7 +284,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-north-lodging",
@@ -293,7 +305,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-sixth-circle-stables",
@@ -302,8 +315,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08554,
-        -3.42276
+        1.08535,
+        -3.42295
       ],
       "positioning": "inferred",
       "position_note": "Text: stables in the sixth circle outside the citadel walls, hard by the lodgings of the errand-riders. Placed on the sixth circle wall northeast of the axis.",
@@ -313,7 +326,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-minas-tirith-gate-approach",
@@ -334,7 +348,8 @@
           "work": "RK",
           "ref": "V.1 Minas Tirith"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-anorien-wall-gate",
@@ -1001,27 +1016,6 @@
       ]
     },
     {
-      "id": "rk5-fenmarch-oakwoods",
-      "name": "Oakwoods on the skirts of the hills by Halifirien",
-      "alt_names": [],
-      "kind": "wood",
-      "rank": 8,
-      "coords": [
-        -0.38,
-        -2.6
-      ],
-      "positioning": "inferred",
-      "position_note": "Text: through the Fenmarch great oakwoods climbed to the right of the riders on the skirts of the hills under Halifirien by the borders of Gondor; the mists lay on the marshes to the left (north). Facing east, right is south; placed south of the existing Fenmarch.",
-      "summary": "Through the Fenmarch great oakwoods climbed to the right of the riders on the skirts of the hills under Halifirien by the borders of Gondor; the mists lay on the marshes to the left (north).",
-      "quote": "great oakwoods climbed on the skirts of the hills under the shades of dark Halifirien",
-      "sources": [
-        {
-          "work": "RK",
-          "ref": "V.3 The Muster of Rohan"
-        }
-      ]
-    },
-    {
       "id": "rk5-snowbourn-entwash-meeting",
       "name": "Mouths of the Entwash marshes",
       "alt_names": [],
@@ -1062,7 +1056,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-citadel-messes",
@@ -1083,7 +1078,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-white-tower-high-chamber",
@@ -1105,7 +1101,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-white-tower-secret-room",
@@ -1126,7 +1123,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-white-tower-private-chamber",
@@ -1147,7 +1145,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-citadel-tree-pool",
@@ -1168,7 +1167,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-fen-hollen-porter-house",
@@ -1177,8 +1177,8 @@
       "kind": "house",
       "rank": 8,
       "coords": [
-        1.08338,
-        -3.42373
+        1.08299,
+        -3.42387
       ],
       "positioning": "inferred",
       "position_note": "Text: a porter sat in a little house beside the way; at the Lord's command he unlocked the door and handed over a lantern. Placed at the door in the rear wall of the sixth circle, which the text puts to the west.",
@@ -1190,7 +1190,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-causeway-forts-wreck",
@@ -1220,8 +1221,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.25085,
-        -3.05621
+        1.15562,
+        -2.94
       ],
       "positioning": "inferred",
       "position_note": "Text: Faramir lay at Cair Andros, the long isle in the River that Gondor held, and horses were kept on the hither bank, where he took horse with three others. The hither bank is the west one; placed half a mile west of the isle.",
@@ -1338,7 +1339,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-gate-battle-field",
@@ -1360,7 +1362,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-gate-archway",
@@ -1381,7 +1384,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-sortie-muster-under-gate",
@@ -1402,7 +1406,8 @@
           "work": "RK",
           "ref": "V.4 The Siege of Gondor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-eilenach-pine-camp",
@@ -1584,11 +1589,11 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.11302,
-        -3.37975
+        1.11138,
+        -3.37053
       ],
       "positioning": "inferred",
-      "position_note": "Text: Grimbold's men turned aside and passed round to a great gap in the wall further eastward. Placed east of the north-gate along the wall; the text gives no distance.",
+      "position_note": "Text: Grimbold's men turned aside and passed round to a great gap in the wall further eastward. Placed east of the north-gate along the wall; the text gives no distance. Snapped onto the modelled line of the Rammas Echor.",
       "summary": "Grimbold's men turned aside and passed round to a great gap in the wall further eastward.",
       "quote": "turned aside and passed round to a great gap in the wall further eastward",
       "sources": [
@@ -1682,7 +1687,8 @@
           "work": "RK",
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-fell-beast-burning",
@@ -1703,7 +1709,8 @@
           "work": "RK",
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-mounds-of-mundburg",
@@ -1746,7 +1753,8 @@
           "work": "RK",
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-pelennor-south-wall-fight",
@@ -1768,7 +1776,8 @@
           "work": "RK",
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-osgiliath-muster-for-sack",
@@ -1811,7 +1820,8 @@
           "work": "RK",
           "ref": "V.6 The Battle of the Pelennor Fields"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-anduin-bend-at-harlond",
@@ -1905,8 +1915,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08268,
-        -3.42362
+        1.08233,
+        -3.42378
       ],
       "positioning": "inferred",
       "position_note": "Text: walking down the steep winding road beyond the Closed Door, Gandalf and Pippin saw the tall columns and carven figures beside the way go slowly by like grey ghosts. Placed on the descent from Fen Hollen.",
@@ -1917,7 +1927,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-rath-dinen-descent-foot",
@@ -1926,8 +1937,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08208,
-        -3.42347
+        1.08198,
+        -3.42369
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf, bearing Faramir back, came to the end of Rath Dínen and from there saw the dome of the House of the Stewards crack and fall. Taken as the end where the winding road comes down.",
@@ -1938,7 +1949,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-stewards-house-porch",
@@ -1947,8 +1959,8 @@
       "kind": "landmark",
       "rank": 8,
       "coords": [
-        1.08391,
-        -3.4243
+        1.08023,
+        -3.42397
       ],
       "positioning": "inferred",
       "position_note": "Text: Beregond stood alone in the porch upon the topmost step, holding the door against Denethor's servants; two fell to his sword, staining the hallows with their blood. Placed at the house, on the side nearer the road.",
@@ -1960,7 +1972,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-stewards-house-pyre-chamber",
@@ -1969,8 +1982,8 @@
       "kind": "landmark",
       "rank": 7,
       "coords": [
-        1.08347,
-        -3.4243
+        1.08019,
+        -3.42411
       ],
       "positioning": "inferred",
       "position_note": "Text: within the house of the dead Faramir lay upon the table; wood was piled under it and high about it, drenched with oil. Placed inside the House of the Stewards.",
@@ -1982,7 +1995,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-stewards-house-ruin",
@@ -1991,8 +2005,8 @@
       "kind": "ruin",
       "rank": 7,
       "coords": [
-        1.08365,
-        -3.42448
+        1.0801,
+        -3.42411
       ],
       "positioning": "inferred",
       "position_note": "Text: the dome of the house cracked, smoke came out, and with a rush and rumble of stone it fell in a flurry of fire; the flames still danced among the ruins. Placed at the existing house.",
@@ -2003,7 +2017,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-healing-wall-lookout",
@@ -2024,7 +2039,8 @@
           "work": "RK",
           "ref": "V.7 The Pyre of Denethor"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-burned-circle-inside-gate",
@@ -2045,7 +2061,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-fourth-circle-lane",
@@ -2066,7 +2083,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-hall-of-the-tower-bed-of-state",
@@ -2088,7 +2106,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-healing-door-lantern",
@@ -2109,7 +2128,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-healing-sick-chambers",
@@ -2130,7 +2150,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-merrys-room-houses-of-healing",
@@ -2151,7 +2172,8 @@
           "work": "RK",
           "ref": "V.8 The Houses of Healing"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-aragorn-tent-before-gate",
@@ -2177,7 +2199,8 @@
           "ref": "V.9 The Last Debate"
         }
       ],
-      "details": " In V.9 the tents stand on the field not far from the place where King Théoden had fallen."
+      "details": " In V.9 the tents stand on the field not far from the place where King Théoden had fallen.",
+      "tier": 9
     },
     {
       "id": "rk5-healing-garden-wall-seat",
@@ -2199,7 +2222,8 @@
           "work": "RK",
           "ref": "V.9 The Last Debate"
         }
-      ]
+      ],
+      "tier": 10
     },
     {
       "id": "rk5-pelargir-havens",
@@ -2242,7 +2266,8 @@
           "work": "RK",
           "ref": "V.10 The Black Gate Opens"
         }
-      ]
+      ],
+      "tier": 9
     },
     {
       "id": "rk5-osgiliath-boat-bridges-ferries",
@@ -2564,113 +2589,6 @@
   "features": {
     "type": "FeatureCollection",
     "features": [
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "rk5-minas-tirith-paved-way",
-          "name": "Paved way up Minas Tirith",
-          "kind": "road",
-          "positioning": "inferred",
-          "note": "Text: the paved way climbed toward the Citadel, turning this way and that across the hill face, passing the Great Gate line each time through an arched tunnel in the rock pier. Drawn as a zigzag through the gates placed on the circle walls and the east axis; the exact street plan is not given.",
-          "sources": [
-            {
-              "work": "RK",
-              "ref": "V.1 Minas Tirith"
-            }
-          ]
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              1.08943,
-              -3.42369
-            ],
-            [
-              1.08752,
-              -3.4266
-            ],
-            [
-              1.08703,
-              -3.42127
-            ],
-            [
-              1.08653,
-              -3.42561
-            ],
-            [
-              1.08603,
-              -3.42227
-            ],
-            [
-              1.08554,
-              -3.42462
-            ],
-            [
-              1.08522,
-              -3.42369
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "rk5-minas-tirith-shoulder-ramparts",
-          "name": "Ramparts of the shoulder",
-          "kind": "wall",
-          "positioning": "inferred",
-          "note": "Text: the shoulder was hedged with great ramparts right up to the precipice overhanging its western end. Drawn as an arc west of the Citadel; extent not given.",
-          "sources": [
-            {
-              "work": "RK",
-              "ref": "V.1 Minas Tirith"
-            }
-          ],
-          "place_id": "rk5-minas-tirith-shoulder"
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              1.08327,
-              -3.42482
-            ],
-            [
-              1.08309,
-              -3.42457
-            ],
-            [
-              1.08296,
-              -3.42429
-            ],
-            [
-              1.08288,
-              -3.42399
-            ],
-            [
-              1.08286,
-              -3.42369
-            ],
-            [
-              1.08288,
-              -3.42339
-            ],
-            [
-              1.08296,
-              -3.42309
-            ],
-            [
-              1.08309,
-              -3.42281
-            ],
-            [
-              1.08327,
-              -3.42256
-            ]
-          ]
-        }
-      },
       {
         "type": "Feature",
         "properties": {
@@ -3017,51 +2935,6 @@
             [
               -0.102,
               -2.841
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "rk5-fen-hollen-descent",
-          "name": "Winding road down from Fen Hollen to the Silent Street",
-          "kind": "road",
-          "positioning": "inferred",
-          "note": "Text: beyond the door a winding road descended in many curves to the narrow land under Mindolluin's precipice, between ancient walls and many-pillared balusters, and came to Rath Dínen. Curves schematic; length not given.",
-          "sources": [
-            {
-              "work": "RK",
-              "ref": "V.4 The Siege of Gondor"
-            }
-          ]
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              1.0833,
-              -3.42369
-            ],
-            [
-              1.08309,
-              -3.42328
-            ],
-            [
-              1.08287,
-              -3.42393
-            ],
-            [
-              1.08263,
-              -3.42334
-            ],
-            [
-              1.08234,
-              -3.42389
-            ],
-            [
-              1.08208,
-              -3.42347
             ]
           ]
         }
