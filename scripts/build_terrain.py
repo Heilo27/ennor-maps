@@ -22,7 +22,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
-from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE, PLAIN
+import geo
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
 
@@ -721,6 +722,73 @@ def raise_summits(fin, places):
     return count
 
 
+def apply_plain(fin, rivers, places):
+    spec = PLAIN
+    mile_deg = geo.MAP_M_PER_MILE / geo.M_PER_DEG
+    lon0, lat0 = spec["city"]
+    cx0, cy0 = px_of(lon0, lat0)
+    cx0 -= X0
+    cy0 -= Y0
+    ex, ey = px_of(lon0 + mile_deg, lat0 + mile_deg)
+    ppm_x = ex - X0 - cx0
+    ppm_y = cy0 - (ey - Y0)
+    bx0, bx1, by0, by1 = spec["river_box_mi"]
+    xa, xb = int(cx0 + bx0 * ppm_x), int(cx0 + bx1 * ppm_x)
+    ya, yb = int(cy0 - by1 * ppm_y), int(cy0 - by0 * ppm_y)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    xm = (xx + 0.5 - cx0) / ppm_x
+    ym = (cy0 - (yy + 0.5)) / ppm_y
+
+    def to_win(lonlat):
+        a = px_array(lonlat)
+        return np.stack([(a[:, 0] - xa), (a[:, 1] - ya)], axis=1).round().astype(np.int32).reshape(-1, 1, 2)
+
+    with open(os.path.join(DATA, "gazetteer", spec["ring_file"])) as f:
+        ring = next(g["geometry"]["coordinates"] for g in json.load(f)["features"]["features"] if g["properties"].get("id") == spec["ring_id"])
+    close = [[lon0 + x * mile_deg, lat0 + y * mile_deg] for x, y in spec["close_mi"]]
+    shape_win = (yb - ya, xb - xa)
+    poly = np.zeros(shape_win, np.uint8)
+    cv2.fillPoly(poly, [to_win(list(ring) + close)], 255)
+    grow = int(round(spec["grow_mi"] * ppm_x))
+    poly = cv2.dilate(poly, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * grow + 1, 2 * grow + 1)))
+    sigma = spec["feather_mi"] * ppm_x
+    ring_m = cv2.GaussianBlur(poly.astype(np.float32) / 255.0, (0, 0), sigma)
+    t0, t1 = spec["west_taper_mi"]
+    taper = np.clip((xm - t0) / (t1 - t0), 0.0, 1.0)
+    taper = taper * taper * (3.0 - 2.0 * taper)
+    line = np.zeros(shape_win, np.uint8)
+    for fe in rivers:
+        if fe["properties"].get("name") != spec["river"]:
+            continue
+        g = fe["geometry"]
+        for part in ([g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]):
+            cv2.polylines(line, [to_win(part)], False, 255, 1)
+    dr = cv2.distanceTransform(255 - line, cv2.DIST_L2, 3) / ppm_x
+    valley = np.clip(1.0 - (dr - spec["river_reach_mi"] * 0.5) / (spec["river_reach_mi"] * 0.5), 0.0, 1.0)
+    valley = cv2.GaussianBlur(valley, (0, 0), sigma * 0.5)
+    plain = np.minimum(spec["river_bed_m"] + spec["fall_m_per_mi"] * dr, spec["cap_m"])
+    ramp = spec["spur_m"] * np.clip((spec["gate_x_mi"] - xm) / spec["spur_mi"], 0.0, 1.0)
+    ramp += spec["mountain_m_per_mi"] * np.maximum(spec["gate_x_mi"] - spec["spur_mi"] - xm, 0.0)
+    sub = fin[ya:yb, xa:xb]
+    land = sub > 0
+    before = float(sub[land].mean())
+    for mask, target in ((ring_m * taper, plain + ramp), (valley, plain)):
+        sub[:] = np.where(land, sub * (1.0 - mask) + np.minimum(sub, target) * mask, sub).astype(np.float32)
+    flat = np.maximum(ring_m * taper, valley)
+    hr = spec["hillock_r_mi"] * ppm_x
+    for kind, rank, name, (lon, lat) in places:
+        if kind != "hill":
+            continue
+        hx, hy = px_of(lon, lat)
+        hx -= xa + X0
+        hy -= ya + Y0
+        if not (0 <= int(hy) < shape_win[0] and 0 <= int(hx) < shape_win[1]) or flat[int(hy), int(hx)] < 0.5:
+            continue
+        t = np.clip(1.0 - np.hypot(np.arange(shape_win[1])[None, :] + 0.5 - hx, np.arange(shape_win[0])[:, None] + 0.5 - hy) / hr, 0.0, 1.0)
+        sub += np.where(land, spec["hillock_m"] * t * t * (3.0 - 2.0 * t), 0.0).astype(np.float32)
+    return before, float(sub[land].mean())
+
+
 def cut_gorges(fin, rivers):
     probe = cv2.erode(fin, np.ones((5, 5), np.uint8))
     wall = GORGE["wall_m_per_px"]
@@ -830,6 +898,7 @@ def stage_elevation():
     log("summits", raise_summits(fin, places))
     knee = 4600.0
     fin[:] = np.where(fin > knee, knee + 1200.0 * np.tanh((fin - knee) / 1200.0), fin)
+    log("plain", apply_plain(fin, read_geojson("rivers"), places))
     cut_gorges(fin, read_geojson("rivers"))
     carve_rivers(fin, w, lc)
     log("pinned summits", pin_summits(fin))

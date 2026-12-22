@@ -2291,10 +2291,10 @@
    "rank": 7,
    "coords": [
     -2.93797,
-    0.42801
+    0.4414
    ],
    "positioning": "text-derived",
-   "position_note": "Beneath them on the southern side the Old Road ran like a ribbon from the west and faded behind a ridge of dark land to the east; existing Great East Road is 4.2 miles south of Weathertop.",
+   "position_note": "Beneath them on the southern side the Old Road ran like a ribbon from the west and faded behind a ridge of dark land to the east; placed on the Great East Road where it passes beneath the hill.",
    "summary": "The Old Road seen as a ribbon winding up and down below the south side of the hill.",
    "sources": [
     {
@@ -2311,10 +2311,10 @@
    "rank": 7,
    "coords": [
     -2.95155,
-    0.43699
+    0.45021
    ],
    "positioning": "inferred",
-   "position_note": "Strider led them slowly round the south-western slopes of the hill to the edge of the Road; journey leg 12 crosses the Road at about latitude 0.401.",
+   "position_note": "Strider led them slowly round the south-western slopes of the hill to the edge of the Road; placed on the south-western slope just above the Road.",
    "summary": "The south-western slopes of Weathertop by which the party went down to the edge of the Road on the morning after the attack.",
    "sources": [
     {
@@ -2331,7 +2331,7 @@
    "rank": 7,
    "coords": [
     -2.95444,
-    0.42277
+    0.43561
    ],
    "positioning": "text-derived",
    "position_note": "They went to the edge of the Road and crossed it to reach more wooded country; taken from journey leg 12.",
@@ -2351,7 +2351,7 @@
    "rank": 7,
    "coords": [
     -2.90013,
-    0.41258
+    0.41729
    ],
    "positioning": "inferred",
    "position_note": "The land sloped away southwards, wild and pathless, bushes and stunted trees in dense patches with wide barren spaces; placed on leg 12 south-east of the crossing.",
@@ -2371,7 +2371,7 @@
    "rank": 8,
    "coords": [
     -2.97002,
-    0.4144
+    0.42375
    ],
    "positioning": "inferred",
    "position_note": "Strider found athelas in the dark by scent in the thickets away south of the Road during the night at Weathertop; placed just south of the Road near Weathertop.",
@@ -5692,19 +5692,19 @@
      "coordinates": [
       [
        -2.95444,
-       0.42277
+       0.43561
       ],
       [
        -2.92956,
-       0.409
+       0.42118
       ],
       [
        -2.88541,
-       0.41437
+       0.41641
       ],
       [
        -2.84126,
-       0.41973
+       0.41977
       ],
       [
        -2.79713,

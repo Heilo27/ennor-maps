@@ -4599,12 +4599,12 @@
        0.28826
       ],
       [
-       -3.59179,
-       0.29398
+       -3.59178,
+       0.29395
       ],
       [
-       -3.59512,
-       0.30081
+       -3.59214,
+       0.29408
       ]
      ],
      "summary": "Bombadil frees them at dawn and gives each a dagger from the barrow hoard. They ride out of the Downs with him and reach the East Road at sunset, where Tom leaves them. They come to Bree after dark and lodge at the Prancing Pony, where they meet Strider.",
@@ -4631,15 +4631,11 @@
      "camp": true,
      "path": [
       [
-       -3.59512,
-       0.30081
+       -3.59214,
+       0.29408
       ],
       [
-       -3.59182,
-       0.29404
-      ],
-      [
-       -3.59072,
+       -3.59074,
        0.29361
       ],
       [
@@ -19010,7 +19006,7 @@
     },
     {
      "date": "TA 3021 Sep 21-22",
-     "to": "Woody End",
+     "to": "The ruined oak",
      "camp": true,
      "path": [
       [
@@ -19054,12 +19050,16 @@
        0.31674
       ],
       [
-       -4.19517,
-       0.30732
+       -4.1877,
+       0.2995
       ],
       [
-       -4.25298,
-       0.2521
+       -4.18588,
+       0.29877
+      ],
+      [
+       -4.18514,
+       0.30063
       ]
      ],
      "summary": "Frodo and Sam set out from Hobbiton on Sep 21, take the Stock Road towards the Woody End, camp in the Green Hills, and on Sep 22 ride down into the Woody End, where they meet the Keepers of the Rings. Position within the Woody End interpolated.",
@@ -19082,12 +19082,16 @@
      "camp": false,
      "path": [
       [
-       -4.25298,
-       0.2521
+       -4.18514,
+       0.30063
       ],
       [
-       -4.19517,
-       0.30732
+       -4.18588,
+       0.29877
+      ],
+      [
+       -4.1877,
+       0.2995
       ],
       [
        -4.20472,

@@ -38,6 +38,7 @@ ACCEPTED = {
     "rk6-coronation-wide-space": "tier of Minas Tirith, finer than the 153 m grid",
     "rk5-pelennor-muster-east-of-city": "tier of Minas Tirith, finer than the 153 m grid",
     "gondor-pelennor-townlands": "gazetteer point sits on the Mindolluin spur under Minas Tirith, not on the Pelennor floor; gazetteer owns the position",
+    "rk5-eomer-green-hillock": "a 70 m hillock on the Pelennor plain by the Harlond; the 3-6 km ring takes in the Mindolluin foot, which stands higher, so the local-relief test cannot pass on a plain",
     "rk6-mindolluin-high-field": "high pasture on Mindolluin's flank, steep by design",
     "rk5-dimholt-glen": "gazetteer point lies within 1 km of the Dwimorberg summit; the glen is a mountain-side feature",
     "gondor-harlond": "quay cut into the foot of the Mindolluin south slope, finer than the 153 m grid",

@@ -119,3 +119,25 @@ EASE = [
     dict(pt=(-1.400, -1.139), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=4000.0),
     dict(pt=(-1.056, -0.475), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=4000.0),
 ]
+
+PLAIN = dict(
+    city=(1.16369, -3.38114),
+    ring_file="minas-tirith.json",
+    ring_id="gondor-rammas-echor-ring",
+    close_mi=[(-3.6, 0.5)],
+    river="Anduin (Great River)",
+    river_box_mi=(-4.0, 14.0, -7.0, 10.0),
+    river_reach_mi=1.6,
+    river_bed_m=55.0,
+    fall_m_per_mi=38.0,
+    cap_m=220.0,
+    gate_x_mi=0.55,
+    spur_m=250.0,
+    spur_mi=1.4,
+    mountain_m_per_mi=700.0,
+    grow_mi=1.0,
+    feather_mi=1.2,
+    west_taper_mi=(-2.8, -1.0),
+    hillock_m=70.0,
+    hillock_r_mi=0.9,
+)
