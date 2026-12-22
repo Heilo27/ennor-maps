@@ -9,6 +9,7 @@ from geo import TOLKIEN_SCALE, M_PER_DEG, ORIGIN, miles
 
 HOMONYMS = {"Harlond"}
 DATA = Path(__file__).resolve().parent.parent / "web" / "data"
+AREA_CAPABLE = {"region", "valley", "wood", "marsh", "field", "hill", "lake", "island", "mountains", "hills", "sea"}
 BASE_KIND_MAP = {"mountains": "mountains", "hills": "hills", "sea": "sea", "lake": "lake", "region": "region",
                  "forest": "wood", "marsh": "marsh", "island": "island"}
 
@@ -60,7 +61,7 @@ def main():
         match = near[0] if near else None
         if match is not None:
             match["rank"] = min(match.get("rank", pr["rank"]), pr["rank"])
-            if pr["kind"] in BASE_KIND_MAP:
+            if pr["kind"] in BASE_KIND_MAP and match["kind"] in AREA_CAPABLE:
                 match["_area"] = True
             continue
         pid = "base-" + norm(pr["name"]).replace(" ", "-")

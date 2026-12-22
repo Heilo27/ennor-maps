@@ -1409,7 +1409,7 @@
         -2.88428
       ],
       "positioning": "canon-map",
-      "summary": "Hidden refuge of Faramir's Rangers behind a thin veil of falling water, entered by a blindfolded path; its Window of the Sunset looks west.",
+      "summary": "Hidden refuge of Faramir's Rangers, the Window of the Sunset: a cave behind a thin veil of falling water facing west, entered by a blindfolded path; the setting sun breaks in the curtain's colours, and below lies a deep bowl of rock.",
       "sources": [
         {
           "work": "TT",
@@ -1442,26 +1442,11 @@
           "date": "TA 3019 Mar 8",
           "text": "Frodo leaves Henneth Annûn."
         }
-      ]
-    },
-    {
-      "id": "gondor-window-of-the-sunset",
-      "name": "Window of the Sunset",
-      "kind": "landmark",
-      "rank": 4,
-      "coords": [
-        1.25967,
-        -2.88428
       ],
-      "positioning": "inferred",
-      "summary": "The curtain of falling water at the mouth of Henneth Annûn, facing west; the setting sun breaks in its colours, and below it lies a deep bowl of rock.",
-      "sources": [
-        {
-          "work": "TT",
-          "ref": "IV.5 The Window on the West"
-        }
+      "alt_names": [
+        "Window of the Sunset"
       ],
-      "position_note": "At the mouth of Henneth Annûn, which faces west; the lowlands and the Anduin lie that way."
+      "quote": "This is the Window of the Sunset, Henneth Annûn, fairest of all the falls of Ithilien, land of many fountains."
     },
     {
       "id": "gondor-henneth-annun-pool",
