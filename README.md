@@ -23,6 +23,25 @@ open dist/Middle-earth.app
 
 The build copies the current `web/` folder, including `data/` and `tiles/`, into the app, so run `scripts/build_all.sh` first. `dist/` is gitignored because it bundles the derived base data (see the licensing note below). The app is ad-hoc signed; on another Mac, right-click and choose Open the first time.
 
+## Windows app
+
+A stand-alone Windows app wraps the same `web/` folder in an Edge WebView2 window. It maps `web/` to `https://middleearth.local/` inside the app, so it needs no server and no network. It is a small C# WinForms program in `app-windows/`.
+
+To run it:
+
+1. Unzip `Middle-earth-Windows-x64.zip` (most PCs) or `Middle-earth-Windows-arm64.zip` (Windows on Arm).
+2. Run `Middle-earth.exe` from the unzipped `Middle-earth` folder. Keep `WebView2Loader.dll` and the `web` folder next to it.
+3. The exe is unsigned, so SmartScreen shows "Windows protected your PC". Choose More info, then Run anyway.
+
+The app needs the Microsoft Edge WebView2 Runtime. Current Windows 10 and Windows 11 include it; if it is missing the app offers the download page. The app keeps its browser data in `%LocalAppData%\Middle-earth\WebView2`. Setting `MEMAP_DEBUG=1` turns on developer tools and the context menu, and `MEMAP_WEB` points the app at another web folder.
+
+```sh
+app-windows/build.sh   # builds dist/Middle-earth-Windows-x64.zip and dist/Middle-earth-Windows-arm64.zip
+./build-apps.sh         # the Mac app and both Windows zips from the same web/ folder
+```
+
+The Windows build runs on a Mac. It needs the .NET 10 SDK (install it into `~/.dotnet` with `dotnet-install.sh --channel 10.0 --install-dir ~/.dotnet`) and Xcode command line tools, which draw the icon with the same generator as the Mac app. `RIDS="win-x64"` builds one architecture only. The zips are self-contained, so no .NET install is needed on the PC, and they copy `web/` at build time, so run `scripts/build_all.sh` first, as for the Mac app. `build-apps.sh` is the app packager; `scripts/build_all.sh` is the data pipeline.
+
 ## Features
 
 Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map, Terrain and Earth modes, and a scale bar in miles and leagues.
