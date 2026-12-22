@@ -1,0 +1,6097 @@
+{
+ "region": "fr1",
+ "places": [
+  {
+   "id": "fr1-longbottom-pipeweed-gardens",
+   "name": "Hornblower pipe-weed gardens",
+   "kind": "farm",
+   "rank": 7,
+   "coords": [
+    -4.36,
+    0.014
+   ],
+   "positioning": "inferred",
+   "position_note": "Prologue names Longbottom in the Southfarthing as where Tobold Hornblower first grew pipe-weed; the gardens are placed on the edge of the Longbottom base-map point.",
+   "summary": "The gardens at Longbottom where Tobold Hornblower first grew the true pipe-weed.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    }
+   ],
+   "quote": "first grew the true pipe-weed in his gardens"
+  },
+  {
+   "id": "fr1-bree-hill-south-slopes",
+   "name": "South slopes of Bree-hill",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -3.60399,
+    0.40601
+   ],
+   "positioning": "inferred",
+   "position_note": "Prologue says pipe-weed grows well on the south slopes of Bree-hill; placed just south of the Bree-hill point, on the slope above the village.",
+   "summary": "The sunny south slopes of Bree-hill, where pipe-weed was grown.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    }
+   ],
+   "quote": "it grows well on the south slopes of the hill"
+  },
+  {
+   "id": "fr1-lesser-elf-towers",
+   "name": "Lesser Elf-towers of the Tower Hills",
+   "kind": "tower",
+   "rank": 6,
+   "coords": [
+    -5.1743,
+    0.4729
+   ],
+   "positioning": "inferred",
+   "position_note": "Prologue: three towers, the tallest (Elostirion) furthest away and alone; the other two are placed about three miles east of Elostirion, nearer the Shire.",
+   "summary": "The two lesser Elf-towers of the Tower Hills, nearer the Shire than the tallest tower standing alone on its green mound.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    }
+   ],
+   "quote": "The tallest was furthest away, standing alone upon a green mound."
+  },
+  {
+   "id": "fr1-undertowers",
+   "name": "Undertowers",
+   "kind": "house",
+   "rank": 6,
+   "coords": [
+    -5.15,
+    0.455
+   ],
+   "positioning": "inferred",
+   "position_note": "Prologue names Undertowers as home of the Fairbairns, Wardens of the Westmarch; placed at the foot of the Tower Hills near the western marches.",
+   "summary": "Home of the Fairbairns, Wardens of the Westmarch, below the Tower Hills.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    }
+   ],
+   "alt_names": [
+    "Under-towers"
+   ],
+   "quote": "Undertowers, the home of the Fairbairns, Wardens of the Westmarch"
+  },
+  {
+   "id": "fr1-bag-end-west-window",
+   "name": "Bag End small room, west window",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -4.33169,
+    0.41886
+   ],
+   "positioning": "inferred",
+   "position_note": "Text says the small room window looks west onto the garden, so it is on the west face of the hill-house; placed a little west of the Bag End point.",
+   "summary": "The open window of a small room at Bag End looking west onto the garden, where Bilbo and Gandalf sat.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "looking out west on to the garden"
+  },
+  {
+   "id": "fr1-bag-end-study-window",
+   "name": "Bag End study window",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -4.33169,
+    0.41974
+   ],
+   "positioning": "inferred",
+   "position_note": "Gandalf and Frodo talk by the open window of the study, with Sam working on the grass outside; the study is taken to be on the garden side, near the west window.",
+   "summary": "The study window at Bag End, with a lawn border outside where Sam was trimming the grass.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    }
+   ],
+   "quote": "the open window of the study"
+  },
+  {
+   "id": "fr1-bag-end-gate",
+   "name": "Bag End gate",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -4.33046,
+    0.41848
+   ],
+   "positioning": "inferred",
+   "position_note": "The notice was fixed to the gate at Bag End; placed on the Hill lane at its start by the front door.",
+   "summary": "The gate at Bag End, where the notice NO ADMITTANCE EXCEPT ON PARTY BUSINESS was fixed.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "A notice appeared on the gate at Bag End"
+  },
+  {
+   "id": "fr1-party-field-white-gate",
+   "name": "White gate of the party field",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -4.33095,
+    0.41603
+   ],
+   "positioning": "inferred",
+   "position_note": "A special entrance with wide steps and a large white gate was cut into the bank leading to the road; the road is the Hill lane on the field west side, so the gate is placed there.",
+   "summary": "The wide steps and large white gate cut into the bank between the road and the party field, where Bilbo met his guests.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "wide steps and a large white gate were built there"
+  },
+  {
+   "id": "fr1-party-open-air-kitchen",
+   "name": "Open-air kitchen of the party",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.32757,
+    0.41982
+   ],
+   "positioning": "inferred",
+   "position_note": "Text puts the kitchen in the north corner of the field; placed on the north edge of the party-field area, away from Bagshot Row on the west.",
+   "summary": "The enormous open-air kitchen put up in the north corner of the party field.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "an enormous open-air kitchen was erected in the north corner of the field"
+  },
+  {
+   "id": "fr1-party-pavilion",
+   "name": "Great pavilion of the party",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.3302,
+    0.41571
+   ],
+   "positioning": "inferred",
+   "position_note": "The pavilion was built so that the tree in the field stood inside it; centred on the existing party tree.",
+   "summary": "The great pavilion that enclosed the tree in the field, with the chief table at its head.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "so big that the tree that grew in the field was right inside it"
+  },
+  {
+   "id": "fr1-bag-end-cellars",
+   "name": "Bag End cellars",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -4.33064,
+    0.41798
+   ],
+   "positioning": "inferred",
+   "position_note": "Cellars are within the hole; no direction given, so placed under the hill just south of the Bag End point.",
+   "summary": "Cellars cut in the hill at Bag End; three young hobbits were found knocking holes in the walls of one.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    }
+   ],
+   "quote": "knocking holes in the walls of one of the cellars"
+  },
+  {
+   "id": "fr1-hobbiton-plank-bridge",
+   "name": "Narrow plank-bridge over the Water",
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    -4.345,
+    0.4105
+   ],
+   "positioning": "inferred",
+   "position_note": "Hobbits crossed the Water west of Hobbiton by a narrow plank-bridge after following the lane west and turning left across fields; placed on the Water west of the Hobbiton point per the route leg.",
+   "summary": "The narrow plank-bridge west of Hobbiton where the hobbits crossed the Water, a winding black ribbon between leaning alders.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "crossed the Water, west of Hobbiton, by a narrow plank-bridge"
+  },
+  {
+   "id": "fr1-tookland-road-crossing",
+   "name": "Hobbits crossing of the great road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.346,
+    0.3761
+   ],
+   "positioning": "inferred",
+   "position_note": "They crossed the great road from the Brandywine Bridge a mile or two south of the plank-bridge, in the Tookland; placed on the base Great East Road.",
+   "summary": "Where the hobbits hastily crossed the great road from Brandywine Bridge, a mile or two south of the Water.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "hastily crossed the great road from the Brandywine Bridge"
+  },
+  {
+   "id": "fr1-woody-end-road-start",
+   "name": "Road to Woodhall leaves the main road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.27,
+    0.36
+   ],
+   "positioning": "inferred",
+   "position_note": "The narrow road to Woodhall and the Ferry climbs away from the main road in the Water-valley after about three hours of walking; the junction is placed on the Great East Road south-east of Bywater.",
+   "summary": "Where the narrow road to Woodhall, Stock and the Bucklebury Ferry climbs away from the main road in the Water-valley.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "It climbed away from the main road in the Water-valley"
+  },
+  {
+   "id": "fr1-fir-wood-camp",
+   "name": "Fir-wood on the hilltop",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -4.228,
+    0.3712
+   ],
+   "positioning": "inferred",
+   "position_note": "Pippin tired near midnight; the dry fir-wood is just over the top of a steep slope on the Green Hill road; the existing route leg gives the camp site.",
+   "summary": "The patch of dry fir-wood on the hilltop where the hobbits made their fire at the foot of a large fir.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "Soon they had a merry crackle of flame at the foot of a large fir-tree"
+  },
+  {
+   "id": "fr1-grey-stone-fall",
+   "name": "Little fall over grey stone",
+   "kind": "falls",
+   "rank": 8,
+   "coords": [
+    -4.225,
+    0.356
+   ],
+   "positioning": "inferred",
+   "position_note": "The stream at the foot of the hill is reached next morning below the camp; the hollow and stream lie on the road south-east of the fir-wood.",
+   "summary": "A small fall where a stream dropped a few feet over an outcrop of grey stone, where the hobbits filled their bottles.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "a little fall where the water fell a few feet over an outcrop of grey stone"
+  },
+  {
+   "id": "fr1-stream-under-road",
+   "name": "Stream diving under the road",
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -4.224,
+    0.355
+   ],
+   "positioning": "inferred",
+   "position_note": "The same stream dives under the road at the foot of the hollow; shares the fall site.",
+   "summary": "The point where the stream dived under the road at the foot of the steep hollow.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "across the stream where it dived under the road"
+  },
+  {
+   "id": "fr1-zigzag-bank",
+   "name": "Steep bank with zig-zagging road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.225,
+    0.349
+   ],
+   "positioning": "inferred",
+   "position_note": "After some miles the road climbs a steep bank in a zig-zag and gives a view east over Woody End; placed on the route between the fall and the hiding hollow.",
+   "summary": "The steep bank where the road climbed zig-zagging, with a view east over the Woody End toward the Brandywine, where the hobbits rested.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "it climbed to the top of a steep bank in a weary zig-zagging sort of way"
+  },
+  {
+   "id": "fr1-rider-hiding-hollow",
+   "name": "Little hollow where the hobbits hid",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.217,
+    0.337
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo, Sam and Pippin hid in a hollow near the road on the level grass-land afternoon stretch, before the road bends into the Yale; placed on the route leg.",
+   "summary": "A little hollow near the road where the hobbits ran to hide from the Black Rider.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "ran quickly to the left and down into a little hollow not far from the road"
+  },
+  {
+   "id": "fr1-yale-road-fork",
+   "name": "Fork of the Stock and Woodhall roads",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.2,
+    0.307
+   ],
+   "positioning": "inferred",
+   "position_note": "The road bends left into the lowlands of the Yale toward Stock, while a lane branches right through oaks to Woodhall; placed just before the Gildor meeting.",
+   "summary": "The road-meeting where the Stock road bends left into the Yale and a lane branches right through ancient oaks to Woodhall.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "a lane branched right, winding through a wood of ancient oak-trees on its way to Woodhall"
+  },
+  {
+   "id": "fr1-hollow-tree",
+   "name": "Hollow tree by the road-meeting",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -4.2018,
+    0.3082
+   ],
+   "positioning": "inferred",
+   "position_note": "The great hulk of a tree stands not far from the road-meeting; placed just north-west of the fork.",
+   "summary": "The huge hollow tree with a great crack on the side away from the road, which the hobbits entered.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "it was hollow, and could be entered by a great crack on the side away from the road"
+  },
+  {
+   "id": "fr1-elf-glade-woodhall",
+   "name": "Elvish glade above Woodhall",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    -4.169,
+    0.2935
+   ],
+   "positioning": "inferred",
+   "position_note": "Elves led them up a green ride on a shoulder of the hills standing out into the river-valley, with Woodhall lights nearby; placed on the slope west of Woodhall.",
+   "summary": "The wide space like a hall roofed by tree boughs where Gildor’s company feasted, on a shoulder of the hills above Woodhall.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "formed a wide space like a hall, roofed by the boughs of trees"
+  },
+  {
+   "id": "fr1-elf-glade-fire",
+   "name": "Wood-fire and torches in the glade",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.1692,
+    0.2937
+   ],
+   "positioning": "inferred",
+   "position_note": "The wood-fire burns in the middle of the glade, torches on the tree-pillars about it; same site as the glade.",
+   "summary": "The wood-fire in the middle of the glade with torches on the tree-pillars and seats of sawn old trunks.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ],
+   "quote": "In the middle there was a wood-fire blazing"
+  },
+  {
+   "id": "fr1-frodo-bower",
+   "name": "Tree bower where Frodo slept",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -4.17,
+    0.295
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo woke in a bower made by a living tree with drooping branches; placed at the edge of the glade.",
+   "summary": "The living tree whose laced branches drooped to the ground, forming a bower over Frodo’s bed of fern and grass.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "a bower made by a living tree with branches laced and drooping to the ground"
+  },
+  {
+   "id": "fr1-woodhall-steep-green-bank",
+   "name": "Steep green bank above the stream",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.165,
+    0.2935
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits scrambled down a steep green bank into thick trees east of the glade, ground falling east to the river-valley.",
+   "summary": "The steep green bank the hobbits scrambled down before the thick trees and the stream.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "scrambled down a steep green bank and plunged into the thick trees below"
+  },
+  {
+   "id": "fr1-dug-stream-bed",
+   "name": "Deeply dug stream below the green bank",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.162,
+    0.295
+   ],
+   "positioning": "inferred",
+   "position_note": "Stream runs down from the hills behind in a deep bed with brambled slippery sides, then widens toward the Marish; placed at the foot of the bank.",
+   "summary": "The stream in a deeply dug bed with steep slippery sides overhung with brambles, which the hobbits followed down.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "a stream running down from the hills behind in a deeply dug bed with steep slippery sides overhung with brambles"
+  },
+  {
+   "id": "fr1-rush-grown-flat",
+   "name": "Rush-grown treeless flat",
+   "kind": "marsh",
+   "rank": 8,
+   "coords": [
+    -4.125,
+    0.291
+   ],
+   "positioning": "inferred",
+   "position_note": "After waded crossing there is a wide open rush-grown, treeless space on the further side; placed east of Woodhall along the straight line to the Ferry.",
+   "summary": "The wide open rush-grown, treeless space beyond the waded stream.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "a wide open space, rush-grown and treeless"
+  },
+  {
+   "id": "fr1-oak-belt",
+   "name": "Belt of oaks, elm and ash",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -4.11,
+    0.289
+   ],
+   "positioning": "inferred",
+   "position_note": "Beyond the flat is a belt of trees no more than a mile wide at its widest, mostly oaks; placed on the line to Maggot.",
+   "summary": "A belt of tall oaks with here and there an elm or ash, on the hobbits path to the Marish.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "a belt of trees: tall oaks, for the most part, with here and there an elm tree or an ash"
+  },
+  {
+   "id": "fr1-elm-shelter",
+   "name": "Elm tree where they sheltered",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -4.103,
+    0.285
+   ],
+   "positioning": "inferred",
+   "position_note": "They halted under an elm in rain a couple of miles after entering the oaks; placed on the route toward Maggot.",
+   "summary": "The elm tree whose thick leaves and dry ground sheltered the hobbits from the rain.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "They halted under an elm tree"
+  },
+  {
+   "id": "fr1-maggot-turnip-field",
+   "name": "Huge turnip-field",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -4.075,
+    0.272
+   ],
+   "positioning": "inferred",
+   "position_note": "They passed along the edge of a huge turnip-field before the stout gate and lane to Maggot farm; placed on the line west of the farm.",
+   "summary": "The huge turnip-field the hobbits skirted, with hedges, gates and drainage dikes around the well-tended fields.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "They passed along the edge of a huge turnip-field, and came to a stout gate"
+  },
+  {
+   "id": "fr1-maggot-field-gate",
+   "name": "Stout gate to the rutted lane",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -4.069,
+    0.27
+   ],
+   "positioning": "inferred",
+   "position_note": "Beyond the turnip-field is a stout gate with a rutted lane between low hedges toward Maggot farm; placed on the way to the farm.",
+   "summary": "The stout gate beyond the turnip-field where the hobbits entered the rutted lane toward the distant clump of trees.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "a stout gate"
+  },
+  {
+   "id": "fr1-maggot-farm-gate",
+   "name": "Wide wooden gate of Maggot farm",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -4.056,
+    0.263
+   ],
+   "positioning": "inferred",
+   "position_note": "The wide wooden gate opens out of the high wall into the lane; placed on the lane side of the farm.",
+   "summary": "The wide wooden gate in the high brick-built wall of Maggot farm, opening into the lane.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "There was a wide wooden gate opening out of the wall into the lane"
+  },
+  {
+   "id": "fr1-maggot-kitchen",
+   "name": "Maggot farm kitchen",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -4.0535,
+    0.2626
+   ],
+   "positioning": "inferred",
+   "position_note": "Mr Maggot took them into the farmer kitchen with a wide fire-place; at the farm house.",
+   "summary": "The farmer kitchen with its wide fire-place, where Maggot gave the hobbits supper.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "They went into the farmer’s kitchen, and sat by the wide fire-place"
+  },
+  {
+   "id": "fr1-maggot-dike-crossing",
+   "name": "Deep dike and short slope to the causeway",
+   "kind": "ford",
+   "rank": 8,
+   "coords": [
+    -4.042,
+    0.27
+   ],
+   "positioning": "inferred",
+   "position_note": "After a mile or two the lane ends, crossing a deep dike, and climbs a short slope to the high-banked causeway; placed about 1.2 miles east of the farm.",
+   "summary": "Where Maggot lane ended, crossing a deep dike and climbing a short slope up to the causeway.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ],
+   "quote": "the lane came to an end, crossing a deep dike, and climbing a short slope up on to the high-banked causeway"
+  },
+  {
+   "id": "fr1-ferry-landing-stage",
+   "name": "Bucklebury Ferry landing-stage",
+   "kind": "harbour",
+   "rank": 8,
+   "coords": [
+    -4.0093,
+    0.2905
+   ],
+   "positioning": "inferred",
+   "position_note": "A broad wooden landing-stage, a hundred yards down the Ferry lane from the causeway on the west bank, with a flat ferry-boat moored and two lamps on high posts.",
+   "summary": "The broad wooden landing-stage on the west bank, with white bollards and two lamps on high posts.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "a broad wooden landing-stage"
+  },
+  {
+   "id": "fr1-ferry-far-landing",
+   "name": "Far landing at Bucklebury",
+   "kind": "harbour",
+   "rank": 8,
+   "coords": [
+    -4.0083,
+    0.2908
+   ],
+   "positioning": "inferred",
+   "position_note": "The far bank is steep; a winding path climbs from the further landing with lamps; placed across the river.",
+   "summary": "The further landing on the Buckland bank, where a winding path climbs the steep bank.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "a winding path climbed from the further landing"
+  },
+  {
+   "id": "fr1-buck-hill-path",
+   "name": "Winding path up the far bank",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -4.006,
+    0.291
+   ],
+   "positioning": "inferred",
+   "position_note": "The winding path climbs the steep far bank toward Buck Hill; placed on the east bank.",
+   "summary": "The winding path up the steep Buckland bank from the further landing to Buck Hill.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "the bank was steep, and up it a winding path climbed"
+  },
+  {
+   "id": "fr1-bucklebury-main-road-lane-turn",
+   "name": "Lane opening on the right off the Buckland road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.993,
+    0.2975
+   ],
+   "positioning": "inferred",
+   "position_note": "Half a mile north along the main road of Buckland, a lane opens on the right toward Crickhollow; placed half a mile north of Bucklebury.",
+   "summary": "The lane opening on the right half a mile north along the Buckland main road, leading to Crickhollow.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "Half a mile northward along this they came to a lane opening on their right"
+  },
+  {
+   "id": "fr1-crickhollow-gate",
+   "name": "Narrow gate of Crickhollow",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -3.9856,
+    0.3086
+   ],
+   "positioning": "inferred",
+   "position_note": "They came to a narrow gate in a thick hedge; a green path leads up from the gate; placed on the lane side of the house.",
+   "summary": "The narrow gate in the thick hedge at Crickhollow, with a green path up to the house.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "a narrow gate in a thick hedge"
+  },
+  {
+   "id": "fr1-crickhollow-bathroom",
+   "name": "Crickhollow bathroom",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.9855,
+    0.31
+   ],
+   "positioning": "inferred",
+   "position_note": "The bathroom with three tubs lies at the far end of the wide hall; interior at the house site.",
+   "summary": "The bathroom at the far end of the hall, with three tubs and a copper.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "Snatches of competing songs came from the bathroom"
+  },
+  {
+   "id": "fr1-crickhollow-stable",
+   "name": "Crickhollow ponies stable",
+   "kind": "farm",
+   "rank": 8,
+   "coords": [
+    -3.982,
+    0.306
+   ],
+   "positioning": "inferred",
+   "position_note": "Five ponies are in a stable across the fields from the house; placed east of the house.",
+   "summary": "The stable across the fields where five ponies are kept.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ],
+   "quote": "There are five ponies in a stable across the fields"
+  },
+  {
+   "id": "fr1-crickhollow-spinney",
+   "name": "Spinney behind Crickhollow",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -3.979,
+    0.302
+   ],
+   "positioning": "inferred",
+   "position_note": "Merry led a laden pony along a path through a spinney behind the house, then across fields to the Hedge; placed on the route leg east of Crickhollow.",
+   "summary": "The spinney behind Crickhollow through which the path ran before crossing fields toward the Hedge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "a path that went through a spinney behind the house"
+  },
+  {
+   "id": "fr1-hay-tunnel",
+   "name": "Tunnel under the High Hay",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -3.963,
+    0.2911
+   ],
+   "positioning": "inferred",
+   "position_note": "After an hour of riding they reached the Hedge, turned left (north) along it to a point where it bent inwards along a hollow and a cutting led to the tunnel; placed on the High Hay beside the start of the existing Old Forest path.",
+   "summary": "A brick tunnel that dives deep under the Hedge from a sloping cutting and comes out in the hollow on the Forest side.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "a tunnel that dived deep under the Hedge and came out in the hollow on the other side"
+  },
+  {
+   "id": "fr1-hay-hollow",
+   "name": "Wide hollow beyond the Hedge",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.9605,
+    0.291
+   ],
+   "positioning": "inferred",
+   "position_note": "The tunnel comes out in a wide hollow the hobbits ride across; the Hedge runs along the lip of the hollow; placed immediately east of the tunnel.",
+   "summary": "The wide hollow on the Forest side of the Hedge, crossed to a faint path that vanishes under the trees.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "running along the lip of a hollow"
+  },
+  {
+   "id": "fr1-hedge-burnt-strip",
+   "name": "Burnt strip east of the Hedge",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.964,
+    0.295
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits burned the ground in a long strip east of the Hedge after the trees attacked; placed along the Hedge between the tunnel and Haysend.",
+   "summary": "The long strip of ground east of the Hedge burned after the great bonfire in the Forest.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "burned all the ground in a long strip east of the Hedge"
+  },
+  {
+   "id": "fr1-forest-hill-fold",
+   "name": "Deep fold of the Withywindle valley",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.9,
+    0.24
+   ],
+   "positioning": "inferred",
+   "position_note": "From the hill-top the mists lay in a deep fold cutting right across the Forest to the south, which Merry names as the line of the Withywindle valley; placed along the river upstream of the willow.",
+   "summary": "The deep fold cutting right across the Forest, out of which fog rose like steam: the valley of the Withywindle.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "out of a deep fold cutting right across the Forest, the fog still rose like steam or wisps of white smoke"
+  },
+  {
+   "id": "fr1-brook-gully",
+   "name": "Brook gully under over-arching trees",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.925,
+    0.238
+   ],
+   "positioning": "inferred",
+   "position_note": "They followed a brook leaping downhill into a deep gully overarched by trees, then out through a cleft in a high bank; the Withywindle lies south-east of the Hay by the willow, so the gully is placed north-west of the willow.",
+   "summary": "The deep dim-lit gully where the brook leaped swiftly downhill under high arching trees.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "They were in a deep dim-lit gully over-arched by trees high above them"
+  },
+  {
+   "id": "fr1-withywindle-cleft",
+   "name": "Cleft in the high bank above the Withywindle",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.915,
+    0.223
+   ],
+   "positioning": "inferred",
+   "position_note": "The brook ran out through a cleft in a high steep bank almost a cliff, at whose feet lay a wide space of grass and reeds and the river; placed on the bank north-west of the willow.",
+   "summary": "The cleft in a high steep bank, almost a cliff, through which the hobbits came down to the Withywindle valley.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "they had made their way down through a cleft in a high steep bank, almost a cliff"
+  },
+  {
+   "id": "fr1-withywindle-reed-flat",
+   "name": "Grass and reeds at the cliff-foot",
+   "kind": "marsh",
+   "rank": 8,
+   "coords": [
+    -3.91,
+    0.216
+   ],
+   "positioning": "inferred",
+   "position_note": "Wide space of grass and reeds lies between the cliff and the river, with another steep bank in the distance; placed south of the cleft.",
+   "summary": "The wide space of grass and reeds at the foot of the cliff, with another bank almost as steep in the distance.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "a wide space of grass and reeds; and in the distance could be glimpsed another bank almost as steep"
+  },
+  {
+   "id": "fr1-withywindle-rill-crossings",
+   "name": "Tree-trunk and brushwood crossings of rills",
+   "kind": "bridge",
+   "rank": 8,
+   "coords": [
+    -3.903,
+    0.21
+   ],
+   "positioning": "inferred",
+   "position_note": "The footpath passes over rills running into the Withywindle, with tree-trunks or brushwood laid carefully across; placed on the path between the cleft and the willow.",
+   "summary": "Tree-trunks or bundles of brushwood laid across the rills that run down gullies into the Withywindle.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "tree-trunks or bundles of brushwood laid carefully across"
+  },
+  {
+   "id": "fr1-withywindle-short-fall",
+   "name": "Short fall of the Withywindle",
+   "kind": "falls",
+   "rank": 8,
+   "coords": [
+    -3.845,
+    0.225
+   ],
+   "positioning": "inferred",
+   "position_note": "In the dark, east of the willow, the foam of a short fall glimmers where the river flows over; the forest ends soon after; placed on the existing Withywindle line before Bombadil land.",
+   "summary": "A short fall in the river where the white foam glimmered in the dark, just before the trees ended.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "the white glimmer of foam, where the river flowed over a short fall"
+  },
+  {
+   "id": "fr1-forest-eaves-clipped",
+   "name": "Clipped eaves of the Forest",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.84,
+    0.23
+   ],
+   "positioning": "inferred",
+   "position_note": "Past the fall the trees end; the eaves of the Forest behind are clipped as a hedge, with the Bombadil path beyond; placed at the east edge of the Forest.",
+   "summary": "The eaves of the Forest behind, clipped and trim as a hedge, where the hobbits left the trees.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ],
+   "quote": "The eaves of the Forest behind were clipped, and trim as a hedge"
+  },
+  {
+   "id": "fr1-bombadil-threshold",
+   "name": "Stone threshold and outer door of Tom Bombadil house",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.8218,
+    0.2371
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits step over the wide stone threshold into the long low main room; entrance is from the path coming up the hillside from the west, so it is placed at the west of the existing house point.",
+   "summary": "The wide stone threshold of the outer door, opening into the long low room lit by lamps hung from the beams.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "The four hobbits stepped over the wide stone threshold, and stood still, blinking."
+  },
+  {
+   "id": "fr1-bombadil-long-room",
+   "name": "Long low room of Bombadil house",
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    -3.82148,
+    0.23713
+   ],
+   "positioning": "inferred",
+   "position_note": "Main room of the house; the outer door faces the chair at its far side, with Goldberry among water-lily bowls. Placed at the existing house point.",
+   "summary": "A long low room with lamps swinging from the roof beams and a table of dark polished wood with tall yellow candles; at the far side, facing the outer door, sat Goldberry among bowls of water-lilies.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "They were in a long low room, filled with the light of lamps swinging from the beams of the roof"
+  },
+  {
+   "id": "fr1-bombadil-penthouse-bedroom",
+   "name": "Penthouse bedroom of Bombadil house",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.8211,
+    0.2376
+   ],
+   "positioning": "inferred",
+   "position_note": "Described as a penthouse built on to the north end of the house, reached by a short passage and a sharp turn; placed just north of the house point. It has windows at the east and west ends, so the room lies along an east-west axis.",
+   "summary": "Low room with a sloping roof built on to the north end of the house, with clean stone walls hung with green mats and yellow curtains, a flagged floor strewn with rushes, four mattresses along one side and a bench of basins opposite. Windows look east over a kitchen-garden and west over the valley.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "a penthouse, it seemed, built on to the north end of the house"
+  },
+  {
+   "id": "fr1-bombadil-kitchen-garden",
+   "name": "Kitchen-garden with bean-poles east of the house",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.8202,
+    0.2374
+   ],
+   "positioning": "inferred",
+   "position_note": "The eastern window looks into a kitchen-garden with beans on poles, with the grey top of the hill beyond against the sunrise; placed east of the house.",
+   "summary": "A kitchen-garden grey with dew, screened by a tall line of beans on poles, with the grey top of the hill loomed against the sunrise beyond it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "a kitchen-garden grey with dew"
+  },
+  {
+   "id": "fr1-bombadil-flower-garden",
+   "name": "Flower-garden and clipped hedge west of the house",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.8229,
+    0.2372
+   ],
+   "positioning": "inferred",
+   "position_note": "From the western window Pippin sees a flower-garden and a clipped hedge, then grey shaven grass, with the stream running down the hill on the left (south), so garden is placed west of the house.",
+   "summary": "Flower-garden and clipped hedge, silver-netted with dew, beyond which lies grey shaven grass pale with dew-drops.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "a flower-garden and a clipped hedge silver-netted"
+  },
+  {
+   "id": "fr1-bombadil-west-mist-valley",
+   "name": "Mist-clouded valley west of the house",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.835,
+    0.233
+   ],
+   "positioning": "inferred",
+   "position_note": "The west window looks down into a pool of mist over the valley, where the stream runs down the hill on the left and vanishes; placed on the slope west of the house.",
+   "summary": "The valley west of the house, seen from the window as a pool of mist; the stream runs down the hill on the left and vanishes into the white shadows.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "down into a pool of mist"
+  },
+  {
+   "id": "fr1-bombadil-chalk-path",
+   "name": "White chalky path from the door",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.824,
+    0.2352
+   ],
+   "positioning": "inferred",
+   "position_note": "In the heavy rain the white chalky path before the door turns to a little river of milk running down into the valley; placed on the lower path from the door.",
+   "summary": "The white chalky path before the door, which becomes a stream of milky water in the rain and runs bubbling down into the valley.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.7 In the House of Tom Bombadil"
+    }
+   ],
+   "quote": "the white chalky path turn into a little river of milk"
+  },
+  {
+   "id": "fr1-bombadil-hill-brow",
+   "name": "Hill-brow behind Bombadil house",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.812,
+    0.248
+   ],
+   "positioning": "inferred",
+   "position_note": "The path wound from behind the house up to the north end of the hill-brow under which the house sheltered; Goldberry stood on the brow and the hobbits looked out from the top. Placed north-north-east of the house, on the slope; the knoll in the Forest was visible to the west.",
+   "summary": "The hill-brow where Goldberry danced and from which the hobbits looked west over the wooded ridges to the Forest knoll and east to the ridges of the Barrow-downs.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "They rode off along a path that wound away from behind the house"
+  },
+  {
+   "id": "fr1-bombadil-hill-path",
+   "name": "Path behind the house to the north end of the hill-brow",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -3.818,
+    0.242
+   ],
+   "positioning": "inferred",
+   "position_note": "The path winds behind the house and slants up to the north end of the hill-brow, ending in a last steep slope the hobbits climbed leading their ponies; placed between the house and the brow.",
+   "summary": "The path that slants up from behind the house to the north end of the hill-brow, with a last steep slope.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "went slanting up towards the north end of the hill-brow under which it sheltered"
+  },
+  {
+   "id": "fr1-barrow-green-hollow",
+   "name": "Green hollow behind the hill",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.8,
+    0.252
+   ],
+   "positioning": "inferred",
+   "position_note": "After leaving the brow they went down a gentle slope behind the hill and reached a green hollow between green walls of hillside; Goldberry stood watching on the hill. Placed east-north-east of the brow, on the leg toward the Downs.",
+   "summary": "The green hollow at the foot of the gentle slope behind the hill, with green walls of hillside either side and strong-scented turf.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "the green walls of hillside and hillside"
+  },
+  {
+   "id": "fr1-barrow-downs-saucer-hill",
+   "name": "Saucer-topped hill with mounded green rim",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    -3.676,
+    0.193
+   ],
+   "positioning": "inferred",
+   "position_note": "Midday hill whose wide flattened top is a shallow saucer with a green mounded rim; it contains the single standing stone, so it is placed at the existing standing stone, a little north-west of it. A long valley lay below winding north to a gap between two steep shoulders.",
+   "summary": "Wide flattened hill-top like a shallow saucer with a green mounded rim; inside there is no air stirring and the sky seems near. East of it the hills are higher and crowned with green mounds and standing stones.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "a hill whose top was wide and flattened, like a shallow saucer with a green mounded rim"
+  },
+  {
+   "id": "fr1-barrow-downs-stone-crowned-hills",
+   "name": "Eastern hills crowned with mounds and standing stones",
+   "kind": "region",
+   "rank": 8,
+   "coords": [
+    -3.655,
+    0.195
+   ],
+   "positioning": "inferred",
+   "position_note": "From the saucer the hills to the east are higher and crowned with green mounds, some with standing stones pointing up like jagged teeth; placed east of the saucer hill. Positions of individual stones are not given.",
+   "summary": "The higher hills east of the saucer-hill, all crowned with green mounds, some with standing stones pointing upwards like jagged teeth out of green gums.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "standing stones, pointing upwards like jagged teeth out of green gums"
+  },
+  {
+   "id": "fr1-barrow-downs-north-gate-stones",
+   "name": "Two huge standing stones of the north gate",
+   "kind": "stone",
+   "rank": 7,
+   "coords": [
+    -3.662,
+    0.203
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo found two huge stones leaning towards each other like the pillars of a headless door at the gap; the existing north-gate point is the gap itself, and the stones are placed on either side of it.",
+   "summary": "Two huge standing stones leaning slightly towards one another like the pillars of a headless door, the north-gate of the Barrow-downs; Frodo saw no sign of them from the hill in the morning.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "two huge standing stones"
+  },
+  {
+   "id": "fr1-barrow-wight-hill-brow",
+   "name": "Round hill-top of the Great Barrow",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -3.667,
+    0.186
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo, hurrying east then uphill from the stones, came out facing south on a round hill-top that he must have climbed from the north, with a great barrow before him; matches the existing barrow point, which this refines to the hill-top.",
+   "summary": "Round hill-top with the great barrow standing on it; Frodo faced south on it after climbing from the north.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "A glance showed him that he was now facing southwards and was on a round hill-top"
+  },
+  {
+   "id": "fr1-barrow-wight-chamber",
+   "name": "Barrow chamber of the Wight",
+   "kind": "tomb",
+   "rank": 8,
+   "coords": [
+    -3.6677,
+    0.1864
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo found himself flat on his back on a cold stone with his hands on his breast, in a chamber lit by a pale light with the hobbits lying beside him; the existing barrow point is the mound.",
+   "summary": "Chamber within the barrow: a cold stone slab on which Frodo lay with his hands on his breast, with the three hobbits laid out nearby in white garments, circlets, gold chains, and rings.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "flat on his back upon a cold stone with his hands on his breast"
+  },
+  {
+   "id": "fr1-barrow-west-side-of-mound",
+   "name": "Grass at the west side of the mound",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.669,
+    0.1864
+   ],
+   "positioning": "inferred",
+   "position_note": "The three hobbits were laid on their backs on the grass at the west side of the mound.",
+   "summary": "Grass on the west side of the mound on which the three hobbits were laid on their backs after their rescue.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "the three hobbits, that had been laid on their backs upon the grass at the west side of the mound"
+  },
+  {
+   "id": "fr1-barrow-south-hollow",
+   "name": "Green hollow south of the barrow hill",
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    -3.6677,
+    0.18
+   ],
+   "positioning": "inferred",
+   "position_note": "Tom ran southwards along the green hollow between their hill and the next to fetch the ponies; placed directly south of the barrow.",
+   "summary": "The green hollow between the barrow hill and the next, along which Tom ran southwards.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "running away southwards along the green hollow between their hill and the next"
+  },
+  {
+   "id": "fr1-barrow-downs-dike-bushes",
+   "name": "Bushy dike north of the Downs",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.66,
+    0.392
+   ],
+   "positioning": "inferred",
+   "position_note": "They rode north of the northern gap towards the dark line they took for trees: a line of bushes on the edge of a deep dike with a steep wall on the further side. The Road lies about 1.5 miles further north in the day-journey to Bree; placed on leg 8 just south of the Road.",
+   "summary": "Line of bushes growing on the edge of a deep dike with a steep wall on the further side, between the Downs and the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "a line of bushes growing on the edge of a deep dike with a steep wall on the further side"
+  },
+  {
+   "id": "fr1-barrow-downs-wall-gap",
+   "name": "Gap in the wall beyond the dike",
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -3.657,
+    0.396
+   ],
+   "positioning": "inferred",
+   "position_note": "They climbed down and out of the dike through a gap in the wall, then Tom turned due north; placed just beyond the dike.",
+   "summary": "Gap in the wall beyond the dike, through which the party passed before turning due north to the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "through a gap in the wall"
+  },
+  {
+   "id": "fr1-road-sloping-bank-hollow",
+   "name": "Sloping bank where the Road is first reached",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.6488,
+    0.411
+   ],
+   "positioning": "inferred",
+   "position_note": "They halted under a line of tall trees on the top of a sloping bank with the Road below, running nearly SW to NE; to the right (east) it fell into a wide hollow; placed on the existing journey point where the Road is first reached.",
+   "summary": "The sloping bank under tall trees from which the Road is seen below, running nearly from south-west to north-east, falling on the right into a wide hollow.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    }
+   ],
+   "quote": "They were on the top of a sloping bank, and the Road"
+  },
+  {
+   "id": "fr1-bree-west-gate-lodge",
+   "name": "Lodge of the West-gate keeper",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.6154,
+    0.4025
+   ],
+   "positioning": "inferred",
+   "position_note": "Just inside the West-gate there is a lodge for the gatekeeper; the keeper, Harry, jumps up from his door and looks over the gate. Placed just east of the existing West-gate point.",
+   "summary": "Small lodge just inside the West-gate where the gatekeeper sits at his door and keeps a lantern.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "at the door of the lodge beyond it, there was a man sitting"
+  },
+  {
+   "id": "fr1-bree-south-gate-lodge",
+   "name": "Lodge of the South-gate keeper",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.6049,
+    0.3999
+   ],
+   "positioning": "inferred",
+   "position_note": "The prologue says small lodges for gatekeepers stand just inside the gates, and a gate stands at the southern corner where the Road ran out of the village; placed just inside the existing south-gate point.",
+   "summary": "Small lodge for the gatekeeper just inside the southern gate.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "just inside them were small lodges for the gatekeepers"
+  },
+  {
+   "id": "fr1-bree-west-gate-causeway",
+   "name": "Causeway over the dike at the West-gate",
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    -3.6162,
+    0.4027
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road crosses the deep dike west of the village by a causeway and pierces the hedge at a great gate; placed at the existing West-gate point, west of it, on the Road.",
+   "summary": "The causeway by which the Road crosses the dike, ending in the great gate in the hedge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "Over this the Road crossed by a causeway"
+  },
+  {
+   "id": "fr1-bree-gate-slope",
+   "name": "Gentle slope inside the West-gate",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.611,
+    0.401
+   ],
+   "positioning": "inferred",
+   "position_note": "Inside the West-gate the hobbits rode up a gentle slope past a few detached houses to the inn; placed between the West-gate and the inn along the Road.",
+   "summary": "The gentle slope inside the West-gate with a few detached houses, large and strange to the hobbits, leading up to the inn.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "The hobbits rode on up a gentle slope, passing a few detached houses"
+  },
+  {
+   "id": "fr1-bree-road-sweep",
+   "name": "Bend of the Road round the foot of the hill",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.6075,
+    0.4005
+   ],
+   "positioning": "inferred",
+   "position_note": "The inn stands where the Road swept to the right to go round the foot of the hill; placed just west of the inn on the Road.",
+   "summary": "The bend where the Road sweeps to the right round the foot of Bree-hill, where the great inn stands.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "Down on the Road, where it swept to the right to go round the foot of the hill"
+  },
+  {
+   "id": "fr1-bree-crossroads",
+   "name": "Old crossing of ways outside the dike",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.624,
+    0.403
+   ],
+   "positioning": "inferred",
+   "position_note": "Another ancient road crossed the East Road just outside the dike at the western end of the village; the Greenway (north-south road) is the road, and the crossing is placed just west of the existing West-gate.",
+   "summary": "The old crossing where an ancient road crossed the East Road just outside the dike at the western end of the village.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "another ancient road crossed the East Road just outside the dike at the western end of the village"
+  },
+  {
+   "id": "fr1-bree-pony-arch",
+   "name": "Wide arch and courtyard of the Prancing Pony",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -3.60603,
+    0.4001
+   ],
+   "positioning": "inferred",
+   "position_note": "A wide arch leads to a courtyard between the two wings; on the left under the arch is the large doorway reached by broad steps; placed on the existing inn point.",
+   "summary": "A wide arch leads from the Road to a courtyard between the two wings; a lamp hangs above and a signboard of a rearing white pony swings beneath it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "There was a wide arch leading to a courtyard between the two wings"
+  },
+  {
+   "id": "fr1-bree-pony-doorsteps",
+   "name": "Broad steps to the great doorway",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -3.6061,
+    0.40012
+   ],
+   "positioning": "inferred",
+   "position_note": "On the left under the arch is a large doorway reached by a few broad steps; placed just inside the arch on the left.",
+   "summary": "A few broad steps climb to the large doorway on the left under the arch, from which light streams out.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "a large doorway reached by a few broad steps"
+  },
+  {
+   "id": "fr1-bree-pony-signboard",
+   "name": "Signboard of the Prancing Pony",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.40005
+   ],
+   "positioning": "inferred",
+   "position_note": "A large signboard hangs beneath a lamp above the arch.",
+   "summary": "Large signboard hanging beneath a lamp above the arch, painted with a fat white pony reared on its hind legs.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "a fat white pony reared up on its hind legs"
+  },
+  {
+   "id": "fr1-bree-pony-yard",
+   "name": "Courtyard of the Prancing Pony",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.40025
+   ],
+   "positioning": "inferred",
+   "position_note": "The courtyard lies between the two wings behind the arch, which runs back from the Road toward the hill; placed just north of the arch.",
+   "summary": "Courtyard between the two wings where the hobbits left their ponies standing; stabling is arranged by Bob.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "leaving them standing in the yard"
+  },
+  {
+   "id": "fr1-bree-pony-north-wing-hobbit-rooms",
+   "name": "Hobbit rooms in the north wing",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.6058,
+    0.4005
+   ],
+   "positioning": "inferred",
+   "position_note": "The north wing has rooms made for hobbits, on the ground floor with round windows; the wings run back into the hill, so placed north-east of the arch. The text does not say which side of the inn faces the Road or which wing is north.",
+   "summary": "Rooms in the north wing made special for hobbits when the inn was built, on the ground floor, with round windows and a passage and a small cosy sitting-room.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "we’ve got a room or two in the north wing that were made special for hobbits"
+  },
+  {
+   "id": "fr1-bree-pony-back-windows",
+   "name": "Rear of the inn cut into the hill",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.4006
+   ],
+   "positioning": "inferred",
+   "position_note": "The two wings run back on land partly cut out of the lower slopes of the hill so the rear second-floor windows are level with the ground; placed behind the inn.",
+   "summary": "Rear of the inn, partly cut into the lower slope of Bree-hill, where second-floor windows are level with the ground.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "so that at the rear the second-floor windows were level with the ground"
+  },
+  {
+   "id": "fr1-bree-pony-common-room",
+   "name": "Common-room of the Prancing Pony",
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.4
+   ],
+   "positioning": "inferred",
+   "position_note": "The big common room has a blazing log-fire and three lamps hanging from the beams; placed at the existing inn point.",
+   "summary": "The big common-room with a blazing log-fire, three dim lamps in smoke, tables and benches.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    }
+   ],
+   "quote": "The company was in the big common-room of the inn."
+  },
+  {
+   "id": "fr1-bree-pony-parlour",
+   "name": "Parlour of the hobbit rooms",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.60585,
+    0.40048
+   ],
+   "positioning": "inferred",
+   "position_note": "The hobbits sit in their sitting-room (parlour) in the north wing, with a window and door, a hearth and a low chair; Strider chooses it for the night. Placed in the north wing with the other hobbit rooms.",
+   "summary": "The small cosy parlour in the north wing with a fire, heavy inside shutters and curtains, a window and a door on the passage; the hobbits lay with their feet towards the hearth.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
+    }
+   ],
+   "quote": "The hobbit-rooms have windows looking north and close to the ground."
+  },
+  {
+   "id": "fr1-bree-pony-hobbit-bedrooms",
+   "name": "Bedrooms of the hobbits near the parlour",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.60575,
+    0.40055
+   ],
+   "positioning": "inferred",
+   "position_note": "Bedrooms in the north wing, windows looking north and close to the ground; the Riders raid them later (Ch.11). Placed beside the parlour.",
+   "summary": "Bedrooms with windows looking north and close to the ground in the north wing; Nob arranged bolsters and a mat in the beds as decoys.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
+    }
+   ],
+   "quote": "The hobbit-rooms have windows looking north and close to the ground."
+  },
+  {
+   "id": "fr1-bree-hedge-near-last-house",
+   "name": "Hedge by the last house on the Road",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.602,
+    0.401
+   ],
+   "positioning": "inferred",
+   "position_note": "Merry followed the shadow up the Road eastward, went round the corner and on to the last house on the Road, where he heard voices by the hedge; placed east of the Pony along the Road toward the south corner of the hedge/dike.",
+   "summary": "The hedge by the last house on the Road in Bree, where Merry heard two voices, one muttering, one hissing.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
+    }
+   ],
+   "quote": "I heard voices by the hedge"
+  },
+  {
+   "id": "fr1-bree-roadside-merry-found",
+   "name": "Roadside near Bill Ferny house where Merry lay",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.60555,
+    0.40025
+   ],
+   "positioning": "inferred",
+   "position_note": "Nob found Merry lying by the roadside just nigh Bill Ferny house on the Road between West-gate and South-gate; placed next to the existing Bill Ferny house point.",
+   "summary": "Place on the Road near Bill Ferny house where Merry was found lying as if asleep after the Black Breath.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
+    }
+   ],
+   "quote": "Just nigh Bill Ferny’s house I thought I could see something in the Road."
+  },
+  {
+   "id": "fr1-bree-hedge-west-road",
+   "name": "Hedge on the Road west of Bree",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.628,
+    0.403
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider says he was behind the hedge on the Road west of Bree that evening when four hobbits came out of the Downlands; the existing Road runs west of the West-gate, so the hedge is placed there.",
+   "summary": "Hedge beside the Road west of Bree, behind which Strider hid when the hobbits came out of the Downlands.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.10 Strider"
+    }
+   ],
+   "quote": "I was behind the hedge this evening on the Road west of Bree"
+  },
+  {
+   "id": "fr1-crickhollow-back-door-garden",
+   "name": "Back door and garden of Crickhollow",
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.9845,
+    0.309
+   ],
+   "positioning": "inferred",
+   "position_note": "Fatty Bolger ran out of the back door, through the garden and over the fields; the front door and gate face the lane, so the back lies on the opposite side from the gate (existing fr1-crickhollow-gate is at the lane).",
+   "summary": "The back door of Crickhollow, out of which Fatty Bolger ran through the garden and over the fields when the Black Riders came.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "out of the back door, through the garden, and over the fields"
+  },
+  {
+   "id": "fr1-crickhollow-fields-run",
+   "name": "Fields crossed by Fatty Bolger",
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    -3.984,
+    0.303
+   ],
+   "positioning": "inferred",
+   "position_note": "Fatty ran over the fields to the nearest house, more than a mile away, and collapsed on its doorstep; drawn south of Crickhollow away from the lane, direction unstated, so the placement is a guess.",
+   "summary": "The fields beyond the garden over which Fatty Bolger fled to the nearest house, more than a mile away.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "When he reached the nearest house, more than a mile away, he collapsed on the doorstep."
+  },
+  {
+   "id": "fr1-crickhollow-trees-horn",
+   "name": "Trees where the horn rang out",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -3.981,
+    0.307
+   ],
+   "positioning": "inferred",
+   "position_note": "The horn rang out among the trees nearby the house; the tree-belt and spinney of Crickhollow are the only trees recorded, so it is placed with them.",
+   "summary": "Trees near Crickhollow among which the Shire horn was sounded on the night of the raid.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "among the trees nearby, a horn rang out"
+  },
+  {
+   "id": "fr1-bree-south-gate-last-house-hedge",
+   "name": "Thick hedge of the last house, Bill Ferny house",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.6054,
+    0.4005
+   ],
+   "positioning": "inferred",
+   "position_note": "Frodo saw a dark ill-kept house behind a thick hedge, the last house in the village, as they drew near the further gate; the existing Bill Ferny house point is the same house, so the hedge is placed beside it.",
+   "summary": "A thick hedge fronting a dark ill-kept house, the last house in Bree on the road out to the South-gate; Bill Ferny leant over it staring.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "a dark ill-kept house behind a thick hedge: the last house in the village"
+  },
+  {
+   "id": "fr1-bree-road-bend-left",
+   "name": "Bend of the Road round the feet of Bree-hill",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.596,
+    0.4004
+   ],
+   "positioning": "text-derived",
+   "position_note": "The Road bent to the left, curving back into its eastward line round the feet of Bree-hill, then ran swiftly down into wooded country; placed just past the South-gate along journey leg 9.",
+   "summary": "The place beyond the South-gate where the Road swings left round the foot of Bree-hill and turns back east, then descends into woods.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "It bent to the left, curving back into its eastward line as it rounded the feet of Bree-hill"
+  },
+  {
+   "id": "fr1-bree-staddle-slopes",
+   "name": "Gentler south-eastern slopes of Bree-hill",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    -3.596,
+    0.409
+   ],
+   "positioning": "text-derived",
+   "position_note": "Staddle houses and hobbit-holes stand on the gentler south-eastern slopes, seen on the left of travellers going east; placed between Bree-hill and Staddle.",
+   "summary": "The gentler south-eastern slopes of Bree-hill, dotted with the houses and hobbit-holes of Staddle, seen to the left from the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "houses and hobbit-holes of Staddle on the gentler south-eastern slopes of the hill"
+  },
+  {
+   "id": "fr1-bree-combe-hollow",
+   "name": "Deep hollow of Combe",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -3.556,
+    0.419
+   ],
+   "positioning": "text-derived",
+   "position_note": "Combe lies down in a deep hollow away north of the Road, known by rising smoke; the existing Combe point [-3.55588,0.41965] is used.",
+   "summary": "A deep hollow north of the Road, from which wisps of smoke rose to show where Combe lay; Archet hidden in the trees beyond.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "down in a deep hollow away north of the Road there were wisps of rising smoke"
+  },
+  {
+   "id": "fr1-bree-track-north-junction",
+   "name": "Junction of the Road and the narrow track north",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.5704,
+    0.406
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road ran down some way after leaving Bree-hill behind, then they came on a narrow track leading north; journey leg 9 turns north at about [-3.5704,0.406].",
+   "summary": "The point where a narrow track leaves the Road toward the north, taken by Strider to avoid Bill Ferny and cut off a great loop of the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "they came on a narrow track that led off towards the North"
+  },
+  {
+   "id": "fr1-bree-wooded-valley-crossing-paths",
+   "name": "Wooded valley with many crossing paths",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -3.567,
+    0.44
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider led down towards the wooded valley, the woods leafy and coloured, among many crossing paths, before the Chetwood; placed on journey leg 9 north of the track junction.",
+   "summary": "A wooded valley beyond the track, leafy and full of colour, with many crossing paths through which Strider guided the party.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "among the many crossing paths"
+  },
+  {
+   "id": "fr1-midgewater-pools-reed-beds",
+   "name": "Pools and reed-beds of the Midgewater Marshes",
+   "kind": "marsh",
+   "rank": 6,
+   "coords": [
+    -3.36,
+    0.463
+   ],
+   "positioning": "inferred",
+   "position_note": "Third day out they left the Chetwood and entered a wide flat expanse of damp, boggy ground with pools and wide stretches of reeds and rushes; the fifth day left the last straggling pools behind. Placed on the existing Midgewater point and journey leg 10.",
+   "summary": "Damp boggy ground with pools and wide stretches of reeds and rushes, with no permanent trail through its shifting quagmires.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "here and there they came upon pools, and wide stretches of reeds and rushes"
+  },
+  {
+   "id": "fr1-midgewater-east-edge",
+   "name": "East edge of the marshes, last pools and reed-beds",
+   "kind": "marsh",
+   "rank": 7,
+   "coords": [
+    -3.28,
+    0.468
+   ],
+   "positioning": "inferred",
+   "position_note": "On the fifth day they left the last straggling pools and reed-beds behind; journey leg 10 lies roughly 0.1 degree east of the Midgewater point after about one day, so the edge is placed between.",
+   "summary": "East edge of the Midgewater Marshes where the last straggling pools and reed-beds were left behind.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "they left the last straggling pools and reed-beds of the marshes behind them"
+  },
+  {
+   "id": "fr1-weathertop-stream-alder-camp",
+   "name": "Camp under stunted alders by the stream",
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    -3.14,
+    0.472
+   ],
+   "positioning": "inferred",
+   "position_note": "At day end they came to a stream wandering down from the hills to lose itself in the marsh, went up along its banks, and camped under stunted alders; placed on journey leg 10 west of the hills.",
+   "summary": "The camp at the stream shore under some stunted alder-trees, on the fifth night out from Bree.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "made their camp under some stunted alder-trees by the shores of the stream"
+  },
+  {
+   "id": "fr1-weathertop-hills-crest-works",
+   "name": "Green-grown walls and dikes on the ridge crest",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.015,
+    0.49
+   ],
+   "positioning": "inferred",
+   "position_note": "Along the crest of the ridge the hobbits saw remains of green-grown walls and dikes; the ridge is the line of hills between the marsh and Weathertop, placed on its crest north of leg 10.",
+   "summary": "Remains of green-grown walls and dikes along the crest of the undulating ridge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "remains of green-grown walls and dikes"
+  },
+  {
+   "id": "fr1-weathertop-hills-cleft-ruins",
+   "name": "Ruins of old stone works in the clefts",
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    -3.005,
+    0.475
+   ],
+   "positioning": "inferred",
+   "position_note": "In the clefts and low passes through the ridge stood ruins of old works of stone; placed in one cleft where journey leg 10 meets the hills.",
+   "summary": "Ruined old stone works standing in the low clefts and passes through the ridge, which rises almost to a thousand feet.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "in the clefts there still stood the ruins of old works of stone"
+  },
+  {
+   "id": "fr1-weathertop-path-boulder-avenues",
+   "name": "Avenues of boulders and hewn stones along the hidden path",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.985,
+    0.466
+   ],
+   "positioning": "inferred",
+   "position_note": "The path turned right (south) and dived into dells and hugged steep banks, with lines of large boulders and hewn stones screening travellers like a hedge; it served the forts along the walls. Placed on leg 10 near [-2.968,0.455].",
+   "summary": "Lines of large boulders and hewn stones on either side of the path, forming avenues where the stones are unusually large and closely set.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "lines of large boulders and hewn stones that screened the travellers almost like a hedge"
+  },
+  {
+   "id": "fr1-weathertop-north-bank",
+   "name": "Grey-green bank leading to the northward slope",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.94,
+    0.456
+   ],
+   "positioning": "inferred",
+   "position_note": "At mid-day they drew near the southern end of the path and saw a grey-green bank leading up like a bridge on to the northward slope of the hill; the path comes from the north so the bank is placed on Weathertop north flank.",
+   "summary": "A grey-green bank rising like a bridge on to the northward slope of Weathertop at the southern end of the hidden path.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "a grey-green bank, leading up like a bridge on to the northward slope of the hill"
+  },
+  {
+   "id": "fr1-weathertop-summit-ring",
+   "name": "Ring of ancient stone-work on the summit",
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    -2.93575,
+    0.44131
+   ],
+   "positioning": "text-derived",
+   "position_note": "The wide ring of ancient stone-work on the top is the remains of Amon Sul; placed on the existing Weathertop point.",
+   "summary": "A wide ring of ancient stone-work, crumbling or covered with age-long grass, a tumbled ring like a rough crown on the old hill head.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "a wide ring of ancient stone-work, now crumbling or covered with age-long grass"
+  },
+  {
+   "id": "fr1-weathertop-cairn",
+   "name": "Cairn of broken stones in the ring",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    -2.93575,
+    0.44131
+   ],
+   "positioning": "text-derived",
+   "position_note": "The cairn lies in the centre of the ring; the top stone was flat and white, scratched with signs by Gandalf.",
+   "summary": "A cairn of broken stones in the centre of the ring, the stones blackened by fire, the turf burned to the roots all about.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "in the centre a cairn of broken stones had been piled"
+  },
+  {
+   "id": "fr1-weathertop-south-rim",
+   "name": "Southern rim of the ring and the cleft between jagged stones",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -2.93575,
+    0.44
+   ],
+   "positioning": "inferred",
+   "position_note": "They stood near the southward edge of the hill-top; they crawled up and peered through a cleft between two jagged stones to see the Riders on the Road; placed on the south side of the ring.",
+   "summary": "The south rim of the ruined circle, with a cleft between two jagged stones through which the hobbits saw Black Riders on the Road far below.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "peered through a cleft between two jagged stones"
+  },
+  {
+   "id": "fr1-weathertop-north-slope-descent",
+   "name": "North side of the hill, escape route to the dell",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -2.938,
+    0.448
+   ],
+   "positioning": "inferred",
+   "position_note": "Hastily they slipped down the north side of the hill to find their companions in the dell; the dell lies on the western flank, so the descent runs north-west.",
+   "summary": "The north side of Weathertop down which Strider, Frodo and Merry slid to the dell after seeing the Riders.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "slipped down the north side of the hill"
+  },
+  {
+   "id": "fr1-weathertop-western-hollow",
+   "name": "Sheltered hollow on the western flank",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -2.942,
+    0.44
+   ],
+   "positioning": "inferred",
+   "position_note": "On the western flank they found a sheltered hollow with a bowl-shaped dell at its bottom; the existing dell lies at [-2.94101,0.44131], so the hollow surrounds it.",
+   "summary": "A sheltered hollow on the western flank of Weathertop, at the bottom of which lies a bowl-shaped dell with grassy sides.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "a sheltered hollow, at the bottom of which there was a bowl-shaped dell with grassy sides"
+  },
+  {
+   "id": "fr1-weathertop-spring",
+   "name": "Spring of clear water in the hillside",
+   "kind": "spring",
+   "rank": 8,
+   "coords": [
+    -2.944,
+    0.4455
+   ],
+   "positioning": "inferred",
+   "position_note": "Not far from the dell they found a spring of clear water in the hillside, with footprints a day or two old; placed on the slope north-west of the dell.",
+   "summary": "A spring of clear water in the hillside near the dell, beside which were footprints not more than a day or two old.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "a spring of clear water in the hillside"
+  },
+  {
+   "id": "fr1-weathertop-dell-fallen-rocks",
+   "name": "Fallen rocks at the dell edge",
+   "kind": "rock",
+   "rank": 8,
+   "coords": [
+    -2.9395,
+    0.442
+   ],
+   "positioning": "inferred",
+   "position_note": "There were fallen rocks on the edge of the dell nearest to the hill; behind them Sam found a stacked store of firewood; placed on the east edge of the dell.",
+   "summary": "Fallen rocks on the edge of the dell nearest the hill, behind which lay a small neat store of firewood.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "fallen rocks on the edge of the dell nearest to the hill"
+  },
+  {
+   "id": "fr1-weathertop-dell-fire-corner",
+   "name": "Fire in the lowest and most sheltered corner of the dell",
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -2.942,
+    0.4405
+   ],
+   "positioning": "inferred",
+   "position_note": "They lit a fire in the lowest, most sheltered corner of the dell; the lowest point is taken as the bottom of the bowl.",
+   "summary": "The fire and camp in the lowest and most sheltered corner of the dell.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "the lowest and most sheltered corner of the dell"
+  },
+  {
+   "id": "fr1-weathertop-old-road-ribbon",
+   "name": "Old Road seen below the south side of Weathertop",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.936,
+    0.4045
+   ],
+   "positioning": "text-derived",
+   "position_note": "Beneath them on the southern side the Old Road ran like a ribbon from the west and faded behind a ridge of dark land to the east; existing Great East Road is 4.2 miles south of Weathertop.",
+   "summary": "The Old Road seen as a ribbon winding up and down below the south side of the hill.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "ran like a ribbon the Old Road"
+  },
+  {
+   "id": "fr1-weathertop-sw-slopes-to-road",
+   "name": "South-western slopes of Weathertop down to the Road",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    -2.948,
+    0.415
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider led them slowly round the south-western slopes of the hill to the edge of the Road; journey leg 12 crosses the Road at about latitude 0.401.",
+   "summary": "The south-western slopes of Weathertop by which the party went down to the edge of the Road on the morning after the attack.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "round the south-western slopes of the hill, and came in a little while to the edge of the Road"
+  },
+  {
+   "id": "fr1-road-crossing-south-of-weathertop",
+   "name": "Crossing of the Road south of Weathertop",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.9533,
+    0.4013
+   ],
+   "positioning": "text-derived",
+   "position_note": "They went to the edge of the Road and crossed it to reach more wooded country; taken from journey leg 12.",
+   "summary": "The point where the party crossed the Road southwards to reach wooded country south of it.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "the quickest way to more wooded country"
+  },
+  {
+   "id": "fr1-south-of-road-thickets-bushes",
+   "name": "Bushes and stunted trees south of the Road",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -2.9,
+    0.385
+   ],
+   "positioning": "inferred",
+   "position_note": "The land sloped away southwards, wild and pathless, bushes and stunted trees in dense patches with wide barren spaces; placed on leg 12 south-east of the crossing.",
+   "summary": "Wild pathless land sloping south, with bushes and stunted trees in dense patches separated by wide barren spaces.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "bushes and stunted trees grew in dense patches with wide barren spaces in between"
+  },
+  {
+   "id": "fr1-south-of-road-athelas-thickets",
+   "name": "Thickets south of the Road where athelas grew",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -2.97,
+    0.395
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider found athelas in the dark by scent in the thickets away south of the Road during the night at Weathertop; placed just south of the Road near Weathertop.",
+   "summary": "Thickets away south of the Road where Strider found the plant (athelas) by the scent of its leaves.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ],
+   "quote": "in the thickets away south of the Road I found it in the dark by the scent of its leaves"
+  },
+  {
+   "id": "fr1-wide-shallow-valley-south-of-road",
+   "name": "Wide shallow valley crossed in five days",
+   "kind": "valley",
+   "rank": 6,
+   "coords": [
+    -2.6,
+    0.385
+   ],
+   "positioning": "inferred",
+   "position_note": "At the end of the fifth day the ground began to rise out of the wide shallow valley into which they had descended; placed on leg 12 midway.",
+   "summary": "A wide shallow valley south of the Road crossed over four days, after which the ground rose again.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "the wide shallow valley into which they had descended"
+  },
+  {
+   "id": "fr1-long-slope-view-of-hills-and-rivers",
+   "name": "Top of the long slope with the view of the wooded hills and rivers",
+   "kind": "hill",
+   "rank": 6,
+   "coords": [
+    -2.3,
+    0.405
+   ],
+   "positioning": "inferred",
+   "position_note": "On the sixth day they reached the top of a long slow-climbing slope and saw a huddle of wooded hills, the Road sweeping round their feet, a grey river on the right and Loudwater beyond; placed on leg 12 at [-2.3,0.405].",
+   "summary": "The top of a long slow-climbing slope from which the party saw the huddle of wooded hills, the Road at their feet, and two rivers.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a huddle of wooded hills"
+  },
+  {
+   "id": "fr1-hoarwell-seen-grey-river",
+   "name": "Grey river seen from the slope",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.1,
+    0.45
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider at the slope top looks north-east; the grey river lies to their right, which is the Hoarwell above the Last Bridge. Placed on the existing Hoarwell line north-east of the slope top; the exact reach is a guess.",
+   "summary": "A grey river gleaming pale in the thin sunshine, the Hoarwell (Mitheithel) before the Last Bridge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a grey river gleamed pale in the thin sunshine"
+  },
+  {
+   "id": "fr1-loudwater-distant-stony-valley",
+   "name": "Loudwater glimpsed far away in a stony valley",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -1.5,
+    0.38
+   ],
+   "positioning": "inferred",
+   "position_note": "Strider names it the Loudwater of Rivendell; seen far off east from the slope top, half-veiled in mist; placed on the Loudwater line toward the Ford.",
+   "summary": "The Loudwater (Bruinen) seen far away in a stony valley half-veiled in mist.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "yet another river in a stony valley half-veiled in mist"
+  },
+  {
+   "id": "fr1-road-by-shadow-of-hills",
+   "name": "Road under the shadow of the hills before the bridge",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.12,
+    0.425
+   ],
+   "positioning": "inferred",
+   "position_note": "Next day early they came down to the borders of the Road, under the shadow of the hills where it had rained; a mile or two before the Last Bridge on leg 12.",
+   "summary": "The edge of the Road under the shadow of the hills where there had been rain, a mile or two west of the Last Bridge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "Here under the shadow of the hills there had been some rain"
+  },
+  {
+   "id": "fr1-last-bridge-thicket",
+   "name": "Thicket at the side of the Road above the Last Bridge",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -2.0727,
+    0.4303
+   ],
+   "positioning": "text-derived",
+   "position_note": "Strider made them take cover in a thicket at the side of the Road while he went forward; taken from the end of journey leg 12.",
+   "summary": "A thicket at the side of the Road west of the Last Bridge where the hobbits hid while Strider explored.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a thicket at the side of the Road"
+  },
+  {
+   "id": "fr1-last-bridge-slope",
+   "name": "Short steep slope down to the Last Bridge",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -2.065,
+    0.4285
+   ],
+   "positioning": "inferred",
+   "position_note": "The bridge lies at the bottom of a short steep slope after a mile or two of the road; placed between the thicket and the bridge.",
+   "summary": "The short steep slope at the foot of which the Last Bridge stands.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "at the bottom of a short steep slope"
+  },
+  {
+   "id": "fr1-last-bridge-beryl-mud",
+   "name": "Mud in the middle of the Last Bridge",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -2.0557,
+    0.4262
+   ],
+   "positioning": "text-derived",
+   "position_note": "Strider found the elf-stone beryl, Glorfindel token, in the mud in the middle of the bridge.",
+   "summary": "The middle of the bridge, where Strider found the elf-stone token left by Glorfindel.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "in the mud in the middle of the Bridge"
+  },
+  {
+   "id": "fr1-ravine-north-of-road",
+   "name": "Narrow ravine leading north from the Road",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -2.0471,
+    0.4244
+   ],
+   "positioning": "text-derived",
+   "position_note": "A mile beyond the bridge they came to a narrow ravine leading north through the steep lands on the left of the Road; taken from journey leg 14.",
+   "summary": "A narrow ravine that led away northwards through the steep lands on the left of the Road, where Strider turned aside.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a narrow ravine that led away northwards through the steep lands on the left of the Road"
+  },
+  {
+   "id": "fr1-trollshaws-dark-trees-winding",
+   "name": "Sombre country of dark trees among the feet of hills",
+   "kind": "wood",
+   "rank": 6,
+   "coords": [
+    -2.03,
+    0.47
+   ],
+   "positioning": "inferred",
+   "position_note": "After the ravine they were lost in a sombre country of dark trees winding among the feet of sullen hills; leg 14 at [-2.03,0.47].",
+   "summary": "A sombre country of dark trees winding among the feet of sullen hills north of the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a sombre country of dark trees winding among the feet of sullen hills"
+  },
+  {
+   "id": "fr1-hills-ancient-walls-ruined-towers",
+   "name": "Ancient walls of stone and ruined towers on the heights",
+   "kind": "ruin",
+   "rank": 7,
+   "coords": [
+    -1.98,
+    0.5
+   ],
+   "positioning": "inferred",
+   "position_note": "As the hills rose they caught glimpses upon heights and ridges of ancient walls and the ruins of towers; north of the Road, on leg 14 in the hills.",
+   "summary": "Ancient walls of stone and the ruins of towers on heights and ridges north of the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "ancient walls of stone, and the ruins of towers"
+  },
+  {
+   "id": "fr1-long-cloven-valley",
+   "name": "Long narrow deeply cloven valley",
+   "kind": "valley",
+   "rank": 7,
+   "coords": [
+    -1.99,
+    0.495
+   ],
+   "positioning": "inferred",
+   "position_note": "The hills shut them in and they came into a long valley, narrow, deeply cloven, dark and silent, with cliffs and pine slopes; on leg 14.",
+   "summary": "A long valley, narrow and deeply cloven, with twisted-rooted trees overhanging cliffs and mounting slopes of pine-wood.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "narrow, deeply cloven, dark and silent"
+  },
+  {
+   "id": "fr1-cloven-valley-cliffs-pine-slopes",
+   "name": "Cliffs and pine slopes of the long valley",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.97,
+    0.505
+   ],
+   "positioning": "inferred",
+   "position_note": "Trees with old and twisted roots hung over cliffs and piled behind into mounting slopes of pine-wood; same valley, further along leg 14.",
+   "summary": "Cliffs overhung with old twisted roots, behind them mounting slopes of pine-wood.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "Trees with old and twisted roots hung over cliffs"
+  },
+  {
+   "id": "fr1-rock-shelf-cave-camp",
+   "name": "Stony shelf with a shallow cave in the cliff",
+   "kind": "cave",
+   "rank": 8,
+   "coords": [
+    -1.95,
+    0.515
+   ],
+   "positioning": "inferred",
+   "position_note": "That night they camped on a stony shelf with a rock-wall behind in which was a shallow cave, a mere scoop in the cliff; turned north after the hills rose, leg 14 at [-1.93,0.515].",
+   "summary": "A stony shelf with a rock-wall behind, in which a shallow cave, a mere scoop in the cliff, gave a cold camp.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a stony shelf with a rock-wall behind them, in which there was a shallow cave"
+  },
+  {
+   "id": "fr1-passage-between-two-hills",
+   "name": "Passage between two hills into a south-east valley",
+   "kind": "pass",
+   "rank": 7,
+   "coords": [
+    -1.9,
+    0.495
+   ],
+   "positioning": "inferred",
+   "position_note": "They found a passage between two hills leading to a valley running south-east, then found the way barred by a ridge of high land; leg 14 between [-1.93,0.515] and [-1.84,0.46].",
+   "summary": "A passage between two hills that led them into a valley running south-east, the direction they wished.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a valley running south-east"
+  },
+  {
+   "id": "fr1-saw-toothed-ridge",
+   "name": "Ridge of high land like a blunted saw",
+   "kind": "hill",
+   "rank": 7,
+   "coords": [
+    -1.85,
+    0.465
+   ],
+   "positioning": "inferred",
+   "position_note": "Their road was barred by a ridge whose dark edge against the sky was broken into many bare points like teeth of a blunted saw; leg 14 at [-1.84,0.46].",
+   "summary": "A ridge of high land whose bare points look like the teeth of a blunted saw.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "like teeth of a blunted saw"
+  },
+  {
+   "id": "fr1-old-pine-quarry-pit",
+   "name": "Gnarled pine over a shallow pit on the ridge",
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -1.845,
+    0.462
+   ],
+   "positioning": "inferred",
+   "position_note": "On the high ridge they lit a small fire under the gnarled roots of an old pine hanging over a shallow pit that looked like an old stone quarry; at the pass of the ridge, leg 14.",
+   "summary": "An old pine hanging over a shallow pit that looked as if stone had once been quarried there, where the party lit a small fire.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "as if stone had once been quarried there"
+  },
+  {
+   "id": "fr1-ridge-pass-wind",
+   "name": "Pass over the high ridge",
+   "kind": "pass",
+   "rank": 8,
+   "coords": [
+    -1.84,
+    0.46
+   ],
+   "positioning": "inferred",
+   "position_note": "The wind blew chill through the pass on the high ridge; same camp.",
+   "summary": "The pass over the high ridge where the wind blew chill and tree-tops lower down moaned.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "The wind blew chill through the pass"
+  },
+  {
+   "id": "fr1-ridge-south-slope-easier",
+   "name": "Southern slope of the ridge",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -1.82,
+    0.44
+   ],
+   "positioning": "inferred",
+   "position_note": "They climbed down the southern side of the ridge, the slope far less steep; leg 14 at about [-1.82,0.44].",
+   "summary": "The southern side of the ridge, a far gentler slope than the north, down which Frodo could ride again.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "the slope was far less steep on this side"
+  },
+  {
+   "id": "fr1-troll-road-path-beginning",
+   "name": "Beginning of the troll-made path",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.8,
+    0.42
+   ],
+   "positioning": "text-derived",
+   "position_note": "Strider found the beginnings of a path climbing with many windings out of the woods below, fading on the hill-top; leg 14 at [-1.8,0.42].",
+   "summary": "The beginnings of a path, much used once, made by strong arms and heavy feet, with trees cut and large rocks cloven or heaved aside.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "the beginnings of a path, that climbed with many windings out of the woods below"
+  },
+  {
+   "id": "fr1-troll-road-fir-belt-shoulder",
+   "name": "Fir belt and rocky shoulder where the path turns left",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.785,
+    0.41
+   ],
+   "positioning": "inferred",
+   "position_note": "Coming out of a belt of fir-trees the path ran steeply down a slope and turned sharply left round a rocky shoulder of the hill; between the path beginning and the cave strip.",
+   "summary": "A belt of fir-trees, then a steep slope and a sharp left turn round the corner of a rocky shoulder of the hill.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "turned sharply to the left round the corner of a rocky shoulder of the hill"
+  },
+  {
+   "id": "fr1-troll-cave-level-strip",
+   "name": "Level strip under the low cliff with the stone door",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.758,
+    0.3975
+   ],
+   "positioning": "inferred",
+   "position_note": "The path ran on over a level strip under the face of a low cliff overhung with trees to a cave or rock-chamber with a door; the existing trolls cave is at [-1.74862,0.39231], 0.3 mi from the trolls, so the strip is placed adjacent to it, up the path from the clearing.",
+   "summary": "A level strip under the face of a low cliff overhung with trees, leading to a cave or rock-chamber behind the door that Strider forced.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a level strip under the face of a low cliff overhung with trees"
+  },
+  {
+   "id": "fr1-troll-path-thick-wooded-slope",
+   "name": "Thick wooded slope down to the troll glade",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -1.755,
+    0.394
+   ],
+   "positioning": "inferred",
+   "position_note": "The path went on from the door, turned right across the level space, and plunged down a thick wooded slope, broad enough for four or five hobbits abreast; between the cave strip and the trolls.",
+   "summary": "The thick wooded slope down which the broad path plunges from the door to the trolls clearing.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a thick wooded slope"
+  },
+  {
+   "id": "fr1-troll-glade-clearing",
+   "name": "Clearing of the stone trolls",
+   "kind": "glade",
+   "rank": 7,
+   "coords": [
+    -1.7504,
+    0.3914
+   ],
+   "positioning": "text-derived",
+   "position_note": "The trolls stand in a clearing in the woods not far below the door, in sunlight; existing stone trolls point.",
+   "summary": "A clearing in the woods lit by bright patches of sunlight, with three large trolls turned to stone and a mid-day meal eaten under their legs.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "three large trolls"
+  },
+  {
+   "id": "fr1-troll-glade-sun-patches",
+   "name": "Sunlit clearing where the hobbits ate under the trolls",
+   "kind": "glade",
+   "rank": 8,
+   "coords": [
+    -1.75,
+    0.391
+   ],
+   "positioning": "text-derived",
+   "position_note": "They halted at the edge, then rested in the glade and ate right under the shadow of the trolls; the same clearing.",
+   "summary": "The glade where the party rested in broad day and ate its mid-day meal under the shadow of the trolls.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "took their mid-day meal right under the shadow"
+  },
+  {
+   "id": "fr1-troll-woods-down-to-bank",
+   "name": "Woods down from the trolls to the high bank",
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -1.72,
+    0.39
+   ],
+   "positioning": "inferred",
+   "position_note": "In the afternoon they went on down the woods, and after a few miles came out on the top of a high bank above the Road; placed a few miles east of the trolls in the Trollshaws.",
+   "summary": "The woods the party went down for a few miles after the trolls, ending at a high bank above the Road.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "In the afternoon they went on down the woods"
+  },
+  {
+   "id": "fr1-high-bank-above-road",
+   "name": "High bank above the Road",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.68,
+    0.389
+   ],
+   "positioning": "inferred",
+   "position_note": "They came out on the top of a high bank above the Road, with the Road at some distance from the Hoarwell and clinging to the hills; a few miles east of the trolls.",
+   "summary": "A high bank above the Road from which the party saw the Road rolling and winding eastward among woods and heather-covered slopes.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a high bank above the Road"
+  },
+  {
+   "id": "fr1-gold-stone-in-grass",
+   "name": "Stone in the grass marking the trolls gold",
+   "kind": "stone",
+   "rank": 8,
+   "coords": [
+    -1.675,
+    0.3885
+   ],
+   "positioning": "inferred",
+   "position_note": "Not far down the bank Strider pointed out a stone in the grass, marking where the gold was hidden; placed just below the bank.",
+   "summary": "A stone in the grass not far down the bank, that marked where the trolls gold was hidden.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a stone in the grass"
+  },
+  {
+   "id": "fr1-road-clinging-to-hills",
+   "name": "Road clinging to the feet of the hills",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.65,
+    0.39
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road had left the Hoarwell far behind in its narrow valley and clung close to the feet of the hills, rolling east among woods and heather slopes; seen from the bank.",
+   "summary": "The Road far from the Hoarwell, clinging close to the feet of the hills among woods and heather-covered slopes.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "clung close to the feet of the hills"
+  },
+  {
+   "id": "fr1-heather-bilberry-slopes-hazels",
+   "name": "Hazel thicket on the heathery slope above the Road",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -1.57,
+    0.395
+   ],
+   "positioning": "inferred",
+   "position_note": "Hearing hoofs, they scrambled up into deep heather and bilberry brushwood to a small patch of thick-growing hazels, some thirty feet above the Road; placed beside the Glorfindel meeting point.",
+   "summary": "A small patch of thick-growing hazels in deep heather and bilberry brushwood about thirty feet above the Road, where they hid from the rider.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a small patch of thick-growing hazels"
+  },
+  {
+   "id": "fr1-road-under-grass-edges",
+   "name": "Grass at the sides of the Road near the Ford",
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.3,
+    0.392
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road was still running steadily downhill with much grass at either side in the late afternoon of the second day; placed west of the cutting.",
+   "summary": "Grass at either side of the Road on which the hobbits walked to ease their feet.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "there was now in places much grass at either side"
+  },
+  {
+   "id": "fr1-road-bend-right-valley-floor",
+   "name": "Bend where the Road turns right down to the valley bottom",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.4,
+    0.39
+   ],
+   "positioning": "inferred",
+   "position_note": "After almost twenty miles from the camp the Road bent right and ran down towards the bottom of the valley, now making straight for the Bruinen; twenty miles east of Glorfindel point at [-1.5667,0.3933].",
+   "summary": "The place where the Road bent right and ran down towards the valley floor, heading straight for the Bruinen.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "the Road bent right and ran down towards the bottom of the valley"
+  },
+  {
+   "id": "fr1-pine-shadow-red-stone-cutting",
+   "name": "Tall pines and the deep cutting of red stone",
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    -1.23,
+    0.4005
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road went under the dark shadow of tall pines and plunged into a deep cutting of red moist stone; its end opens on a long flat mile before the Ford, which lies at -1.19, so the cutting is placed about a mile and a quarter west.",
+   "summary": "The Road passes under tall pine-trees into a deep cutting with steep moist walls of red stone, echoing like a tunnel.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a deep cutting with steep moist walls of red stone"
+  },
+  {
+   "id": "fr1-cutting-east-gate-of-light",
+   "name": "End of the cutting, the gate in the trees",
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -1.21,
+    0.399
+   ],
+   "positioning": "inferred",
+   "position_note": "The Road ran out of the end of the tunnel into the open as through a gate of light; Riders later come out of it. Placed a long flat mile west of the Ford at -1.19.",
+   "summary": "The end of the cutting where the Road runs out into the open as if through a gate of light, from which the Black Riders emerge.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "Out of the gate in the trees"
+  },
+  {
+   "id": "fr1-incline-to-the-flat",
+   "name": "Sharp incline down to the flat mile",
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -1.207,
+    0.3992
+   ],
+   "positioning": "inferred",
+   "position_note": "At the bottom of a sharp incline they saw before them a long flat mile; immediately east of the cutting end.",
+   "summary": "The sharp incline at the foot of which the long flat mile to the Ford begins.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "at the bottom of a sharp incline"
+  },
+  {
+   "id": "fr1-long-flat-mile-to-ford",
+   "name": "Long flat mile before the Ford of Rivendell",
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    -1.2,
+    0.398
+   ],
+   "positioning": "text-derived",
+   "position_note": "A long flat mile lies beyond the incline, then the Ford of Rivendell; the flat lies between -1.209 and -1.19 on the Road.",
+   "summary": "A long flat mile, across which Frodo galloped ahead of the Riders, between the cutting and the Ford.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a long flat mile, and beyond that the Ford of Rivendell"
+  },
+  {
+   "id": "fr1-ford-far-bank-brown-path",
+   "name": "Steep brown bank beyond the Ford threaded by a path",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.18,
+    0.397
+   ],
+   "positioning": "text-derived",
+   "position_note": "On the far side was a steep brown bank threaded by a winding path, behind which the mountains climb; Frodo urged the horse up the stony path.",
+   "summary": "The steep brown bank on the far side of the Ford, threaded by a winding path, leading to the edge of Rivendell.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a steep brown bank, threaded by a winding path"
+  },
+  {
+   "id": "fr1-ambush-trees-rocks-left-of-road",
+   "name": "Trees and rocks left of the Road where four Riders lay in ambush",
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -1.2,
+    0.403
+   ],
+   "positioning": "inferred",
+   "position_note": "Four other Riders came from out of the trees and rocks away on the left; going east the left side is north, so placed north of the Road on the flat.",
+   "summary": "Trees and rocks away on the left of the Road, from which four Riders came flying, two making for the Ford.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "out from the trees and rocks away on the left four other Riders came flying"
+  },
+  {
+   "id": "fr1-ford-water-edge-nine-riders",
+   "name": "Water edge below the bank where Nine Riders halted",
+   "kind": "ford",
+   "rank": 7,
+   "coords": [
+    -1.191,
+    0.3975
+   ],
+   "positioning": "text-derived",
+   "position_note": "At the top of the bank Frodo turned; Nine Riders at the water edge below; the leader rode half across the Ford before the flood.",
+   "summary": "The edge of the water below the far bank, where the Nine Riders gathered and three were swept away in the flood.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "There were Nine Riders at the water’s edge below"
+  },
+  {
+   "id": "fr1-ford-stony-path-up",
+   "name": "Stony path up the bank from the Ford",
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    -1.188,
+    0.3978
+   ],
+   "positioning": "text-derived",
+   "position_note": "The horse left the river and struggled up the stony path, climbing the steep bank; just east of the Ford.",
+   "summary": "The stony path up the steep bank from the water on the Rivendell side.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "struggled up the stony path"
+  },
+  {
+   "id": "fr1-ford-flood-waves",
+   "name": "Roaring flood of the Bruinen",
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.19,
+    0.397
+   ],
+   "positioning": "text-derived",
+   "position_note": "The river rose with a plumed cavalry of waves and loud waters rolling many stones; at the Ford.",
+   "summary": "The flood that rose at the Ford, a noise of loud waters rolling many stones, with white flames on the wave crests.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    }
+   ],
+   "quote": "a noise of loud waters rolling many stones"
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bag-end-garden",
+     "name": "Bag End garden",
+     "kind": "garden",
+     "positioning": "inferred",
+     "note": "The west window looks west onto the garden and the path runs sloping down it; drawn as a plot west of the round windows, falling toward the Water.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.1 A Long-expected Party"
+      },
+      {
+       "work": "FR",
+       "ref": "I.2 The Shadow of the Past"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.3318,
+        0.4205
+       ],
+       [
+        -4.335,
+        0.4195
+       ],
+       [
+        -4.3385,
+        0.414
+       ],
+       [
+        -4.3365,
+        0.4125
+       ],
+       [
+        -4.3325,
+        0.4165
+       ],
+       [
+        -4.3318,
+        0.4205
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bag-end-garden-path",
+     "name": "Long sloping garden path",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Bilbo trots down the long sloping path to a low place in the hedge at the bottom, then takes to the meadows; the same way west the hobbits left in Chapter 3.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.1 A Long-expected Party"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.3318,
+       0.419
+      ],
+      [
+       -4.3345,
+       0.417
+      ],
+      [
+       -4.3372,
+       0.414
+      ],
+      [
+       -4.3395,
+       0.4112
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bag-end-garden-hedge",
+     "name": "Hedge at the bottom of the garden",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "Bilbo jumps over a low place in the hedge at the bottom of the garden; the hedge is drawn across the foot of the path.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.1 A Long-expected Party"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.342,
+       0.414
+      ],
+      [
+       -4.3405,
+       0.4105
+      ],
+      [
+       -4.3385,
+       0.4085
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bag-end-turf-walls",
+     "name": "Turf walls of the Bag End garden",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "Nasturtians trail over the turf walls beside the round windows; drawn as a short bank along the west front of the hill-house.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.1 A Long-expected Party"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.3316,
+       0.42
+      ],
+      [
+       -4.332,
+       0.418
+      ],
+      [
+       -4.3318,
+       0.4165
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-woody-end-road",
+     "name": "Road to Woodhall over the Green Hills",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Path drawn from the fir-wood camp over the shoulders of the hills, the zig-zag bank, the level stretch and the hollow to the Yale fork, following the route legs.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.3 Three is Company"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.228,
+       0.3712
+      ],
+      [
+       -4.225,
+       0.356
+      ],
+      [
+       -4.223,
+       0.349
+      ],
+      [
+       -4.218,
+       0.342
+      ],
+      [
+       -4.215,
+       0.335
+      ],
+      [
+       -4.206,
+       0.313
+      ],
+      [
+       -4.2,
+       0.307
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-woodhall-lane",
+     "name": "Lane through the old oak-wood to Woodhall",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "Branches right at the fork through ancient oaks toward Woodhall and passes Gildor; drawn from the fork to Woodhall.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.3 Three is Company"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.2,
+       0.307
+      ],
+      [
+       -4.1894,
+       0.2966
+      ],
+      [
+       -4.178,
+       0.293
+      ],
+      [
+       -4.164,
+       0.291
+      ],
+      [
+       -4.1579,
+       0.2905
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-glade-green-ride",
+     "name": "Green ride up to the glade",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "A green ride almost unseen through the hazel thickets on the right leads back up wooded slopes on a shoulder of the hills.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.3 Three is Company"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.181,
+       0.2955
+      ],
+      [
+       -4.176,
+       0.292
+      ],
+      [
+       -4.172,
+       0.2925
+      ],
+      [
+       -4.169,
+       0.2935
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-hazel-brakes",
+     "name": "Deep hazel brakes in the fold of the hills",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "Younger and thicker trees with deep hazel brakes on the rising slopes either side of the lane as it runs into a fold of the hills; drawn about the lane before the ride.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.3 Three is Company"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.19,
+        0.3
+       ],
+       [
+        -4.178,
+        0.298
+       ],
+       [
+        -4.177,
+        0.289
+       ],
+       [
+        -4.19,
+        0.291
+       ],
+       [
+        -4.19,
+        0.3
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-glade-wood",
+     "name": "Woods around the glade",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "The glade is bounded by woods and opens east over the valley; drawn as a patch of woods on the shoulder.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.3 Three is Company"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.174,
+        0.297
+       ],
+       [
+        -4.165,
+        0.2975
+       ],
+       [
+        -4.165,
+        0.29
+       ],
+       [
+        -4.174,
+        0.29
+       ],
+       [
+        -4.174,
+        0.297
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-maggot-farm-wall",
+     "name": "High wall of Maggot farm",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "Brick-built farm has a high wall all round; drawn as a square around the Bamfurlong point.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.4 A Short Cut to Mushrooms"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.0545,
+        0.2634
+       ],
+       [
+        -4.0525,
+        0.2634
+       ],
+       [
+        -4.0525,
+        0.2618
+       ],
+       [
+        -4.0545,
+        0.2618
+       ],
+       [
+        -4.0545,
+        0.2634
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-maggot-lane",
+     "name": "Rutted lane between low hedges",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "From the stout gate, a rutted lane between low well-laid hedges runs toward the farm trees.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.4 A Short Cut to Mushrooms"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.069,
+       0.27
+      ],
+      [
+       -4.063,
+       0.267
+      ],
+      [
+       -4.059,
+       0.265
+      ],
+      [
+       -4.056,
+       0.263
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-maggot-lane-east",
+     "name": "Maggot lane to the causeway",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "From the farm east, a mile or two to the deep dike and causeway; drawn straight east.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.4 A Short Cut to Mushrooms"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.0535,
+       0.2626
+      ],
+      [
+       -4.048,
+       0.265
+      ],
+      [
+       -4.042,
+       0.27
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-marish-dikes",
+     "name": "Drainage dikes of the Marish fields",
+     "kind": "dike",
+     "positioning": "inferred",
+     "note": "Fields and meadows have hedges, gates and drainage dikes; a dike runs by the causeway where river mist hung; drawn as a sample dike along the lane.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.4 A Short Cut to Mushrooms"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.07,
+       0.276
+      ],
+      [
+       -4.06,
+       0.274
+      ],
+      [
+       -4.05,
+       0.272
+      ],
+      [
+       -4.042,
+       0.2705
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-ferry-lane",
+     "name": "Ferry lane with white-washed stones",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "Straight and well-kept lane edged with large white-washed stones, a hundred yards from the causeway to the river-bank landing.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.01,
+       0.2915
+      ],
+      [
+       -4.0093,
+       0.2907
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-buckland-main-road",
+     "name": "Main road of Buckland south from the Bridge",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Main road of Buckland runs south from the Brandywine Bridge, between the River and the High Hay; drawn by logic on the east bank.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.95,
+       0.388
+      ],
+      [
+       -3.956,
+       0.37
+      ],
+      [
+       -3.965,
+       0.35
+      ],
+      [
+       -3.974,
+       0.333
+      ],
+      [
+       -3.983,
+       0.318
+      ],
+      [
+       -3.99,
+       0.303
+      ],
+      [
+       -3.9937,
+       0.2955
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-crickhollow-lane",
+     "name": "Lane to Crickhollow",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "A lane from the main road leads a couple of miles up and down to the narrow gate; drawn on the existing Crickhollow point.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.993,
+       0.2975
+      ],
+      [
+       -3.989,
+       0.302
+      ],
+      [
+       -3.987,
+       0.307
+      ],
+      [
+       -3.9856,
+       0.3086
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-crickhollow-lawn",
+     "name": "Lawn circle of Crickhollow",
+     "kind": "garden",
+     "positioning": "inferred",
+     "note": "The house stands back in the middle of a wide circle of lawn; drawn as a circle around the house point.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.98395,
+        0.30974
+       ],
+       [
+        -3.98403,
+        0.31012
+       ],
+       [
+        -3.98424,
+        0.31045
+       ],
+       [
+        -3.98457,
+        0.31066
+       ],
+       [
+        -3.98495,
+        0.31074
+       ],
+       [
+        -3.98533,
+        0.31066
+       ],
+       [
+        -3.98566,
+        0.31045
+       ],
+       [
+        -3.98587,
+        0.31012
+       ],
+       [
+        -3.98595,
+        0.30974
+       ],
+       [
+        -3.98587,
+        0.30936
+       ],
+       [
+        -3.98566,
+        0.30903
+       ],
+       [
+        -3.98533,
+        0.30882
+       ],
+       [
+        -3.98495,
+        0.30874
+       ],
+       [
+        -3.98457,
+        0.30882
+       ],
+       [
+        -3.98424,
+        0.30903
+       ],
+       [
+        -3.98403,
+        0.30936
+       ],
+       [
+        -3.98395,
+        0.30974
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-crickhollow-tree-belt",
+     "name": "Belt of low trees round the lawn",
+     "kind": "wood",
+     "positioning": "inferred",
+     "note": "A belt of low trees surrounds the lawn inside the outer hedge.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.98355,
+        0.30974
+       ],
+       [
+        -3.98366,
+        0.31028
+       ],
+       [
+        -3.98396,
+        0.31073
+       ],
+       [
+        -3.98441,
+        0.31103
+       ],
+       [
+        -3.98495,
+        0.31114
+       ],
+       [
+        -3.98549,
+        0.31103
+       ],
+       [
+        -3.98594,
+        0.31073
+       ],
+       [
+        -3.98624,
+        0.31028
+       ],
+       [
+        -3.98635,
+        0.30974
+       ],
+       [
+        -3.98624,
+        0.3092
+       ],
+       [
+        -3.98594,
+        0.30875
+       ],
+       [
+        -3.98549,
+        0.30845
+       ],
+       [
+        -3.98495,
+        0.30834
+       ],
+       [
+        -3.98441,
+        0.30845
+       ],
+       [
+        -3.98396,
+        0.30875
+       ],
+       [
+        -3.98366,
+        0.3092
+       ],
+       [
+        -3.98355,
+        0.30974
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-crickhollow-hedge",
+     "name": "Outer hedge of Crickhollow",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "A thick outer hedge encloses the belt of trees.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.98315,
+        0.30974
+       ],
+       [
+        -3.98329,
+        0.31043
+       ],
+       [
+        -3.98368,
+        0.31101
+       ],
+       [
+        -3.98426,
+        0.3114
+       ],
+       [
+        -3.98495,
+        0.31154
+       ],
+       [
+        -3.98564,
+        0.3114
+       ],
+       [
+        -3.98622,
+        0.31101
+       ],
+       [
+        -3.98661,
+        0.31043
+       ],
+       [
+        -3.98675,
+        0.30974
+       ],
+       [
+        -3.98661,
+        0.30905
+       ],
+       [
+        -3.98622,
+        0.30847
+       ],
+       [
+        -3.98564,
+        0.30808
+       ],
+       [
+        -3.98495,
+        0.30794
+       ],
+       [
+        -3.98426,
+        0.30808
+       ],
+       [
+        -3.98368,
+        0.30847
+       ],
+       [
+        -3.98329,
+        0.30905
+       ],
+       [
+        -3.98315,
+        0.30974
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-crickhollow-green-path",
+     "name": "Green path from the gate to the door",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "They walked up the green path from the gate to the house.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.5 A Conspiracy Unmasked"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.9856,
+       0.3086
+      ],
+      [
+       -3.9852,
+       0.3092
+      ],
+      [
+       -3.98495,
+       0.30974
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-hay-cutting",
+     "name": "Brick cutting down to the tunnel",
+     "kind": "earthwork",
+     "positioning": "inferred",
+     "note": "A cutting at some distance from the Hedge slopes gently into the ground with brick walls that rise until they arch over into the tunnel; drawn west of the tunnel.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.97,
+       0.2911
+      ],
+      [
+       -3.9665,
+       0.2911
+      ],
+      [
+       -3.963,
+       0.2911
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-hay-tunnel-line",
+     "name": "Tunnel under the High Hay",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "Tunnel dives deep under the Hedge and comes out in the hollow beyond; drawn through the Hay east of the cutting.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.963,
+       0.2911
+      ],
+      [
+       -3.962,
+       0.2911
+      ],
+      [
+       -3.961,
+       0.2911
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-hedge-burnt-strip-area",
+     "name": "Burnt strip beside the Hedge",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Burned ground in a long strip east of the Hedge; drawn along the existing High Hay between the tunnel and Haysend.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.96392,
+        0.2858
+       ],
+       [
+        -3.96129,
+        0.29456
+       ],
+       [
+        -3.9683,
+        0.30508
+       ],
+       [
+        -3.9668,
+        0.30508
+       ],
+       [
+        -3.9598,
+        0.29456
+       ],
+       [
+        -3.9624,
+        0.2858
+       ],
+       [
+        -3.96392,
+        0.2858
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bonfire-glade-ring",
+     "name": "Wide circular space of Bonfire Glade",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "A wide circular clearing walled by thick green leaves, with rough grass and tall plants; drawn as a circle around the existing Bonfire Glade.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ],
+     "place_id": "eriador-bonfire-glade"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.95036,
+        0.28843
+       ],
+       [
+        -3.95046,
+        0.28893
+       ],
+       [
+        -3.95074,
+        0.28935
+       ],
+       [
+        -3.95116,
+        0.28963
+       ],
+       [
+        -3.95166,
+        0.28973
+       ],
+       [
+        -3.95216,
+        0.28963
+       ],
+       [
+        -3.95258,
+        0.28935
+       ],
+       [
+        -3.95286,
+        0.28893
+       ],
+       [
+        -3.95296,
+        0.28843
+       ],
+       [
+        -3.95286,
+        0.28793
+       ],
+       [
+        -3.95258,
+        0.28751
+       ],
+       [
+        -3.95216,
+        0.28723
+       ],
+       [
+        -3.95166,
+        0.28713
+       ],
+       [
+        -3.95116,
+        0.28723
+       ],
+       [
+        -3.95074,
+        0.28751
+       ],
+       [
+        -3.95046,
+        0.28793
+       ],
+       [
+        -3.95036,
+        0.28843
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-withywindle-bank-cliff",
+     "name": "High steep bank above the Withywindle",
+     "kind": "cliff",
+     "positioning": "inferred",
+     "note": "The bank through which the brook cleft runs is almost a cliff, with the reed flat at its foot and another bank across the valley; drawn along the north side of the valley.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.92,
+       0.229
+      ],
+      [
+       -3.915,
+       0.223
+      ],
+      [
+       -3.907,
+       0.22
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-withywindle-footpath",
+     "name": "Footpath winding along the Withywindle",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "A footpath on the near side of the river picks out sounder ground among bogs and pools, passing the willow; drawn from the cleft to the willow and on east past the fall.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.915,
+       0.22
+      ],
+      [
+       -3.903,
+       0.21
+      ],
+      [
+       -3.8905,
+       0.2094
+      ],
+      [
+       -3.88,
+       0.215
+      ],
+      [
+       -3.865,
+       0.22
+      ],
+      [
+       -3.845,
+       0.226
+      ],
+      [
+       -3.84,
+       0.23
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-brook-to-withywindle",
+     "name": "Brook out of the Forest to the cleft",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "A brook with springs and boggy ground in its bed leaps downhill into the gully and cleft; drawn from the damp ground above to the cleft.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.935,
+       0.252
+      ],
+      [
+       -3.93,
+       0.245
+      ],
+      [
+       -3.925,
+       0.238
+      ],
+      [
+       -3.915,
+       0.223
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-stone-path",
+     "name": "Well-tended stone-bordered path to the house",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "From the clipped eaves the path was plain, well-tended and bordered with stone, down and up a long smooth turf hillside toward the house; drawn from the eaves to the Bombadil house.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.84,
+       0.23
+      ],
+      [
+       -3.833,
+       0.229
+      ],
+      [
+       -3.828,
+       0.232
+      ],
+      [
+       -3.8215,
+       0.2371
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-turf-hillside",
+     "name": "Long smooth hillside of turf",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "The path climbs a long smooth hillside of turf toward the lights of the house; drawn about the lower path.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.6 The Old Forest"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.835,
+        0.227
+       ],
+       [
+        -3.823,
+        0.23
+       ],
+       [
+        -3.819,
+        0.235
+       ],
+       [
+        -3.825,
+        0.24
+       ],
+       [
+        -3.834,
+        0.233
+       ],
+       [
+        -3.835,
+        0.227
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-young-stream",
+     "name": "Young stream running down the hill by the house",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The stream runs down the hill to the left of the west window; the house looks west so left is south; drawn from the hill to the south of the house down into the valley and the Withywindle line.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.7 In the House of Tom Bombadil"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.812,
+       0.222
+      ],
+      [
+       -3.818,
+       0.224
+      ],
+      [
+       -3.825,
+       0.226
+      ],
+      [
+       -3.835,
+       0.229
+      ],
+      [
+       -3.845,
+       0.226
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-garden-hedge",
+     "name": "Clipped hedge of the flower garden",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "Clipped hedge seen west of the house from the western window; drawn as a short line west of the house.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.7 In the House of Tom Bombadil"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.8245,
+       0.2362
+      ],
+      [
+       -3.824,
+       0.2372
+      ],
+      [
+       -3.8245,
+       0.2382
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-house-plan",
+     "name": "Bombadil house and penthouse",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "House with a long low room and a north-end penthouse; drawn as a small rectangle at the existing house point, with the penthouse as the north extension.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.7 In the House of Tom Bombadil"
+      }
+     ],
+     "place_id": "eriador-bombadil-house"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.8228,
+        0.2366
+       ],
+       [
+        -3.8202,
+        0.2366
+       ],
+       [
+        -3.8202,
+        0.2376
+       ],
+       [
+        -3.8211,
+        0.2376
+       ],
+       [
+        -3.8211,
+        0.2381
+       ],
+       [
+        -3.8228,
+        0.2381
+       ],
+       [
+        -3.8228,
+        0.2366
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bombadil-north-route",
+     "name": "Tom route north over the western slopes of the Downs",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Tom advised making nearly due north from the house over the western and lower slopes of the Downs to strike the East Road in a day while avoiding the Barrows; drawn as the planned line north from the house (the actual journey drifted east and south to the stones, see route-frodo).",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.7 In the House of Tom Bombadil"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.8215,
+       0.2371
+      ],
+      [
+       -3.82,
+       0.31
+      ],
+      [
+       -3.815,
+       0.39
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-downs-north-valley",
+     "name": "Long valley winding north to the gap",
+     "kind": "valley",
+     "positioning": "inferred",
+     "note": "From the saucer hill a long valley winds northwards to an opening between two steep shoulders; drawn from the saucer hill to the north gate.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.676,
+       0.193
+      ],
+      [
+       -3.673,
+       0.196
+      ],
+      [
+       -3.668,
+       0.2
+      ],
+      [
+       -3.662,
+       0.203
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-downs-saucer-rim",
+     "name": "Rim of the saucer hill",
+     "kind": "earthwork",
+     "positioning": "inferred",
+     "note": "A green mounded rim round a flattened hollow top; drawn as a circle around the saucer hill-top.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.6744,
+        0.193
+       ],
+       [
+        -3.67452,
+        0.19361
+       ],
+       [
+        -3.67487,
+        0.19413
+       ],
+       [
+        -3.67539,
+        0.19448
+       ],
+       [
+        -3.676,
+        0.1946
+       ],
+       [
+        -3.67661,
+        0.19448
+       ],
+       [
+        -3.67713,
+        0.19413
+       ],
+       [
+        -3.67748,
+        0.19361
+       ],
+       [
+        -3.6776,
+        0.193
+       ],
+       [
+        -3.67748,
+        0.19239
+       ],
+       [
+        -3.67713,
+        0.19187
+       ],
+       [
+        -3.67661,
+        0.19152
+       ],
+       [
+        -3.676,
+        0.1914
+       ],
+       [
+        -3.67539,
+        0.19152
+       ],
+       [
+        -3.67487,
+        0.19187
+       ],
+       [
+        -3.67452,
+        0.19239
+       ],
+       [
+        -3.6744,
+        0.193
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-downs-gate-dike",
+     "name": "Dike and wall south of the Road",
+     "kind": "dike",
+     "positioning": "inferred",
+     "note": "A deep dike edged with bushes with a steep wall on its far side, lying south of the Road; drawn east-west across leg 8.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.672,
+       0.391
+      ],
+      [
+       -3.66,
+       0.3925
+      ],
+      [
+       -3.645,
+       0.394
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-downs-gate-wall",
+     "name": "Steep wall beyond the dike",
+     "kind": "wall",
+     "positioning": "inferred",
+     "note": "The steep wall on the further side of the dike has a gap through which they pass; drawn parallel just north of the dike.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.672,
+       0.3945
+      ],
+      [
+       -3.66,
+       0.396
+      ],
+      [
+       -3.645,
+       0.3975
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-downs-route-north-to-road",
+     "name": "Route from the gap north to the Road",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Tom led them through the northern gap and north, bearing somewhat west, then due north after the dike, to the Road.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.6616,
+       0.2013
+      ],
+      [
+       -3.66,
+       0.28
+      ],
+      [
+       -3.657,
+       0.396
+      ],
+      [
+       -3.6488,
+       0.411
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-barrow-west-slope-path",
+     "name": "Path winding behind Bombadil house",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "The morning path winds from behind the house and slants up to the hill-brow, as above; drawn from the house to the brow and over to the green hollow.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.8 Fog on the Barrow-downs"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.8215,
+       0.2371
+      ],
+      [
+       -3.818,
+       0.242
+      ],
+      [
+       -3.812,
+       0.248
+      ],
+      [
+       -3.8,
+       0.252
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-dike",
+     "name": "Dike of Bree",
+     "kind": "dike",
+     "positioning": "inferred",
+     "note": "The deep dike ran in more than half a circle from the hill and back to it on the west side; drawn as an arc from the hill north slope west round the village to the south corner with the south-gate.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.6015,
+       0.416
+      ],
+      [
+       -3.608,
+       0.414
+      ],
+      [
+       -3.613,
+       0.41
+      ],
+      [
+       -3.616,
+       0.406
+      ],
+      [
+       -3.618,
+       0.4027
+      ],
+      [
+       -3.616,
+       0.3995
+      ],
+      [
+       -3.61,
+       0.3975
+      ],
+      [
+       -3.6047,
+       0.3967
+      ],
+      [
+       -3.599,
+       0.3975
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-hedge",
+     "name": "Thick hedge on the inner side of the dike",
+     "kind": "hedge",
+     "positioning": "inferred",
+     "note": "Thick hedge on the inner side of the dike; offset about 0.0008 deg inside the dike line.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.6015,
+       0.415
+      ],
+      [
+       -3.6077,
+       0.4131
+      ],
+      [
+       -3.6122,
+       0.4094
+      ],
+      [
+       -3.615,
+       0.4057
+      ],
+      [
+       -3.617,
+       0.4027
+      ],
+      [
+       -3.6153,
+       0.4003
+      ],
+      [
+       -3.6098,
+       0.3984
+      ],
+      [
+       -3.6047,
+       0.3977
+      ],
+      [
+       -3.5992,
+       0.3984
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-west-gate-road",
+     "name": "East Road across the causeway into Bree",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The Road crosses the dike by a causeway and is barred by a great gate where it pierces the hedge; drawn as the short stretch from outside the dike through the gate to the inn.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.625,
+       0.403
+      ],
+      [
+       -3.618,
+       0.4027
+      ],
+      [
+       -3.6156,
+       0.4027
+      ],
+      [
+       -3.611,
+       0.401
+      ],
+      [
+       -3.6075,
+       0.4005
+      ],
+      [
+       -3.606,
+       0.4
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-west-gate-causeway-line",
+     "name": "Causeway across the dike",
+     "kind": "causeway",
+     "positioning": "inferred",
+     "note": "Causeway where the Road crosses the dike at the West-gate; drawn across the dike line.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.62,
+       0.4027
+      ],
+      [
+       -3.618,
+       0.4027
+      ],
+      [
+       -3.616,
+       0.4027
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-south-road-out",
+     "name": "Road out of the south corner of Bree",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Where the Road ran out of the village at the southern corner, with the gate there; drawn from the inn through the south-gate and out.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.606,
+       0.4
+      ],
+      [
+       -3.6047,
+       0.3997
+      ],
+      [
+       -3.604,
+       0.396
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-inn-building",
+     "name": "Prancing Pony building",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Inn with a front on the Road and two wings running back into the hill, three storeys; drawn as a U-shape around the courtyard with the wing arms running back north.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ],
+     "place_id": "eriador-prancing-pony"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.607,
+        0.3996
+       ],
+       [
+        -3.605,
+        0.3996
+       ],
+       [
+        -3.605,
+        0.4012
+       ],
+       [
+        -3.6054,
+        0.4012
+       ],
+       [
+        -3.6054,
+        0.4001
+       ],
+       [
+        -3.6066,
+        0.4001
+       ],
+       [
+        -3.6066,
+        0.4012
+       ],
+       [
+        -3.607,
+        0.4012
+       ],
+       [
+        -3.607,
+        0.3996
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-stone-houses",
+     "name": "Stone houses on the hillside above the Road",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "About a hundred stone houses mostly above the Road, nestling on the hillside with windows looking west; drawn as an area on the west slope of Bree-hill above the Road.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.9 At the Sign of the Prancing Pony"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -3.612,
+        0.403
+       ],
+       [
+        -3.602,
+        0.403
+       ],
+       [
+        -3.6,
+        0.41
+       ],
+       [
+        -3.604,
+        0.415
+       ],
+       [
+        -3.61,
+        0.413
+       ],
+       [
+        -3.614,
+        0.408
+       ],
+       [
+        -3.612,
+        0.403
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-greenway-south-of-crossing",
+     "name": "Greenway from the south to the crossing",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Travellers came up the Greenway from the south on Monday, and one came down the Greenway; the Greenway meets the East Road at the crossing west of Bree.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.10 Strider"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.627,
+       0.37
+      ],
+      [
+       -3.625,
+       0.39
+      ],
+      [
+       -3.624,
+       0.403
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-pony-hobbit-rooms-passage",
+     "name": "Passage to the hobbit rooms",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Butterbur led the hobbits a short way down a passage and opened a door to the sitting-room; drawn from the great doorway toward the north wing.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.10 Strider"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.6061,
+       0.4001
+      ],
+      [
+       -3.606,
+       0.402
+      ],
+      [
+       -3.6059,
+       0.404
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-path-hidden",
+     "name": "Hidden path along the hills to Weathertop",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Path turned right (south), cunningly hidden, diving into dells and hugging banks, arriving at the north bank of Weathertop; follows journey leg 10.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.0,
+       0.478
+      ],
+      [
+       -2.985,
+       0.466
+      ],
+      [
+       -2.968,
+       0.455
+      ],
+      [
+       -2.94,
+       0.456
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-stream-alder",
+     "name": "Stream from the hills to the marsh",
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "A stream wandering down from the hills to lose itself in stagnant marshland; direction and extent drawn from the camp toward the hills.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.02,
+       0.49
+      ],
+      [
+       -3.08,
+       0.482
+      ],
+      [
+       -3.14,
+       0.472
+      ],
+      [
+       -3.2,
+       0.466
+      ],
+      [
+       -3.26,
+       0.464
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-ridge-crest",
+     "name": "Undulating ridge of hills east of the marshes",
+     "kind": "ridge",
+     "positioning": "inferred",
+     "note": "An undulating ridge, often near a thousand feet, with clefts and passes into the eastern land; drawn from the crest at north to Weathertop.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.03,
+       0.52
+      ],
+      [
+       -3.015,
+       0.49
+      ],
+      [
+       -3.005,
+       0.475
+      ],
+      [
+       -2.985,
+       0.455
+      ],
+      [
+       -2.94,
+       0.45
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-summit-ring-area",
+     "name": "Ring of ancient stone-work",
+     "kind": "ruin",
+     "positioning": "text-derived",
+     "note": "The ruined circle on the summit of Weathertop, a rough crown on the old hill head.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -2.93525,
+        0.44131
+       ],
+       [
+        -2.93529,
+        0.4415
+       ],
+       [
+        -2.9354,
+        0.44166
+       ],
+       [
+        -2.93556,
+        0.44177
+       ],
+       [
+        -2.93575,
+        0.44181
+       ],
+       [
+        -2.93594,
+        0.44177
+       ],
+       [
+        -2.9361,
+        0.44166
+       ],
+       [
+        -2.93621,
+        0.4415
+       ],
+       [
+        -2.93625,
+        0.44131
+       ],
+       [
+        -2.93621,
+        0.44112
+       ],
+       [
+        -2.9361,
+        0.44096
+       ],
+       [
+        -2.93594,
+        0.44085
+       ],
+       [
+        -2.93575,
+        0.44081
+       ],
+       [
+        -2.93556,
+        0.44085
+       ],
+       [
+        -2.9354,
+        0.44096
+       ],
+       [
+        -2.93529,
+        0.44112
+       ],
+       [
+        -2.93525,
+        0.44131
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-hilltop-burned-turf",
+     "name": "Burned turf within the ring",
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "All within the ring the grass was scorched and shrivelled, the turf burned to the roots.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -2.93545,
+        0.44131
+       ],
+       [
+        -2.93549,
+        0.44146
+       ],
+       [
+        -2.9356,
+        0.44157
+       ],
+       [
+        -2.93575,
+        0.44161
+       ],
+       [
+        -2.9359,
+        0.44157
+       ],
+       [
+        -2.93601,
+        0.44146
+       ],
+       [
+        -2.93605,
+        0.44131
+       ],
+       [
+        -2.93601,
+        0.44116
+       ],
+       [
+        -2.9359,
+        0.44105
+       ],
+       [
+        -2.93575,
+        0.44101
+       ],
+       [
+        -2.9356,
+        0.44105
+       ],
+       [
+        -2.93549,
+        0.44116
+       ],
+       [
+        -2.93545,
+        0.44131
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-road-to-track-junction",
+     "name": "Road from the South-gate to the track junction",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The Road ran down some miles bending left round Bree-hill into wooded country; follows journey leg 9.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.6047,
+       0.3997
+      ],
+      [
+       -3.5921,
+       0.4006
+      ],
+      [
+       -3.5848,
+       0.4053
+      ],
+      [
+       -3.5704,
+       0.406
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-bree-track-north-wooded",
+     "name": "Narrow track north to the wooded valley",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "A narrow track led off north from the Road, then down towards the wooded valley with many crossing paths; follows leg 9.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.11 A Knife in the Dark"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -3.5704,
+       0.406
+      ],
+      [
+       -3.568,
+       0.43
+      ],
+      [
+       -3.565,
+       0.46
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-weathertop-to-last-bridge-route",
+     "name": "Road crossing and journey to the Last Bridge",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Route off the Road south of Weathertop: crossing, valley, long slope, return to the Road; follows leg 12 of the journey.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -2.9533,
+       0.4013
+      ],
+      [
+       -2.93,
+       0.385
+      ],
+      [
+       -2.75,
+       0.385
+      ],
+      [
+       -2.5,
+       0.395
+      ],
+      [
+       -2.3,
+       0.405
+      ],
+      [
+       -2.0727,
+       0.4303
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-last-bridge-arches-building",
+     "name": "Three-arched Last Bridge",
+     "kind": "bridge",
+     "positioning": "text-derived",
+     "note": "The Last Bridge has three great arches; short steep slope at the bottom of which it stands.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -2.06,
+       0.4264
+      ],
+      [
+       -2.0557,
+       0.4262
+      ],
+      [
+       -2.0514,
+       0.426
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-ravine-hills-route",
+     "name": "Strider route through the hills north of the Road",
+     "kind": "track",
+     "positioning": "inferred",
+     "note": "Ravine north, dark trees, long valley, shelf cave, passage, ridge pass, south slope and path to the trolls; follows leg 14.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -2.0471,
+       0.4244
+      ],
+      [
+       -2.03,
+       0.47
+      ],
+      [
+       -1.93,
+       0.515
+      ],
+      [
+       -1.84,
+       0.46
+      ],
+      [
+       -1.8,
+       0.42
+      ],
+      [
+       -1.7504,
+       0.3914
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-troll-made-path",
+     "name": "Broad path made by the trolls",
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "A path made by strong arms and heavy feet, broad enough for four or five hobbits abreast, running from the hill-top to the trolls glade past a cave door.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.8,
+       0.42
+      ],
+      [
+       -1.785,
+       0.41
+      ],
+      [
+       -1.758,
+       0.3975
+      ],
+      [
+       -1.755,
+       0.394
+      ],
+      [
+       -1.7504,
+       0.3914
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-high-bank-above-road-line",
+     "name": "High bank above the Road",
+     "kind": "embankment",
+     "positioning": "inferred",
+     "note": "Top of a high bank above the Road with the Road thirty feet below; drawn east-west.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.69,
+       0.39
+      ],
+      [
+       -1.67,
+       0.3895
+      ],
+      [
+       -1.66,
+       0.389
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-road-to-ford-below-hills",
+     "name": "Road from the trolls bank to the Ford",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "The Road ran east among woods and heather slopes at the feet of the hills, bent right to the valley floor, through the cutting to the flat mile and Ford.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.68,
+       0.388
+      ],
+      [
+       -1.5667,
+       0.3933
+      ],
+      [
+       -1.4,
+       0.39
+      ],
+      [
+       -1.3,
+       0.392
+      ],
+      [
+       -1.23,
+       0.4005
+      ],
+      [
+       -1.21,
+       0.399
+      ],
+      [
+       -1.19,
+       0.3976
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-cutting-red-stone",
+     "name": "Cutting of red stone under the pines",
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "A deep cutting with steep moist walls of red stone, roofed in the dark by pines so that it echoes like a tunnel.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.24,
+       0.4008
+      ],
+      [
+       -1.23,
+       0.4005
+      ],
+      [
+       -1.22,
+       0.4
+      ],
+      [
+       -1.21,
+       0.399
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-flat-mile-to-ford",
+     "name": "Flat mile of the Road to the Ford",
+     "kind": "road",
+     "positioning": "text-derived",
+     "note": "A long flat mile of the Road at the bottom of the incline, ending at the Ford of Rivendell.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.2088,
+       0.399
+      ],
+      [
+       -1.2,
+       0.3984
+      ],
+      [
+       -1.19,
+       0.3976
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "fr1-ford-far-bank",
+     "name": "Steep brown bank beyond the Ford",
+     "kind": "cliff",
+     "positioning": "text-derived",
+     "note": "Steep brown bank on the further side, with a winding path up it.",
+     "sources": [
+      {
+       "work": "FR",
+       "ref": "I.12 Flight to the Ford"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.186,
+       0.399
+      ],
+      [
+       -1.184,
+       0.397
+      ],
+      [
+       -1.183,
+       0.395
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}
