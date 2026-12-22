@@ -628,8 +628,8 @@
        0.39143
       ],
       [
-       -1.74862,
-       0.39231
+       -1.7522,
+       0.3935
       ]
      ],
      "summary": "Following the trolls' tracks the company opens their cave with a key Bilbo found, takes food, and buries the pots of gold near the track by the river. Thorin and Gandalf each take a sword, and Bilbo a knife in a leather sheath that serves him as a short sword.",
@@ -646,8 +646,8 @@
      "camp": true,
      "path": [
       [
-       -1.74862,
-       0.39231
+       -1.7522,
+       0.3935
       ],
       [
        -1.75097,
@@ -964,8 +964,16 @@
        0.92074
       ],
       [
-       -0.11899,
-       0.9218
+       -0.12,
+       0.9
+      ],
+      [
+       -0.085,
+       0.885
+      ],
+      [
+       -0.0525,
+       0.875
       ]
      ],
      "summary": "Bilbo slips on the ring, leaps over Gollum and flees along the passage to the goblins' back door, where armed goblins sit guard. Invisible, he squeezes through the nearly shut door, losing his buttons, and runs down steps into a narrow valley between tall mountains. Position interpolated.",
@@ -982,16 +990,24 @@
      "camp": true,
      "path": [
       [
-       -0.11899,
-       0.9218
+       -0.0525,
+       0.875
       ],
       [
-       -0.08934,
-       0.91231
+       -0.047,
+       0.8745
       ],
       [
-       0.05,
-       0.9
+       -0.026,
+       0.866
+      ],
+      [
+       0.01,
+       0.835
+      ],
+      [
+       0.1,
+       0.865
       ],
       [
        0.2,
@@ -2126,8 +2142,8 @@
        0.36078
       ],
       [
-       -1.74862,
-       0.39231
+       -1.7522,
+       0.3935
       ]
      ],
      "summary": "After a week Bilbo and Gandalf leave Rivendell in wind and rain, cross the swollen ford at the edge of the Wild at evening and ride on over the old road, this time with no trolls. Not far from the road they dig up the trolls' gold, still hidden and untouched, and share it. Position interpolated.",
@@ -2144,8 +2160,8 @@
      "camp": false,
      "path": [
       [
-       -1.74862,
-       0.39231
+       -1.7522,
+       0.3935
       ],
       [
        -1.75097,
@@ -2536,6 +2552,10 @@
       [
        -4.05352,
        0.26265
+      ],
+      [
+       -4.042,
+       0.27
       ],
       [
        -4.03,
@@ -3501,8 +3521,20 @@
        -0.725
       ],
       [
-       -1.38187,
-       -0.70606
+       -1.39264,
+       -0.70158
+      ],
+      [
+       -1.3799,
+       -0.7007
+      ],
+      [
+       -1.37639,
+       -0.7003
+      ],
+      [
+       -1.37508,
+       -0.705
       ],
       [
        -1.3742,
@@ -4317,8 +4349,8 @@
        -2.11
       ],
       [
-       1.12,
-       -2.07
+       1.04,
+       -1.87
       ]
      ],
      "summary": "The hobbits climb into the tangled rocks of the Emyn Muil and wander its ridges and cliffs, finding no way down on the east side. Stage leg; daily positions interpolated.",
@@ -4335,8 +4367,8 @@
      "camp": true,
      "path": [
       [
-       1.12,
-       -2.07
+       1.04,
+       -1.87
       ],
       [
        1.09,
@@ -5111,8 +5143,8 @@
        -3.01
       ],
       [
-       1.22,
-       -2.99
+       1.195,
+       -2.905
       ]
      ],
      "summary": "Gandalf comes with the Eagles and bears Frodo and Sam out of the burning land to Ithilien, where they wake after the rescue in the Field of Cormallen. Appendix B lists Cormallen at Apr 8.",
@@ -5278,8 +5310,8 @@
        -1.84333
       ],
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ]
      ],
      "summary": "When the Rohirrim ring the Orcs, Merry and Pippin slip away into Fangorn Forest and meet the Ent Treebeard. Appendix B gives Feb 29. Position of the escape interpolated.",
@@ -5304,8 +5336,8 @@
      "camp": true,
      "path": [
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ],
       [
        -0.85144,
@@ -5960,8 +5992,8 @@
        -1.84333
       ],
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ]
      ],
      "summary": "Éomer lends Aragorn and Legolas the horses Hasufel and Arod, and the hunters ride to the field where the Orcs were slain and camp under the eaves of Fangorn. On Mar 1 they enter the forest and on Treebeard's Hill Gandalf the White appears to them. Positions interpolated.",
@@ -5986,8 +6018,8 @@
      "camp": true,
      "path": [
       [
-       -0.83426,
-       -1.82221
+       -0.85912,
+       -1.83547
       ],
       [
        -0.85144,

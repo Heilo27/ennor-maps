@@ -1409,8 +1409,8 @@
    "kind": "rock",
    "rank": 7,
    "coords": [
-    0.7308,
-    -1.6976
+    0.8085,
+    -1.921
    ],
    "positioning": "inferred",
    "position_note": "Text says the bay is a short way down from the rocks. Placed about a mile above the bay.",
@@ -1429,8 +1429,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.73343,
-    -1.69848
+    0.8135,
+    -1.9285
    ],
    "positioning": "inferred",
    "position_note": "Text says east shore below the night rocks. Placed across the stream from the bay.",
@@ -1448,8 +1448,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.72686,
-    -1.70198
+    0.8067,
+    -1.9296
    ],
    "positioning": "inferred",
    "position_note": "Text says the bay is on the shore the boats were driven away from; taken as the west bank because the portage-way runs on the western shore. The text is ambiguous here, so this is a best guess.",
@@ -1468,8 +1468,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.72599,
-    -1.70373
+    0.8052,
+    -1.9301
    ],
    "positioning": "inferred",
    "position_note": "Detail of the portage start. Placed just above the existing portage start.",
@@ -1487,11 +1487,11 @@
    "kind": "marsh",
    "rank": 8,
    "coords": [
-    0.74741,
-    -1.71517
+    0.8042,
+    -1.9322
    ],
    "positioning": "inferred",
-   "position_note": "Text says the ground beside the portage route. Placed a few tenths of a mile along the existing portage line.",
+   "position_note": "Text says the ground beside the portage route. Placed along the portage line a few tenths of a mile from its start.",
    "summary": "The land slopes up from the river as a tumbled waste of grey limestone-boulders with hidden holes shrouded in weeds, brambles, sheer dells and boggy pools fed by trickles from terraces further inland.",
    "quote": "a tumbled waste of grey limestone-boulders",
    "sources": [
@@ -1507,11 +1507,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.76367,
-    -1.72595
+    0.8029,
+    -1.938
    ],
    "positioning": "inferred",
-   "position_note": "Text puts the wall on the side away from the river. Placed beside the portage line.",
+   "position_note": "Text puts the wall on the side away from the river. Placed beside the portage line, west of it.",
    "summary": "During the portage fog hangs in veils on a crumbling rock-wall on the landward side, while the rapids rush unseen on the left.",
    "sources": [
     {
@@ -2684,12 +2684,12 @@
      "type": "LineString",
      "coordinates": [
       [
-       0.72599,
-       -1.70373
+       0.8052,
+       -1.9301
       ],
       [
-       0.72511,
-       -1.73264
+       0.799,
+       -1.9345
       ],
       [
        0.79685,

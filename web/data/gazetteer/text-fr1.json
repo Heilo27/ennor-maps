@@ -2810,11 +2810,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.758,
-    0.3975
+    -1.7524,
+    0.3937
    ],
    "positioning": "inferred",
-   "position_note": "The path ran on over a level strip under the face of a low cliff overhung with trees to a cave or rock-chamber with a door; the existing trolls cave is at [-1.74862,0.39231], 0.3 mi from the trolls, so the strip is placed adjacent to it, up the path from the clearing.",
+   "position_note": "The path ran on over a level strip under the face of a low cliff overhung with trees to a cave or rock-chamber with a door, not far above the troll clearing; the trolls cave is placed at the same point, about 0.3 mi up the path north-west of the clearing.",
    "summary": "A level strip under the face of a low cliff overhung with trees, leading to a cave or rock-chamber behind the door that Strider forced.",
    "sources": [
     {
@@ -2830,8 +2830,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -1.755,
-    0.394
+    -1.7513,
+    0.3926
    ],
    "positioning": "inferred",
    "position_note": "The path went on from the door, turned right across the level space, and plunged down a thick wooded slope, broad enough for four or five hobbits abreast; between the cave strip and the trolls.",
@@ -4988,120 +4988,6 @@
    {
     "type": "Feature",
     "properties": {
-     "id": "fr1-bree-dike",
-     "name": "Dike of Bree",
-     "kind": "dike",
-     "positioning": "inferred",
-     "note": "The deep dike ran in more than half a circle from the hill and back to it on the west side; drawn as an arc from the hill north slope west round the village to the south corner with the south-gate.",
-     "sources": [
-      {
-       "work": "FR",
-       "ref": "I.9 At the Sign of the Prancing Pony"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -3.6015,
-       0.416
-      ],
-      [
-       -3.608,
-       0.414
-      ],
-      [
-       -3.613,
-       0.41
-      ],
-      [
-       -3.616,
-       0.406
-      ],
-      [
-       -3.618,
-       0.4027
-      ],
-      [
-       -3.616,
-       0.3995
-      ],
-      [
-       -3.61,
-       0.3975
-      ],
-      [
-       -3.6047,
-       0.3967
-      ],
-      [
-       -3.599,
-       0.3975
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "id": "fr1-bree-hedge",
-     "name": "Thick hedge on the inner side of the dike",
-     "kind": "hedge",
-     "positioning": "inferred",
-     "note": "Thick hedge on the inner side of the dike; offset about 0.0008 deg inside the dike line.",
-     "sources": [
-      {
-       "work": "FR",
-       "ref": "I.9 At the Sign of the Prancing Pony"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -3.6015,
-       0.415
-      ],
-      [
-       -3.6077,
-       0.4131
-      ],
-      [
-       -3.6122,
-       0.4094
-      ],
-      [
-       -3.615,
-       0.4057
-      ],
-      [
-       -3.617,
-       0.4027
-      ],
-      [
-       -3.6153,
-       0.4003
-      ],
-      [
-       -3.6098,
-       0.3984
-      ],
-      [
-       -3.6047,
-       0.3977
-      ],
-      [
-       -3.5992,
-       0.3984
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
      "id": "fr1-bree-west-gate-road",
      "name": "East Road across the causeway into Bree",
      "kind": "road",
@@ -5892,12 +5778,12 @@
        0.41
       ],
       [
-       -1.758,
-       0.3975
+       -1.7524,
+       0.3937
       ],
       [
-       -1.755,
-       0.394
+       -1.7513,
+       0.3926
       ],
       [
        -1.7504,

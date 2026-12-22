@@ -97,8 +97,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        -0.11899,
-        0.9218
+        -0.0525,
+        0.875
       ],
       "positioning": "inferred",
       "summary": "The lower gate of the goblin tunnels, which the goblins called the back-door: a great stone door left ajar and pushed nearly shut by a goblin, with steps running down to a narrow valley. Bilbo squeezed through it, losing his buttons, while invisible.",
@@ -112,7 +112,7 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "Bilbo emerged into a narrow valley between tall mountains; the text gives no distance from Goblin-town. Placed 5.5 mi east of the Goblin-town point."
+      "position_note": "Bilbo came out by steps into a narrow valley between tall mountains, and the sun then sank westwards behind the mountains, so the door is on the east side of the range; Gandalf says they had come they went right down through the heart of the mountains. The text gives no distance. Placed about 4 mi east of the High Pass cave, on the east side of the crest. The earlier point lay west of the cave."
     },
     {
       "id": "wild-burning-fir-glade",
@@ -121,8 +121,8 @@
       "kind": "glade",
       "rank": 7,
       "coords": [
-        -0.08934,
-        0.91231
+        0.01,
+        0.835
       ],
       "positioning": "inferred",
       "summary": "A clearing in a pine wood, a meeting-place of the wolves, where they treed the company; Gandalf set the trees alight with burning pine-cones and the goblins fed a ring of fire round the trees before the eagles came.",
@@ -132,7 +132,7 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "They had gone down some miles from the back door when the wolves came; placed 9 mi east of Goblin-town."
+      "position_note": "The party went down a landslide into a pine wood and then along a slanting path steadily southwards to a clearing, after sun-down, with the dwarves needing to be miles on; the text gives no distance. Placed about 8 mi south-east of the back door. The same place as h-wolf-glade."
     },
     {
       "id": "wild-eagles-eyrie",
@@ -152,7 +152,7 @@
           "ref": "6 Out of the Frying-Pan into the Fire"
         }
       ],
-      "position_note": "“a lonely pinnacle of rock at the eastern edge of the mountains” (H 6 Out of the Frying-Pan into the Fire). Moved from the crest to the eastern foot of the range at this latitude, where the base elevation grid falls away to the plain; 19 mi from the Carrock, which fits “a good many miles”."
+      "position_note": "“a lonely pinnacle of rock at the eastern edge of the mountains” (H 6 Out of the Frying-Pan into the Fire). Moved from the crest to the eastern foot of the range at this latitude, where the base elevation grid falls away to the plain; 19 mi from the Carrock, which fits “a good many miles”. h-great-shelf and h-eyrie-first-platform are the shelf and platform of this same eyrie."
     },
     {
       "id": "wild-carrock-steps",
@@ -860,7 +860,7 @@
         }
       ],
       "position_note": "“Not far from the falls of Nimrodel they found a cluster of trees, some of which overhung the stream.” (FR II.6 Lothlórien). The Company went “westward along the mountain-stream away from Silverlode”, so the flet is up the Nimrodel from the crossing; placed on the base Nimrodel 0.8 mi from the crossing and 0.2 mi below the falls.",
-      "details": "The company went from the path westward along the mountain-stream, away from the Silverlode, and not far from the falls found a cluster of mellyrn, some overhanging the stream, with great grey trunks of mighty girth. The Elves spoke from above, and Legolas climbed up with Frodo and Sam; Merry and Pippin joined them later. The flet was built among the boughs near the top, had no walls or rail, only a plaited screen on one side that could be moved, and was cold in winter. Haldir spoke of Rúmil and Orophin as his brothers; there was another talan in the next tree for the others. In the night Frodo heard Orcs pass below, going south.",
+      "details": "The company went from the path westward along the mountain-stream, away from the Silverlode, and not far from the falls found a cluster of mellyrn, some overhanging the stream, with great grey trunks of mighty girth. The Elves spoke from above, and Legolas climbed up with Frodo and Sam; Merry and Pippin joined them later. The flet was built among the boughs near the top, had no walls or rail, only a plaited screen on one side that could be moved, and was cold in winter. Haldir spoke of Rúmil and Orophin as his brothers; there was another talan in the next tree for the others. In the night Frodo heard Orcs pass below, going south. Day came and the light filtered through the yellow leaves; Frodo looked out through an opening on the south side of the flet and saw the valley of the Silverlode.",
       "quote": "flet as such things were called in those days: the Elves called it a talan"
     },
     {
@@ -1041,8 +1041,8 @@
       "kind": "falls",
       "rank": 5,
       "coords": [
-        0.72949,
-        -1.70636
+        0.80836,
+        -1.93434
       ],
       "positioning": "inferred",
       "summary": "Rapids on Anduin where the River runs over sharp reefs and stony teeth; the company was swept toward the east shore above them in the night and carried the boats along an old portage-way on the west bank.",
@@ -1052,7 +1052,7 @@
           "ref": "II.9 The Great River"
         }
       ],
-      "position_note": "Placed about 48 map-mi up the river from the Argonath. The text gives no distance from the Argonath: after the night at the southern landing the company set out at first light and came out of the Argonath after noon, and the head of the Rapids was half a mile below the first camp.",
+      "position_note": "The text gives no distance from the Argonath: after the night at the southern landing the company set out at first light and came out of the Argonath after noon, so the landing keeps its place about 20 map-mi above the Argonath. Aragorn gives the head of the rapids as half a mile below the bay and the rapids as little more than a mile long (FR II.9 The Great River), so the base map's far longer Sarn Gebir run is not used here; the head is placed 0.5 mi below the bay and the portage ends at the pool 1.0 mi further on, where the existing route already ends.",
       "events": [
         {
           "date": "TA 3019 Feb 23",
@@ -1357,7 +1357,7 @@
           "ref": "II.5 The Bridge of Khazad-dûm"
         }
       ],
-      "position_note": "West of the doors, as the base Lake of Moria polygon is."
+      "position_note": "The text makes the whole valley a lake, two or three furlongs wide, with its north end a mile north of the Doors and its south end unseen (FR II.4 A Journey in the Dark). The point stays at the Doors' shore; the extent feature fr2-moria-lake-extent carries the shape."
     },
     {
       "id": "wild-holly-trees",
@@ -1386,8 +1386,8 @@
       "kind": "falls",
       "rank": 7,
       "coords": [
-        -1.38187,
-        -0.70606
+        -1.3799,
+        -0.7007
       ],
       "positioning": "text-derived",
       "summary": "A low cliff about five fathoms high with a broken top and a wide cleft over which water trickled; a flight of steps is cut beside it and the road looped up to the level ground above.",
@@ -1397,7 +1397,7 @@
           "ref": "II.4 A Journey in the Dark"
         }
       ],
-      "position_note": "“its northern end was no more than half a mile from where they stood” (FR II.4 A Journey in the Dark), said from the top of the stair beside the falls. Placed 0.45 mi south-west of the northern end of the base Lake of Moria, on the west side of the valley."
+      "position_note": "“its northern end was no more than half a mile from where they stood” (FR II.4 A Journey in the Dark), said from the top of the stair beside the falls. The lake's north end is the creek-mouth corner by the Doors' shore, so the top of the stair is placed about 0.4 mi from the creek, on the west side of the valley."
     },
     {
       "id": "wild-moria-twenty-first-hall",
@@ -1503,7 +1503,7 @@
           "ref": "II.5 The Bridge of Khazad-dûm"
         }
       ],
-      "position_note": "At the head of Dimrill Dale near the Mirrormere."
+      "position_note": "At the head of Dimrill Dale; the mere lies less than a mile away and a little below, on the west side of the dale (FR II.6 Lothlórien), so the Mirrormere entry sits just south-east of the Gates."
     },
     {
       "id": "wild-dimrill-stair-foot",
@@ -1812,7 +1812,7 @@
         -1.94302
       ],
       "positioning": "inferred",
-      "position_note": "“the portage-way, turning back to the water-side, ran gently down to the shallow edge of a little pool” (FR II.9 The Great River). Placed at the south end of the portage line.",
+      "position_note": "“the portage-way, turning back to the water-side, ran gently down to the shallow edge of a little pool” (FR II.9 The Great River). Placed at the south end of the portage line, about 1 mi below the head of the rapids.",
       "summary": "A little pool scooped out of the river-side by water swirling down from Sarn Gebir against a low pier of rock, where the portage-way ended and the boats were launched again; beyond it the shore rose in a grey cliff.",
       "sources": [
         {
@@ -1898,6 +1898,29 @@
         {
           "work": "H",
           "ref": "14 Fire and Water"
+        }
+      ]
+    },
+    {
+      "id": "wild-mirrormere",
+      "name": "Mirrormere",
+      "alt_names": [
+        "Kheled-zâram"
+      ],
+      "kind": "lake",
+      "rank": 4,
+      "coords": [
+        -0.9838,
+        -0.6595
+      ],
+      "positioning": "text-derived",
+      "position_note": "From the Gates the company saw the mere less than a mile away and a little below them. The base map's Mirrormere point sits about 6 mi east of the Gates, which the text rules out, so this entry replaces that base point; the base lake polygon, about 0.9 mi from the Gates, agrees with the text and its centre is used here.",
+      "summary": "A long oval mere shaped like a spear-head thrust into the northern glen, with its southern end beyond the shadows; its waters are deep blue and still, with a smooth sward shelving to a bare rim. Gimli names it Kheled-zâram.",
+      "quote": "Less than a mile away, and a little below them, for they still stood high up on the west side of the dale, there lay a mere.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.6 Lothlórien"
         }
       ]
     }
@@ -2221,202 +2244,6 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.72949,
-              -1.70636
-            ],
-            [
-              0.7365,
-              -1.71338
-            ],
-            [
-              0.7383,
-              -1.71338
-            ],
-            [
-              0.7401,
-              -1.71517
-            ],
-            [
-              0.75267,
-              -1.71517
-            ],
-            [
-              0.75447,
-              -1.71338
-            ],
-            [
-              0.75986,
-              -1.71338
-            ],
-            [
-              0.77243,
-              -1.72595
-            ],
-            [
-              0.77243,
-              -1.73134
-            ],
-            [
-              0.77423,
-              -1.73314
-            ],
-            [
-              0.77423,
-              -1.74391
-            ],
-            [
-              0.77782,
-              -1.74751
-            ],
-            [
-              0.77782,
-              -1.7511
-            ],
-            [
-              0.77962,
-              -1.7529
-            ],
-            [
-              0.77962,
-              -1.76008
-            ],
-            [
-              0.77782,
-              -1.76188
-            ],
-            [
-              0.77782,
-              -1.77805
-            ],
-            [
-              0.77603,
-              -1.77984
-            ],
-            [
-              0.77603,
-              -1.78523
-            ],
-            [
-              0.77423,
-              -1.78703
-            ],
-            [
-              0.77423,
-              -1.80859
-            ],
-            [
-              0.77603,
-              -1.81038
-            ],
-            [
-              0.77603,
-              -1.81218
-            ],
-            [
-              0.77782,
-              -1.81398
-            ],
-            [
-              0.77782,
-              -1.81577
-            ],
-            [
-              0.77962,
-              -1.81757
-            ],
-            [
-              0.77962,
-              -1.82116
-            ],
-            [
-              0.79579,
-              -1.83733
-            ],
-            [
-              0.79579,
-              -1.83913
-            ],
-            [
-              0.80118,
-              -1.84452
-            ],
-            [
-              0.80118,
-              -1.86787
-            ],
-            [
-              0.79938,
-              -1.86967
-            ],
-            [
-              0.79938,
-              -1.87685
-            ],
-            [
-              0.79758,
-              -1.87865
-            ],
-            [
-              0.79758,
-              -1.88404
-            ],
-            [
-              0.79579,
-              -1.88584
-            ],
-            [
-              0.79579,
-              -1.89122
-            ],
-            [
-              0.79399,
-              -1.89302
-            ],
-            [
-              0.79399,
-              -1.89841
-            ],
-            [
-              0.79219,
-              -1.90021
-            ],
-            [
-              0.79219,
-              -1.9038
-            ],
-            [
-              0.79399,
-              -1.9056
-            ],
-            [
-              0.79399,
-              -1.90739
-            ],
-            [
-              0.79579,
-              -1.90919
-            ],
-            [
-              0.79579,
-              -1.91099
-            ],
-            [
-              0.80477,
-              -1.91997
-            ],
-            [
-              0.80477,
-              -1.92176
-            ],
-            [
-              0.81016,
-              -1.92715
-            ],
-            [
-              0.81016,
-              -1.93254
-            ],
-            [
               0.80836,
               -1.93434
             ],
@@ -2451,200 +2278,8 @@
           "type": "LineString",
           "coordinates": [
             [
-              0.72423,
-              -1.70636
-            ],
-            [
-              0.73124,
-              -1.71338
-            ],
-            [
-              0.73304,
-              -1.71338
-            ],
-            [
-              0.73484,
-              -1.71517
-            ],
-            [
-              0.74741,
-              -1.71517
-            ],
-            [
-              0.74921,
-              -1.71338
-            ],
-            [
-              0.7546,
-              -1.71338
-            ],
-            [
-              0.76717,
-              -1.72595
-            ],
-            [
-              0.76717,
-              -1.73134
-            ],
-            [
-              0.76897,
-              -1.73314
-            ],
-            [
-              0.76897,
-              -1.74391
-            ],
-            [
-              0.77256,
-              -1.74751
-            ],
-            [
-              0.77256,
-              -1.7511
-            ],
-            [
-              0.77436,
-              -1.7529
-            ],
-            [
-              0.77436,
-              -1.76008
-            ],
-            [
-              0.77256,
-              -1.76188
-            ],
-            [
-              0.77256,
-              -1.77805
-            ],
-            [
-              0.77077,
-              -1.77984
-            ],
-            [
-              0.77077,
-              -1.78523
-            ],
-            [
-              0.76897,
-              -1.78703
-            ],
-            [
-              0.76897,
-              -1.80859
-            ],
-            [
-              0.77077,
-              -1.81038
-            ],
-            [
-              0.77077,
-              -1.81218
-            ],
-            [
-              0.77256,
-              -1.81398
-            ],
-            [
-              0.77256,
-              -1.81577
-            ],
-            [
-              0.77436,
-              -1.81757
-            ],
-            [
-              0.77436,
-              -1.82116
-            ],
-            [
-              0.79053,
-              -1.83733
-            ],
-            [
-              0.79053,
-              -1.83913
-            ],
-            [
-              0.79592,
-              -1.84452
-            ],
-            [
-              0.79592,
-              -1.86787
-            ],
-            [
-              0.79412,
-              -1.86967
-            ],
-            [
-              0.79412,
-              -1.87685
-            ],
-            [
-              0.79232,
-              -1.87865
-            ],
-            [
-              0.79232,
-              -1.88404
-            ],
-            [
-              0.79053,
-              -1.88584
-            ],
-            [
-              0.79053,
-              -1.89122
-            ],
-            [
-              0.78873,
-              -1.89302
-            ],
-            [
-              0.78873,
-              -1.89841
-            ],
-            [
-              0.78693,
-              -1.90021
-            ],
-            [
-              0.78693,
-              -1.9038
-            ],
-            [
-              0.78873,
-              -1.9056
-            ],
-            [
-              0.78873,
-              -1.90739
-            ],
-            [
-              0.79053,
-              -1.90919
-            ],
-            [
-              0.79053,
-              -1.91099
-            ],
-            [
-              0.79951,
-              -1.91997
-            ],
-            [
-              0.79951,
-              -1.92176
-            ],
-            [
-              0.8049,
-              -1.92715
-            ],
-            [
-              0.8049,
-              -1.93254
+              0.8052,
+              -1.9301
             ],
             [
               0.8031,

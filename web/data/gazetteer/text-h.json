@@ -376,7 +376,7 @@
     0.4262
    ],
    "positioning": "inferred",
-   "position_note": "Text: the road went over an ancient stone bridge. Taken as the Last Bridge over the Hoarwell. Tension: the Hobbit puts the trolls' fire the same night, while the base map has them 35 miles east (see h-edits).",
+   "position_note": "Text: the road went over an ancient stone bridge, and it was nearly night when they had crossed. Taken as the Last Bridge over the Hoarwell, which the Hobbit never names. Unsettled: the Hobbit has the trolls' fire the same night, while this map puts the trolls' cave about 35 mi east of the Bridge and the Fellowship text has the Rangers searching hills north of the Road for it; the coordinates are left on the Bridge.",
    "summary": "The road crossed the river on an ancient stone bridge; the party crossed after dark and noticed there that Gandalf was missing.",
    "quote": "the road went over an ancient stone bridge",
    "sources": [
@@ -498,11 +498,11 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -1.7488,
-    0.39231
+    -1.7522,
+    0.3935
    ],
    "positioning": "inferred",
-   "position_note": "Text: hidden by bushes, a big door of stone leading to a cave, opened by William's key. Placed at the existing cave mouth.",
+   "position_note": "Text: hidden by bushes, a big door of stone leading to a cave, opened by William's key. Placed at the cave mouth, about 0.3 mi up the hill north-west of the troll fire, in line with the FR I.12 path.",
    "summary": "A big stone door set in the hill behind bushes, opening to the trolls' cave only to the key Bilbo found where the trolls fought.",
    "quote": "a big door of stone leading to a cave",
    "sources": [
@@ -519,8 +519,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.74844,
-    0.39249
+    -1.75184,
+    0.39368
    ],
    "positioning": "inferred",
    "position_note": "Text: inside were bones, a bad smell, food on shelves and on the ground, pots of gold in a corner, clothes on the walls and swords, among them Glamdring and Orcrist.",
@@ -1172,11 +1172,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.13476,
-    0.9218
+    -0.06827,
+    0.875
    ],
    "positioning": "inferred",
-   "position_note": "Text: the passage was low and roughly made, jagged stones in the floor, a bit low for the big goblins; it sloped down, then climbed steeply, turned a corner and dipped to a short incline with a glimpse of pale light. Placed between the arch and the door.",
+   "position_note": "Text: the passage was low and roughly made, jagged stones in the floor, a bit low for the big goblins; it sloped down, then climbed steeply, turned a corner and dipped to a short incline with a glimpse of pale light. Placed between the arch and the door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A low, roughly made passage with jagged stones in the floor, sloping down, then steeply up, then dipping down a short incline round a corner to daylight.",
    "quote": "The passage was low and roughly made.",
    "sources": [
@@ -1193,11 +1193,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.12004,
-    0.9218
+    -0.05355,
+    0.875
    ],
    "positioning": "inferred",
-   "position_note": "Text: Bilbo turned the last corner into an open space lit by a leak of sunshine through a doorway where a stone door stood open; goblins in armour sat just inside, watching the door and the passage leading to it. Placed just inside the existing door.",
+   "position_note": "Text: Bilbo turned the last corner into an open space lit by a leak of sunshine through a doorway where a stone door stood open; goblins in armour sat just inside, watching the door and the passage leading to it. Placed just inside the existing door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "An open space inside the stone door where armoured goblins sat on guard with drawn swords, watching the door and the passage that led to it.",
    "quote": "goblins in full armour with drawn swords sitting just inside the door",
    "sources": [
@@ -1214,11 +1214,11 @@
    "kind": "gate",
    "rank": 8,
    "coords": [
-    -0.11899,
-    0.9218
+    -0.0525,
+    0.875
    ],
    "positioning": "inferred",
-   "position_note": "Text: the great stone door was left standing open, then pushed nearly shut by a goblin; Bilbo's buttons stuck between its edge and the door-post. Placed at the existing back door.",
+   "position_note": "Text: the great stone door was left standing open, then pushed nearly shut by a goblin; Bilbo's buttons stuck between its edge and the door-post. Placed at the existing back door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "The great stone door of the back-door, left ajar and pushed nearly to; Bilbo squeezed through the crack, leaving his buttons on the doorstep.",
    "quote": "a great door, a stone door, was left standing open",
    "sources": [
@@ -1235,11 +1235,11 @@
    "kind": "stair",
    "rank": 8,
    "coords": [
-    -0.11846,
-    0.92154
+    -0.05197,
+    0.87474
    ],
    "positioning": "inferred",
-   "position_note": "Text: outside the door a few steps ran down into a narrow valley between tall mountains, with trees below; bewildered goblins picked up Bilbo's buttons on the doorstep. Placed on the east side of the door, outside.",
+   "position_note": "Text: outside the door a few steps ran down into a narrow valley between tall mountains, with trees below; bewildered goblins picked up Bilbo's buttons on the doorstep. Placed on the east side of the door, outside. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A few steps running down from the doorstep into a narrow valley between tall mountains, where the sun shone on the outside of the door.",
    "quote": "there were a few steps running down into a narrow valley between tall mountains",
    "sources": [
@@ -1256,11 +1256,11 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -0.11636,
-    0.92092
+    -0.04987,
+    0.87412
    ],
    "positioning": "inferred",
-   "position_note": "Text: beyond the steps lay a narrow valley between tall mountains, with trees in which goblins hunted Bilbo and a sun-lit slope the goblins hated. Placed just below the door.",
+   "position_note": "Text: beyond the steps lay a narrow valley between tall mountains, with trees in which goblins hunted Bilbo and a sun-lit slope the goblins hated. Placed just below the door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A narrow wooded valley between tall mountains below the steps; goblins hunted in its trees but could not find Bilbo in the shadows.",
    "quote": "hunting among the trees",
    "sources": [
@@ -1277,11 +1277,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.11286,
-    0.92075
+    -0.047,
+    0.8745
    ],
    "positioning": "inferred",
-   "position_note": "Text: soon after leaving the back door Bilbo came down a little high valley and over its edge, onto a stony path winding downwards with a rocky wall on the left and bushy dells below. Placed a short way east of the back door.",
+   "position_note": "Text: soon after leaving the back door Bilbo came down a little high valley and over its edge, onto a stony path winding downwards with a rocky wall on the left and bushy dells below. Placed a short way east of the back door. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A stony path winding downwards with a rocky wall on the left hand and, on the other side, dells below the path overhung with bushes and low trees, where Gandalf and the dwarves were talking.",
    "quote": "a stony path winding downwards with a rocky wall on the left hand",
    "sources": [
@@ -1298,11 +1298,11 @@
    "kind": "valley",
    "rank": 8,
    "coords": [
-    -0.11286,
-    0.92031
+    -0.047,
+    0.874
    ],
    "positioning": "inferred",
-   "position_note": "Text: the dwarves and Gandalf were in one of the dells under the bushes below the path, where Bilbo, invisible, joined them. Placed just below the path.",
+   "position_note": "Text: the dwarves and Gandalf were in one of the dells under the bushes below the path, where Bilbo, invisible, joined them. Placed just below the path. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "One of the dells below the path, under bushes, where Gandalf was telling the dwarves what had happened and where Bilbo reappeared.",
    "quote": "In one of these dells under the bushes people were talking.",
    "sources": [
@@ -1319,11 +1319,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.10585,
-    0.91549
+    -0.04,
+    0.869
    ],
    "positioning": "inferred",
-   "position_note": "Text: as they went on, Bilbo drank from a small mountain-stream that crossed the path and ate three wild strawberries on its bank. Placed on the way south-east from the dell.",
+   "position_note": "Text: as they went on, Bilbo drank from a small mountain-stream that crossed the path and ate three wild strawberries on its bank. Placed on the way south-east from the dell. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A small mountain stream that crossed the path, with wild strawberries on its bank.",
    "quote": "a small mountain-stream that crossed the path",
    "sources": [
@@ -1340,11 +1340,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -0.0946,
-    0.9237
+    -0.026,
+    0.866
    ],
    "positioning": "inferred",
-   "position_note": "Text: after the bushes and rockroses vanished the party stood at the top of a wide steep slope of fallen stones, the remains of a landslide; the goblins' pursuit came as the stones started. The glade is south-west and downhill, so the slope is placed north of the glade.",
+   "position_note": "Text: after the bushes and rockroses vanished the party stood at the top of a wide steep slope of fallen stones, the remains of a landslide; the goblins' pursuit came as the stones started. The glade is south-west and downhill, so the slope is placed north of the glade. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A wide steep slope of fallen stones, the remains of a landslide, down which the party slid when the stones began to move.",
    "quote": "a wide steep slope of fallen stones, the remains of a landslide",
    "sources": [
@@ -1361,11 +1361,11 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    -0.09416,
-    0.92151
+    -0.018,
+    0.858
    ],
    "positioning": "inferred",
-   "position_note": "Text: the trees at the bottom saved them: they slid into the edge of a climbing wood of pines that stood right up the mountain slope from the deeper darker forests below.",
+   "position_note": "Text: the trees at the bottom saved them: they slid into the edge of a climbing wood of pines that stood right up the mountain slope from the deeper darker forests below. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "The edge of a climbing wood of pines, standing right up the mountain slope from the darker forests of the valleys below, which stopped the party's slide.",
    "quote": "a climbing wood of pines",
    "sources": [
@@ -1382,11 +1382,11 @@
    "kind": "glade",
    "rank": 7,
    "coords": [
-    -0.08934,
-    0.91231
+    0.01,
+    0.835
    ],
    "positioning": "inferred",
-   "position_note": "Text: an opening where no trees grew, the moon shining into the clearing, a ring of trees round it; the Wargs' meeting-place where they sat in a great circle round their grey leader. Placed on the existing glade point.",
+   "position_note": "Text: an opening where no trees grew, the moon shining into the clearing, a ring of trees round it; the Wargs' meeting-place where they sat in a great circle round their grey leader. Placed on the existing glade point. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "A clearing in the pine forest with a ring of trees round it, where the Wargs gathered in hundreds round a great grey wolf and the dwarves sat in the trees.",
    "quote": "This glade in the ring of trees was evidently a meeting-place of the wolves.",
    "sources": [
@@ -1403,11 +1403,11 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -0.08916,
-    0.91249
+    0.0102,
+    0.8351999999999999
    ],
    "positioning": "inferred",
-   "position_note": "Text: the dwarves, Gandalf and Bilbo climbed trees at the edge of the glade with low branches; Dori and Bilbo shared one tree, Gandalf another with pine-cones. Placed on the glade edge.",
+   "position_note": "Text: the dwarves, Gandalf and Bilbo climbed trees at the edge of the glade with low branches; Dori and Bilbo shared one tree, Gandalf another with pine-cones. Placed on the glade edge. Repositioned in the corrections pass: the back door opens on the east side of the range (the sun sank behind the mountains at Bilbo's back), so this lies east of the Gate-cave, and the glade is several miles on.",
    "summary": "Trees at the edge of the glade, some with low branches, in which Gandalf, Bilbo and the dwarves sat while the Wargs ringed them.",
    "quote": "they ran to the trees at the edge of the glade",
    "sources": [
@@ -5287,24 +5287,16 @@
        0.92267
       ],
       [
-       -0.13827,
-       0.92092
+       -0.12,
+       0.9
       ],
       [
-       -0.13301,
-       0.92224
+       -0.085,
+       0.885
       ],
       [
-       -0.12688,
-       0.92092
-      ],
-      [
-       -0.12162,
-       0.9218
-      ],
-      [
-       -0.11899,
-       0.9218
+       -0.0525,
+       0.875
       ]
      ]
     }
@@ -5329,24 +5321,24 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.09416,
-       0.92151
+       -0.018,
+       0.858
       ],
       [
-       -0.09547,
-       0.91801
+       -0.012,
+       0.852
       ],
       [
-       -0.09679,
-       0.9145
+       0.0,
+       0.846
       ],
       [
-       -0.0889,
-       0.91406
+       0.006,
+       0.84
       ],
       [
-       -0.08934,
-       0.91231
+       0.01,
+       0.835
       ]
      ]
     }
@@ -5372,72 +5364,72 @@
      "coordinates": [
       [
        [
-        -0.08934,
-        0.91301
+        0.01,
+        0.8357
        ],
        [
-        -0.08907,
-        0.91296
+        0.01027,
+        0.83565
        ],
        [
-        -0.08884,
-        0.91281
+        0.0105,
+        0.8355
        ],
        [
-        -0.08869,
-        0.91258
+        0.01065,
+        0.83527
        ],
        [
-        -0.08864,
-        0.91231
+        0.0107,
+        0.835
        ],
        [
-        -0.08869,
-        0.91204
+        0.01065,
+        0.83473
        ],
        [
-        -0.08884,
-        0.91181
+        0.0105,
+        0.8345
        ],
        [
-        -0.08907,
-        0.91166
+        0.01027,
+        0.83435
        ],
        [
-        -0.08934,
-        0.91161
+        0.01,
+        0.8343
        ],
        [
-        -0.08961,
-        0.91166
+        0.00973,
+        0.83435
        ],
        [
-        -0.08984,
-        0.91181
+        0.0095,
+        0.8345
        ],
        [
-        -0.08999,
-        0.91204
+        0.00935,
+        0.83473
        ],
        [
-        -0.09004,
-        0.91231
+        0.0093,
+        0.835
        ],
        [
-        -0.08999,
-        0.91258
+        0.00935,
+        0.83527
        ],
        [
-        -0.08984,
-        0.91281
+        0.0095,
+        0.8355
        ],
        [
-        -0.08961,
-        0.91296
+        0.00973,
+        0.83565
        ],
        [
-        -0.08934,
-        0.91301
+        0.01,
+        0.8357
        ]
       ]
      ]
@@ -5464,88 +5456,88 @@
      "coordinates": [
       [
        [
-        -0.08934,
-        0.91625
+        0.01,
+        0.83894
        ],
        [
-        -0.08812,
-        0.91606
+        0.01122,
+        0.83875
        ],
        [
-        -0.08702,
-        0.9155
+        0.01232,
+        0.83819
        ],
        [
-        -0.08615,
-        0.91463
+        0.01319,
+        0.83732
        ],
        [
-        -0.08559,
-        0.91353
+        0.01375,
+        0.83622
        ],
        [
-        -0.0854,
-        0.91231
+        0.01394,
+        0.835
        ],
        [
-        -0.08559,
-        0.91109
+        0.01375,
+        0.83378
        ],
        [
-        -0.08615,
-        0.90999
+        0.01319,
+        0.83268
        ],
        [
-        -0.08702,
-        0.90912
+        0.01232,
+        0.83181
        ],
        [
-        -0.08812,
-        0.90856
+        0.01122,
+        0.83125
        ],
        [
-        -0.08934,
-        0.90837
+        0.01,
+        0.83106
        ],
        [
-        -0.09056,
-        0.90856
+        0.00878,
+        0.83125
        ],
        [
-        -0.09166,
-        0.90912
+        0.00768,
+        0.83181
        ],
        [
-        -0.09253,
-        0.90999
+        0.00681,
+        0.83268
        ],
        [
-        -0.09309,
-        0.91109
+        0.00625,
+        0.83378
        ],
        [
-        -0.09328,
-        0.91231
+        0.00606,
+        0.835
        ],
        [
-        -0.09309,
-        0.91353
+        0.00625,
+        0.83622
        ],
        [
-        -0.09253,
-        0.91463
+        0.00681,
+        0.83732
        ],
        [
-        -0.09166,
-        0.9155
+        0.00768,
+        0.83819
        ],
        [
-        -0.09056,
-        0.91606
+        0.00878,
+        0.83875
        ],
        [
-        -0.08934,
-        0.91625
+        0.01,
+        0.83894
        ]
       ]
      ]

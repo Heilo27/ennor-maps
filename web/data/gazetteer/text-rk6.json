@@ -1011,8 +1011,8 @@
    "kind": "wood",
    "rank": 7,
    "coords": [
-    1.2235,
-    -2.97248
+    1.1985,
+    -2.88748
    ],
    "positioning": "inferred",
    "summary": "A beech-grove in Ithilien, scented with its fragrance, where Frodo and Sam slept and Gandalf told them the date, 8 April by the Shire-reckoning.",
@@ -1038,8 +1038,8 @@
    "kind": "field",
    "rank": 8,
    "coords": [
-    1.22263,
-    -2.97773
+    1.19763,
+    -2.89273
    ],
    "positioning": "inferred",
    "summary": "A long green lawn glowing in sunshine, bordered by stately dark-leaved trees laden with scarlet blossom, with a flowering-banked stream running down its length.",
@@ -1059,8 +1059,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.22175,
-    -2.98387
+    1.19675,
+    -2.89887
    ],
    "positioning": "inferred",
    "summary": "The greenwood at the foot of the lawn, entered by an opening where knights and guards stood, and an aisle of trees beside the singing stream leading out to the wide green land.",
@@ -1080,34 +1080,13 @@
    "kind": "field",
    "rank": 7,
    "coords": [
-    1.21737,
-    -2.99175
+    1.19237,
+    -2.90675
    ],
    "positioning": "inferred",
    "summary": "The wide green land where the host stood in glittering ranks and cried 'Long live the Halflings!'; the river and the isle lay beyond it to the west.",
    "position_note": "Text: from the greenwood they came to a wide green land, and beyond it a broad river in a silver haze; the host stood in ranks there. The existing Field of Cormallen is the larger field; placed on its western edge, toward the river.",
    "quote": "a wide green land, and beyond it was a broad river in a silver haze",
-   "sources": [
-    {
-     "work": "RK",
-     "ref": "VI.4 The Field of Cormallen"
-    }
-   ]
-  },
-  {
-   "id": "rk6-cormallen-wooded-isle",
-   "name": null,
-   "alt_names": [],
-   "kind": "island",
-   "rank": 7,
-   "coords": [
-    1.17929,
-    -3.00323
-   ],
-   "positioning": "inferred",
-   "summary": "A long wooded isle in the broad Anduin seen from the field, with many ships lying by its shores.",
-   "position_note": "Text: beyond the green land lay a broad river from which rose a long wooded isle, with many ships by its shores. The text does not name it; later the Captains sail from Cair Andros, so it is probably that isle, but the existing Cair Andros place is elsewhere on the map. Placed on the nearest reach of Anduin west of the field.",
-   "quote": "a long wooded isle, and many ships lay by its shores",
    "sources": [
     {
      "work": "RK",
@@ -1122,8 +1101,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    1.21912,
-    -2.99088
+    1.19412,
+    -2.90588
    ],
    "positioning": "inferred",
    "summary": "Three high-seats built of green turves; behind the right floated the white horse of Rohan, behind the left the silver swan-ship of Dol Amroth, and behind the highest in the midst the white tree under a crown and seven stars.",
@@ -1149,8 +1128,8 @@
    "kind": "camp",
    "rank": 7,
    "coords": [
-    1.22088,
-    -2.9935
+    1.19588,
+    -2.9085
    ],
    "positioning": "inferred",
    "summary": "Pavilions made ready by the field for the feast; Frodo and Sam were dressed in a tent and sat at the King's table with Gandalf, Éomer and Imrahil.",
@@ -1170,8 +1149,8 @@
    "kind": "wood",
    "rank": 8,
    "coords": [
-    1.22438,
-    -2.98562
+    1.19938,
+    -2.90062
    ],
    "positioning": "inferred",
    "summary": "Under these trees the Ring-bearers talked with Merry, Pippin, Gandalf, Gimli and Legolas of all that had befallen the Company since Parth Galen.",
@@ -1191,8 +1170,8 @@
    "kind": "harbour",
    "rank": 7,
    "coords": [
-    1.25348,
-    -3.05621
+    1.15825,
+    -2.94
    ],
    "positioning": "inferred",
    "summary": "The Captains of the West embarked here with all their men for Osgiliath.",
@@ -3864,48 +3843,6 @@
       [
        2.114835,
        -3.030125
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "id": "rk6-cormallen-stream",
-     "name": null,
-     "kind": "stream",
-     "positioning": "inferred",
-     "note": "Text: the stream from Henneth Annûn's falls rushed down through its rocky gate and through flowery meads into the tides of Anduin by the Isle of Cair Andros; the hobbits' lawn stream ran on beneath an archway of trees. Treated as one stream, drawn from the existing pool to Cair Andros; the course between is not described.",
-     "sources": [
-      {
-       "work": "RK",
-       "ref": "VI.4 The Field of Cormallen"
-      }
-     ],
-     "quote": "passed through the flowery meads into the tides of Anduin by the Isle of Cair Andros"
-    },
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       1.25792,
-       -2.88516
-      ],
-      [
-       1.22526,
-       -2.9681
-      ],
-      [
-       1.22438,
-       -2.98124
-      ],
-      [
-       1.2235,
-       -2.99438
-      ],
-      [
-       1.25523,
-       -3.05621
       ]
      ]
     }

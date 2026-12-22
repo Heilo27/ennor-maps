@@ -79,7 +79,7 @@
     }
    ],
    "position_note": "Placed a short way down the Hill from Bag End, to the south-west. The texts say only that the Row lies below Bag End.",
-   "details": "In the Scouring the Row was a yawning sand and gravel quarry, and Sam's old Gaffer had been turned out of it and lodged in one of the Chief's Men's new houses a mile from the end of Bywater."
+   "details": "In the Scouring the Row was a yawning sand and gravel quarry, and Sam's old Gaffer had been turned out of it and lodged in one of the Chief's Men's new houses a mile from the end of Bywater. After the battle the Row was restored and the sand-pit made into a sheltered garden with new brick-lined holes dug in the southward face of the Hill; the Gaffer was restored to Number Three, and Sam went to the New Row when it was ready."
   },
   {
    "id": "eriador-party-field",
@@ -368,7 +368,10 @@
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "details": "The hobbits had to keep it in repair. In the Scouring there was a great spiked gate at either end, a notice reading 'No admittance between sundown and sunrise', and a Bridge-house of new narrow-windowed buildings beyond."
+   "details": "The hobbits had to keep it in repair. In the Scouring there was a great spiked gate at either end, a notice reading 'No admittance between sundown and sunrise', and a Bridge-house of new narrow-windowed buildings beyond. The Prologue says it was built in the days of the power of the North Kingdom.",
+   "alt_names": [
+    "Bridge of Stonebows"
+   ]
   },
   {
    "id": "eriador-far-downs",
@@ -1044,8 +1047,8 @@
    "kind": "cave",
    "rank": 8,
    "coords": [
-    -1.74862,
-    0.39231
+    -1.7522,
+    0.3935
    ],
    "positioning": "inferred",
    "summary": "The cave behind a stone door up the hill from the trolls' fire, where Thorin's company found plunder and swords.",
@@ -1059,7 +1062,7 @@
      "ref": "III A Short Rest"
     }
    ],
-   "position_note": "Text: a 'big door of stone leading to a cave' up the hill from the trolls' fire (H II). Kept beside the stone trolls' clearing, moved with them by the same offset.",
+   "position_note": "Text: a 'big door of stone leading to a cave' up the hill from the trolls' fire (H II); in FR I.12 the troll-made path runs from the hill-top down to the glade, and the cave door is 'not far' above it. Placed about 0.3 mi up the path, north-west of the stone trolls' glade.",
    "details": "The door was opened with a key Bilbo found at the fight. Inside were bones, food, pots of gold and swords; Gandalf and Thorin each took one of two fine blades, Glamdring and Orcrist, named later at Rivendell, and Bilbo took a knife that served him as a short sword."
   },
   {
@@ -1314,8 +1317,8 @@
      "ref": "VI.8 The Scouring of the Shire"
     }
    ],
-   "position_note": "Text: Frogmorton is 'about twenty-two miles from the Bridge' (RK VI.8); and 'nearly fourteen miles' on to the Three-Farthing Stone, about eighteen from Bywater. The scale survey (S3, S4) puts it at 19.7 mi from the Bridge and 20.3 from Bywater on the 1.65 scale; this replaces the base point.",
-   "details": "The inn there was the Floating Log, and the Shirriff-house was one storey of ugly pale bricks with narrow windows, as bad as the Bridge-house.",
+   "position_note": "Text: Frogmorton is 'about twenty-two miles from the Bridge' (RK VI.8), and 'nearly fourteen miles' on to the Three-Farthing Stone, about eighteen from Bywater. Measured on the map the point is 21.95 mi from the Brandywine Bridge, 13.98 mi from the Three-Farthing Stone and 17.93 mi from Bywater, all within a mile of the text. This entry replaces the base point.",
+   "details": "The inn there was the Floating Log, and the Shirriff-house was one storey of ugly pale bricks with narrow windows, as bad as the Bridge-house. At the east end of the village the hobbits met a barrier with a large board saying NO ROAD, and behind it a band of Shirriffs with staves.",
    "quote": "a village right on the Road, about twenty-two miles from the Bridge",
    "events": [
     {
@@ -1543,6 +1546,80 @@
      "checked": false
     }
    ]
+  },
+  {
+   "id": "eriador-bridge-inn",
+   "name": "Bridge Inn",
+   "kind": "inn",
+   "rank": 8,
+   "coords": [
+    -3.95041,
+    0.39085
+   ],
+   "positioning": "inferred",
+   "summary": "The inn at the Brandywine Bridge, pulled down by the Chief's Men and replaced by the Bridge-house, a dismal Shirriff post.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "Text: Merry says the Chief's Men had 'pulled down the Bridge Inn and built this dismal place instead' (RK VI.8), so the inn stood where the Bridge-house now stands; placed beside the Bridge-house point.",
+   "details": "Gone by the time of the Scouring; the dismal Shirriff-house built in its place stood by the gate at the east end of the Bridge.",
+   "quote": "pulled down the Bridge Inn and built this dismal place instead"
+  },
+  {
+   "id": "eriador-woody-end",
+   "name": "Woody End",
+   "kind": "wood",
+   "rank": 4,
+   "coords": [
+    -4.1,
+    0.3
+   ],
+   "positioning": "inferred",
+   "summary": "The wooded country of the south-east Shire between Woodhall and the Brandywine, with Gildor's lane in it; in the Scouring ruffians lurked there.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "position_note": "The hobbits on the hill road look across the Woody End towards the Brandywine River (FR I.3), and Woodhall lies on the west and the Ferry on the east; placed between them. The text gives no extent.",
+   "details": "In the Scouring Cotton reports ruffians lurking in the Woody End.",
+   "quote": "They were looking across the Woody End towards the Brandywine River."
+  },
+  {
+   "id": "eriador-fornost",
+   "name": "Fornost",
+   "alt_names": [
+    "Fornost Erain",
+    "Norbury of the Kings",
+    "Deadmen's Dike"
+   ],
+   "kind": "city",
+   "rank": 3,
+   "coords": [
+    -3.51907,
+    1.12463
+   ],
+   "positioning": "canon-map",
+   "summary": "The north-city of Arnor, haunted ruins called by Bree-folk Deadmen's Dike; Gandalf gives its right name as Fornost Erain, Norbury of the Kings, and says the King will come there.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    },
+    {
+     "work": "RK",
+     "ref": "App A"
+    }
+   ],
+   "details": "The Rangers go there; Butterbur calls it haunted land that none but a robber would go to."
   }
  ],
  "features": {
@@ -1778,7 +1855,7 @@
      "name": "The Causeway",
      "kind": "causeway",
      "positioning": "inferred",
-     "note": "Short raised road from the Ferry lane towards the Marish, schematic. The text puts the Causeway as a high-banked road striking from the Bridge above Stock round the north end of the Marish; Maggot's lane meets it after a mile or two.",
+     "note": "Schematic. The lane from Maggot's farm after a mile or two ends in a deep dike crossed by a short slope up onto a high-banked causeway running on towards the Marish and the Ferry (FR I.4). Drawn from the dike crossing at the fr1 Maggot dike point to the Ferry.",
      "sources": [
       {
        "work": "FR",
@@ -1791,12 +1868,8 @@
      "type": "LineString",
      "coordinates": [
       [
-       -4.05352,
-       0.26265
-      ],
-      [
-       -4.05177,
-       0.26177
+       -4.042,
+       0.27
       ],
       [
        -4.00894,
