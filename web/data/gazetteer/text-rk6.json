@@ -1,0 +1,4538 @@
+{
+ "region": "rk6",
+ "places": [
+  {
+   "id": "rk6-cu-outer-court",
+   "name": "Outer court of the Tower of Cirith Ungol",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.6767,
+    -3.2303
+   ],
+   "positioning": "inferred",
+   "summary": "The narrow court inside the gate, on the lowest tier of the Tower. It was walled and battlemented. Sam found it strewn with dead orcs, and Frodo and Sam crossed it to escape through the gate.",
+   "position_note": "Text: a battlemented wall enclosing a narrow court about the lowest tier, with its gate on the south-eastern side. Placed just inside the existing Watchers' gate, on the lowest tier of the existing tower-tiers polygon.",
+   "details": "The gate in the south-eastern wall opened onto a broad road that ran on the brink of a precipice. The great door of the Tower stood across the court from the gate, half open.",
+   "quote": "there was a battlemented wall enclosing a narrow court",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-outer-wall",
+   "name": "Outer wall of the Tower of Cirith Ungol",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67605,
+    -3.23008
+   ],
+   "positioning": "inferred",
+   "summary": "The outer wall rose thirty feet from the path without a crack or ledge, topped by overhanging courses like inverted steps. Sam saw there was no hope of climbing it and that the gate was the only way.",
+   "position_note": "Text: Sam goes along the path 'hugging the wall on his left' toward the gate. Placed on the wall just west of the gate, on the approach from the upper way.",
+   "quote": "The stone-work rose thirty feet, without a crack or ledge, to overhanging courses like inverted steps.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-great-door",
+   "name": "Great door of the Tower of Cirith Ungol",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.67495,
+    -3.2296
+   ],
+   "positioning": "inferred",
+   "summary": "The great door at the foot of the Tower, across the court from the gate. It stood half open with a dead orc on the threshold, and led to a wide echoing passage running back toward the mountain-side.",
+   "position_note": "Text: across the court from the gate, at the foot of the Tower. Placed on the court's inner (north-west) side, opposite the gate.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-tower-stair-door",
+   "name": "Opening to the Tower stairway",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.6751,
+    -3.2291
+   ],
+   "positioning": "inferred",
+   "summary": "A dark opening in the right-hand wall of the great passage. It gave on an echoing winding stair that climbed to the roof of the third tier.",
+   "position_note": "Text: a dark opening on the right of the passage led to a winding stair. Placed part way along the passage between the great door and the under-gate.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-tower-stair",
+   "name": "Winding stair of the Tower of Cirith Ungol",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    1.67536,
+    -3.22892
+   ],
+   "positioning": "inferred",
+   "summary": "The echoing winding stair from the passage up to the flat roof of the third tier. Sam tried to count the steps but lost his reckoning after two hundred.",
+   "position_note": "Placed along the stair line above the passage opening.",
+   "quote": "Sam tried to count the steps, but after two hundred he lost his reckoning.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-third-tier-roof",
+   "name": "Roof of the third tier of the Tower of Cirith Ungol",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.67595,
+    -3.22862
+   ],
+   "positioning": "inferred",
+   "summary": "The flat roof of the third and highest tier. It was an open space about twenty yards across with a low parapet. From the east side Sam saw the plain of Mordor and the burning mountain; westward the view was blocked by the base of the turret.",
+   "position_note": "Text: the stair ends on the flat roof of the third and highest tier; the turret stands at the back (west) of this upper court. Placed east of the existing Frodo's turret, on the roof's eastern part.",
+   "details": "The roof is also called the upper court. From its parapet Sam looked down into the outer court far below.",
+   "quote": "an open space, about twenty yards across, with a low parapet",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-roof-dome",
+   "name": "Domed stair-chamber on the roof",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.67595,
+    -3.22862
+   ],
+   "positioning": "inferred",
+   "summary": "A small domed chamber stood in the middle of the roof and covered the head of the stair. It had low doors facing east and west.",
+   "position_note": "Text: in the midst of the roof. Placed at the roof centre.",
+   "quote": "There the stair was covered by a small domed chamber in the midst of the roof",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-turret-door",
+   "name": "Door of the turret",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.67584,
+    -3.22862
+   ],
+   "positioning": "inferred",
+   "summary": "The turret door, open but dark, stood less than ten yards from the stair-chamber. The voices of Shagrat's and Snaga's orcs came from just within.",
+   "position_note": "Text: the turret door was not ten yards from the stair-door, on the roof's west side. Placed just west of the dome.",
+   "quote": "Its door was not ten yards from where Sam stood.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-turret-stair",
+   "name": "Winding stair of the turret",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22871
+   ],
+   "positioning": "inferred",
+   "summary": "A narrow stairway wound up inside the round outer wall of the turret, dimly lit on the right hand. It stopped at the second storey.",
+   "position_note": "Text: a narrow stairway wound up inside the round outer wall of the turret. Placed inside the existing Frodo's turret.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-turret-first-storey",
+   "name": "First storey of the turret",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22866
+   ],
+   "positioning": "inferred",
+   "summary": "A guttering torch stood above a door on the left. The door faced a window-slit that looked out westward, one of the red eyes seen from the tunnel's mouth below.",
+   "position_note": "Placed within the turret footprint.",
+   "quote": "He came to the guttering torch, fixed above a door on his left that faced a window-slit looking out westward",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-turret-second-storey",
+   "name": "Second storey of the turret",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22862
+   ],
+   "positioning": "inferred",
+   "summary": "A window on this storey looked east. A torch burned above the door to a passage through the middle of the turret, and the stair stopped here. The passage had a low door on either side, both closed and locked.",
+   "position_note": "Placed within the turret footprint.",
+   "quote": "On either side there was a low door; both were closed and locked.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-turret-trapdoor",
+   "name": "Trap-door in the roof of the passage",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22858
+   ],
+   "positioning": "inferred",
+   "summary": "The topmost chamber was reached only by a ladder and a trap-door in the roof of the passage. Sam climbed it. The orc Snaga fell back through it.",
+   "position_note": "Placed in the roof of the second-storey passage, under Frodo's chamber.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-frodos-chamber",
+   "name": "Frodo's chamber in the turret",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    1.67555,
+    -3.22853
+   ],
+   "positioning": "inferred",
+   "summary": "The topmost chamber was a large round room in the turret. A red lamp hung from the roof, and the westward window-slit was high and dark. Frodo lay on rags under the window.",
+   "position_note": "Placed at the top of the existing Frodo's turret.",
+   "quote": "A red lamp hung from its roof; the westward window-slit was high and dark.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.1 The Tower of Cirith Ungol"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-gate-road-bastion",
+   "name": "Jutting bastion below the Tower gate",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67708,
+    -3.23077
+   ],
+   "positioning": "inferred",
+   "summary": "A bastion of the cliff, fifty paces down the road from the gate. A swift bend round it took Frodo and Sam out of sight of the Tower.",
+   "position_note": "Text: fifty paces down the road from the gate there was a swift bend round a jutting bastion of the cliff. Fifty paces is about 40 yards, so it is placed a hair along the line from the gate to the way-meeting.",
+   "quote": "with a swift bend round a jutting bastion of the cliff, it took them out of sight from the Tower",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-gate-road-exposed-bend",
+   "name": "Bend of the road in view of the Tower",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67696,
+    -3.23156
+   ],
+   "positioning": "inferred",
+   "summary": "A sharp eastward bend where the road came back into view of the Tower. The hobbits flitted across, and saw the Nazgûl on the battlement.",
+   "position_note": "Text: soon after the bastion the road bent sharply eastward again and exposed them to view from the Tower. Placed a little further down the road from the gate.",
+   "quote": "the road bent sharply eastward again and exposed them for a dreadful moment to view from the Tower",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-gate-road-cutting",
+   "name": "Cutting between high rock-walls",
+   "alt_names": [],
+   "kind": "pass",
+   "rank": 8,
+   "coords": [
+    1.67608,
+    -3.23741
+   ],
+   "positioning": "inferred",
+   "summary": "A steep cutting between high rock-walls where the Tower road fell to join the Morgul-road at the way-meeting.",
+   "position_note": "Text: the road plunged down between high rock-walls in a cutting that fell steeply to the way-meeting. Placed half way between the gate and the way-meeting.",
+   "quote": "they plunged down between high rock-walls in a cutting that fell steeply to join the Morgul-road",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-bridge-parapet",
+   "name": "Low parapet of the flying bridge",
+   "alt_names": [],
+   "kind": "bridge",
+   "rank": 8,
+   "coords": [
+    1.67906,
+    -3.24465
+   ],
+   "positioning": "inferred",
+   "summary": "The bridge had a low parapet. Near the far end the slopes of the Morgai had risen almost to the level of the road, and the hobbits dropped over it from a height of no more than a dozen feet.",
+   "position_note": "Text: the hobbits climbed on to the low parapet of the bridge near its far end and dropped over. The existing flying bridge is the placement; this is its eastern end.",
+   "quote": "They scrambled on to the low parapet of the bridge.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-thorn-thicket",
+   "name": "Thorn thicket below the flying bridge",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.67958,
+    -3.24483
+   ],
+   "positioning": "inferred",
+   "summary": "A tangle of long-thorned bushes on the Morgai slope below the bridge-end, where Frodo and Sam landed. It took them a struggle to break free.",
+   "position_note": "Text: the hobbits landed in a thicket in a drop of no more than a dozen feet from the bridge's far end. Placed just beyond the bridge's east end, on the Morgai slope.",
+   "details": "Sam did not know that anything grew in Mordor. The thorns were as tough as wire and as clinging as claws, and tore their cloaks.",
+   "quote": "a tangle of thorny bushes",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-trough-stair",
+   "name": "Stair from the western bridge-end",
+   "alt_names": [],
+   "kind": "stair",
+   "rank": 8,
+   "coords": [
+    1.67625,
+    -3.24285
+   ],
+   "positioning": "inferred",
+   "summary": "A long stair cut in the rock led from the western bridge-end down to the valley's bottom. Patrols and messengers used it to reach the lesser posts and strongholds north between Cirith Ungol and Isenmouthe. The hobbits did not know of it.",
+   "position_note": "Placed at the middle of the stair line from the west end of the flying bridge down to the orc-path.",
+   "quote": "went down by a long stair cut in the rock to the valley's bottom",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-orc-mail-cast-off",
+   "name": "Where Frodo flung away the orc-mail",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.678,
+    -3.239
+   ],
+   "positioning": "inferred",
+   "summary": "In the great ravine's boulders Frodo took off the orc-mail and flung it away, and put on the elven-cloak over the orc-rag.",
+   "position_note": "Text: the hobbits went northward among stones and boulders at the bottom of the great ravine and Frodo then stopped. Placed a short way up the bed from the bridge.",
+   "quote": "Frodo laid aside his cloak and took off the orc-mail and flung it away.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-dawn-boulder",
+   "name": "Great boulder where they saw the light grow",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6778,
+    -3.234
+   ],
+   "positioning": "inferred",
+   "summary": "The hobbits hid under a great boulder from a Black Rider, then stood and saw the peaks and ridges of the Ephel Dúath emerge against the grey sky as the wind from the living world drove back the clouds.",
+   "position_note": "Text: crouched under a great boulder facing back westward, the hobbits saw the peaks of the Ephel Dúath appear dark against a grey sky to their left (south). Placed north of the discarded orc-mail along the bed.",
+   "quote": "the peaks and high ridges of the great range began to appear dark and black",
+   "events": [
+    {
+     "date": "TA 3019 Mar 15",
+     "text": "Morning: the wind changes; the Lord of the Nazgûl has met his doom on the Pelennor."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-orc-path-gully-stream",
+   "name": "Streamlet from the dry gully",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.677,
+    -3.22275
+   ],
+   "positioning": "inferred",
+   "summary": "A little falling streamlet that came out of the axe-cloven gully, crossed the path, and turned south to be lost in the dead stones. Its water was cool, bitter and oily.",
+   "position_note": "Text: the water came out of the rock in a little falling streamlet, flowed across the path, and turning south ran away swiftly to be lost among the dead stones. Placed at the existing dry gully's mouth on the orc-path.",
+   "quote": "turning south ran away swiftly to be lost among the dead stones",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-trough-pools",
+   "name": "Pools in the stream-bed",
+   "alt_names": [],
+   "kind": "pool",
+   "rank": 8,
+   "coords": [
+    1.6775,
+    -3.194
+   ],
+   "positioning": "inferred",
+   "summary": "Dark pools in the dry bed, fed by threads of water from higher up the valley. The only life in the western valley.",
+   "position_note": "Text: several miles beyond the gully, near the rough wall of the next orc-hold, the hobbits scrambled down to the stream-bed and found pools. Placed at the bed just below the existing orc-hold.",
+   "quote": "dark pools fed by threads of water trickling down from some source higher up the valley",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-trough-brambles",
+   "name": "Thorn-brakes along the valley",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    1.6776,
+    -3.21
+   ],
+   "positioning": "inferred",
+   "summary": "Briars, scrubby trees, grey tussock-grass and withered moss clung in the glens of the Morgai and along the water-course. Flies marked with red eye-blotches and midges swarmed above them.",
+   "position_note": "Text: thorn-brakes grew thickly along both sides of the old water-course at the point of the orc-hold. Placed along the bed between the gully and the orc-hold.",
+   "quote": "everywhere great writhing, tangled brambles sprawled",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-bramble-hiding-place",
+   "name": "Bramble curtain where the hobbits slept",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.6788,
+    -3.1975
+   ],
+   "positioning": "inferred",
+   "summary": "A curtain of brambles hanging over a low rock-face, where Frodo and Sam rested and Sam saw a white star over a tor of the Ephel Dúath.",
+   "position_note": "Text: the hobbits climbed up a narrow shelving ravine on the Morgai side, and then slunk under brambles over a low rock-face. Placed in the ravine whose head the existing orc-camp note puts on the Morgai crest.",
+   "quote": "they slunk under a curtain of brambles that hung down like a mat over a low rock-face",
+   "events": [
+    {
+     "date": "TA 3019 Mar 15",
+     "text": "Evening: the hobbits rest here; Sam sees the white star over the Ephel Dúath."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-morgai-ravine",
+   "name": "Ravine up to the Morgai crest",
+   "alt_names": [],
+   "kind": "valley",
+   "rank": 8,
+   "coords": [
+    1.6794,
+    -3.1962
+   ],
+   "positioning": "inferred",
+   "summary": "The narrow shelving ravine in the Morgai that the hobbits climbed, ending in a sharp slope of screes and sliding stones. Above it the last living things gave up the struggle.",
+   "position_note": "Text: the ravine went up to a sharp slope of screes and sliding stones. Placed on the Morgai side near the cleft on the crest.",
+   "quote": "until it ended in a sharp slope of screes and sliding stones",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-morgai-cleft",
+   "name": "Cleft between two dark crags on the Morgai",
+   "alt_names": [],
+   "kind": "pass",
+   "rank": 7,
+   "coords": [
+    1.68028,
+    -3.19646
+   ],
+   "positioning": "inferred",
+   "summary": "A cleft between two dark crags on the crest of the Morgai. It looks out on the very edge of the last fence of Mordor, with a drop of some fifteen hundred feet to the inner plain.",
+   "position_note": "Text: after a last hundred feet of clawing scramble the hobbits came to a cleft between two dark crags and passed through. The existing Morgai crags bound it north and south; placed at the midpoint between them.",
+   "details": "From the crest the hobbits saw Mount Doom about forty miles away, with the camps of Mordor spread along the skirts of the Morgai.",
+   "quote": "a cleft between two dark crags",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-morgai-drop",
+   "name": "Fall to the plain of Gorgoroth",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.68159,
+    -3.19646
+   ],
+   "positioning": "inferred",
+   "summary": "A fall of some fifteen hundred feet from the Morgai cleft to the inner plain of Gorgoroth. Smokes trailed on the ground there and fumes leaked from fissures.",
+   "position_note": "Text: below the cleft, at the bottom of a fall of some fifteen hundred feet, lay the inner plain. Placed just east of the cleft.",
+   "quote": "at the bottom of a fall of some fifteen hundred feet, lay the inner plain",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-trough-head-steps",
+   "name": "Rock-steps at the head of the water-course",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.58639,
+    -2.74903
+   ],
+   "positioning": "inferred",
+   "summary": "The broken steps of rock where the water-course ended, once the fall of a spring. Below them the trough had dwindled to a shelf in the faces of the Ephel Dúath.",
+   "position_note": "Text: the water-course ended in broken steps of rock where a spur sprang from the main range; Sam followed it up from the hobbits' hollow to the spring, a little way below the point where the road swung east. Placed just south-west of the existing orc-road turn.",
+   "quote": "Ahead the water-course came to an end in broken steps of rock",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-sams-spring",
+   "name": "Sam's spring and the little bare pool",
+   "alt_names": [],
+   "kind": "spring",
+   "rank": 8,
+   "coords": [
+    1.58665,
+    -2.74859
+   ],
+   "positioning": "inferred",
+   "summary": "A tiny stream of dark water out of the hill-side that filled a little bare pool and then vanished under the barren stones. Sam filled the bottle here.",
+   "position_note": "Text: Sam climbed a few steps above the rock-steps and found a tiny stream that came from the hill-side into a bare pool, then vanished under the stones; afterwards they went first to the spring and then climbed to the road at the point where it swung east. So it lies below the road turn, in the head of the trough.",
+   "quote": "a tiny stream of dark water that came out from the hill-side and filled a little bare pool",
+   "events": [
+    {
+     "date": "TA 3019 Mar 16",
+     "text": "Sam finds the spring while Frodo sleeps, and glimpses Gollum among the rocks."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-trough-head-hollow",
+   "name": "Hollow under an overhanging stone",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.58463,
+    -2.75034
+   ],
+   "positioning": "inferred",
+   "summary": "The hollow under an overhanging stone where the hobbits hid at dawn, from which they saw the dead end of the trough and the Isenmouthe beyond.",
+   "position_note": "Text: before dawn the hobbits hid in a dark hollow under an overhanging stone, from where they saw the end of the valley. Placed in the trough south-west of the road turn, since Sam went down to the water-course and followed it north to the rock-steps.",
+   "quote": "they hid themselves again in a dark hollow under an overhanging stone",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-western-spur",
+   "name": "Western spur thrust east like a wall",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    1.59383,
+    -2.74684
+   ],
+   "positioning": "inferred",
+   "summary": "A high barren spur thrust eastward from the Ephel Dúath like a wall. Forts and towers stood on the out-thrust spurs and the road ran along a shelf cut in its side.",
+   "position_note": "Text: a high barren spur sprang out from the main range, thrusting eastward like a wall, and Durthang stood in the angle where it branched from the range; the road ran along a shelf in its side. Placed along the shelf between the road turn and the gap.",
+   "quote": "a high barren spur, thrusting eastward like a wall",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-orc-road-no-parapet",
+   "name": "Unwalled stretch of the orc-road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.60522,
+    -2.7464
+   ],
+   "positioning": "inferred",
+   "summary": "A narrow road with no wall or parapet; as it ran east the sheer drop from its brink grew deeper.",
+   "position_note": "Text: the road had no wall or parapet, and the drop from its brink became deeper as it ran on east. Placed a couple of miles along from the turn.",
+   "quote": "It was not a broad road, and it had no wall or parapet along the edge",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-orc-road-rock-wall",
+   "name": "Rock-cut wall of the orc-road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.68758,
+    -2.7464
+   ],
+   "positioning": "inferred",
+   "summary": "The cutting where the road-builders of old cut the rock sheer for many fathoms above the road, with a dark pit of gloom over the brink on the other side.",
+   "position_note": "Text: where the hobbits were overtaken the road-builders had cut the rock sheer for many fathoms above the road, with a dark pit on the other side. About twelve miles from the road turn according to the existing camp.",
+   "quote": "the road-builders of old had cut the rock sheer for many fathoms above their heads",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cu-udun-road-kerb",
+   "name": "High kerb of the Udûn road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.761,
+    -2.73828
+   ],
+   "positioning": "inferred",
+   "summary": "The road before the gate of Udûn had a high kerb to guide troop-leaders in black night or fog, and was banked up some feet above the open land.",
+   "position_note": "Text: the road at the gate was banked up some feet above the open land with a high kerb; the hobbits dropped over its further edge. Placed beside the existing road-meeting.",
+   "quote": "It had a high kerb by which troop-leaders could guide themselves in black night or fog",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-road-leaving",
+   "name": "Where the hobbits left the road for the Mountain",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.11,
+    -2.89
+   ],
+   "positioning": "inferred",
+   "summary": "The point on the road to the Dark Tower where Orodruin lay almost due south on their right hand. Before it stretched a wide region of fuming, barren, ash-ridden land.",
+   "position_note": "Text: the road went on eastward into the great Shadow but the Mountain loomed upon their right, almost due south. Placed on the east road due north of Orodruin.",
+   "quote": "the Mountain now loomed upon their right, almost due south",
+   "events": [
+    {
+     "date": "TA 3019 Mar 22",
+     "text": "The hobbits turn off the road toward the Mountain at nightfall (four days after escaping the orcs)."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-gear-fissure",
+   "name": "Fissure where the orc-gear was thrown",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.11263,
+    -2.89876
+   ],
+   "positioning": "inferred",
+   "summary": "One of the many gaping fissures in the plain into which Sam threw the swords, shield, helmet and his cooking-pans.",
+   "position_note": "Text: next morning Sam carried all the cast-off gear to one of the many gaping fissures that scored the land. Placed a short way south of where they left the road.",
+   "quote": "one of the many gaping fissures that scored the land",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-pitted-plain",
+   "name": "Pocked plain of Gorgoroth",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 6,
+   "coords": [
+    2.11,
+    -2.91629
+   ],
+   "positioning": "inferred",
+   "summary": "The plain was pocked with great holes, as if it had been smitten with bolts and huge slingstones while a soft mud; creeping from hiding to hiding was possible there.",
+   "position_note": "Text: the whole surface of the plains of Gorgoroth was pocked with great holes, the largest rimmed with ridges of broken rock and with broad fissures running out. Placed in the plain between the road and the Mountain.",
+   "quote": "pocked with great holes, as if, while it was still a waste of soft mud, it had been smitten with a shower of bolts and huge slingstones",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-mountain-northern-foot",
+   "name": "Mountain's foot, north-west side",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.105,
+    -3.0185
+   ],
+   "positioning": "inferred",
+   "summary": "The Mountain's foot on the northern side, a little to the westward, where the long grey slopes were broken, not sheer; the place where Sam took up Frodo.",
+   "position_note": "Text: Sam reached the Mountain's foot on its northern side, a little to the westward, where the grey slopes were broken but not sheer. Placed north-west of Orodruin at the base of the slopes.",
+   "quote": "They had reached the Mountain's foot on its northern side, and a little to the westward",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-sams-rest",
+   "name": "Where Sam laid Frodo down on the slope",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.1048,
+    -3.0212
+   ],
+   "positioning": "inferred",
+   "summary": "More than half way up the base of the Mountain, above the reeks, Sam laid Frodo down and first saw the road. The Mountain was less lofty than the passes of the Ephel Dúath.",
+   "position_note": "Text: Sam climbed up more than half way up the base, turning this way and that, and stopped, from where the path was seen above. The base rises about three thousand feet; placed on the northern slope.",
+   "details": "Base about three thousand feet above the plain, with the cone half as high again. Sam could not see the lowest part of the path above him, only guessing at it.",
+   "quote": "his last effort had brought him",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-path-reached",
+   "name": "Where the hobbits came on to the Mountain road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.1062,
+    -3.0245
+   ],
+   "positioning": "inferred",
+   "summary": "A broad path paved with broken rubble and beaten ash, where Frodo turned east and for a moment saw the topmost tower of Barad-dûr.",
+   "position_note": "Text: the path climbed like a rising girdle from the west and Sam crawled up a slope to it; there Frodo faced east. Placed on the north-western slope above the rest.",
+   "quote": "found that it was broad, paved with broken rubble and beaten ash",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "Frodo glimpses the topmost tower of Barad-dûr and the Eye turned north."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-road-abyss-bridge",
+   "name": "Iron bridge over the abyss at Barad-dûr's west gate",
+   "alt_names": [],
+   "kind": "bridge",
+   "rank": 7,
+   "coords": [
+    2.27032,
+    -2.95523
+   ],
+   "positioning": "inferred",
+   "summary": "A vast bridge of iron over a deep abyss, west of the huge western gate of the Dark Tower, from which Sauron's Road entered the plain.",
+   "position_note": "Text: out from the Dark Tower's huge western gate the road came over a deep abyss by a vast bridge of iron. Placed just west of the gate on the line of the existing road.",
+   "quote": "over a deep abyss by a vast bridge of iron",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-sauron-road-league",
+   "name": "League of road between the chasms",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.1496,
+    -3.01327
+   ],
+   "positioning": "inferred",
+   "summary": "For a league the road ran between two smoking chasms, then reached a long sloping causeway up the Mountain's eastern side.",
+   "position_note": "Text: the road passed into the plain and ran for a league between two smoking chasms. Placed at the existing two smoking chasms.",
+   "quote": "ran for a league between two smoking chasms",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-mountain-causeway",
+   "name": "Sloping causeway to the eastern side",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    2.14247,
+    -3.01664
+   ],
+   "positioning": "inferred",
+   "summary": "A long sloping causeway that led up on to the Mountain's eastern side, from where the road turned and circled the cone from south to north.",
+   "position_note": "Text: after the chasms a long sloping causeway led up on to the Mountain's eastern side. Placed between the chasms and the crag at the road's bend.",
+   "quote": "a long sloping causeway that led up on to the Mountain's eastern side",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-mountain-road-bend",
+   "name": "Sharp bend of the Mountain road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.13376,
+    -3.02076
+   ],
+   "positioning": "inferred",
+   "summary": "Where the road after climbing eastward turned back on itself and went west, cut deep through a crag of old weathered stone. Many places on the road had crumbled or were crossed by gaping rents.",
+   "position_note": "Text: after climbing eastward for some time the road bent back on itself at a sharp angle and went westward for a space, cut deep through a crag. The crag already exists as peaks-road-bend-crag; this is the road's bend at it.",
+   "quote": "it bent back upon itself at a sharp angle and went westward for a space",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-md-sammath-threshold",
+   "name": "Dark threshold of the Sammath Naur",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    2.11836,
+    -3.02825
+   ],
+   "positioning": "inferred",
+   "summary": "The dark threshold of the Sammath Naur, high on the cone, from which Sam saw Barad-dûr fall, the plain heave and the Nazgûl perish.",
+   "position_note": "Text: Sam carried Frodo to the door; on the dark threshold, high above the plains of Mordor, he saw the fall of the Dark Tower. The door faces east to Barad-dûr.",
+   "quote": "upon the dark threshold of the Sammath Naur, high above the plains of Mordor",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "The Ring is destroyed; Barad-dûr falls and Orodruin erupts."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.3 Mount Doom"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-beech-grove",
+   "name": "Beech-grove of the hobbits' waking",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    1.2235,
+    -2.97248
+   ],
+   "positioning": "inferred",
+   "summary": "A beech-grove in Ithilien, scented with its fragrance, where Frodo and Sam slept and Gandalf told them the date, 8 April by the Shire-reckoning.",
+   "position_note": "Text: Sam wakes under beechen boughs and hears falling water behind him once on the lawn; Cormallen is near Henneth Annûn and its falling stream. Placed north of the field, toward the falls.",
+   "quote": "wide beechen boughs",
+   "events": [
+    {
+     "date": "TA 3019 Apr 8",
+     "text": "Frodo and Sam wake in Ithilien after their healing by the King."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-lawn",
+   "name": "Long green lawn with scarlet-blossomed trees",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 8,
+   "coords": [
+    1.22263,
+    -2.97773
+   ],
+   "positioning": "inferred",
+   "summary": "A long green lawn glowing in sunshine, bordered by stately dark-leaved trees laden with scarlet blossom, with a flowering-banked stream running down its length.",
+   "position_note": "Text: beyond the beech-grove a long green lawn bordered by dark-leaved trees with scarlet blossom, falling water behind and a stream before. Placed between the grove and the field.",
+   "quote": "a long green lawn, glowing in sunshine",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-greenwood-archway",
+   "name": "Greenwood and arch of trees at the lawn's foot",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    1.22175,
+    -2.98387
+   ],
+   "positioning": "inferred",
+   "summary": "The greenwood at the foot of the lawn, entered by an opening where knights and guards stood, and an aisle of trees beside the singing stream leading out to the wide green land.",
+   "position_note": "Text: the stream came to a greenwood at the lawn's foot and passed on under an archway of trees; through the opening stood knights and guards, then an aisle of trees led on to the field. Placed between the lawn and the field.",
+   "quote": "an archway of trees, through which they saw the shimmer of water far away",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-host-field",
+   "name": "The wide green land of the host",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    1.21737,
+    -2.99175
+   ],
+   "positioning": "inferred",
+   "summary": "The wide green land where the host stood in glittering ranks and cried 'Long live the Halflings!'; the river and the isle lay beyond it to the west.",
+   "position_note": "Text: from the greenwood they came to a wide green land, and beyond it a broad river in a silver haze; the host stood in ranks there. The existing Field of Cormallen is the larger field; placed on its western edge, toward the river.",
+   "quote": "a wide green land, and beyond it was a broad river in a silver haze",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-wooded-isle",
+   "name": null,
+   "alt_names": [],
+   "kind": "island",
+   "rank": 7,
+   "coords": [
+    1.17929,
+    -3.00323
+   ],
+   "positioning": "inferred",
+   "summary": "A long wooded isle in the broad Anduin seen from the field, with many ships lying by its shores.",
+   "position_note": "Text: beyond the green land lay a broad river from which rose a long wooded isle, with many ships by its shores. The text does not name it; later the Captains sail from Cair Andros, so it is probably that isle, but the existing Cair Andros place is elsewhere on the map. Placed on the nearest reach of Anduin west of the field.",
+   "quote": "a long wooded isle, and many ships lay by its shores",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-three-high-seats",
+   "name": "The three high-seats of green turves",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.21912,
+    -2.99088
+   ],
+   "positioning": "inferred",
+   "summary": "Three high-seats built of green turves; behind the right floated the white horse of Rohan, behind the left the silver swan-ship of Dol Amroth, and behind the highest in the midst the white tree under a crown and seven stars.",
+   "position_note": "Text: amid the host were set three high-seats of green turves, with banners of the horse, the swan-ship and the white tree behind them, the King's in the middle. Placed in the field.",
+   "quote": "three high-seats built of green turves",
+   "events": [
+    {
+     "date": "TA 3019 Apr 8",
+     "text": "Aragorn praises the Ring-bearers before the host and seats them on his throne."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-pavilions",
+   "name": "Pavilions and the great feast",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    1.22088,
+    -2.9935
+   ],
+   "positioning": "inferred",
+   "summary": "Pavilions made ready by the field for the feast; Frodo and Sam were dressed in a tent and sat at the King's table with Gandalf, Éomer and Imrahil.",
+   "position_note": "Text: after the song the host passed to pavilions made ready; Frodo and Sam were led apart to a tent and then to the great feast at the King's table. Placed next to the high-seats.",
+   "quote": "they passed to pavilions made ready",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-night-trees",
+   "name": "Trees where the friends talked into the night",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    1.22438,
+    -2.98562
+   ],
+   "positioning": "inferred",
+   "summary": "Under these trees the Ring-bearers talked with Merry, Pippin, Gandalf, Gimli and Legolas of all that had befallen the Company since Parth Galen.",
+   "position_note": "Text: that night Frodo and Sam sat under whispering trees amid the fragrance of Ithilien, with the moon above the mists of Anduin; Legolas then went away down the hill. Placed by the encampment.",
+   "quote": "under the whispering trees amid the fragrance of fair Ithilien",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-embarkation",
+   "name": "Embarkation at Cair Andros",
+   "alt_names": [],
+   "kind": "harbour",
+   "rank": 7,
+   "coords": [
+    1.25348,
+    -3.05621
+   ],
+   "positioning": "inferred",
+   "summary": "The Captains of the West embarked here with all their men for Osgiliath.",
+   "position_note": "Text: at the month's end the Captains went aboard ship and sailed from Cair Andros down Anduin to Osgiliath. Placed on the west side of the existing Cair Andros.",
+   "quote": "they sailed from Cair Andros down Anduin to Osgiliath",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-osgiliath-halt",
+   "name": "Halt of the host at Osgiliath",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.21436,
+    -3.32864
+   ],
+   "positioning": "text-derived",
+   "summary": "The host stayed one day at Osgiliath before going on to the Pelennor.",
+   "position_note": "Text: they remained at Osgiliath for one day. Placed at the existing Osgiliath.",
+   "quote": "there they remained for one day",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-cormallen-pelennor-pavilions",
+   "name": "Pavilions on the Pelennor",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    1.10695,
+    -3.42369
+   ],
+   "positioning": "inferred",
+   "summary": "The camp in the midst of the Pelennor fields on the Eve of May, within sight of the white towers under tall Mindolluin.",
+   "position_note": "Text: in the midst of the green fields of the Pelennor they set up their pavilions on the Eve of May, awaiting the King's entry at sunrise. Placed two miles east of the Great Gate, between the City and Osgiliath.",
+   "quote": "in the midst of the fields they set up their pavilions",
+   "events": [
+    {
+     "date": "TA 3019 Apr 30",
+     "text": "Pavilions set up on the Pelennor; the King will enter his gates at sunrise."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.4 The Field of Cormallen"
+    }
+   ]
+  },
+  {
+   "id": "rk6-houses-garden",
+   "name": "Garden of the Houses of Healing",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.08557,
+    -3.42465
+   ],
+   "positioning": "inferred",
+   "summary": "The garden where Faramir walked alone, warmed by the sun, and where he and Éowyn later walked and waited, looking east.",
+   "position_note": "Text: Faramir walks in the garden and looks out over the walls eastward. Placed on the east side of the existing Houses of Healing, toward the sixth-circle wall.",
+   "quote": "walking alone in the garden of the Houses of Healing",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-houses-warden-window",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.08487,
+    -3.42465
+   ],
+   "positioning": "inferred",
+   "summary": "The Warden's window, which opens to the East; Éowyn gazes out of it. Her own window does not look eastward, and Faramir undertakes to have that amended.",
+   "position_note": "Text: the Warden's window opens to the East. Placed at the existing Houses of Healing.",
+   "quote": "her right hand clenched as she turned and gazed out of his window that opened to the East",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-houses-east-walls",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.0861,
+    -3.42465
+   ],
+   "positioning": "inferred",
+   "summary": "The eastward walls of the garden, over which Faramir looks east, where all hopes have gone.",
+   "position_note": "Text: from the garden Faramir looks out over the walls eastward and his glance strays from the eastward walls to the house. Placed east of the garden, on the circle wall.",
+   "quote": "he looked out over the walls eastward",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-houses-green-tree-grass",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.0854,
+    -3.42509
+   ],
+   "positioning": "inferred",
+   "summary": "Grass and a green tree where Faramir and Éowyn sat together, now in silence, now in speech, on each day that followed.",
+   "position_note": "Text: Faramir and Éowyn walk on the grass or sit under a green tree after she comes down from the walls. Placed in the garden of the Houses; the text does not locate it more closely.",
+   "quote": "walked on the grass or sat under a green tree together",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-city-walls-watch",
+   "name": "Walls of the City where Faramir and Éowyn stood",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.0861,
+    -3.42447
+   ],
+   "positioning": "inferred",
+   "summary": "A stretch of the City wall where Éowyn stood in white, where she and Faramir waited in the north wind on the fifth day, and where Faramir kissed her brow as the Shadow departed and the Sun was unveiled.",
+   "position_note": "Text: Éowyn stood upon the walls, clad in white, and Faramir called to her from the Houses; the two later stood on the walls and looked north, then watched the Shadow depart. Placed on the circle wall beside the Houses, the nearest wall to them.",
+   "quote": "they stood on the walls of the City of Gondor",
+   "events": [
+    {
+     "date": "TA 3019 Mar 25",
+     "text": "The Shadow departs and a great Eagle brings tidings that the Realm of Sauron is ended."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-city-walls-betrothal",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.0861,
+    -3.42491
+   ],
+   "positioning": "inferred",
+   "summary": "The height of the wall where Faramir kissed Éowyn in the sight of many, before they came down hand in hand to the Houses of Healing.",
+   "position_note": "Text: Faramir and Éowyn stand high upon the walls in the sight of many when they plight their troth, then go hand in hand down to the Houses of Healing. Placed on the same wall beside the Houses.",
+   "quote": "they stood high upon the walls in the sight of many",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-coronation-host-halt",
+   "name": "Halt of the host before the Gateway",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.09053,
+    -3.42369
+   ],
+   "positioning": "inferred",
+   "summary": "The place where the Captains of the West halted their host, line upon line, a furlong from the walls of Minas Tirith, on the morning of the crowning.",
+   "position_note": "Text: the host halted a furlong from the walls before the Gateway. A furlong is one eighth of a mile; placed that far east of the existing Great Gate, along the line of the road.",
+   "quote": "they came before the Gateway and halted a furlong from the walls",
+   "events": [
+    {
+     "date": "TA 3019 May 1",
+     "text": "King Elessar is crowned; the date follows Appendix B."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-coronation-barrier",
+   "name": "Barrier across the entrance of the City",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.08917,
+    -3.42369
+   ],
+   "positioning": "inferred",
+   "summary": "A barrier laid across the entrance in the place of the gates, guarded by men at arms in silver and black with long swords drawn; Faramir, Húrin Warden of the Keys, Éowyn and Elfhelm stood before it. Húrin thrust it back when the King came.",
+   "position_note": "Text: no gates were yet set up, but a barrier lay across the entrance to the City, guarded by men at arms in silver and black. Placed at the existing Great Gate archway.",
+   "quote": "no gates had been set up again, but a barrier was laid across the entrance to the City",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-coronation-wide-space",
+   "name": "Wide space before the walls of Minas Tirith",
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    1.08996,
+    -3.42369
+   ],
+   "positioning": "inferred",
+   "summary": "The open ground where the Dúnedain stepped out, Faramir surrendered the white rod and Aragorn was crowned by Gandalf, with crowds on either side of the Gate.",
+   "position_note": "Text: a wide space before the walls hemmed in on all sides by knights, soldiers and people. Placed between the Gate and the host's halt a furlong off.",
+   "quote": "a wide space before the walls of Minas Tirith",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-rath-dinen-withered-tree",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    1.08391,
+    -3.4236
+   ],
+   "positioning": "inferred",
+   "summary": "Where the withered White Tree was laid to rest, unburnt, with reverence.",
+   "position_note": "Text: the uprooted withered tree was laid to rest in the silence of Rath Dínen. Placed in the existing Rath Dínen; the exact spot is not described.",
+   "quote": "laid it to rest in the silence of Rath Dínen",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-companions-fair-house",
+   "name": null,
+   "alt_names": [],
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    1.08724,
+    -3.42457
+   ],
+   "positioning": "inferred",
+   "summary": "A fair house in the City where the Companions of the Ring dwelt together with Gandalf and went to and fro as they wished.",
+   "position_note": "Text: the Companions dwelt together in a fair house with Gandalf, in the City; no site is given. Placed in the middle circles of the City as a guess.",
+   "quote": "the Companions of the Ring dwelt together in a fair house with Gandalf",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-mindolluin-high-field",
+   "name": null,
+   "alt_names": [],
+   "kind": "field",
+   "rank": 7,
+   "coords": [
+    1.06971,
+    -3.41493
+   ],
+   "positioning": "inferred",
+   "summary": "The high hallow where only the kings had been wont to go, a high field below the snows. From it Aragorn and Gandalf saw the towers of the City far below, Emyn Muil and the glint of Rauros, and the River down to Pelargir.",
+   "position_note": "Text: a high field below the snows, up a path from the southern feet of Mindolluin, looking down over the precipice behind the City. Placed on the City side of the existing Mindolluin, about two miles west-north-west of the Citadel.",
+   "quote": "a high field below the snows that clad the lofty peaks",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-mindolluin-sapling-slope",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.06796,
+    -3.41274
+   ],
+   "positioning": "inferred",
+   "summary": "The stony slope in the waste where a sapling of the line of Nimloth, three foot high, grew out of the very edge of the snow; Aragorn took it to the Citadel.",
+   "position_note": "Text: behind Aragorn, away from the City, a stony slope ran down from the skirts of the snow, with the sapling at the very edge of the snow. Placed above the high field, toward the summit.",
+   "quote": "out of the very edge of the snow there sprang a sapling tree no more than three foot high",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.5 The Steward and the King"
+    }
+   ]
+  },
+  {
+   "id": "rk6-gap-turn-west",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -2.0,
+    -1.4
+   ],
+   "positioning": "inferred",
+   "summary": "The wood at the feet of the Misty Mountains out of which the company came at sundown on the sixth day since leaving the King, and where they overtook Saruman and Wormtongue.",
+   "position_note": "Text: the company followed the Isen, turned west through the Gap into the waste lands, then north over the borders of Dunland. The place below is a marker at the existing Saruman waypoint on the road north.",
+   "quote": "a wood climbing down from the hills at the feet of the Misty Mountains",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-fountain-royal-seat",
+   "name": "Seat by the fountain where the King and Queen sat",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.08501,
+    -3.42369
+   ],
+   "positioning": "inferred",
+   "summary": "Where Aragorn sat with Queen Arwen by the fountain, she singing a song of Valinor while the Tree grew and blossomed, when Frodo came to ask leave to go home.",
+   "position_note": "Text: Frodo found Aragorn sitting with Arwen by the fountain while the Tree grew and blossomed. Placed at the existing Court of the Fountain.",
+   "quote": "sitting with the Queen Arwen by the fountain, and she sang a song of Valinor, while the Tree grew and blossomed",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-merethrond",
+   "name": "Merethrond",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 6,
+   "coords": [
+    1.08426,
+    -3.42351
+   ],
+   "positioning": "inferred",
+   "summary": "The Great Hall of Feasts of Minas Tirith, where Éomer sat at table with the ladies of the City and afterwards sent for Gimli.",
+   "position_note": "Text names Merethrond as the Great Hall of Feasts of Minas Tirith but gives no site. Placed in the Citadel level beside the existing Tower Hall; the Citadel held the king's houses, and a feast hall is not placed in the lower circles by the text.",
+   "quote": "they sat all at table in Merethrond, the Great Hall of Feasts",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-grey-wood-halt",
+   "name": "Halt in the Grey Wood under Amon Dîn",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    1.07409,
+    -3.18106
+   ],
+   "positioning": "inferred",
+   "summary": "Where the funeral company of King Théoden heard drums in the hills though nothing could be seen, and Aragorn had the trumpets blown and his heralds proclaim the gift of the Forest of Drúadan to Ghân-buri-Ghân and his folk, to be their own for ever and closed to men without their leave.",
+   "position_note": "Text: the company passed into Anórien and came to the Grey Wood under Amon Dîn. Placed at the existing Grey Wood; the exact halt is not given.",
+   "quote": "they came to the Grey Wood under Amon Dîn; and there they heard a sound as of drums beating in the hills",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-theoden-mound",
+   "name": "Mound of Théoden",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 6,
+   "coords": [
+    -0.92871,
+    -2.46994
+   ],
+   "positioning": "inferred",
+   "summary": "The great mound raised over Théoden after the feast of his funeral, covered with green turves of grass and of white evermind. He lay in a house of stone with his arms and many other fair things. It was the eighth mound on the east-side of the Barrowfield; nine stood on the west-side, ending with Helm, and the east-side began with Fréaláf and ended with Théoden the latest.",
+   "position_note": "Text: Théoden was laid in a house of stone under a great mound, the eighth mound on the east-side of the Barrowfield, the latest. Placed with the existing barrow-mounds of the Kings at Edoras, at the end of the east row; the exact spot is not given.",
+   "details": "The Riders of the King's House upon white horses rode round about the barrow singing the song of Théoden Thengel's son that Gléowine his minstrel made. Merry stood at the foot of the green mound and wept.",
+   "quote": "he was laid in a house of stone with his arms and many other fair things that he had possessed",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-theoden-mound-foot",
+   "name": "Foot of the green mound",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.92871,
+    -2.47012
+   ],
+   "positioning": "inferred",
+   "summary": "Where Merry stood and wept, and cried farewell to Théoden King when the Riders' song ended.",
+   "position_note": "Text: Merry stood at the foot of the green mound. Placed at the base of the new mound.",
+   "quote": "Merry stood at the foot of the green mound, and he wept",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-meduseld-funeral-feast",
+   "name": "Funeral feast in the Golden Hall",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 7,
+   "coords": [
+    -0.92521,
+    -2.46968
+   ],
+   "positioning": "inferred",
+   "summary": "The highest feast the Golden Hall had known since the days of its building: the funeral feast of Théoden, where Éowyn bore the cup to Éomer, the loremaster named the Lords of the Mark, Éomer was hailed King of the Mark, and Faramir and Éowyn were betrothed before all the guests.",
+   "position_note": "Text: after the burial folk gathered to the Golden Hall for the great feast. Placed at the existing Meduseld.",
+   "quote": "the highest feast that it had known since the days of its building",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-edoras-hills-parting",
+   "name": "Hills where Elrond and Arwen parted",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -0.93397,
+    -2.48799
+   ],
+   "positioning": "inferred",
+   "summary": "The hills near Edoras where Elrond and Arwen Evenstar spoke long together, unseen, at their last meeting, a parting that should endure beyond the ends of the world.",
+   "position_note": "Text says only that Elrond and Arwen went up into the hills and spoke long together; none saw it. Edoras lies under the White Mountains, so the hills are placed two miles to the south of the town.",
+   "quote": "they went up into the hills and there spoke long together",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-helms-deep-rest",
+   "name": "Resting place of the guests at Helm's Deep",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74423,
+    -2.09096
+   ],
+   "positioning": "inferred",
+   "summary": "The place where Aragorn's company rested two days after leaving Edoras. Legolas then redeemed his promise and went with Gimli to the Glittering Caves.",
+   "position_note": "Text: the guests came to Helm's Deep and rested two days; the lodging is not named. Placed in the Hornburg, the dwelling of the Deep.",
+   "quote": "came at length to Helm's Deep, and there they rested two days",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth",
+   "name": "Treegarth of Orthanc",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 5,
+   "coords": [
+    -1.74292,
+    -1.68437
+   ],
+   "positioning": "text-derived",
+   "summary": "The name Treebeard gives the Ent-made garden of Isengard: the stone-circle thrown down and removed, the land within made a garden filled with orchards and trees, a stream running through it, and a lake of clear water in the midst from which the Tower of Orthanc rises.",
+   "position_note": "Text: Treebeard names the Ent-made garden of Isengard the Treegarth of Orthanc. Placed at Orthanc, the centre of the former Ring.",
+   "quote": "Welcome to the Treegarth of Orthanc!",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth-stream",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74511,
+    -1.68306
+   ],
+   "positioning": "inferred",
+   "summary": "A stream that ran through the new garden within the former ring of Isengard.",
+   "position_note": "Text: a stream ran through the garden; no course or name is given. Placed west of the lake as a marker only.",
+   "quote": "a stream ran through it",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth-orchards",
+   "name": null,
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74073,
+    -1.68568
+   ],
+   "positioning": "inferred",
+   "summary": "Orchards and trees planted by the Ents over the land within the stone-circle.",
+   "position_note": "Text: the land within was made into a garden filled with orchards and trees; no part is singled out. Marker placed southeast within the old Ring.",
+   "quote": "a garden filled with orchards and trees",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth-old-gates-seat",
+   "name": "Site of the old gates of Isengard, now a seat",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68875
+   ],
+   "positioning": "inferred",
+   "summary": "Where the travellers sat to look in wonder on the Ents' work, where once the old gates of Isengard had stood, with no living thing to be seen far or near until they heard Treebeard calling hoom-hom.",
+   "position_note": "Text: the travellers sat where once the old gates of Isengard had stood. Placed at the existing Gate of Isengard.",
+   "quote": "the old gates of Isengard had stood",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth-sentinel-trees",
+   "name": null,
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -1.74292,
+    -1.68849
+   ],
+   "positioning": "inferred",
+   "summary": "Two tall trees like sentinels at the place of the old gates, marking the start of the green-bordered path to Orthanc.",
+   "position_note": "Text: two tall trees like sentinels stand at the beginning of a green-bordered path toward Orthanc, at the old gates. Placed just inside the gate site.",
+   "quote": "two tall trees like sentinels at the beginning of a green-bordered path that ran towards Orthanc",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-treegarth-valley-work",
+   "name": "Valley where Treebeard was at work",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.74292,
+    -1.65808
+   ],
+   "positioning": "inferred",
+   "summary": "Where Treebeard was at work when his guests arrived; there was much still to be done.",
+   "position_note": "Text: Treebeard says he was at work up the valley and had much still to do. The vale of Isengard opens to the south, so up the valley is placed three miles north of Orthanc.",
+   "quote": "I was at work up the valley; there is much still to be done",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-orthanc-keys",
+   "name": "Locked door of Orthanc and its two black keys",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.7427,
+    -1.68437
+   ],
+   "positioning": "inferred",
+   "summary": "The tower, locked, whose two great black keys of intricate shape, joined by a ring of steel, passed through Quickbeam to Aragorn. Aragorn gave the whole valley to the Ents, to watch Orthanc and let none enter it without his leave.",
+   "position_note": "Text: Orthanc is locked, Saruman having been made to give the keys to Treebeard; Quickbeam holds them and gives them to Aragorn. Placed at the existing great door of Orthanc.",
+   "quote": "two great black keys of intricate shape, joined by a ring of steel",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-aragorn-parting",
+   "name": "Place where Aragorn took leave of the company",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -1.75168,
+    -1.78513
+   ],
+   "positioning": "inferred",
+   "summary": "Where Aragorn parted from the hobbits, Celeborn and Galadriel, and the Lady bade him use well the days; as they looked back at sunset the falling Sun made his white mantle a flame and a green fire came from the Elfstone he held up.",
+   "position_note": "Text: Aragorn took leave close to that very place where Pippin had looked into the Stone of Orthanc. Placed at the existing dale of the night camp below Dol Baran.",
+   "quote": "Aragorn took leave of them at last close to that very place where Pippin had looked into the Stone of Orthanc",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-saruman-overtaken",
+   "name": "Where Saruman and Wormtongue were overtaken",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -2.0,
+    -1.4
+   ],
+   "positioning": "inferred",
+   "summary": "Where Gandalf's company met Saruman in rags with Wormtongue, whom he struck with his staff; Merry gave him a pouch of weed, and Saruman cursed that the Southfarthing might be short of leaf. He turned and went away towards the wood.",
+   "position_note": "Text: on the sixth day since the parting, as they came out of a wood into open country at sundown they overtook an old man leaning on a staff and another beggar at his heels. Placed at the existing waypoint where Saruman was overtaken.",
+   "quote": "Where are you going?",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-saruman-wood",
+   "name": null,
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 8,
+   "coords": [
+    -2.0,
+    -1.40438
+   ],
+   "positioning": "inferred",
+   "summary": "The wood climbing down from the hills at the feet of the Misty Mountains, which Saruman and Wormtongue entered after the meeting.",
+   "position_note": "Text: the company came out of a wood into open country and overtook Saruman; Saruman went away towards the wood. Placed half a mile south of the meeting, the direction from which they had ridden north.",
+   "quote": "turned his back on Merry, and kicked Wormtongue, and went away towards the wood",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-swanfleet-ford",
+   "name": "Old ford of the Swanfleet",
+   "alt_names": [],
+   "kind": "ford",
+   "rank": 7,
+   "coords": [
+    -1.85098,
+    -1.13184
+   ],
+   "positioning": "inferred",
+   "summary": "The old ford where the travellers crossed the Swanfleet river in early September, east of the falls where it goes down suddenly into the lowlands.",
+   "position_note": "Text: the old ford lies east of the falls where the river goes down suddenly into the lowlands. Placed where the existing return route crosses the river the book calls the Swanfleet (the Glanduin line on the map).",
+   "quote": "found the old ford, east of the falls where it went down suddenly into the lowlands",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-swanfleet-falls",
+   "name": "Falls of the Swanfleet",
+   "alt_names": [],
+   "kind": "falls",
+   "rank": 7,
+   "coords": [
+    -1.87727,
+    -1.13184
+   ],
+   "positioning": "inferred",
+   "summary": "The falls where the Swanfleet goes down suddenly into the lowlands, west of the old ford.",
+   "position_note": "Text: the ford is east of the falls and the river runs west through lowlands to the Greyflood. Placed about three miles west of the ford on the river line; the distance is a guess.",
+   "quote": "east of the falls where it went down suddenly into the lowlands",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-swanfleet-meres",
+   "name": "Meres and eyots of the Swanfleet",
+   "alt_names": [],
+   "kind": "marsh",
+   "rank": 7,
+   "coords": [
+    -2.4,
+    -0.957
+   ],
+   "positioning": "inferred",
+   "summary": "The meres and eyots in the lowlands where the Swanfleet winds to the Greyflood, a land of reeds that countless swans made their home.",
+   "position_note": "Text: far to the west in a haze lay the meres and eyots through which the river wound to the Greyflood, a land of reeds where countless swans housed. Placed on the river line well west of the falls.",
+   "quote": "countless swans housed in a land of reeds",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-eregion-hill-camp",
+   "name": "Low hill camp in sight of the three peaks",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 7,
+   "coords": [
+    -1.45,
+    -0.71
+   ],
+   "positioning": "inferred",
+   "summary": "Where the travellers tarried seven days; at morning they saw the Sun catch Caradhras, Celebdil and Fanuidhol through floating clouds. Here Celeborn and Galadriel and their folk turned east by the Redhorn Gate and the Dimrill Stair; a flash on the mist, when Galadriel held up her ring, was the last sight of them.",
+   "position_note": "Text: they passed into Eregion; from their camp on a low hill they saw three peaks to the east and were near the Gates of Moria, and stayed seven days. Placed at the existing return-route camp west of the Doors of Durin.",
+   "quote": "looking from their camp on a low hill the travellers saw away in the east the Sun catching three peaks",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-rivendell-high-moors",
+   "name": "High moors above Rivendell",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.07943,
+    0.47704
+   ],
+   "positioning": "inferred",
+   "summary": "The high moors from which the travellers came suddenly to the brink of the deep valley and saw far below the lamps shining in Elrond's house.",
+   "position_note": "Text: they came over the high moors to the brink of the deep valley and saw the lamps far below; no coordinates given. Placed a mile southwest of the existing bridge out of Rivendell, the direction from which they travelled.",
+   "quote": "came over the high moors, suddenly as to travellers it always seemed, to the brink of the deep valley of Rivendell",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-rivendell-bilbo-room",
+   "name": "Bilbo's little room",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -1.06708,
+    0.48983
+   ],
+   "positioning": "inferred",
+   "summary": "A small room littered with papers, pens and pencils, with a small bright fire before which Bilbo sat, looking very old, peaceful and sleepy; here he gave Frodo his mithril-coat and Sting again, three books of lore, and the verse of the Road.",
+   "position_note": "Text: the hobbits found Bilbo in his little room in Elrond's house; no position within the house is given. Placed at the existing Last Homely House.",
+   "quote": "found him all alone in his little room",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-rivendell-threshold-farewell",
+   "name": "Threshold of Elrond's house",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.06717,
+    0.48965
+   ],
+   "positioning": "inferred",
+   "summary": "Where Elrond wished Frodo a fair journey and said, for his ears alone, to look for Bilbo in the woods of the Shire about the time when the leaves are gold before they fall.",
+   "position_note": "Text: Elrond blessed Frodo on the threshold and told him words kept private. Placed at the existing Last Homely House doors.",
+   "quote": "As Frodo stood upon the threshold, Elrond wished him a fair journey, and blessed him",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    }
+   ]
+  },
+  {
+   "id": "rk6-ford-bruinen-halt",
+   "name": "Halt of the hobbits at the Ford of Bruinen",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -1.18996,
+    0.39762
+   ],
+   "positioning": "text-derived",
+   "summary": "Where Frodo halted and would not at first ride into the stream, ill at ease on the sixth of October, the anniversary of the wound on Weathertop.",
+   "position_note": "Text: when they came to the Ford of Bruinen Frodo halted and seemed loth to ride into the stream. Placed at the existing ford.",
+   "quote": "he had halted, and seemed loth to ride into the stream",
+   "events": [
+    {
+     "date": "TA 3019 Oct 6",
+     "text": "Frodo's wound aches at the Ford of Bruinen, a year after Weathertop."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-weathertop-shadow-road",
+   "name": "Road in the shadow of Weathertop",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -2.93074,
+    0.4045
+   ],
+   "positioning": "inferred",
+   "summary": "The stretch of the Road where the long evening shadow of Weathertop lay dark; Frodo begged the others to hasten, would not look towards the hill, and rode through the shadow with head bowed and cloak drawn close.",
+   "position_note": "Text: it was drawing towards evening and the shadow of the hill lay dark on the road; Frodo rode through it with head bowed. In the evening the shadow falls east of the hill, so the point is placed on the Road a little east of its south side below Weathertop.",
+   "quote": "the shadow of the hill lay dark on the road",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-chetwood-bare",
+   "name": "Chetwood in the autumn rain",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -3.5916,
+    0.40755
+   ],
+   "positioning": "inferred",
+   "summary": "The Chetwood after the western wind and rain: the boughs almost bare, the yellow leaves whirling like birds, and a great curtain of rain hiding Bree-hill.",
+   "position_note": "Text: when they came to the Chetwood the boughs were almost bare and a curtain of rain veiled Bree-hill. The Road is approached from the east; placed on the Road about a mile and a half east of Bree where it passes the Chetwood side of Bree-land.",
+   "quote": "a great curtain of rain veiled Bree-hill from their sight",
+   "events": [
+    {
+     "date": "TA 3019 Oct",
+     "text": "The weather changes the night after Weathertop; a wind comes from the West with rain."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bree-south-gate-locked",
+   "name": "South-gate of Bree, locked",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -3.60474,
+    0.39966
+   ],
+   "positioning": "text-derived",
+   "summary": "Locked fast against the evening; the Gate-keeper came out only after many calls, carrying a great cudgel, looked at them with fear and suspicion, and unlocked it when he saw Gandalf. Harry, the former Gate-keeper, was gone.",
+   "position_note": "Text: the five travellers rode up the climbing road and came to the South-gate of Bree, locked fast. Placed at the existing South-gate.",
+   "quote": "came to the South-gate of Bree. It was locked fast",
+   "events": [
+    {
+     "date": "TA 3019 Oct 28",
+     "text": "The travellers reach Bree at nightfall."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bree-south-hut",
+   "name": "Long low hut behind the hedge",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.60562,
+    0.40097
+   ],
+   "positioning": "inferred",
+   "summary": "A long low hut newly built behind the roadside hedge, from which a number of men came out to stare at the travellers over the fence.",
+   "position_note": "Text: inside the gate, behind the hedge at the roadside, a long low hut had been built and men stood staring over the fence. Placed just inside the South-gate beside the Road.",
+   "quote": "behind the hedge at the roadside a long low hut had been built",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bill-ferny-house-boarded",
+   "name": "Bill Ferny's house, boarded up",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.60562,
+    0.40036
+   ],
+   "positioning": "text-derived",
+   "summary": "The house of Bill Ferny, now empty: the hedge tattered and unkempt and every window boarded up, after Ferny and Harry Goatleaf joined the strangers and went off to live as robbers.",
+   "position_note": "Text: passing through the gate they came to Bill Ferny's house, its hedge tattered and unkempt and its windows boarded up. Placed at the existing house.",
+   "quote": "the hedge there was tattered and unkempt, and the windows were all boarded up",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-pony-bell-door",
+   "name": "Door of The Prancing Pony",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.4
+   ],
+   "positioning": "text-derived",
+   "summary": "The door of the Pony, outwardly unchanged, with lights behind red curtains in the lower windows, a bell to ring and a lamp over the step; Nob peeped through a crack, and Butterbur came out with a club.",
+   "position_note": "Text: they rang the bell, Nob opened the door a crack and saw them under the lamp. Placed at the Pony's existing door.",
+   "quote": "there were lights behind the red curtains in the lower windows",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-pony-stables-bill",
+   "name": "Stable of The Prancing Pony",
+   "alt_names": [],
+   "kind": "farm",
+   "rank": 8,
+   "coords": [
+    -3.60568,
+    0.4002
+   ],
+   "positioning": "inferred",
+   "summary": "The stables where Gandalf's Shadowfax and the hobbits' ponies were put, and where Sam found his pony Bill, shaggy and lean but alive, come back of itself.",
+   "position_note": "Text: Nob takes the guests' ponies to the stables; Bill Ferny's pony had come back by itself and Nob looked after it. Position behind the inn is a guess; the text gives none.",
+   "quote": "Come back all of itself, it did",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-pony-parlour-fire",
+   "name": "Parlour of The Prancing Pony",
+   "alt_names": [],
+   "kind": "hall",
+   "rank": 8,
+   "coords": [
+    -3.60603,
+    0.40004
+   ],
+   "positioning": "text-derived",
+   "summary": "The parlour with its wood-fire, where Gandalf and the hobbits sat with Butterbur by candlelight after supper and learned the news of Bree.",
+   "position_note": "Text: Butterbur led them down the passage to the parlour they had used more than a year ago. Placed at the existing parlour.",
+   "quote": "led them down the passage to the parlour that they had used on that strange night",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bree-fight",
+   "name": "Fight in Bree",
+   "alt_names": [],
+   "kind": "battlefield",
+   "rank": 7,
+   "coords": [
+    -3.60837,
+    0.40601
+   ],
+   "positioning": "inferred",
+   "summary": "The fight in which strangers and outlaws attacked the town in the night, killed Mat Heathertoes, Rowlie Appledore, little Tom Pickthorn, Willie Banks and one of the Underhills from Staddle, and then retreated; Harry Goatleaf of the West-gate and Bill Ferny were believed to have let them in.",
+   "position_note": "Text: there was a real set-to in Bree early in the New Year after heavy snow, in which five were killed; the strangers were let in at night. No spot within Bree is named. Placed in the town.",
+   "quote": "we had a real set-to, and there were some folk killed",
+   "events": [
+    {
+     "date": "TA 3019",
+     "text": "Early in the New Year after heavy snow, the fight at Bree."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-archet-outlaw-woods",
+   "name": "Woods beyond Archet where the outlaws hide",
+   "alt_names": [],
+   "kind": "wood",
+   "rank": 7,
+   "coords": [
+    -3.5696,
+    0.44267
+   ],
+   "positioning": "inferred",
+   "summary": "The woods beyond Archet where the outlaws, among them Harry Goatleaf and Bill Ferny, hid after the fight, so that the road was unsafe and Bree kept watchers round the fence and men at the gates at night.",
+   "position_note": "Text: Harry Goatleaf, Bill Ferny and the strangers live as robbers outside, hiding in the woods beyond Archet and out in the wilds north-away. Placed north-east of Archet, away from Bree.",
+   "quote": "hiding in the woods beyond Archet, and out in the wilds north-away",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bree-fence-watch",
+   "name": "Fence and gates of Bree watched",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.60837,
+    0.40601
+   ],
+   "positioning": "inferred",
+   "summary": "The hedge and dike round Bree, watched night and day against the outlaws, with many men on the gates after dark and folk locking up early.",
+   "position_note": "Text: Bree keeps watchers all round the fence and a lot of men on the gates at night. The fence encircles the town; a point is placed at the town centre.",
+   "quote": "We have to keep watchers all round the fence and put a lot of men on the gates at nights",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bree-west-gate-farewell",
+   "name": "West-gate of Bree, departure",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 8,
+   "coords": [
+    -3.61564,
+    0.40271
+   ],
+   "positioning": "text-derived",
+   "summary": "Where the Bree folk, in merrier mood, saw off Gandalf and the four hobbits on the rainy morning, Butterbur wishing them luck and hinting that all was not well in the Shire.",
+   "position_note": "Text: they rode away and passed through the West-gate and on towards the Shire. Placed at the existing West-gate.",
+   "quote": "passed through the West-gate and on towards the Shire",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-road-bombadil-parting",
+   "name": "Point on the East Road where they took leave of Bombadil",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -3.6508,
+    0.41138
+   ],
+   "positioning": "inferred",
+   "summary": "Where Gandalf and the hobbits halted, half expecting Bombadil to greet them. There was a grey mist on the Barrow-downs southwards and a deep veil over the Old Forest far away; Frodo looked south wistfully.",
+   "position_note": "Text: Tom told them in the Fellowship that Bree was four miles along the Road from where he set them on it, and Gandalf and the hobbits now come to the point on the East Road where they had taken leave of Bombadil. Placed on the Road about four miles west of the West-gate.",
+   "quote": "the point on the East Road where they had taken leave of Bombadil",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-road-green-dike",
+   "name": "Green dike beside the Road",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.6508,
+    0.41094
+   ],
+   "positioning": "inferred",
+   "summary": "The green dike that runs beside the Road at the parting; Gandalf turned Shadowfax off the Road, leapt the dike and raced towards the Barrow-downs like a wind from the North to talk with Bombadil.",
+   "position_note": "Text: Shadowfax leapt the green dike that here ran beside the Road. Placed at the parting point on the south side, towards the Barrow-downs.",
+   "quote": "the great horse leaped the green dike that here ran beside it",
+   "events": [
+    {
+     "date": "TA 3019 Oct 30",
+     "text": "Gandalf leaves the hobbits on the East Road and rides towards the Barrow-downs."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bridge-east-gate",
+   "name": "Spiked gate at the east end of the Brandywine Bridge",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -3.94728,
+    0.39085
+   ],
+   "positioning": "inferred",
+   "summary": "One of the two great spiked gates that now closed the Bridge, with a notice forbidding admittance between sundown and sunrise.",
+   "position_note": "Text: at either end of the Bridge there was a great spiked gate. The bridge lies east-west across the Brandywine; one gate is placed at each end, the east gate on the Buckland bank.",
+   "quote": "At either end of the Bridge there was a great spiked gate",
+   "events": [
+    {
+     "date": "TA 3019 Oct 30",
+     "text": "The travellers come to the Brandywine Bridge at dark and find it barred."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bridge-west-gate",
+   "name": "Spiked gate at the west end of the Brandywine Bridge",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -3.94904,
+    0.39085
+   ],
+   "positioning": "inferred",
+   "summary": "The Shire-side gate of the Bridge, with the guard-house behind it, through which the hobbits had to argue their way.",
+   "position_note": "Text: at either end of the Bridge there was a great spiked gate. Placed at the Shire (west) end of the Bridge beside the existing Bridge-house.",
+   "quote": "At either end of the Bridge there was a great spiked gate",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bridge-gate-notice",
+   "name": "Notice on the Bridge gate",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -3.94904,
+    0.39103
+   ],
+   "positioning": "inferred",
+   "summary": "A notice board forbidding passage of the Bridge after dark.",
+   "position_note": "Text: a notice stood at the gate. Placed with the west gate, the side the travellers had to pass.",
+   "quote": "No admittance between sundown and sunrise",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bridge-new-houses",
+   "name": "New two-storeyed houses by the Bridge",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -3.95079,
+    0.39085
+   ],
+   "positioning": "inferred",
+   "summary": "A group of new houses, two storeys high with narrow straight-sided windows, bare, dimly lit and thoroughly un-Shirelike, built beside the Bridge.",
+   "position_note": "Text: on the further side of the river some new houses had been built. The travellers come from the east, so the further side is the Shire (west) bank; placed just west of the existing Bridge-house.",
+   "quote": "some new houses had been built: two-storeyed with narrow straight-sided windows, bare and dimly lit, all very gloomy and un-Shirelike",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bill-ferny-big-house",
+   "name": "The bigger house on the right at the Bridge",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 8,
+   "coords": [
+    -3.95079,
+    0.39138
+   ],
+   "positioning": "inferred",
+   "summary": "The larger of the new houses, from which Bill Ferny came to the door, flung the key at the travellers and was kicked in the rear by his own pony Bill. He was never heard of again. Merry says the Bridge Inn has been pulled down in its place.",
+   "position_note": "Text: out of the bigger house on the right a heavy figure appeared in the doorway; it is Bill Ferny. The travellers come from the east and so face west; their right hand is then the north side of the Road. Placed north of the Road beside the new houses.",
+   "quote": "Out of the bigger house on the right a large heavy figure appeared against a light in the doorway",
+   "events": [
+    {
+     "date": "TA 3019 Oct 30",
+     "text": "Bill Ferny opens the gate to the travellers and is routed."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bridge-guard-house",
+   "name": "Guard-house at the Brandywine Bridge",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -3.94991,
+    0.39067
+   ],
+   "positioning": "text-derived",
+   "summary": "A bare and ugly guard-house with a mean grate, upper rooms with rows of hard beds, and notices and Rules posted on every wall; Pippin broke Rule 4 by lighting a fire and was shown how the Shirriffs live.",
+   "position_note": "Text: the hobbits are lodged in a guard-house by the Bridge. Placed at the existing Bridge-house.",
+   "quote": "It was a bare and ugly place, with a mean little grate that would not allow a good fire",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-old-road-sarn-ford-timber",
+   "name": "Old road out of the Southfarthing over Sarn Ford way",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.09906,
+    -0.0098
+   ],
+   "positioning": "text-derived",
+   "summary": "The route by which the ruffians' lorry-loads of Shire goods were carried away out of the Southfarthing.",
+   "position_note": "Text: Hob says waggon-loads of goods went away down the old road out of the Southfarthing, over Sarn Ford way. Placed at the existing Sarn Ford.",
+   "quote": "waggon-loads of it went away down the old road out of the Southfarthing, over Sarn Ford way",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-frogmorton-barrier",
+   "name": "NO ROAD barrier at Frogmorton",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.13741,
+    0.39059
+   ],
+   "positioning": "inferred",
+   "summary": "A barrier across the Road at the village, with a large board saying NO ROAD and a gang of Shirriffs behind it, who arrest the travellers.",
+   "position_note": "Text: Frogmorton is a village right on the Road about twenty-two miles from the Bridge; the barrier is met on entering, and the travellers come from the east. Placed at the east edge of the existing Frogmorton.",
+   "quote": "a barrier with a large board saying NO ROAD",
+   "events": [
+    {
+     "date": "TA 3019 Nov 1",
+     "text": "The travellers are arrested at Frogmorton."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-frogmorton-shirriff-house",
+   "name": "Shirriff-house at Frogmorton",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -4.14355,
+    0.39059
+   ],
+   "positioning": "inferred",
+   "summary": "A one-storeyed house of ugly pale bricks, badly laid, with narrow windows, where the travellers are held and a long bare table stands; they set out from it at ten the next morning bound for Bywater.",
+   "position_note": "Text: the Shirriff-house stood at the far end of the village, which for travellers coming from the east is the west end.",
+   "quote": "It had only one storey, but it had the same narrow windows, and it was built of ugly pale bricks, badly laid",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "The Shirriffs set out with the prisoners for Bywater at ten o'clock."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-three-farthing-stone-halt",
+   "name": "Halt of the Shirriffs at the Three-Farthing Stone",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.2627,
+    0.38281
+   ],
+   "positioning": "text-derived",
+   "summary": "The place where the escort, tired and grumbling, gave up the march at three o'clock and left the hobbits to go on alone.",
+   "position_note": "Text: the Three-Farthing Stone was nearly fourteen miles from Frogmorton; the escort gave up there at three o'clock. Placed at the existing stone.",
+   "quote": "nearly fourteen miles",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "The escort halts at the Three-Farthing Stone and the hobbits ride on to Bywater."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bywater-pool-north-holes",
+   "name": "Deserted hobbit-holes on the north bank of the Pool",
+   "alt_names": [],
+   "kind": "hamlet",
+   "rank": 7,
+   "coords": [
+    -4.29536,
+    0.4088
+   ],
+   "positioning": "inferred",
+   "summary": "A pleasant row of old hobbit-holes dug in the bank, deserted, their little gardens that once ran down to the water's edge rank with weeds.",
+   "position_note": "Text: the row of old hobbit-holes in the bank on the north side of the Pool. Placed just north of the existing Bywater Pool.",
+   "quote": "The pleasant row of old hobbit-holes in the bank on the north side of the Pool were deserted",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "The travellers reach Bywater as the sun sinks towards the White Downs."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-pool-side-lost-avenue",
+   "name": "Felled avenue at Pool Side",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.29711,
+    0.40722
+   ],
+   "positioning": "inferred",
+   "summary": "The avenue of trees that once lined the Hobbiton Road beside the Pool, now all felled.",
+   "position_note": "Text: an avenue of trees had stood there, all gone. Placed on the Pool Side stretch of the Hobbiton Road west of the Pool.",
+   "quote": "An avenue of trees had stood there",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-hobbiton-great-chimney",
+   "name": "Tall brick chimney",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.33209,
+    0.4071
+   ],
+   "positioning": "inferred",
+   "summary": "A tall chimney of brick pouring black smoke into the evening air, visible from Bywater far up the road to Bag End; it belongs to the new mill.",
+   "position_note": "Text: from Bywater a tall brick chimney is seen far up the road towards Bag End, belching black smoke; on arrival the great chimney stands before them near the new mill. Placed at the mill.",
+   "quote": "a tall chimney of brick in the distance",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-green-dragon-ruffians",
+   "name": "The Green Dragon, lifeless and broken",
+   "alt_names": [],
+   "kind": "inn",
+   "rank": 7,
+   "coords": [
+    -4.2974,
+    0.39792
+   ],
+   "positioning": "text-derived",
+   "summary": "The inn with broken windows, lifeless, with half a dozen large ill-favoured, squint-eyed Men lounging against its wall; the ruffians fled up the Hobbiton Road blowing horns when the travellers charged.",
+   "position_note": "Text: The Green Dragon is the last house on the Hobbiton side of Bywater. Placed at the existing Green Dragon.",
+   "quote": "the last house on the Hobbiton side, now lifeless and with broken windows",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "The travellers drive off the ruffians at the Green Dragon and Merry sounds the horn of Rohan."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bywater-horn-call",
+   "name": "Horn-cries in the middle of Bywater",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.2981,
+    0.39748
+   ],
+   "positioning": "inferred",
+   "summary": "Where Merry stood and raised the Horn-cry of Buckland, shaking the air and rousing the hobbits to revolt.",
+   "position_note": "Text: they rode back to the middle of the village and Merry sounded the horn of Rohan and then the Horn-cry of Buckland. The village centre is taken as the existing Bywater point.",
+   "quote": "up went the Horn-cry of Buckland, shaking the air",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "Merry raises the Horn-cry of Buckland at Bywater."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bywater-barriers-fire",
+   "name": "Barriers and fire at Bywater",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.2981,
+    0.3966
+   ],
+   "positioning": "inferred",
+   "summary": "The fire lit in defiance of the Chief's rules and barriers across the road at each end of the village; most Shirriffs who met the lower barrier took off their feathers and joined the revolt.",
+   "position_note": "Text: village-folk lit a large fire and barriers were set across the road at each end of the village; the Shirriffs came up to the lower one. The lower end is taken as the south, towards the East Road.",
+   "quote": "setting up barriers across the road at each end of the village",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "Bywater rises; barriers raised and a fire lit."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-south-lane-cotton-farm",
+   "name": "Farmer Cotton's farm",
+   "alt_names": [],
+   "kind": "farm",
+   "rank": 7,
+   "coords": [
+    -4.29679,
+    0.39135
+   ],
+   "positioning": "inferred",
+   "summary": "Farm reached by a lane running south from Bywater, with a wide yard and steps up to a large round door, where Mrs. Cotton, Rosie and Nibs stood with a hay-fork; Sam met Farmer Cotton and his sons Young Tom, Jolly and Nick at the lane's end.",
+   "position_note": "Text: Sam galloped off down the lane that led south to Cotton's, and met Cotton's family before the lane's end. The distance is not stated; placed south of Bywater and north of the East Road, where the Battle of Bywater later takes place.",
+   "quote": "By the large round door at the top of the steps from the wide yard stood Mrs. Cotton and Rosie",
+   "events": [
+    {
+     "date": "TA 3019 Nov 2",
+     "text": "Sam reaches Cotton's farm and finds Rosie and her mother safe."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-lockholes-michel-delving",
+   "name": "The Lockholes at Michel Delving",
+   "alt_names": [],
+   "kind": "cave",
+   "rank": 7,
+   "coords": [
+    -4.67646,
+    0.26712
+   ],
+   "positioning": "inferred",
+   "summary": "Old storage-tunnels turned into prisons for those who stood up to the ruffians; Will Whitfoot, Lobelia and Fredegar Bolger were held there.",
+   "position_note": "Text: the old storage-tunnels at Michel Delving made into prisons. No site is given in the text; placed beside the existing Michel Delving.",
+   "quote": "the old storage-tunnels at Michel Delving that they’ve made into prisons",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ],
+   "events": [
+    {
+     "date": "TA 3019 Nov 4",
+     "text": "The day after the battle Frodo rides to Michel Delving and releases the prisoners from the Lockholes."
+    }
+   ]
+  },
+  {
+   "id": "rk6-waymeet-sheds",
+   "name": "Ruffians' sheds at Waymeet",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.4173,
+    0.3354
+   ],
+   "positioning": "text-derived",
+   "summary": "Sheds built by the ruffians, one of several places around the Shire where they lodged; others lurked in Longbottom, by Sarn Ford and in the Woody End.",
+   "position_note": "Text: the ruffians have sheds at Waymeet. Placed at the existing Waymeet.",
+   "quote": "they’ve sheds at Waymeet",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-longbottom-ruffians",
+   "name": "Ruffians in Longbottom",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.36274,
+    0.01237
+   ],
+   "positioning": "text-derived",
+   "summary": "A body of ruffians lodged in the south of the Shire, in Longbottom and by Sarn Ford.",
+   "position_note": "Text: a good few down south in Longbottom and by Sarn Ford. Placed at the existing Longbottom.",
+   "quote": "a good few down south in Longbottom and by Sarn Ford",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-tuckborough-held",
+   "name": "Tuckborough held by the Tooks",
+   "alt_names": [],
+   "kind": "village",
+   "rank": 7,
+   "coords": [
+    -4.2849,
+    0.26936
+   ],
+   "positioning": "text-derived",
+   "summary": "Tuckborough and the Great Smials, from which the Tooks kept the ruffians out; Pippin rode there to raise them.",
+   "position_note": "Text: the Tooks had held out in Tuckborough, the Great Smials and the Green Hills; Pippin rode there from Bywater, fourteen miles or so over the fields. Placed at existing Tuckborough.",
+   "quote": "fourteen miles or so over the fields",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-battle-lane-barrier",
+   "name": "Barrier of upturned farm-carts at the bend in the lane",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.2981,
+    0.3888
+   ],
+   "positioning": "text-derived",
+   "summary": "A stout barrier of upturned old farm-carts across the sunken lane, with hobbits lining the hedges above; waggons pushed out behind closed the way back.",
+   "position_note": "Text: the ruffians turned up the Bywater Road, sloping up between high banks; round a bend about a furlong from the main road they met a barrier of upturned farm-carts. Placed at the existing Battle of Bywater point, which is about 0.14 mile north of the East Road.",
+   "quote": "Round a bend, about a furlong from the main road, they met a stout barrier of old farm-carts upturned",
+   "events": [
+    {
+     "date": "TA 3019 Nov 3",
+     "text": "The Battle of Bywater: the ruffians from the east are trapped in the lane."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-battle-hillside-grave",
+   "name": "Grave of the hobbits fallen at Bywater",
+   "alt_names": [],
+   "kind": "tomb",
+   "rank": 7,
+   "coords": [
+    -4.29722,
+    0.39011
+   ],
+   "positioning": "inferred",
+   "summary": "A common grave on the hill-side for the nineteen hobbits killed; later marked with a great stone set up amid a garden.",
+   "position_note": "Text: the fallen hobbits were laid together in a grave on the hill-side where later a great stone was set up with a garden about it. Position is not given; placed on the rising ground beside the battle lane.",
+   "quote": "The fallen hobbits were laid together in a grave on the hill-side",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-battle-pit-ruffians-buried",
+   "name": "The old sand-pit where the dead ruffians were buried",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.30073,
+    0.39011
+   ],
+   "positioning": "text-derived",
+   "summary": "Old sand-pit near the field where nearly seventy ruffians were buried; afterwards called the Battle Pit.",
+   "position_note": "Text: the dead ruffians were hauled to an old sand-pit nearby and buried in the Battle Pit. Placed at the existing Battle Pit.",
+   "quote": "an old sand-pit nearby and there buried: in the Battle Pit",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-hobbiton-new-mill",
+   "name": "The new mill at Hobbiton",
+   "alt_names": [],
+   "kind": "mill",
+   "rank": 7,
+   "coords": [
+    -4.33209,
+    0.40728
+   ],
+   "positioning": "text-derived",
+   "summary": "A great frowning brick building straddling the stream, fouling it with a steaming and stinking outflow, with a low wall at the mill-yard where Ted Sandyman lounged.",
+   "position_note": "Text: the new mill is a great brick building straddling the stream, standing at the old village across the Water. Placed at the existing Hobbiton mill.",
+   "quote": "a great brick building straddling the stream",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-old-grange-tarred-sheds",
+   "name": "Rows of tarred sheds on the site of the Old Grange",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.33152,
+    0.4136
+   ],
+   "positioning": "text-derived",
+   "summary": "The Old Grange knocked down and replaced by rows of tarred sheds; the chestnuts gone, banks and hedgerows broken, and waggons standing in a field beaten bare of grass.",
+   "position_note": "Text: the Old Grange on the west side was knocked down and replaced by rows of tarred sheds. Placed at the existing Old Grange.",
+   "quote": "The Old Grange on the west side had been knocked down, and its place taken by rows of tarred sheds",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bagshot-row-quarry",
+   "name": "Bagshot Row turned into a sand and gravel quarry",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.33108,
+    0.41728
+   ],
+   "positioning": "text-derived",
+   "summary": "Bagshot Row, home of the Gaffer, destroyed and dug out as a sand and gravel quarry.",
+   "position_note": "Text: Bagshot Row was a yawning sand and gravel quarry. Placed at the existing Bagshot Row.",
+   "quote": "Bagshot Row was a yawning sand and gravel quarry",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-party-tree-felled",
+   "name": "The Party Tree, lopped and dead",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 7,
+   "coords": [
+    -4.3302,
+    0.41571
+   ],
+   "positioning": "text-derived",
+   "summary": "The great tree of Bilbo's party, cut down and lying lopped and dead in the Party Field.",
+   "position_note": "Text: the tree under which Bilbo made his Farewell Speech lay lopped and dead in the field. Placed at the existing Party Tree.",
+   "quote": "It was lying lopped and dead in the field",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bag-end-huts",
+   "name": "Bag End choked with huts and refuse",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -4.33064,
+    0.41886
+   ],
+   "positioning": "text-derived",
+   "summary": "Bag End among a clutter of huts and sheds, with refuse everywhere, a scarred door, a dangling bell-chain and a dead bell; inside, filth and disorder, and rats and mice.",
+   "position_note": "Text: the garden was full of huts and sheds, some so near the old westward windows that they cut off the light. Placed at existing Bag End.",
+   "quote": "The garden was full of huts and sheds, some so near the old westward windows that they cut off all their light",
+   "events": [
+    {
+     "date": "TA 3019 Nov 3",
+     "text": "Frodo and his friends reach Bag End after the Battle of Bywater."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-saruman-death-lane",
+   "name": "Where Saruman died at Bag End",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 7,
+   "coords": [
+    -4.33064,
+    0.4186
+   ],
+   "positioning": "inferred",
+   "summary": "Saruman stabbed at Frodo, was spared, and was cut down by Wormtongue at the door of Bag End; Wormtongue was shot by three hobbit-bows as he fled down the lane. A grey mist rose over the Hill and dissolved in the cold wind out of the West.",
+   "position_note": "Text: Saruman stood at the door of Bag End; Wormtongue ran off down the lane and was shot. Placed in front of the door at the top of Hill Lane.",
+   "quote": "with a yell ran off down the lane",
+   "events": [
+    {
+     "date": "TA 3019 Nov 3",
+     "text": "Saruman is slain by Wormtongue at the door of Bag End; the War of the Ring ends."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  {
+   "id": "rk6-brockenbores",
+   "name": "The Brockenbores",
+   "alt_names": [],
+   "kind": "hill",
+   "rank": 8,
+   "coords": [
+    -4.0752,
+    0.49634
+   ],
+   "positioning": "inferred",
+   "summary": "Hiding places in the hills of Scary where Fredegar Bolger led a band of rebels until the ruffians smoked them out.",
+   "position_note": "Text: Fredegar Bolger's rebels hid up in the Brockenbores by the hills of Scary. The Brockenbores are not otherwise located; placed a little south-west of the existing Scary on the hill side.",
+   "quote": "up in the Brockenbores by the hills of Scary",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-scary-quarries",
+   "name": "Old quarries at Scary",
+   "alt_names": [],
+   "kind": "mine",
+   "rank": 8,
+   "coords": [
+    -4.06995,
+    0.49722
+   ],
+   "positioning": "inferred",
+   "summary": "Old quarries where the ruffians hid great stores of goods, food and beer, found before Yule.",
+   "position_note": "Text: stores of goods and food hidden by the ruffians were found in the old quarries at Scary. Placed beside the existing Scary.",
+   "quote": "the old quarries at Scary",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-lobelia-hardbottle",
+   "name": "Hardbottle, home of the Bracegirdles",
+   "alt_names": [],
+   "kind": "village",
+   "rank": 8,
+   "coords": [
+    -4.58262,
+    0.05236
+   ],
+   "positioning": "text-derived",
+   "summary": "Lobelia retired here after her release and died the next spring, leaving her money for hobbits made homeless.",
+   "position_note": "Text: Lobelia gave Bag End back to Frodo and went to her own people, the Bracegirdles of Hardbottle. Placed at the existing Hardbottle.",
+   "quote": "went to her own people, the Bracegirdles of Hardbottle",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-new-row",
+   "name": "New Row",
+   "alt_names": [
+    "Sharkey’s End"
+   ],
+   "kind": "hamlet",
+   "rank": 7,
+   "coords": [
+    -4.33108,
+    0.41702
+   ],
+   "positioning": "inferred",
+   "summary": "The restored row of brick-lined holes dug back into the Hill's southward face, where the Gaffer was restored to Number Three; also called Sharkey's End as a Bywater joke.",
+   "position_note": "Text: the front of the new sand-pit was levelled into a sheltered garden and new brick-lined holes were dug in the southward face of the Hill. The sand-pit is the former Bagshot Row; placed just south of it on the Hill's southward face.",
+   "quote": "new holes were dug in the southward face, back into the Hill, and they were lined with brick",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-three-farthing-stone-dust",
+   "name": "Three-Farthing Stone, where Sam cast the dust",
+   "alt_names": [],
+   "kind": "stone",
+   "rank": 7,
+   "coords": [
+    -4.2627,
+    0.38281
+   ],
+   "positioning": "text-derived",
+   "summary": "Where the remaining dust from Galadriel's box was cast in the air with a blessing, as near the centre of the Shire as no matter.",
+   "position_note": "Text: Sam went to the Three-Farthing Stone, near the centre of the Shire, and cast the last of Galadriel's dust. Placed at the existing stone.",
+   "quote": "the Three-Farthing Stone, which is as near the centre of the Shire as no matter",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-party-field-mallorn",
+   "name": "The mallorn in the Party Field",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 6,
+   "coords": [
+    -4.3302,
+    0.41597
+   ],
+   "positioning": "text-derived",
+   "summary": "A young sapling that leaped up with silver bark and long leaves and burst into golden flowers; the only mallorn west of the Mountains and east of the Sea.",
+   "position_note": "Text: the silver nut was planted in the Party Field where the tree had once been. Placed at the existing Party Field.",
+   "quote": "it had silver bark and long leaves and burst into golden flowers in April",
+   "events": [
+    {
+     "date": "SR 1420 Apr",
+     "text": "The mallorn in the Party Field first bursts into golden flowers."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-sam-saplings",
+   "name": "Saplings planted by Sam",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -4.32771,
+    0.4059
+   ],
+   "positioning": "inferred",
+   "summary": "Young trees planted across the Shire, each with a grain of the dust in the soil.",
+   "position_note": "Text: Sam planted saplings in places where beloved trees had been destroyed, paying special attention to Hobbiton and Bywater. Locations are not named; placed at Hobbiton as a marker.",
+   "quote": "So Sam planted saplings in all the places where specially beautiful or beloved trees had been destroyed",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-sept-green-hills-camp",
+   "name": "Camp in the Green Hills",
+   "alt_names": [],
+   "kind": "camp",
+   "rank": 8,
+   "coords": [
+    -4.1,
+    0.33
+   ],
+   "positioning": "inferred",
+   "summary": "The night camp of Frodo and Sam on the way to the Woody End.",
+   "position_note": "Text: Frodo, Sam and the others took the Stock Road over the hills and camped in the Green Hills. Placed at the existing Green Hills.",
+   "quote": "They camped in the Green Hills",
+   "events": [
+    {
+     "date": "SR 1421 Sep 21",
+     "text": "Frodo and Samwise set out from Hobbiton and camp in the Green Hills."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-woody-end-ruined-oak",
+   "name": "The ruined oak",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -4.1868,
+    0.29795
+   ],
+   "positioning": "inferred",
+   "summary": "A ruined oak passed in the evening under the stars, after which the road turned down the hill between hazel-thickets.",
+   "position_note": "Text: in the evening they passed the ruined oak and turned down the hill between the hazel-thickets, before the meeting with the Elves; the Elves meet near the existing Gildor meeting place, so the oak is placed a little east of it on the hobbits' approach.",
+   "quote": "they passed the ruined oak and turned and went on down the hill between the hazel-thickets",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-woody-end-black-rider-tree",
+   "name": "Tree behind which Frodo hid from the Black Rider",
+   "alt_names": [],
+   "kind": "tree",
+   "rank": 8,
+   "coords": [
+    -4.18855,
+    0.29708
+   ],
+   "positioning": "inferred",
+   "summary": "The tree at the beginning of the Woody End that Frodo hid behind when the first Black Rider came; to Sam now it seemed like a dream.",
+   "position_note": "Text: Sam points to the left at the very tree Frodo hid behind when the Black Rider first showed up, at the beginning of the trees on September 22. Placed near the Gildor meeting place from the first volume.",
+   "quote": "that isn’t the very tree you hid behind when the Black Rider first showed up",
+   "events": [
+    {
+     "date": "SR 1421 Sep 22",
+     "text": "Frodo and Sam ride down into the beginning of the trees as afternoon wears away."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-last-riding-meeting",
+   "name": "Meeting with Elrond, Galadriel and Bilbo",
+   "alt_names": [],
+   "kind": "glade",
+   "rank": 6,
+   "coords": [
+    -4.18987,
+    0.29664
+   ],
+   "positioning": "text-derived",
+   "summary": "Gildor and many Elves, Elrond with Vilya, Galadriel on a white palfrey with Nenya, and Bilbo riding slowly behind on a small grey pony.",
+   "position_note": "Text: the hobbits meet the Elves coming up the road out of the valley at the Woody End, with the first meeting with Gildor at the same wood. Placed at the existing Gildor meeting.",
+   "quote": "Riding slowly behind on a small grey pony, and seeming to nod in his sleep, was Bilbo himself",
+   "events": [
+    {
+     "date": "SR 1421 Sep 22",
+     "text": "Frodo and Sam meet the Last Riding in the Woody End."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-mithlond-gates-cirdan",
+   "name": "Gates of Mithlond where Círdan came forth",
+   "alt_names": [],
+   "kind": "gate",
+   "rank": 7,
+   "coords": [
+    -5.67679,
+    0.37819
+   ],
+   "positioning": "inferred",
+   "summary": "The gates where Círdan the Shipwright, very tall, grey and old with eyes keen as stars, greeted the travellers with the words that all was now ready.",
+   "position_note": "Text: as they came to the gates Círdan came forth to greet them. The gates are not located; placed on the landward (east) side of the existing Mithlond.",
+   "quote": "As they came to the gates Círdan the Shipwright came forth to greet them",
+   "events": [
+    {
+     "date": "SR 1421 Sep 29",
+     "text": "Frodo and Bilbo depart from the Grey Havens."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-havens-white-ship-quay",
+   "name": "Quay where the white ship lay",
+   "alt_names": [],
+   "kind": "harbour",
+   "rank": 6,
+   "coords": [
+    -5.67985,
+    0.37775
+   ],
+   "positioning": "text-derived",
+   "summary": "A quay at the Grey Havens where Gandalf, wearing Narya openly, waited beside a great grey horse; Frodo kissed Merry, Pippin and Sam and went aboard, and the ship slipped away down the long grey firth.",
+   "position_note": "Text: Círdan led them to the Havens where a white ship lay and a figure robed in white stood on the quay beside a great grey horse. Placed at the existing Havens.",
+   "quote": "there was a white ship lying, and upon the quay beside a great grey horse stood a figure robed all in white",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-sam-vigil-havens",
+   "name": "Where Sam stood at the Haven",
+   "alt_names": [],
+   "kind": "landmark",
+   "rank": 8,
+   "coords": [
+    -5.68029,
+    0.37775
+   ],
+   "positioning": "inferred",
+   "summary": "The shore where Sam watched the grey sea until the shadow on the waters was lost in the West, hearing the sigh and murmur of the waves.",
+   "position_note": "Text: Sam stood at the Haven far into the night, with Merry and Pippin beside him. Placed on the shore at the quay.",
+   "quote": "There still he stood far into the night",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  {
+   "id": "rk6-bag-end-yellow-light",
+   "name": "Bag End, evening of Sam's return",
+   "alt_names": [],
+   "kind": "house",
+   "rank": 7,
+   "coords": [
+    -4.33064,
+    0.41886
+   ],
+   "positioning": "text-derived",
+   "summary": "Home again: the evening meal ready, Rose drawing him in, and little Elanor on his lap.",
+   "position_note": "Text: Sam came back up the Hill as day was ending, to yellow light and fire within; Rose set him in his chair and put little Elanor on his lap. Placed at the existing Bag End.",
+   "quote": "Well, I’m back",
+   "events": [
+    {
+     "date": "SR 1421 Oct 6",
+     "text": "Samwise returns to Bag End."
+    }
+   ],
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  }
+ ],
+ "features": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-cu-outer-court-area",
+     "name": null,
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Narrow court of the lowest tier, inside the south-eastern gate. Extent is a guess from the text's 'narrow'; the walled court wraps the foot of the Tower on its gate side.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.1 The Tower of Cirith Ungol"
+      }
+     ],
+     "place_id": "rk6-cu-outer-court"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.67631,
+        -3.23065
+       ],
+       [
+        1.67709,
+        -3.23065
+       ],
+       [
+        1.67709,
+        -3.22995
+       ],
+       [
+        1.67631,
+        -3.22995
+       ],
+       [
+        1.67631,
+        -3.23065
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-cu-tower-passage",
+     "name": null,
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "A wide echoing passage led back from the great door toward the mountain-side, with torches in wall-brackets and many doors; its far end is the inner side of the under-gate. Drawn from the great door to the existing under-gate.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.1 The Tower of Cirith Ungol"
+      }
+     ],
+     "quote": "A wide and echoing passage led back from the door towards the mountain-side."
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.67495,
+       -3.2296
+      ],
+      [
+       1.6751,
+       -3.2291
+      ],
+      [
+       1.67418,
+       -3.22827
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-cu-tower-stair",
+     "name": null,
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Winding stair from the passage up to the third-tier roof. Sam counted more than two hundred steps. Drawn as a short line, since the map scale cannot show the climb.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.1 The Tower of Cirith Ungol"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6751,
+       -3.2291
+      ],
+      [
+       1.67536,
+       -3.22892
+      ],
+      [
+       1.67595,
+       -3.22862
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-cu-third-tier-roof-area",
+     "name": null,
+     "kind": "area",
+     "positioning": "inferred",
+     "note": "Twenty yards across, as stated in the text, drawn at true size on the roof.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.1 The Tower of Cirith Ungol"
+      }
+     ],
+     "place_id": "rk6-cu-third-tier-roof"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.6759,
+        -3.22867
+       ],
+       [
+        1.676,
+        -3.22867
+       ],
+       [
+        1.676,
+        -3.22857
+       ],
+       [
+        1.6759,
+        -3.22857
+       ],
+       [
+        1.6759,
+        -3.22867
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-trough-stream-bed",
+     "name": null,
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "The now dry and withered stream-bed at the bottom of the valley between the Ephel Dúath and the Morgai, sloping up gently northward. The orc-path ran beyond it, under the westward cliffs. Drawn from the bridge to the orc-hold area, in the trough the existing Morgai trench places.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "quote": "at its bottom went the bed of a now dry and withered stream"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.679,
+       -3.244
+      ],
+      [
+       1.6778,
+       -3.23
+      ],
+      [
+       1.6772,
+       -3.223
+      ],
+      [
+       1.6776,
+       -3.21
+      ],
+      [
+       1.6772,
+       -3.196
+      ],
+      [
+       1.6765,
+       -3.188
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-trough-stair",
+     "name": null,
+     "kind": "stair",
+     "positioning": "inferred",
+     "note": "Text: a track left the main Morgul-road at the western bridge-end and went down by a long stair cut in the rock to the valley's bottom. Drawn from the west bridge-end down to the foot of the westward cliffs.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "quote": "went down by a long stair cut in the rock to the valley's bottom"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.6773,
+       -3.2447
+      ],
+      [
+       1.6752,
+       -3.241
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-camp-road",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: a wide road ran from the camp south-east to join the Morgul-way. The join lies somewhere south-east in the plain; drawn about 4 miles along the stated bearing since the text gives no distance.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.2 The Land of Shadow"
+      }
+     ],
+     "quote": "a wide road ran from it south-east to join the Morgul-way"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.68904,
+       -3.19646
+      ],
+      [
+       1.69955,
+       -3.20697
+      ],
+      [
+       1.71357,
+       -3.22099
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-md-east-road",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: from the Isenmouthe plain the most easterly road followed the hobbits as they moved slantwise toward the northern foothills, then ran off hugging the skirts of the mountains into a wall of black shadow; they walked it as the hard cruel road to the Dark Tower, until the Mountain stood due south. Drawn from the road-meeting east to a point due north of Orodruin and on toward Barad-dûr. Course between is not given.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
+      }
+     ],
+     "quote": "the hard cruel road that led to the Dark Tower itself"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.76227,
+       -2.73828
+      ],
+      [
+       1.94,
+       -2.79
+      ],
+      [
+       2.11,
+       -2.89
+      ],
+      [
+       2.2,
+       -2.93
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-md-mountain-road-final-cutting",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: after the westward leg the path bent again and with a last eastward course passed in a cutting along the face of the cone to the door. Drawn as a short stretch west of the existing door.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
+      }
+     ],
+     "quote": "with a last eastward course passed in a cutting along the face of the cone"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.112,
+       -3.027
+      ],
+      [
+       2.1135,
+       -3.0268
+      ],
+      [
+       2.11792,
+       -3.02825
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-md-sammath-tunnel",
+     "name": null,
+     "kind": "tunnel",
+     "positioning": "inferred",
+     "note": "Text: the door gazed back east to the Window of the Eye; inside was a long cave or tunnel boring into the cone, and only a short way ahead the floor and walls were cloven by a great fissure. Drawn westward from the door to the existing Crack of Doom.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.3 Mount Doom"
+      }
+     ],
+     "quote": "a long cave or tunnel that bored into the Mountain's smoking cone"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       2.11792,
+       -3.02825
+      ],
+      [
+       2.114835,
+       -3.030125
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-cormallen-stream",
+     "name": null,
+     "kind": "stream",
+     "positioning": "inferred",
+     "note": "Text: the stream from Henneth Annûn's falls rushed down through its rocky gate and through flowery meads into the tides of Anduin by the Isle of Cair Andros; the hobbits' lawn stream ran on beneath an archway of trees. Treated as one stream, drawn from the existing pool to Cair Andros; the course between is not described.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.4 The Field of Cormallen"
+      }
+     ],
+     "quote": "passed through the flowery meads into the tides of Anduin by the Isle of Cair Andros"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.25792,
+       -2.88516
+      ],
+      [
+       1.22526,
+       -2.9681
+      ],
+      [
+       1.22438,
+       -2.98124
+      ],
+      [
+       1.2235,
+       -2.99438
+      ],
+      [
+       1.25523,
+       -3.05621
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-mindolluin-hallow-path",
+     "name": null,
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: Gandalf brought Aragorn from the City by night to the southern feet of Mindolluin, where a path made in ages past led up to a high hallow. Drawn from the shoulder behind the Citadel to the high field; the winding is not described.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.5 The Steward and the King"
+      }
+     ],
+     "quote": "a path made in ages past that few now dared to tread"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.08198,
+       -3.42281
+      ],
+      [
+       1.07672,
+       -3.41931
+      ],
+      [
+       1.06971,
+       -3.41493
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-north-way-pelennor",
+     "name": null,
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the Riders of Rohan went off by the North-way, and the road was lined with people from the Gate of the City to the walls of the Pelennor. Drawn from the Great Gate to the existing Anórien gate in the Rammas Echor; the bends are guessed.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.5 The Steward and the King"
+      }
+     ],
+     "quote": "All the road was lined with people to do them honour and praise them"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       1.08943,
+       -3.42369
+      ],
+      [
+       1.08943,
+       -3.41055
+      ],
+      [
+       1.0955,
+       -3.378
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-treegarth-area",
+     "name": "Treegarth of Orthanc",
+     "kind": "garden",
+     "positioning": "inferred",
+     "note": "Area is the former Ring of Isengard. The radius follows the existing half-mile from the stair to the gate; the text says only that the whole stone-circle was removed and the land within made a garden.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.6 Many Partings"
+      }
+     ],
+     "place_id": "rk6-treegarth"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74292,
+        -1.67999
+       ],
+       [
+        -1.74157,
+        -1.6802
+       ],
+       [
+        -1.74034,
+        -1.68083
+       ],
+       [
+        -1.73938,
+        -1.68179
+       ],
+       [
+        -1.73875,
+        -1.68302
+       ],
+       [
+        -1.73854,
+        -1.68437
+       ],
+       [
+        -1.73875,
+        -1.68572
+       ],
+       [
+        -1.73938,
+        -1.68695
+       ],
+       [
+        -1.74034,
+        -1.68791
+       ],
+       [
+        -1.74157,
+        -1.68854
+       ],
+       [
+        -1.74292,
+        -1.68875
+       ],
+       [
+        -1.74427,
+        -1.68854
+       ],
+       [
+        -1.7455,
+        -1.68791
+       ],
+       [
+        -1.74646,
+        -1.68695
+       ],
+       [
+        -1.74709,
+        -1.68572
+       ],
+       [
+        -1.7473,
+        -1.68437
+       ],
+       [
+        -1.74709,
+        -1.68302
+       ],
+       [
+        -1.74646,
+        -1.68179
+       ],
+       [
+        -1.7455,
+        -1.68083
+       ],
+       [
+        -1.74427,
+        -1.6802
+       ],
+       [
+        -1.74292,
+        -1.67999
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-treegarth-lake",
+     "name": "Lake of clear water about Orthanc",
+     "kind": "lake",
+     "positioning": "inferred",
+     "note": "Text: in the midst of the garden is a lake of clear water out of which Orthanc rises, its black rock mirrored in the pool. Size is a guess from the existing pool beside the stair, and the tower stands in its middle.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.6 Many Partings"
+      }
+     ],
+     "place_id": "rk6-treegarth"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -1.74292,
+        -1.68332
+       ],
+       [
+        -1.74246,
+        -1.68342
+       ],
+       [
+        -1.7421,
+        -1.68371
+       ],
+       [
+        -1.74189,
+        -1.68414
+       ],
+       [
+        -1.74189,
+        -1.6846
+       ],
+       [
+        -1.7421,
+        -1.68503
+       ],
+       [
+        -1.74246,
+        -1.68532
+       ],
+       [
+        -1.74292,
+        -1.68542
+       ],
+       [
+        -1.74338,
+        -1.68532
+       ],
+       [
+        -1.74374,
+        -1.68503
+       ],
+       [
+        -1.74395,
+        -1.6846
+       ],
+       [
+        -1.74395,
+        -1.68414
+       ],
+       [
+        -1.74374,
+        -1.68371
+       ],
+       [
+        -1.74338,
+        -1.68342
+       ],
+       [
+        -1.74292,
+        -1.68332
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-treegarth-path",
+     "name": null,
+     "kind": "path",
+     "positioning": "inferred",
+     "note": "Text: a green-bordered path runs from the old gates toward Orthanc; Treebeard comes striding down it. It follows the line of the old road to the stair of Orthanc.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.6 Many Partings"
+      }
+     ],
+     "place_id": "rk6-treegarth"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -1.74292,
+       -1.68875
+      ],
+      [
+       -1.74292,
+       -1.68744
+      ],
+      [
+       -1.74292,
+       -1.68612
+      ],
+      [
+       -1.74231,
+       -1.68437
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-pool-side-new-houses",
+     "name": "Ugly new houses along Pool Side",
+     "kind": "building",
+     "positioning": "inferred",
+     "note": "Text: a whole line of ugly new houses all along Pool Side, where the Hobbiton Road ran close to the bank. Drawn as a strip on the Hobbiton Road side of the Pool, here the south bank; the old holes are on the north, so the road side is opposite.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
+      }
+     ],
+     "quote": "a whole line of the ugly new houses all along Pool Side"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.29843,
+        0.40687
+       ],
+       [
+        -4.29229,
+        0.40687
+       ],
+       [
+        -4.29229,
+        0.40757
+       ],
+       [
+        -4.29843,
+        0.40757
+       ],
+       [
+        -4.29843,
+        0.40687
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-south-lane-to-cotton",
+     "name": "Lane south from Bywater to Cotton's",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "Text: a lane that led south to Cotton's from the middle of the village. Course is a straight line between village and farm.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
+      }
+     ],
+     "quote": "the lane that led south to Cotton’s"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.2981,
+       0.39704
+      ],
+      [
+       -4.2974,
+       0.39441
+      ],
+      [
+       -4.29679,
+       0.39135
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-battle-lane",
+     "name": "Bywater Road between high banks",
+     "kind": "lane",
+     "positioning": "inferred",
+     "note": "Text: the Bywater Road ran for some way sloping up between high banks with low hedges on top, from the East Road. Drawn north from the East Road through the battle point.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
+      }
+     ],
+     "quote": "sloping up between high banks with low hedges on top"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.2981,
+       0.38757
+      ],
+      [
+       -4.2981,
+       0.3888
+      ],
+      [
+       -4.2981,
+       0.39055
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-bywater-road-felled",
+     "name": "Bywater Road stripped of trees, with mean new houses",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: along the Bywater Road every tree had been felled, with rows of new mean houses on each side. Drawn along the existing road between the Pool and Hobbiton.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
+      }
+     ],
+     "quote": "All along the Bywater Road every tree had been felled"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.29711,
+       0.40722
+      ],
+      [
+       -4.32508,
+       0.40634
+      ],
+      [
+       -4.32771,
+       0.40634
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-new-row-garden",
+     "name": "Sheltered garden of the levelled sand-pit",
+     "kind": "garden",
+     "positioning": "inferred",
+     "note": "Text: the front of the new sand-pit was levelled and made into a large sheltered garden. Drawn in front of New Row.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.9 The Grey Havens"
+      }
+     ],
+     "quote": "The front of the new sand-pit was all levelled and made into a large sheltered garden"
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -4.33213,
+        0.41649
+       ],
+       [
+        -4.33003,
+        0.41649
+       ],
+       [
+        -4.33003,
+        0.41719
+       ],
+       [
+        -4.33213,
+        0.41719
+       ],
+       [
+        -4.33213,
+        0.41649
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-stock-road-over-hills",
+     "name": "Stock Road over the hills",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: they took the Stock Road over the hills and went towards the Woody End. Drawn from Bag End by the road to Woodhall to the Green Hills camp.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.9 The Grey Havens"
+      }
+     ],
+     "quote": "They took the Stock Road over the hills and went towards the Woody End"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.33064,
+       0.41886
+      ],
+      [
+       -4.27,
+       0.36
+      ],
+      [
+       -4.10175,
+       0.33
+      ],
+      [
+       -4.1,
+       0.33
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-road-to-the-havens",
+     "name": "Ride through the Shire to the Grey Havens",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: they rode through the midst of the Shire all the evening and night, about the south skirts of the White Downs, to the Far Downs and the Towers, and down to Mithlond. Drawn through the existing White Downs, Far Downs, Tower Hills and Mithlond.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.9 The Grey Havens"
+      }
+     ],
+     "quote": "going about the south skirts of the White Downs, they came to the Far Downs, and to the Towers"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.18943,
+       0.29664
+      ],
+      [
+       -4.4,
+       0.24
+      ],
+      [
+       -4.67558,
+       0.26028
+      ],
+      [
+       -5.00277,
+       0.26518
+      ],
+      [
+       -5.2006,
+       0.47288
+      ],
+      [
+       -5.6781,
+       0.37819
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "rk6-ride-home-east-road",
+     "name": "Ride home to the East Road and Bywater",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: the three rode over the downs and took the East Road; Merry and Pippin went on to Buckland and Sam turned to Bywater and came back up the Hill. Drawn from the Havens through the Tower Hills and the East Road to Bywater, then up the road to Bag End.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.9 The Grey Havens"
+      }
+     ],
+     "quote": "Sam turned to Bywater, and so came back up the Hill"
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -5.6781,
+       0.37819
+      ],
+      [
+       -5.2006,
+       0.47288
+      ],
+      [
+       -4.5,
+       0.4
+      ],
+      [
+       -4.2981,
+       0.39617
+      ],
+      [
+       -4.2981,
+       0.39748
+      ],
+      [
+       -4.32771,
+       0.40634
+      ],
+      [
+       -4.33064,
+       0.41886
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "routes": []
+}
