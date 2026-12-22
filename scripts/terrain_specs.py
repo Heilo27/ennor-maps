@@ -27,27 +27,65 @@ RANGES = [
     dict(name="emyn_muil", snap=0.0, snap_min=0.0, w_pos=5.0, w_neg=5.0, q=0.7, jag=0.8, spur=0.7,
          pts=[(0.53, -2.10), (0.60, -2.14), (0.78, -2.06), (0.95, -1.97), (1.04, -1.905), (1.04, -1.835)],
          h=[520, 560, 600, 620, 640, 600]),
+    dict(name="misty_moria", snap=0.0, snap_min=0.0, w_pos=12.0, w_neg=16.0, q=1.1, jag=0.3, spur=0.4,
+         pts=[(-1.112, -0.470), (-1.146, -0.546), (-1.1498, -0.5745), (-1.1535, -0.603), (-1.1573, -0.6315), (-1.161, -0.660), (-1.172, -0.750)],
+         h=[3500, 4100, 3700, 4100, 3700, 4100, 3600]),
+    dict(name="misty_crest", snap=0.0, snap_min=0.0, w_pos=15.0, w_neg=16.0, q=1.1, jag=0.3, spur=0.4,
+         pts=[(-1.112, -0.470), (-0.95, -0.22), (-0.78, -0.02), (-0.62, 0.30), (-0.50, 0.55), (-0.40, 0.85), (-0.37, 1.13), (-0.42, 1.55), (-0.47, 1.85)],
+         h=[3500, 3500, 3600, 3800, 3900, 4000, 4100, 3700, 3300]),
+    dict(name="misty_south", snap=0.0, snap_min=0.0, w_pos=14.0, w_neg=16.0, q=1.1, jag=0.3, spur=0.4,
+         pts=[(-1.172, -0.750), (-1.346, -0.980), (-1.55, -1.30), (-1.709, -1.542)],
+         h=[3600, 3400, 3200, 3000]),
 ]
 
 SUMMITS = [
     dict(name="Mindolluin", pt=(1.05805, -3.40836), h=3600.0, r=11.0, p=1.5),
-    dict(name="Starkhorn", pt=(-1.06329, -2.68062), h=3500.0, r=10.0, p=1.5),
+    dict(name="Starkhorn", pt=(-1.06329, -2.68062), h=3500.0, r=10.0, p=1.5, pin=0.92),
     dict(name="Dwimorberg", pt=(-1.01949, -2.593), h=3300.0, r=9.0, p=1.5),
     dict(name="Thrihyrne", pt=(-1.77468, -2.11234), h=3000.0, r=9.0, p=1.5),
     dict(name="Erebor", pt=(2.32974, 1.66052), h=3300.0, r=7.0, p=1.2),
     dict(name="Erebor south spur west", pt=(2.30, 1.58), h=1900.0, r=5.0, p=1.2),
     dict(name="Erebor south spur east", pt=(2.36, 1.58), h=1900.0, r=5.0, p=1.2),
+    dict(name="Caradhras", pt=(-1.146, -0.546), h=4650.0, r=7.5, p=1.4, pin=0.95),
+    dict(name="Fanuidhol", pt=(-1.1535, -0.603), h=4450.0, r=6.5, p=1.4, pin=0.95),
+    dict(name="Celebdil", pt=(-1.161, -0.660), h=4700.0, r=8.0, p=1.4, pin=0.95),
+    dict(name="Methedras", pt=(-1.709, -1.542), h=4300.0, r=7.0, p=1.4, pin=0.95),
+    dict(name="Tol Brandir", pt=(0.704, -2.277), h=700.0, r=2.5, p=1.1),
+    dict(name="Hill of Narchost", pt=(1.6281, -2.4799), h=2000.0, r=2.0, p=1.2, pin=0.9),
+    dict(name="Hill of Carchost", pt=(1.6281, -2.4939), h=2000.0, r=2.0, p=1.2, pin=0.9),
+    dict(name="Mount Gram", pt=(-1.4000, 2.2500), h=1700.0, r=3.0, p=1.2, pin=0.9),
+    dict(name="Pinnacle of the Eagles", pt=(0.1900, 0.8900), h=2400.0, r=3.0, p=1.3),
+    dict(name="Erech", pt=(-1.1120, -2.8630), h=950.0, r=3.0, p=1.2),
 ]
 
 VOLCANO = dict(name="Orodruin", pt=(2.11, -3.032), mound_r=6.5, mound_h=780.0, rim_r=0.9, cone_r=2.6, cone_h=945.0, rim_total=1560.0, crater_depth=320.0)
 
-SUMMIT_NAMES = {"Mindolluin", "Starkhorn", "Dwimorberg", "Thrihyrne", "Erebor", "Orodruin"}
+SUMMIT_NAMES = {"Mindolluin", "Starkhorn", "Dwimorberg", "Thrihyrne", "Erebor", "Orodruin", "Caradhras", "Fanuidhol", "Celebdil", "Methedras", "Tol Brandir", "Hill of Narchost", "Hill of Carchost", "Erech", "Mount Gram", "Pinnacle of the Eagles"}
 
 GAPS = [
     (1.644, -2.487, 4.5, 500.0),
     (1.762, -2.740, 3.0, 650.0),
     (1.6743, -3.2303, 0.7, 1900.0),
+    (-1.0978, -0.5486, 2.5, 2700.0),
+    (-1.3758, -0.7050, 3.5, 1650.0),
 ]
+
+RELAX = [
+    dict(lon0=-1.95, lon1=-1.25, lat0=-1.80, lat1=-1.15, knee=1800.0, sigma_km=7.0, warp_km=9.0, warp_wl_km=30.0, feather=0.08),
+    dict(lon0=-1.45, lon1=0.12, lat0=-1.10, lat1=1.70, knee=1800.0, sigma_km=3.0, warp_km=9.0, warp_wl_km=30.0, feather=0.08),
+]
+
+GORGE = dict(wall_m_per_px=120.0, max_cut_m=450.0, min_cut_m=15.0)
+
+DALES = [
+    dict(name="dimrill", reach=22.0, floor_w=1.0, slope_pos=140.0, slope_neg=100.0, noise=0.25,
+         pts=[(-0.998, -0.600), (-0.992, -0.625), (-0.984, -0.655), (-0.955, -0.690), (-0.925, -0.720), (-0.890, -0.770), (-0.860, -0.830)],
+         floor=[1900, 1800, 1700, 1550, 1350, 1000, 600]),
+]
+
+INDIVIDUAL = dict(cell=4, seed_sigma_km=2.4, spacing_km=6.7, min_h=1300.0, amp_lo=0.55, amp_hi=1.0, radius_km=7.0, stretch=1.8,
+                  warp_km=12.0, warp=0.35, power=0.9, cirque_amp=0.7, pivot=900.0, col_gain=0.75, peak_gain=1.3,
+                  w0=1000.0, w1=1700.0, cirque_depth=260.0, cirque_h0=1800.0, cirque_h1=2400.0)
 
 WALL = dict(
     name="ephel_duath_cirith_ungol",
@@ -68,3 +106,5 @@ WALL = dict(
         dict(pt=(1.665, -3.340), crest=2100, trough_off=1.5, trough_h=1000, morgai_off=2.6, morgai_h=1350, plain_off=4.0, plain_h=350),
     ],
 )
+
+ISLANDS = [(0.704, -2.277, 1.5)]
