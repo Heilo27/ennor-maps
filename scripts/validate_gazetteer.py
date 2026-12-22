@@ -19,11 +19,39 @@ FEATURE_KINDS = {"road", "lane", "path", "track", "stair", "wall", "hedge", "dik
                  "tunnel", "ridge", "valley", "earthwork", "quarry", "dam", "embankment", "causeway", "tower", "land"}
 POSITIONING = {"canon-map", "text-derived", "inferred"}
 UNCHECKABLE_WORKS = {"UT", "Letters"}
+LEG_TERRAINS = {"road", "off-road", "river", "beside-road"}
+LEG_TERRAINS_NEEDING_NOTE = {"off-road", "river", "beside-road"}
+BESIDE_SIDES = {"north", "south", "east", "west"}
 ROUTE_KEYS = {"id", "name", "travellers", "color", "summary", "sources", "legs"}
 
 
 def err(errors, where, msg):
     errors.append(f"{where}: {msg}")
+
+
+def check_leg_terrain(errors, where, leg):
+    terrain = leg.get("terrain")
+    if terrain is not None and terrain not in LEG_TERRAINS:
+        err(errors, where, f"terrain must be one of {sorted(LEG_TERRAINS)}")
+    note = leg.get("terrain_note")
+    if note is not None and not (isinstance(note, str) and note.strip()):
+        err(errors, where, "terrain_note must be a non-empty string")
+    if terrain in LEG_TERRAINS_NEEDING_NOTE and note is None:
+        err(errors, where, f"terrain {terrain} needs a terrain_note")
+    for key in ("via", "on_road"):
+        names = leg.get(key)
+        if names is not None and not (isinstance(names, list) and names and all(isinstance(n, str) for n in names)):
+            err(errors, where, f"{key} must be a list of place names")
+    if "fork" in leg and not isinstance(leg["fork"], bool):
+        err(errors, where, "fork must be true or false")
+    if terrain == "beside-road":
+        offset = leg.get("offset_mi")
+        if not isinstance(offset, (int, float)) or isinstance(offset, bool) or offset <= 0:
+            err(errors, where, "beside-road needs offset_mi, a positive number of miles")
+        if leg.get("offset_side") not in BESIDE_SIDES:
+            err(errors, where, f"beside-road needs offset_side, one of {sorted(BESIDE_SIDES)}")
+    elif "offset_mi" in leg or "offset_side" in leg or "on_road" in leg:
+        err(errors, where, "offset_mi, offset_side and on_road belong to terrain beside-road")
 
 
 def check_sources(errors, where, sources):
@@ -112,6 +140,7 @@ def validate_file(path, land, all_ids):
             for key in ("date", "to", "path", "summary"):
                 if key not in leg:
                     err(errors, lw, f"missing {key}")
+            check_leg_terrain(errors, lw, leg)
             pts = leg.get("path", [])
             if len(pts) < 2:
                 err(errors, lw, "path needs at least 2 [lon, lat] points")
