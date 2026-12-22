@@ -1628,9 +1628,10 @@
    "alt_names": [
     "Fornost Erain",
     "Norbury of the Kings",
+    "Kings' Norbury",
     "Deadmen's Dike"
    ],
-   "kind": "city",
+   "kind": "ruin",
    "rank": 3,
    "coords": [
     -3.52046,
@@ -1640,6 +1641,14 @@
    "summary": "The north-city of Arnor, haunted ruins called by Bree-folk Deadmen's Dike; Gandalf gives its right name as Fornost Erain, Norbury of the Kings, and says the King will come there.",
    "sources": [
     {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
      "work": "RK",
      "ref": "VI.7 Homeward Bound"
     },
@@ -1648,7 +1657,9 @@
      "ref": "App A"
     }
    ],
-   "details": "The Rangers go there; Butterbur calls it haunted land that none but a robber would go to."
+   "details": "The Rangers go there; Butterbur calls it haunted land that none but a robber would go to. The heirs of Valandil dwelt here after Annúminas fell into ruin; the city was taken by the Witch-king in the year 1974. Even in the Shire it was said that the ruins of Kings' Norbury were covered with grass.",
+   "state": "ruined",
+   "quote": "Men call it Deadmen's Dike, and they fear to tread there."
   }
  ],
  "features": {
@@ -2723,111 +2734,6 @@
       [
        -3.59079,
        0.29359
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "id": "eriador-weathertop-ring",
-     "name": null,
-     "kind": "ruin",
-     "positioning": "inferred",
-     "note": "Schematic circle at the summit. The text says the watch-tower Amon Sul was burned and broken, and only a tumbled ring remains, like a rough crown on the old hill's head.",
-     "sources": [
-      {
-       "work": "FR",
-       "ref": "I.11 A Knife in the Dark"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "LineString",
-     "coordinates": [
-      [
-       -2.94356,
-       0.4646
-      ],
-      [
-       -2.9436,
-       0.46471
-      ],
-      [
-       -2.94367,
-       0.4648
-      ],
-      [
-       -2.94375,
-       0.46486
-      ],
-      [
-       -2.94385,
-       0.4649
-      ],
-      [
-       -2.94397,
-       0.46491
-      ],
-      [
-       -2.94407,
-       0.46487
-      ],
-      [
-       -2.94416,
-       0.46481
-      ],
-      [
-       -2.94422,
-       0.46473
-      ],
-      [
-       -2.94425,
-       0.46463
-      ],
-      [
-       -2.94425,
-       0.46452
-      ],
-      [
-       -2.94422,
-       0.46441
-      ],
-      [
-       -2.94415,
-       0.46432
-      ],
-      [
-       -2.94407,
-       0.46426
-      ],
-      [
-       -2.94396,
-       0.46422
-      ],
-      [
-       -2.94385,
-       0.46421
-      ],
-      [
-       -2.94374,
-       0.46424
-      ],
-      [
-       -2.94365,
-       0.46431
-      ],
-      [
-       -2.9436,
-       0.46438
-      ],
-      [
-       -2.94356,
-       0.46449
-      ],
-      [
-       -2.94356,
-       0.4646
       ]
      ]
     }

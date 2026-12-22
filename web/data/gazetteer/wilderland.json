@@ -495,19 +495,24 @@
     },
     {
       "id": "wild-dale-ruins",
-      "name": "Ruins of Dale",
+      "name": "Dale",
       "alt_names": [
-        "Dale"
+        "Ruins of Dale",
+        "Dale rebuilt under Bard"
       ],
-      "kind": "ruin",
+      "kind": "town",
       "rank": 5,
       "coords": [
         2.25462,
         1.51447
       ],
       "positioning": "text-derived",
-      "summary": "The broken town of Dale in the valley before the Mountain, destroyed by Smaug; after the Battle of Five Armies Bard rebuilt it and the valley was tilled again.",
+      "summary": "The town of Dale in the valley before the Mountain: destroyed by Smaug in 2770, left in grey ruins, and rebuilt by Bard after the Battle of Five Armies, when men gathered to him from the Lake and from South and West and the valley was tilled again.",
       "sources": [
+        {
+          "work": "H",
+          "ref": "11 On the Doorstep"
+        },
         {
           "work": "H",
           "ref": "13 Not at Home"
@@ -526,8 +531,15 @@
         {
           "date": "TA 2770",
           "text": "Smaug takes Erebor and destroys Dale."
+        },
+        {
+          "date": "TA 2941",
+          "text": "After the Battle of Five Armies Bard rebuilds the town in Dale."
         }
-      ]
+      ],
+      "state": "rebuilt",
+      "quote": "Bard had rebuilt the town in Dale",
+      "details": "The story of the War of the Ring finds Dale rebuilt, with Bard II, Brand's son, King in Dale. The map draws the town as it stood in the tale of the Hobbit before the rebuilding: the grey ruins of ancient houses, towers and walls in the wide valley, the fallen bridge over the river and the post on Ravenhill."
     },
     {
       "id": "wild-front-gate",
@@ -1166,8 +1178,9 @@
         }
       ],
       "position_note": "The high seat stands on the summit of Amon Hen, reached by a path and many steps from the lawn at its foot (FR II.10 The Breaking of the Fellowship). Kept at its previous offset from Amon Hen, about 1 mi north-west of the hill point.",
-      "details": "Frodo, wearing the Ring, saw east into wide uncharted lands, north the Great River like a ribbon and the Misty Mountains, west the pastures of Rohan and Orthanc, and south the falls of Rauros and the Ethir Anduin. The Eye of Mordor became aware of him. Aragorn later sat in the high seat to look out, but the sun seemed darkened and the world dim and remote.",
-      "quote": "set upon four carven pillars, was a high seat, reached by a stair of many steps"
+      "details": "Frodo, wearing the Ring, saw east into wide uncharted lands, north the Great River like a ribbon and the Misty Mountains, west the pastures of Rohan and Orthanc, and south the falls of Rauros and the Ethir Anduin. The Eye of Mordor became aware of him. Aragorn later sat in the high seat to look out, but the sun seemed darkened and the world dim and remote. The North Stair and the high seat upon Amon Hen were made in the days of the great kings; Frodo came to them by the dwindling ruins of an old road and stairs split by tree roots. Amon Lhaw, the Hill of Hearing, across the river, had a high seat too.",
+      "quote": "set upon four carven pillars, was a high seat, reached by a stair of many steps",
+      "state": "ruined"
     },
     {
       "id": "wild-amon-lhaw",

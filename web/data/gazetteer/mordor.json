@@ -34,7 +34,7 @@
     "Morannon",
     "Gate of Mordor"
    ],
-   "details": "Frodo and Sam watched it from a rocky hollow under the northmost buttress of the Ephel Dúath and found it shut and guarded; Gollum said they could never pass it and named Cirith Ungol as another way in. The Mouth of Sauron came out of it at the head of an embassy from the Dark Tower to parley with the Captains of the West. At the end it opened and the host of Mordor poured out.",
+   "details": "Frodo and Sam watched it from a rocky hollow under the northmost buttress of the Ephel Dúath and found it shut and guarded; Gollum said they could never pass it and named Cirith Ungol as another way in. The Mouth of Sauron came out of it at the head of an embassy from the Dark Tower to parley with the Captains of the West. At the end it opened and the host of Mordor poured out. The map shows the Gate as the story meets it, shut and guarded, from Frodo and Sam's watch to the day the host of the West stood before it. When the Ring was unmade the Towers of the Teeth fell, the mighty rampart crumbled and the Black Gate was hurled in ruin.",
    "events": [
     {
      "date": "TA 3019 Mar 24",
@@ -44,7 +44,9 @@
      "date": "TA 3019 Mar 25",
      "text": "The host is surrounded on the slag-hills before the Gate; as the Ring is unmade the Towers of the Teeth fall and the Gate is hurled down in ruin."
     }
-   ]
+   ],
+   "state": "standing",
+   "quote": "The Towers of the Teeth swayed, tottered, and fell down"
   },
   {
    "id": "mordor-narchost",

@@ -1526,26 +1526,6 @@
       ]
     },
     {
-      "id": "gondor-headless-statue",
-      "name": null,
-      "kind": "stone",
-      "rank": 5,
-      "coords": [
-        1.57275,
-        -3.24597
-      ],
-      "positioning": "inferred",
-      "summary": "Huge seated statue of an ancient king at the Cross-roads, its head struck off and replaced by a rough stone painted with a grinning face and one red eye.",
-      "sources": [
-        {
-          "work": "TT",
-          "ref": "IV.7 Journey to the Cross-roads"
-        }
-      ],
-      "position_note": "At the Cross-roads; offset schematic.",
-      "details": "Frodo found the old king's head rolled away by the roadside, bound about the brows with a trailing plant with white star-like flowers and with yellow stone-crop in its hair."
-    },
-    {
       "id": "gondor-morgul-vale-bridge",
       "name": null,
       "kind": "bridge",

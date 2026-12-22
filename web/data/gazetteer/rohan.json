@@ -291,7 +291,7 @@
           "ref": "III.10 The Voice of Saruman"
         }
       ],
-      "details": "The Ring is a wall of living rock like towering cliffs, pierced on the south side by a single great arch and a long tunnel closed at either end by iron doors. Inside lay a great shallow bowl a mile from rim to rim, once green with avenues and fruit groves, which Saruman filled with stone-flagged roads between long lines of pillars of marble, copper and iron joined by heavy chains, houses cut into the inner wall, and shafts under low mounds and domes that led down to smithies and furnaces and breathed vapour from vents at night. In the afternoon before the flood the Ents and Huorns dug pools and dams, gathering the waters of the Isen and every other stream they could find; at about midnight they broke the dams and poured the waters through a gap in the northern wall into the bowl. After the war Treebeard welcomed the travellers to \"the Treegarth of Orthanc\" (RK VI.6); Orthanc was locked and its keys given to Aragorn, and the valley was left to the Ents.",
+      "details": "While Saruman was at his height the Ring was a great ring-wall of stone, like towering cliffs, with one entrance, a great arch delved in the southern wall, and the long tunnel behind it closed at either end with mighty doors of iron. The map draws the ring as the travellers found it after the Ents' flood: the doors hurled and twisted on the ground, the stone cracked and splintered into shards, great rents and breaches torn through the cliff-like walls on either side and their towers beaten into dust, the tunnel laid bare, and the arch still standing over a roofless chasm. The Ring is a wall of living rock like towering cliffs, pierced on the south side by a single great arch and a long tunnel closed at either end by iron doors. Inside lay a great shallow bowl a mile from rim to rim, once green with avenues and fruit groves, which Saruman filled with stone-flagged roads between long lines of pillars of marble, copper and iron joined by heavy chains, houses cut into the inner wall, and shafts under low mounds and domes that led down to smithies and furnaces and breathed vapour from vents at night. In the afternoon before the flood the Ents and Huorns dug pools and dams, gathering the waters of the Isen and every other stream they could find; at about midnight they broke the dams and poured the waters through a gap in the northern wall into the bowl. After the war Treebeard welcomed the travellers to \"the Treegarth of Orthanc\" (RK VI.6); Orthanc was locked and its keys given to Aragorn, and the valley was left to the Ents.",
       "events": [
         {
           "date": "TA 3019 Mar 2",
@@ -305,7 +305,9 @@
           "date": "TA 3019 Mar 5",
           "text": "Parley with Saruman at Isengard."
         }
-      ]
+      ],
+      "state": "ruined",
+      "quote": "The great arch still stood, but it opened now upon a roofless chasm"
     },
     {
       "id": "rohan-isengard-gate",

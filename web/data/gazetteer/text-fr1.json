@@ -2125,26 +2125,6 @@
    "quote": "a grey-green bank, leading up like a bridge on to the northward slope of the hill"
   },
   {
-   "id": "fr1-weathertop-summit-ring",
-   "name": "Ring of ancient stone-work on the summit",
-   "kind": "ruin",
-   "rank": 7,
-   "coords": [
-    -2.94391,
-    0.46456
-   ],
-   "positioning": "text-derived",
-   "position_note": "The wide ring of ancient stone-work on the top is the remains of Amon Sul; placed on the existing Weathertop point.",
-   "summary": "A wide ring of ancient stone-work, crumbling or covered with age-long grass, a tumbled ring like a rough crown on the old hill head.",
-   "sources": [
-    {
-     "work": "FR",
-     "ref": "I.11 A Knife in the Dark"
-    }
-   ],
-   "quote": "a wide ring of ancient stone-work, now crumbling or covered with age-long grass"
-  },
-  {
    "id": "fr1-weathertop-cairn",
    "name": "Cairn of broken stones in the ring",
    "kind": "stone",
@@ -5432,97 +5412,6 @@
       [
        -2.94957,
        0.47268
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "id": "fr1-weathertop-summit-ring-area",
-     "name": "Ring of ancient stone-work",
-     "kind": "ruin",
-     "positioning": "text-derived",
-     "note": "The ruined circle on the summit of Weathertop, a rough crown on the old hill head.",
-     "sources": [
-      {
-       "work": "FR",
-       "ref": "I.11 A Knife in the Dark"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -2.94341,
-        0.46462
-       ],
-       [
-        -2.94349,
-        0.4648
-       ],
-       [
-        -2.94362,
-        0.46495
-       ],
-       [
-        -2.9438,
-        0.46504
-       ],
-       [
-        -2.94399,
-        0.46505
-       ],
-       [
-        -2.94417,
-        0.46499
-       ],
-       [
-        -2.94431,
-        0.46486
-       ],
-       [
-        -2.94439,
-        0.46469
-       ],
-       [
-        -2.9444,
-        0.4645
-       ],
-       [
-        -2.94433,
-        0.46431
-       ],
-       [
-        -2.94419,
-        0.46417
-       ],
-       [
-        -2.94402,
-        0.46408
-       ],
-       [
-        -2.94382,
-        0.46406
-       ],
-       [
-        -2.94364,
-        0.46412
-       ],
-       [
-        -2.9435,
-        0.46425
-       ],
-       [
-        -2.94342,
-        0.46442
-       ],
-       [
-        -2.94341,
-        0.46462
-       ]
       ]
      ]
     }

@@ -300,6 +300,8 @@ CH = {
     "V5": ("RK", "V.5 The Ride of the Rohirrim"),
     "V10": ("RK", "V.10 The Black Gate Opens"),
     "VI3": ("RK", "VI.3 Mount Doom"),
+    "VI4": ("RK", "VI.4 The Field of Cormallen"),
+    "VI6": ("RK", "VI.6 Many Partings"),
     "AppA": ("RK", "App A"),
     "AppB": ("App", "B The Tale of Years"),
     "HDS": ("H", "XI On the Doorstep"),
@@ -465,17 +467,18 @@ def build_crossroads():
     for a in gaps:
         pav.append(LineString([pol(0.012, a), pol(ring_r + 0.1, a)]))
     F(s, "ruins-crossroads-road-stones", "ruinpave", bank(broken_line_list(pav), 0.012), "Old paving of the four roads where they meet in the centre, broken and mossy; the lines are drawn straight along the four points of the compass.", fs, place_id="gondor-cross-roads", h=0.3)
-    seat = Site(at("tt4-statue-seat"))
-    F(seat, "ruins-crossroads-statue-pedestal", "ruinblock", rect(0, 0, 0.011, 0.011, 8), "The pedestal of the seated stone king; the text says only that scrawls were about it.", fs, place_id="tt4-statue-seat", h=2.2, positioning="text-derived")
-    F(seat, "ruins-crossroads-statue-body", "ruinstone", rect(0, 0.001, 0.0075, 0.0075, 8), "The seated body of the old king, still and solemn as the kings of Argonath, with the head gone.", fs, place_id="tt4-statue-seat", h=6.5, positioning="text-derived")
-    F(seat, "ruins-crossroads-statue-mockery-stone", "ruinglobe", blob(0, 0.001, 0.0042, 10, 0.12), "The round rough-hewn stone set in mockery where the head was.", fs, place_id="tt4-statue-seat", h=1.4, positioning="text-derived")
+    seat_c = (1.5728, -3.24664)
+    seat = Site(seat_c)
+    F(seat, "ruins-crossroads-statue-pedestal", "ruinblock", rect(0, 0, 0.011, 0.011, 8), "The pedestal of the seated stone king; the text says only that scrawls were about it.", fs, place_id="ruins-crossroads-headless-king", h=2.2, positioning="text-derived")
+    F(seat, "ruins-crossroads-statue-body", "ruinstone", rect(0, 0.001, 0.0075, 0.0075, 8), "The seated body of the old king, still and solemn as the kings of Argonath, with the head gone.", fs, place_id="ruins-crossroads-headless-king", h=6.5, positioning="text-derived")
+    F(seat, "ruins-crossroads-statue-mockery-stone", "ruinglobe", blob(0, 0.001, 0.0042, 10, 0.12), "The round rough-hewn stone set in mockery where the head was.", fs, place_id="ruins-crossroads-headless-king", h=1.4, positioning="text-derived")
     head = Site(at("tt4-statue-head"))
     F(head, "ruins-crossroads-fallen-head", "ruinblock", blob(0, 0, 0.0045, 10, 0.12), "The fallen carved head of the king, with its coronal of silver and gold, lying by the roadside.", S("IV7"), place_id="tt4-statue-head", h=0.9, positioning="text-derived")
-    P("ruins-crossroads-headless-king", "Headless king of the Cross-roads", "ruin", 6, at("tt4-statue-seat"), "text-derived",
+    P("ruins-crossroads-headless-king", "Headless king of the Cross-roads", "ruin", 6, seat_c, "text-derived",
       "Set at the seat of the statue, which the text puts in the centre of the ring of trees where the four roads meet.",
       "The maimed stone statue of an old king, seated at the heart of the ring of trees at the Cross-roads.",
       S("IV7"),
-      details="The years had gnawed the figure and violent hands had maimed it; a round rough-hewn stone, rudely painted, was set in mockery where the head had been. The fallen head lay by the road with a silver and gold coronal about its brow.",
+      details="The years had gnawed the figure and violent hands had maimed it; a round rough-hewn stone, rudely painted by savage hands in the likeness of a grinning face with one large red eye in the midst of its forehead, was set in mockery where the head had been. Idle scrawls mixed with the foul symbols that the maggot-folk of Mordor used covered its knees, its mighty chair and the pedestal. The old king's head lay rolled away by the roadside, with a coronal of silver and gold about its brow, a trailing plant with flowers like small white stars bound across it, and yellow stone-crop in its stony hair.",
       quote="Its head was gone, and in its place was set in mockery a round rough-hewn stone")
     pil = Site(at("tt4-road-broken-pillar"))
     F(pil, "ruins-ithilien-broken-pillar", "ruinstone", rect(0, 0, 0.004, 0.004, 15), "A broken pillar peering out of bushes beside the old road in Ithilien.", S("IV4"), place_id="tt4-road-broken-pillar", h=2.4, positioning="text-derived")
@@ -509,26 +512,20 @@ def build_fornost():
     fs = S("FRP", "II2")
     sq = 0.72
     outer = ring_pieces(0, 0, 0.32, 0.018, gapfrac=-0.1, seg=(30, 80), gap=(5, 12), squash=sq, wob=0.07, forced=[(95, 10), (-80, 9), (200, 8)], tj=0.25)
-    F(s, "ruins-fornost-outer-bank", "ruinbank", outer, "The grass-grown outer bank of the dike about the old city on its down, in long broken stretches; the text gives the name Deadmen's Dike and nothing of its size or outline, so the oval is invented.", fs, place_id="ruins-deadmens-dike", state="ruined", h=2.6, name="Deadmen's Dike")
+    F(s, "ruins-fornost-outer-bank", "ruinbank", outer, "The grass-grown outer bank of the dike about the old city on its down, in long broken stretches; the text gives the name Deadmen's Dike and nothing of its size or outline, so the oval is invented.", fs, place_id="eriador-fornost", state="ruined", h=2.6, name="Deadmen's Dike")
     inner = ring_pieces(0, 0.01, 0.2, 0.012, gapfrac=0.1, seg=(20, 60), gap=(6, 16), squash=sq, wob=0.08, tj=0.3)
-    F(s, "ruins-fornost-inner-bank", "ruinbank", inner, "A second, lower bank within the first, covered with grass; invented as the line of the old wall.", fs, place_id="ruins-deadmens-dike", h=1.6)
+    F(s, "ruins-fornost-inner-bank", "ruinbank", inner, "A second, lower bank within the first, covered with grass; invented as the line of the old wall.", fs, place_id="eriador-fornost", h=1.6)
     mounds = []
     for _ in range(18):
         x, y = disc_pt(0.27, sq)
         mounds.append(blob(x, y, rnd.uniform(0.008, 0.017), 10, 0.25, squash=rnd.uniform(0.6, 1.0), rot=rnd.uniform(0, 180)))
-    F(s, "ruins-fornost-green-mounds", "ruinmound", tile(mounds), "The green mounds that are all that is left of the lordship of Arnor, in the grassy hills; their number and places are invented.", fs, place_id="ruins-deadmens-dike", h=3.0, positioning="text-derived")
+    F(s, "ruins-fornost-green-mounds", "ruinmound", tile(mounds), "The green mounds that are all that is left of the lordship of Arnor, in the grassy hills; their number and places are invented.", fs, place_id="eriador-fornost", h=3.0, positioning="text-derived")
     boxes = town_houses(16, lambda: disc_pt(0.17, sq), None, wr=(0.02, 0.04), hr=(0.014, 0.026), snap=False)
-    F(s, "ruins-fornost-grassed-footings", "ruinwall", tile(houses_from_boxes(boxes, t=0.004, keep=0.45)), "Low footings of the old city's houses, mostly under grass; the text says the ruins were covered with grass, so only stubs show.", fs, place_id="ruins-deadmens-dike", h=0.9)
+    F(s, "ruins-fornost-grassed-footings", "ruinwall", tile(houses_from_boxes(boxes, t=0.004, keep=0.45)), "Low footings of the old city's houses, mostly under grass; the text says the ruins were covered with grass, so only stubs show.", fs, place_id="eriador-fornost", h=0.9)
     rb = scatter(14, lambda: disc_pt(0.2, sq), (0.003, 0.007), (1.0, 2.0))
-    F(s, "ruins-fornost-stones", "ruinblock", tile(rb), "Stones showing through the turf.", fs, place_id="ruins-deadmens-dike", h=0.7)
+    F(s, "ruins-fornost-stones", "ruinblock", tile(rb), "Stones showing through the turf.", fs, place_id="eriador-fornost", h=0.7)
     cross = broken_line([(-0.3 + i * 0.06, -0.19 + 0.012 * math.sin(i)) for i in range(11)], seg=(0.05, 0.12), gap=(0.012, 0.03), gapfrac=0.2)
-    F(s, "ruins-fornost-neck-dike", "ruinbank", bank(cross, 0.014), "A straight stretch of dike across the foot of the down; the name Dike is the only cue, so its place on the south side is invented.", fs, place_id="ruins-deadmens-dike", h=2.0)
-    P("ruins-deadmens-dike", "Deadmen's Dike", "ruin", 4, s.fwd(0.04, -0.04), "inferred",
-      "Fornost is drawn at its map place on the North Downs; the ruins are set at the same hill, shifted a little so the icon does not cover the city name. The outline is invented.",
-      "The desolate ruin of Fornost on the North Downs, once the seat of the kings of Arnor, now grass-grown banks and green mounds.",
-      S("FRP", "II2", "AppA"),
-      details="Men call it Deadmen's Dike, and they fear to tread there. The heirs of Valandil dwelt here after Annúminas fell into ruin; the city was taken by the Witch-king in the year 1974. Even in the Shire it was said that the ruins of Kings' Norbury were covered with grass.",
-      quote="Men call it Deadmen's Dike, and they fear to tread there.", state="ruined", alt_names=["Fornost Erain", "Norbury of the Kings", "Kings' Norbury"])
+    F(s, "ruins-fornost-neck-dike", "ruinbank", bank(cross, 0.014), "A straight stretch of dike across the foot of the down; the name Dike is the only cue, so its place on the south side is invented.", fs, place_id="eriador-fornost", h=2.0)
 
 
 build_fornost()
@@ -546,9 +543,9 @@ def build_dale():
         x, y = disc_pt(0.42, 0.78)
         return (x, y)
     boxes = town_houses(44, samp, avoid, wr=(0.02, 0.045), hr=(0.016, 0.032), snap=False)
-    F(s, "ruins-dale-houses", "ruinwall", tile(houses_from_boxes(boxes, keep=0.5)), "Broken grey houses of the ruined town; the text gives only the grey ruins of ancient houses, towers and walls in the valley, so the footprints are invented.", fs, place_id="ruins-dale-grey-ruins", state="ruined", h=3.0)
+    F(s, "ruins-dale-houses", "ruinwall", tile(houses_from_boxes(boxes, keep=0.5)), "Broken grey houses of the ruined town; the text gives only the grey ruins of ancient houses, towers and walls in the valley, so the footprints are invented.", fs, place_id="wild-dale-ruins", state="ruined", h=3.0)
     rb = scatter(34, lambda: disc_pt(0.46, 0.8), (0.003, 0.008), (1.0, 2.0), avoid=avoid)
-    F(s, "ruins-dale-rubble", "ruinblock", tile(rb), "Fallen stones between the houses.", fs, place_id="ruins-dale-grey-ruins", h=0.9)
+    F(s, "ruins-dale-rubble", "ruinblock", tile(rb), "Fallen stones between the houses.", fs, place_id="wild-dale-ruins", h=0.9)
     tw = []
     for _ in range(6):
         for _t in range(40):
@@ -557,11 +554,11 @@ def build_dale():
             if avoid is None or not p.buffer(0.02).intersects(avoid):
                 tw.append(blob(x, y, 0.0105, 8, 0.2))
                 break
-    F(s, "ruins-dale-tower-stumps", "ruinstump", tile(tw), "Stumps of the towers of Dale, broken off; the text gives no count or height.", fs, place_id="ruins-dale-grey-ruins", h=14)
+    F(s, "ruins-dale-tower-stumps", "ruinstump", tile(tw), "Stumps of the towers of Dale, broken off; the text gives no count or height.", fs, place_id="wild-dale-ruins", h=14)
     wall = ring_pieces(0, 0, 0.5, 0.012, gapfrac=0.1, seg=(15, 45), gap=(8, 20), squash=0.8, wob=0.05, a0=100, a1=330)
     if avoid is not None:
         wall = wall.difference(avoid)
-    F(s, "ruins-dale-town-walls", "ruinwall", wall, "Broken town walls on the side away from the river; the text speaks of walls among the ruins and gives no line, so this arc is invented.", fs, place_id="ruins-dale-grey-ruins", h=3.5)
+    F(s, "ruins-dale-town-walls", "ruinwall", wall, "Broken town walls on the side away from the river; the text speaks of walls among the ruins and gives no line, so this arc is invented.", fs, place_id="wild-dale-ruins", h=3.5)
     bridge_at = None
     if river is not None:
         bpt = nearest_points(river, Point(c))[0]
@@ -579,15 +576,308 @@ def build_dale():
           quote="The bridge that Balin had spoken of they found long fallen")
     rv = Site(at("wild-ravenhill"))
     F(rv, "ruins-ravenhill-post", "ruinwall", ring_pieces(0, 0, 0.02, 0.005, gapfrac=0.2, seg=(40, 100), gap=(20, 50), wob=0.05), "Walls of the old watch-post on Ravenhill; the text gives no plan, so a small broken ring is drawn.", S("HDS"), place_id="wild-ravenhill", h=1.8)
-    P("ruins-dale-grey-ruins", "Grey ruins of Dale", "ruin", 4, c, "text-derived",
-      "The ruined town stands in the valley below the Mountain, in front of which the river loops; drawn on the existing Dale ruins.",
-      "The grey ruins of ancient houses, towers and walls in the wide valley below the Lonely Mountain, left by the dragon.",
-      S("HDS", "HNH", "HLS"),
-      details="This is the town as it stood when the dragon was dead and nothing had yet been built. By the end of the tale Bard had rebuilt the town in Dale, men had gathered to him from the Lake and from South and West, and the valley had been tilled again and become rich.",
-      quote="the grey ruins of ancient houses, towers, and walls", state="ruined")
 
 
 build_dale()
+
+
+def tangent_at(line, d):
+    a = line.interpolate(max(0.0, d - 0.002))
+    b = line.interpolate(min(line.length, d + 0.002))
+    return math.degrees(math.atan2(b.y - a.y, b.x - a.x))
+
+
+def tread_rects(line, d0, d1, n, w, depth, jit=0.0):
+    out = []
+    for i in range(n):
+        d = d0 + (d1 - d0) * (i + 0.5) / n
+        p = line.interpolate(d)
+        ang = tangent_at(line, d)
+        ww = w * (1 + rnd.uniform(-jit, jit))
+        out.append(rect(p.x, p.y, depth, ww, ang))
+    return out
+
+
+def build_amon_hen():
+    c = at("wild-seat-of-seeing")
+    s = Site(c)
+    fs = S("II9", "II10")
+    F(s, "ruins-amonhen-paving", "ruinpave", Point(0, 0).buffer(0.095), "The wide flat circle paved with mighty flags; the radius is invented, the text gives only the paved circle.", fs, place_id="wild-seat-of-seeing", h=0.3, positioning="text-derived")
+    bat = ring_pieces(0, 0, 0.1, 0.008, gapfrac=0.2, seg=(14, 42), gap=(5, 13), wob=0.03)
+    F(s, "ruins-amonhen-battlement", "ruinwall", bat, "The crumbling battlement round the paved circle, drawn as broken lengths with gaps whose number and places are invented.", fs, place_id="wild-seat-of-seeing", h=3.0, positioning="text-derived")
+    pillars = [rect(x, y, 0.007, 0.007, 0) for x in (-0.014, 0.014) for y in (-0.014, 0.014)]
+    F(s, "ruins-amonhen-pillars", "ruinstone", tile(pillars), "The four carven pillars that bear the high seat; the text says four, the spacing and height are invented.", fs, place_id="wild-seat-of-seeing", h=6.0, positioning="text-derived")
+    F(s, "ruins-amonhen-seat", "ruinblock", rect(0, 0.002, 0.018, 0.012, 0), "The high seat itself between the pillars, the seat of Seeing.", fs, place_id="wild-seat-of-seeing", h=1.4, positioning="text-derived")
+    stairs = [rect(0.0, -0.03 - 0.0075 * i, 0.034 + 0.0006 * i, 0.0055, 0) for i in range(13)]
+    F(s, "ruins-amonhen-seat-stair", "ruinstep", tile(stairs), "The stair of many steps that reaches the high seat; its direction and the count of steps are invented.", fs, place_id="wild-seat-of-seeing", h=1.8)
+    line = frame_geom(s, GEOMS["wild-amon-hen-stair"])
+    n0 = max(0.0, line.length - 0.45)
+    tr = tread_rects(line, n0, line.length - 0.02, 22, 0.012, 0.0045, jit=0.25)
+    keep = [t for t in tr if rnd.random() > 0.3]
+    F(s, "ruins-amonhen-north-stair-treads", "ruinstep", tile(keep), "Worn stone treads on the last stretch of the North Stair, cracked and split by tree roots; spacing and the broken ones are invented.", S("II10"), place_id="wild-seat-of-seeing", h=0.8)
+    lh = Site(at("wild-amon-lhaw"))
+    lf = S("II9")
+    F(lh, "ruins-amonlhaw-paving", "ruinpave", Point(0, 0).buffer(0.05), "A paved ring for the high seat of Amon Lhaw; the text says only that there were high seats upon both hills, so the shape is a guess after Amon Hen.", lf, place_id="ruins-amonlhaw-high-seat", h=0.3)
+    pil = [rect(x, y, 0.005, 0.005, 0) for x in (-0.01, 0.01) for y in (-0.01, 0.01)]
+    F(lh, "ruins-amonlhaw-pillars", "ruinstone", tile(pil), "Pillars of the high seat of Amon Lhaw, invented after the seat on Amon Hen.", lf, place_id="ruins-amonlhaw-high-seat", h=5.0)
+    F(lh, "ruins-amonlhaw-seat", "ruinblock", rect(0, 0, 0.014, 0.01, 0), "The seat between the pillars.", lf, place_id="ruins-amonlhaw-high-seat", h=1.2)
+    P("ruins-amonlhaw-high-seat", "High seat of Amon Lhaw", "ruin", 6, lh.fwd(0, 0), "inferred",
+      "The text says only that there were high seats on both hills; this one is set on the summit of Amon Lhaw and its form is copied from the described seat on Amon Hen.",
+      "The high seat on the Hill of Hearing, where in the days of the great kings watch was kept.",
+      lf, details="Aragorn says that in the days of the great kings there were high seats upon both hills and that watch was kept there. Only the seat on Amon Hen is described.",
+      quote="In the days of the great kings there were high seats upon them, and watch was kept there.", state="ruined")
+
+
+build_amon_hen()
+
+
+def build_barrow_downs():
+    c = at("fr1-barrow-downs-stone-crowned-hills")
+    s = Site(c)
+    fs = S("I8")
+    saucer = s.loc(*at("fr1-barrow-downs-saucer-hill"))
+    great = s.loc(*at("eriador-trap-barrow"))
+    gate = s.loc(*at("fr1-barrow-downs-north-gate-stones"))
+    lone = s.loc(*at("eriador-standing-stones"))
+    keepout = unary_union([Point(*saucer).buffer(0.35), Point(*great).buffer(0.12), Point(*gate).buffer(0.1), Point(*lone).buffer(0.1)])
+    mounds = []
+    centres = []
+    tries = 0
+    while len(centres) < 26 and tries < 4000:
+        tries += 1
+        x, y = disc_pt(1.0)
+        x, y = x * 2.6, y * 1.2
+        p = Point(x, y)
+        if p.buffer(0.05).intersects(keepout):
+            continue
+        if any(math.hypot(x - a, y - b) < 0.18 for a, b in centres):
+            continue
+        centres.append((x, y))
+        mounds.append(blob(x, y, rnd.uniform(0.022, 0.045), 12, 0.2, rnd.uniform(0.7, 1.0), rnd.uniform(0, 180)))
+    F(s, "ruins-barrows-green-mounds", "ruinmound", tile(mounds), "Green mounds crowning the hills of the Downs; the text says all the hills were crowned with green mounds, so the number and the places are invented.", fs, place_id="fr1-barrow-downs-stone-crowned-hills", h=5.0, positioning="text-derived")
+    stones = [rect(x + rnd.uniform(-0.01, 0.01), y + rnd.uniform(-0.01, 0.01), 0.004, 0.003, rnd.uniform(0, 180)) for x, y in centres if rnd.random() < 0.4]
+    F(s, "ruins-barrows-crown-stones", "ruinstone", tile(stones), "Standing stones on some of the mounds, which the text says were on some of them; which mounds is invented.", fs, place_id="fr1-barrow-downs-stone-crowned-hills", h=9.0)
+    F(s, "ruins-barrows-great-barrow", "ruinmound", blob(great[0], great[1], 0.05, 16, 0.12), "The great barrow on the round hill-top where Frodo was taken; its size is invented.", fs, place_id="eriador-trap-barrow", h=8.0, positioning="text-derived")
+    gs = [rect(gate[0] - 0.012, gate[1], 0.0045, 0.0035, 8), rect(gate[0] + 0.012, gate[1], 0.0045, 0.0035, -8)]
+    F(s, "ruins-barrows-gate-stones", "ruinstone", tile(gs), "The two huge standing stones leaning together like the pillars of a headless door, at the north gate of the Downs.", fs, place_id="fr1-barrow-downs-north-gate-stones", h=10.0, positioning="text-derived")
+    F(s, "ruins-barrows-lone-stone", "ruinstone", rect(lone[0], lone[1], 0.005, 0.004, 0), "The single tall shapeless stone standing in the hollow circle.", fs, place_id="eriador-standing-stones", h=8.0, positioning="text-derived")
+
+
+build_barrow_downs()
+
+
+def build_isengard():
+    c = at("rohan-isengard")
+    s = Site(c)
+    fs = S("III8", "III10")
+    ring = frame_geom(s, GEOMS["rohan-isengard-ring"])
+    poly = ring.buffer(0.011, cap_style=2, join_style=2)
+    cuts = [Point(*p).buffer(r) for p, r in (((-0.091, -0.515), 0.05), ((0.193, -0.482), 0.045), ((-0.051, 0.499), 0.04), ((0.05, -0.499), 0.07))]
+    for _ in range(5):
+        a = rnd.uniform(0, 360)
+        cuts.append(Point(*pol(0.49, a)).buffer(rnd.uniform(0.012, 0.03)))
+    F(s, "ruins-isengard-ring-wall", "ruinwall", poly.difference(unary_union(cuts)), "The great ring-wall of stone, breached by the Ents at the west and east and in the north; the breaches follow the existing Isengard features and the small extra gaps are invented.", fs, place_id="rohan-isengard", state="ruined", h=14.0, positioning="text-derived")
+    piers = [rect(0.05 - 0.04, -0.499, 0.02, 0.05, 0), rect(0.05 + 0.04, -0.499, 0.02, 0.05, 0)]
+    F(s, "ruins-isengard-arch-piers", "ruinblock", tile(piers), "The piers of the great arch of the gate, which the text says still stood though it opened on a roofless chasm; the width is invented.", fs, place_id="rohan-isengard", h=16.0, positioning="text-derived")
+    doors = [rect(0.054, -0.55, 0.022, 0.006, 20), rect(0.032, -0.575, 0.022, 0.006, -35)]
+    F(s, "ruins-isengard-hurled-doors", "ruinblock", tile(doors), "The doors of the gate, lying hurled and twisted on the ground.", fs, place_id="rohan-isengard", h=0.6)
+    heaps = [blob(0.1, -0.514, 0.02, 10, 0.25), blob(0.057, -0.558, 0.016, 10, 0.25), blob(0.042, -0.419, 0.02, 10, 0.25)]
+    F(s, "ruins-isengard-rubble-heaps", "ruinmound", tile(heaps), "Heaps of broken stone at the gate and over the ruined tunnel, where the Ents threw down the wall.", fs, place_id="rohan-isengard", h=3.0, positioning="text-derived")
+    domes = []
+    pts = []
+    tries = 0
+    while len(pts) < 16 and tries < 2000:
+        tries += 1
+        x, y = ann_pt(0.14, 0.4)
+        if any(math.hypot(x - a, y - b) < 0.08 for a, b in pts):
+            continue
+        pts.append((x, y))
+        domes.append(blob(x, y, rnd.uniform(0.014, 0.028), 10, 0.2))
+    F(s, "ruins-isengard-domes", "ruinglobe", tile(domes), "Low mounds and domes of stone in the ring, over the shafts of the underground works; the text gives the look, so the count and the places are invented.", fs, place_id="rohan-isengard", h=3.0)
+    p0, p1 = (0.066, 0.008), (0.027, 0.003)
+    sl = LineString([p0, p1])
+    allt = tread_rects(sl, 0.0, sl.length, 27, 0.012, sl.length / 27 * 0.8)
+    for k in range(3):
+        F(s, "ruins-isengard-orthanc-stair-%d" % (k + 1), "ruinstep", tile(allt[k * 9:(k + 1) * 9]), "Twenty-seven broad stairs up to the door of Orthanc; the text gives the count, the run is taken from the existing stair line.", fs, place_id="rohan-isengard", h=1.0 + 1.2 * k, positioning="text-derived")
+
+
+build_isengard()
+
+
+def build_black_gate():
+    c = at("mordor-black-gate")
+    s = Site(c)
+    fs = S("IV3", "V10", "VI4")
+    for pid, nm in (("mordor-narchost", "north"), ("mordor-carchost", "south")):
+        x, y = s.loc(*at(pid))
+        F(s, "ruins-morannon-tower-%s" % nm, "ruintower", rect(x, y, 0.045, 0.045, 0), "One of the Towers of the Teeth, the great watch-towers of the Morannon on either side of the Gate; its footprint and height are invented. The text says the Towers fell when the Ring was unmade.", fs, place_id=pid, h=40.0)
+    posts = [rect(0.0, -0.04, 0.03, 0.03, 0), rect(0.0, 0.04, 0.03, 0.03, 0)]
+    F(s, "ruins-morannon-gate-posts", "ruinblock", tile(posts), "The great posts that hold the doors of the Black Gate in the rampart; the width and height are invented.", fs, place_id="mordor-black-gate", h=14.0)
+    x, y = s.loc(*at("tt4-western-watch-foundations"))
+    sq = rect(x, y, 0.045, 0.045, 0)
+    F(s, "ruins-morannon-watch-foundations", "ruinwall", sq.difference(sq.buffer(-0.006)), "The black foundations of the western watch-tower in the valley before the Gate; the text gives only that they stood there, so the square plan is invented.", S("IV3"), place_id="tt4-western-watch-foundations", h=1.5, positioning="text-derived")
+
+
+build_black_gate()
+
+
+def build_dol_guldur():
+    c = at("peaks-dol-guldur-hill")
+    s = Site(c)
+    fs = S("AppA", "AppB")
+    ring = ring_pieces(0, 0, 0.12, 0.012, gapfrac=0.2, seg=(20, 60), gap=(5, 12), wob=0.04)
+    F(s, "ruins-dolguldur-walls", "ruinwall", ring, "An inferred ring of walls on the hill, broken in places; the text says its walls were thrown down in 3019, but gives no plan.", fs, place_id="peaks-dol-guldur-hill", state="standing", h=9.0)
+    F(s, "ruins-dolguldur-keep", "ruinblock", rect(0.0, 0.0, 0.05, 0.035, 12), "An inferred keep at the centre of the hill.", fs, place_id="peaks-dol-guldur-hill", state="standing", h=14.0)
+    pits = [blob(0.06, -0.05, 0.012, 9, 0.2), blob(-0.07, 0.04, 0.011, 9, 0.2), blob(0.02, 0.075, 0.01, 9, 0.2)]
+    F(s, "ruins-dolguldur-pits", "ruinpit", tile(pits), "The pits of Dol Guldur where Thrain was kept; the text says there were pits, so the count and the places are invented.", fs, place_id="peaks-dol-guldur-hill", state="standing", h=0.0)
+
+
+build_dol_guldur()
+
+
+def build_dunharrow():
+    c = at("rohan-dunharrow")
+    s = Site(c)
+    fs = S("V3")
+    road = frame_geom(s, GEOMS["rohan-dunharrow-switchbacks"])
+    pk = []
+    for (x, y) in list(road.coords)[:4]:
+        pk.append(rect(x + 0.012, y + 0.008, 0.006, 0.0045, rnd.uniform(0, 180)))
+    px, py = s.loc(*at("rk5-dunharrow-puekel-men"))
+    pk.append(rect(px, py, 0.006, 0.0045, 20))
+    F(s, "ruins-dunharrow-pukel-men", "ruinstone", tile(pk), "Squat figures carved in stone at the turns of the climbing road, as the text says, one at each turn; their size, number and exact side of the road are invented.", fs, place_id="rk5-dunharrow-puekel-men", h=5.0, positioning="text-derived")
+    st = []
+    for row in (-1.0 - 0.035, -1.0 + 0.035):
+        x = -0.3
+        while x < 4.6:
+            st.append(rect(x + rnd.uniform(-0.02, 0.02), row + rnd.uniform(-0.01, 0.01), rnd.uniform(0.003, 0.005), rnd.uniform(0.003, 0.005), rnd.uniform(0, 180)))
+            x += rnd.uniform(0.07, 0.13)
+    F(s, "ruins-dunharrow-stone-rows", "ruinstone", tile(st), "The double line of unshaped standing stones across the Firienfeld toward the Dimholt trees; the text gives the two lines and their length, the spacing and the number are invented.", fs, place_id="rohan-stone-avenue", h=3.0, positioning="text-derived")
+    dx, dy = s.loc(*at("rk5-dimholt-single-stone"))
+    F(s, "ruins-dunharrow-dimholt-stone", "ruinstone", rect(dx, dy, 0.008, 0.007, 0), "The single mighty stone that stood in the path in the Dimholt like a finger of doom; its size is invented.", S("V3"), place_id="rk5-dimholt-single-stone", h=8.0, positioning="text-derived")
+
+
+build_dunharrow()
+
+
+def build_erech():
+    c = at("gondor-stone-of-erech")
+    s = Site(c)
+    F(s, "ruins-erech-stone", "ruinglobe", Point(0, 0).buffer(0.002, 12), "The black globe of the Stone of Erech, the height of a man and half buried; drawn larger than its true size so that it can be seen.", S("V2"), place_id="gondor-stone-of-erech", h=2.5, positioning="text-derived")
+
+
+build_erech()
+
+
+def build_rammas():
+    fs = S("V5")
+    for pid, tag, gap in (("rk5-rammas-ruined-north-gate", "north-gate", 0.03), ("rk5-rammas-grimbold-breach", "breach", 0.03)):
+        s = Site(at(pid))
+        ring = frame_geom(s, GEOMS["gondor-rammas-echor-ring"])
+        d = ring.project(Point(0, 0))
+        a = substring(ring, max(0.0, d - gap - 0.09), max(0.0, d - gap))
+        b = substring(ring, min(ring.length, d + gap), min(ring.length, d + gap + 0.09))
+        stubs = unary_union([a.buffer(0.007, cap_style=2, join_style=2), b.buffer(0.007, cap_style=2, join_style=2)])
+        F(s, "ruins-rammas-%s-walls" % tag, "ruinwall", stubs, "The wall of the Rammas Echor broken on either side of the gap; the text says there was a ruined gate and a great gap, and the length of the wall left standing is invented.", fs, place_id=pid, h=6.0)
+        p = ring.interpolate(d)
+        heaps = [blob(p.x, p.y, 0.012, 9, 0.25), blob(p.x + 0.015, p.y - 0.01, 0.008, 8, 0.25)]
+        F(s, "ruins-rammas-%s-rubble" % tag, "ruinmound", tile(heaps), "Fallen stone in the gap of the wall.", fs, place_id=pid, h=1.5)
+
+
+build_rammas()
+
+
+def build_edoras_barrows():
+    c = at("rohan-edoras-mounds")
+    s = Site(c)
+    east = [blob(0.095, y, 0.016, 12, 0.15) for y in (-0.08, -0.035, 0.07, 0.115, 0.16, 0.205, 0.25)]
+    west = [blob(-0.095, -0.08 + 0.05 * i, 0.016, 12, 0.15) for i in range(9)]
+    F(s, "ruins-edoras-barrows-east", "ruinmound", tile(east), "Seven grass-grown mounds on the east side of the road under Edoras, as the text counts them; the spacing is invented.", S("III6"), place_id="rohan-edoras-mounds", h=4.0, positioning="text-derived")
+    F(s, "ruins-edoras-barrows-west", "ruinmound", tile(west), "Nine grass-grown mounds on the west side of the road, as the text counts them; the spacing is invented.", S("III6"), place_id="rohan-edoras-mounds", h=4.0, positioning="text-derived")
+    tx, ty = s.loc(*at("rk6-theoden-mound"))
+    F(s, "ruins-edoras-theoden-mound", "ruinmound", blob(tx, ty, 0.02, 12, 0.1), "Theoden's new mound, the eighth on the east side after his burial.", S("VI6"), place_id="rk6-theoden-mound", h=5.0, positioning="text-derived")
+
+
+build_edoras_barrows()
+
+
+def build_isen_eyot():
+    c = at("rk5-isen-fords-mounds")
+    s = Site(c)
+    fs = S("III8")
+    F(s, "ruins-isen-mound", "ruinmound", blob(0, 0, 0.03, 12, 0.12), "The mound piled on the eyot after the battle of the Fords.", fs, place_id="rk5-isen-fords-mounds", h=4.0, positioning="text-derived")
+    ring = []
+    for i in range(14):
+        x, y = pol(0.045, 360.0 * i / 14 + rnd.uniform(-6, 6))
+        ring.append(rect(x, y, 0.004, 0.003, rnd.uniform(0, 180)))
+    F(s, "ruins-isen-stones", "ruinstone", tile(ring), "The stones that ring the mound; the text says it was ringed with stones, so the count is invented.", fs, place_id="rk5-isen-fords-mounds", h=2.5, positioning="text-derived")
+    sp = []
+    for i in range(20):
+        x, y = pol(0.012 + 0.025 * rnd.random(), 360.0 * i / 20 + rnd.uniform(-8, 8))
+        sp.append(rect(x, y, 0.0015, 0.0015, 0))
+    F(s, "ruins-isen-spears", "ruinstone", tile(sp), "The many spears set about the mound; drawn as thin posts, the count is invented.", fs, place_id="rk5-isen-fords-mounds", h=3.5, positioning="text-derived")
+
+
+build_isen_eyot()
+
+
+def build_hollin():
+    c = at("fr2-hollin-road-ruins")
+    s = Site(c)
+    fs = S("II3")
+    road = frame_geom(s, GEOMS["fr2-hollin-road"])
+    pieces = broken_line(list(road.coords), seg=(0.05, 0.14), gap=(0.02, 0.06), gapfrac=0.3)
+    F(s, "ruins-hollin-road-paving", "ruinpave", bank(pieces, 0.014), "What is left of the ancient broad road from Hollin up to the pass; the text says only that the remains of the road were there, the broken stretches are invented.", fs, place_id="fr2-hollin-road-ruins", h=0.3, positioning="text-derived")
+    blocks = []
+    for _ in range(18):
+        p = road.interpolate(rnd.uniform(0, road.length))
+        blocks.append(rect(p.x + rnd.uniform(-0.05, 0.05), p.y + rnd.uniform(-0.05, 0.05), rnd.uniform(0.006, 0.014), rnd.uniform(0.004, 0.01), rnd.uniform(0, 180)))
+    F(s, "ruins-hollin-tumbled-stones", "ruinblock", tile(blocks), "Tumbled worked stones lying beside the road in the barren land; the number and places are invented.", fs, place_id="fr2-hollin-road-ruins", h=1.2, positioning="text-derived")
+    ws = Site(at("fr2-wolf-hill"))
+    ring = ring_pieces(0, 0, 0.03, 0.007, gapfrac=0.35, seg=(14, 30), gap=(6, 14), wob=0.04)
+    F(ws, "ruins-wolfhill-boulder-circle", "ruinstone", ring, "The broken circle of boulder-stones about the knot of old trees on the hill; the radius and gaps are invented.", fs, place_id="fr2-wolf-hill", h=2.5, positioning="text-derived")
+    trees = [blob(x, y, 0.006, 8, 0.2) for x, y in ((0.0, 0.0), (0.009, 0.005), (-0.008, 0.007), (0.002, -0.009))]
+    F(ws, "ruins-wolfhill-trees", "ruintree", tile(trees), "The knot of old and twisted trees crowning the hill.", fs, place_id="fr2-wolf-hill", h=9.0, positioning="text-derived")
+
+
+build_hollin()
+
+
+def build_sirannon():
+    c = at("fr2-sirannon-ruined-walls")
+    s = Site(c)
+    fs = S("II4")
+    road = frame_geom(s, GEOMS["fr2-sirannon-old-road"])
+    pav = broken_line(list(road.coords), seg=(0.04, 0.1), gap=(0.015, 0.04), gapfrac=0.3)
+    F(s, "ruins-sirannon-paving", "ruinpave", bank(pav, 0.012), "The paving-stones of the ancient highroad, much broken and decayed; the breaks are invented.", fs, place_id="fr2-sirannon-ruined-walls", h=0.3, positioning="text-derived")
+    walls = []
+    for off in (0.018, -0.018):
+        walls += broken_line([(x + off, y) for x, y in road.coords], seg=(0.02, 0.06), gap=(0.02, 0.06), gapfrac=0.6)
+    F(s, "ruins-sirannon-walls", "ruinwall", bank(walls, 0.006), "The ruined walls beside the old road; the text says there were ruined walls, so the places are invented.", fs, place_id="fr2-sirannon-ruined-walls", h=2.0, positioning="text-derived")
+    ln = frame_geom(s, GEOMS["fr2-sirannon-stair-cliff-line"])
+    tr = tread_rects(ln, 0.0, ln.length, 14, 0.012, 0.004, jit=0.2)
+    F(s, "ruins-sirannon-stair-treads", "ruinstep", tile(tr), "The flight of steps cut in the rock beside the Stair Falls; the count is invented.", fs, place_id="fr2-sirannon-stair-cliff", h=1.5, positioning="text-derived")
+
+
+build_sirannon()
+
+
+def build_dimrill():
+    c = at("fr2-dimrill-ruined-works")
+    s = Site(c)
+    fs = S("II6")
+    road = frame_geom(s, GEOMS["fr2-dimrill-road"])
+    pav = broken_line(list(road.coords), seg=(0.05, 0.12), gap=(0.02, 0.05), gapfrac=0.3)
+    F(s, "ruins-dimrill-paving", "ruinpave", bank(pav, 0.012), "The great paved way that once wound up to the Dwarf-kingdom, rough and broken; the breaks are invented.", fs, place_id="fr2-dimrill-ruined-works", h=0.3, positioning="text-derived")
+    walls = [ruined_house(0.0, 0.0, 0.05, 0.03, 15, t=0.006), ruined_house(0.06, 0.03, 0.03, 0.022, -20, t=0.005), ruined_house(-0.05, -0.04, 0.035, 0.025, 40, t=0.005)]
+    F(s, "ruins-dimrill-works", "ruinwall", tile(walls), "Ruined works of stone beside the path; the text gives only that there were some, the plans are invented.", fs, place_id="fr2-dimrill-ruined-works", h=2.5, positioning="text-derived")
+    mounds = [blob(x, y, rnd.uniform(0.015, 0.025), 10, 0.2) for x, y in ((0.1, -0.05), (-0.1, 0.05), (0.04, -0.09))]
+    F(s, "ruins-dimrill-mounds", "ruinmound", tile(mounds), "Mounds of green topped with slender birches or firs; the places are invented.", fs, place_id="fr2-dimrill-ruined-works", h=3.0, positioning="text-derived")
+    cs = Site(at("wild-durins-stone"))
+    F(cs, "ruins-dimrill-column", "ruinstump", rect(0, 0, 0.004, 0.004, 0), "The single column broken at the top that stands not far from the roadside, near Mirrormere.", fs, place_id="wild-durins-stone", h=6.0, positioning="text-derived")
+
+
+build_dimrill()
 
 
 def write():

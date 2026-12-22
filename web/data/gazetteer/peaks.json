@@ -825,7 +825,7 @@
       "positioning": "text-derived",
       "position_note": "The Silmarillion says Sauron made his dwelling in a dark hill in the south of Mirkwood; the index glosses Dol Guldur as the Hill of Sorcery. The name Amon Lanc is not in any text read here. Placed at the base-map point of Dol Guldur.",
       "summary": "The dark hill in south Mirkwood where the Necromancer dwelt, later fled by Sauron when Gandalf and the White Council came.",
-      "details": "Gandalf entered it twice: the second time he found the truth of Sauron.",
+      "details": "Gandalf entered it twice: the second time he found the truth of Sauron. Thráin the Dwarf was imprisoned in its pits in 2845; the White Council attacked it in 2941 and Sauron withdrew to Mordor, then sent three of the Nazgûl to reoccupy it in 2951. The map shows the stronghold as it stood through the War of the Ring. On 28 March 3019 Celeborn crossed Anduin with the host of Lórien, and Galadriel threw down its walls and laid bare its pits, and the forest was cleansed.",
       "quote": "in a dark hill he made his dwelling and wrought there his sorcery",
       "sources": [
         {
@@ -835,6 +835,25 @@
         {
           "work": "FR",
           "ref": "II.2 The Council of Elrond"
+        }
+      ],
+      "state": "standing",
+      "events": [
+        {
+          "date": "TA 2845",
+          "text": "Thráin the Dwarf is imprisoned in Dol Guldur."
+        },
+        {
+          "date": "TA 2941",
+          "text": "The White Council attacks Dol Guldur and Sauron retreats to Mordor."
+        },
+        {
+          "date": "TA 2951",
+          "text": "Sauron sends three of the Nazgûl to reoccupy Dol Guldur."
+        },
+        {
+          "date": "TA 3019 Mar 28",
+          "text": "Celeborn and the host of Lórien take Dol Guldur; Galadriel throws down its walls and lays bare its pits."
         }
       ]
     },

@@ -19,19 +19,23 @@ const RUIN_EDGE = [
   "ruinglobe", "#000000", "ruinpit", "#2a221a", "#5e564a",
 ];
 
+const RUIN_H = ["coalesce", ["get", "h"], 1];
+const RUIN_HEIGHT_STOPS = [[11, 1], [13, 4], [14.5, 7], [16, 3], [17, 1.5]];
+
 export const NOT_RUIN = ["!=", ["slice", ["coalesce", ["get", "sub"], ""], 0, 4], "ruin"];
 
 export function ruinLayers() {
   return [
     { id: "detail-ruin-flat", type: "fill", source: "detail", filter: ruinSub(...RUIN_SUBS), minzoom: 9.5,
-      paint: { "fill-color": RUIN_FILL, "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0.55, 13, 0.92] } },
+      paint: { "fill-color": RUIN_FILL, "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9.5, 0.7, 13, 1] } },
     { id: "detail-ruin-extrusion", type: "fill-extrusion", source: "detail", filter: ruinSub(...RUIN_SUBS), minzoom: 11,
       paint: { "fill-extrusion-color": RUIN_FILL, "fill-extrusion-base": 0,
-        "fill-extrusion-height": ["coalesce", ["get", "h"], 1], "fill-extrusion-opacity": 0.95,
+        "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], ...RUIN_HEIGHT_STOPS.flatMap(([z, k]) => [z, ["*", RUIN_H, k]])],
+        "fill-extrusion-opacity": 0.95,
         "fill-extrusion-vertical-gradient": true } },
     { id: "detail-ruin-edge", type: "line", source: "detail", filter: ruinSub(...RUIN_SUBS), minzoom: 11.5,
       layout: { "line-join": "round" },
       paint: { "line-color": RUIN_EDGE, "line-opacity": 0.85,
-        "line-width": ["interpolate", ["linear"], ["zoom"], 11.5, 0.3, 14, 0.7, 17, 1.4] } },
+        "line-width": ["interpolate", ["linear"], ["zoom"], 11.5, 0.5, 13, 1.1, 15, 1.8, 17, 2] } },
   ];
 }

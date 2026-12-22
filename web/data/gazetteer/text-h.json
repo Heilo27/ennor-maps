@@ -4755,27 +4755,6 @@
      "ref": "XIX The Last Stage"
     }
    ]
-  },
-  {
-   "id": "h-dale-rebuilt",
-   "name": "Dale rebuilt under Bard",
-   "alt_names": [],
-   "kind": "town",
-   "rank": 7,
-   "coords": [
-    2.25462,
-    1.51447
-   ],
-   "positioning": "inferred",
-   "position_note": "Text: Bard rebuilt the town in Dale, men gathered to him from the Lake and from South and West, the valley was tilled again, and the desolation filled with birds and blossoms.",
-   "summary": "Dale rebuilt, tilled and rich.",
-   "quote": "Bard had rebuilt the town in Dale",
-   "sources": [
-    {
-     "work": "H",
-     "ref": "XIX The Last Stage"
-    }
-   ]
   }
  ],
  "features": {

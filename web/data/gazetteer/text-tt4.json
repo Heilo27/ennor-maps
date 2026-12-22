@@ -1046,27 +1046,6 @@
    "details": "In the later war the orc-head set upon the carven figure was cast down and broken in pieces, and the old king's head was set back in its place, \"still crowned with white and golden flowers\" (RK V.10)."
   },
   {
-   "id": "tt4-statue-seat",
-   "name": "The seat and pedestal of the statue",
-   "kind": "stone",
-   "rank": 8,
-   "coords": [
-    1.5728,
-    -3.24664
-   ],
-   "positioning": "inferred",
-   "position_note": "The statue stands at the centre of the ring, seen from the Osgiliath road along its line; the huge sitting figure, scrawled with Mordor's foul symbols. The existing headless-statue point is the statue; this is the seat and pedestal.",
-   "summary": "The great chair and pedestal of the seated figure, covered with idle scrawls and the foul symbols of the orcs, the head replaced by a roughly painted stone.",
-   "details": "The head is a round rough stone painted with a grinning face and one red eye.",
-   "quote": "a round rough-hewn stone, rudely painted by savage hands",
-   "sources": [
-    {
-     "work": "TT",
-     "ref": "IV.7 Journey to the Cross-roads"
-    }
-   ]
-  },
-  {
    "id": "tt4-morgul-road-view",
    "name": "The tops of the ruined towers",
    "kind": "landmark",
