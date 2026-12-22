@@ -8,10 +8,10 @@
    "kind": "landmark",
    "rank": 5,
    "coords": [
-    0.54,
-    -1.64
+    0.53362,
+    -2.10089
    ],
-   "positioning": "inferred",
+   "positioning": "text-derived",
    "summary": "The western edge of the Emyn Muil, from which Aragorn looked out over the plains of Rohan at sunrise.",
    "sources": [
     {
@@ -19,7 +19,7 @@
      "ref": "III.2 The Riders of Rohan"
     }
    ],
-   "position_note": "Placed at the western edge of the base Emyn Muil hills, west of the Anduin; the text gives the cliff but no coordinates.",
+   "position_note": "One night's march from Parth Galen: the Hunters set out at dusk ('Dusk deepened', TT III.2) and reached the crest at dawn, when 'Day leaped into the sky' and they saw 'across the River the far hills kindled' (TT III.2). Placed 24 miles north-north-west of Parth Galen, west of the Anduin. The ME-GIS map is about a tenth too wide between the Anduin and Fangorn for the 'Forty leagues and five' of TT III.2.",
    "details": "Aragorn, Legolas and Gimli had pursued the orcs through the night and came to the west cliff at sunrise. They then went down to the grassland and ran westward after the orcs.",
    "events": [
     {

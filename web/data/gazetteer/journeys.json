@@ -102,16 +102,24 @@
      "camp": false,
      "path": [
       [
-       -4.3306,
-       0.4189
+       -4.33064,
+       0.41886
       ],
       [
-       -4.3277,
-       0.4063
+       -4.33209,
+       0.4071
       ],
       [
-       -4.2981,
-       0.3975
+       -4.33121,
+       0.4071
+      ],
+      [
+       -4.322,
+       0.4005
+      ],
+      [
+       -4.305,
+       0.3985
       ],
       [
        -4.2893,
@@ -136,264 +144,224 @@
        0.3975
       ],
       [
-       -4.2947,
-       0.3877
+       -4.2822,
+       0.3839
       ],
       [
-       -4.2525,
-       0.3828
+       -4.26858,
+       0.38444
       ],
       [
-       -4.2204,
-       0.3828
+       -4.25251,
+       0.38281
+      ],
+      [
+       -4.22037,
+       0.38281
       ],
       [
        -4.1964,
-       0.385
+       0.38499
       ],
       [
-       -4.1784,
-       0.3904
+       -4.17842,
+       0.39044
       ],
       [
-       -4.1427,
-       0.3915
+       -4.16425,
+       0.39044
       ],
       [
-       -4.1307,
-       0.3877
+       -4.15227,
+       0.39316
       ],
       [
-       -4.1046,
-       0.3921
+       -4.14274,
+       0.39153
       ],
       [
-       -4.0883,
-       0.3981
+       -4.13075,
+       0.38771
       ],
       [
-       -4.0365,
-       0.3986
+       -4.11876,
+       0.38771
       ],
       [
-       -4.0087,
-       0.403
+       -4.08826,
+       0.39806
       ],
       [
-       -3.9978,
-       0.403
+       -4.02506,
+       0.39861
       ],
       [
-       -3.9474,
-       0.391
+       -4.00872,
+       0.40297
       ],
       [
-       -3.8232,
-       0.4329
+       -3.99782,
+       0.40297
       ],
       [
-       -3.8025,
-       0.4351
+       -3.97358,
+       0.39752
       ],
       [
-       -3.741,
-       0.4308
+       -3.97086,
+       0.39098
       ],
       [
-       -3.7104,
-       0.4231
+       -3.95996,
+       0.3888
       ],
       [
-       -3.6908,
-       0.4209
+       -3.93844,
+       0.39207
       ],
       [
-       -3.6669,
-       0.4144
+       -3.92646,
+       0.39807
       ],
       [
-       -3.638,
-       0.409
+       -3.90793,
+       0.40515
       ],
       [
-       -3.6117,
-       0.4139
+       -3.88505,
+       0.41168
       ],
       [
-       -3.5848,
-       0.4053
-      ],
-      [
-       -3.5521,
-       0.4072
-      ],
-      [
-       -3.4878,
-       0.4166
-      ],
-      [
-       -3.4657,
-       0.4166
-      ],
-      [
-       -3.425,
-       0.405
-      ],
-      [
-       -3.3656,
-       0.3926
-      ],
-      [
-       -3.3406,
-       0.389
-      ],
-      [
-       -3.3155,
-       0.3897
-      ],
-      [
-       -3.2496,
-       0.4043
-      ],
-      [
-       -3.2321,
-       0.4053
-      ],
-      [
-       -3.1512,
-       0.3886
-      ],
-      [
-       -3.0426,
-       0.3879
-      ],
-      [
-       -2.9968,
-       0.3926
-      ],
-      [
-       -2.9474,
-       0.4024
-      ],
-      [
-       -2.9234,
-       0.4043
-      ],
-      [
-       -2.8905,
-       0.4187
-      ],
-      [
-       -2.8784,
-       0.4213
-      ],
-      [
-       -2.847,
-       0.4242
-      ],
-      [
-       -2.8223,
-       0.4311
-      ],
-      [
-       -2.7673,
-       0.4304
-      ],
-      [
-       -2.7248,
+       -3.84774,
        0.4253
       ],
       [
-       -2.6965,
-       0.4282
+       -3.82322,
+       0.43293
       ],
       [
-       -2.661,
-       0.437
+       -3.80252,
+       0.43511
       ],
       [
-       -2.6316,
-       0.4475
+       -3.77637,
+       0.43239
       ],
       [
-       -2.6062,
-       0.4482
+       -3.76112,
+       0.43293
       ],
       [
-       -2.5288,
-       0.438
+       -3.74096,
+       0.43075
       ],
       [
-       -2.4962,
-       0.4391
+       -3.71045,
+       0.42312
       ],
       [
-       -2.4744,
-       0.4409
+       -3.69084,
+       0.42095
       ],
       [
-       -2.434,
-       0.4475
+       -3.66687,
+       0.41441
       ],
       [
-       -2.4195,
-       0.4515
+       -3.638,
+       0.40896
       ],
       [
-       -2.3984,
-       0.4536
+       -3.60042,
+       0.39845
       ],
       [
-       -2.3777,
-       0.4613
+       -3.59207,
+       0.40063
       ],
       [
-       -2.3465,
-       0.4675
+       -3.58481,
+       0.40535
       ],
       [
-       -2.3169,
-       0.4675
+       -3.55212,
+       0.40717
       ],
       [
-       -2.2842,
-       0.4725
+       -3.50418,
+       0.41334
       ],
       [
-       -2.2548,
-       0.4595
+       -3.48783,
+       0.41661
       ],
       [
-       -2.2301,
-       0.4529
+       -3.46568,
+       0.41661
       ],
       [
-       -2.2018,
-       0.4497
+       -3.45224,
+       0.41443
       ],
       [
-       -2.1769,
-       0.4439
+       -3.41229,
+       0.3999
       ],
       [
-       -2.158,
-       0.4359
+       -3.39559,
+       0.3999
       ],
       [
-       -2.1333,
-       0.4319
+       -3.38378,
+       0.39772
       ],
       [
-       -2.113,
-       0.4308
+       -3.36562,
+       0.39264
       ],
       [
-       -2.0886,
-       0.4319
+       -3.34056,
+       0.38901
       ],
       [
-       -2.0557,
-       0.4262
+       -3.3224,
+       0.38864
+      ],
+      [
+       -3.3155,
+       0.38973
+      ],
+      [
+       -3.30352,
+       0.39409
+      ],
+      [
+       -3.2948,
+       0.39482
+      ],
+      [
+       -3.28118,
+       0.39954
+      ],
+      [
+       -3.26919,
+       0.3999
+      ],
+      [
+       -3.24958,
+       0.40426
+      ],
+      [
+       -3.23215,
+       0.40535
+      ],
+      [
+       -3.2163,
+       0.40264
+      ],
+      [
+       -3.21409,
+       0.41039
       ]
      ],
      "summary": "Over several days the company passes out of the hobbit-lands into the Lone-lands, where there are no people and no inns and the roads grow worse. One wet evening near the end of May (Bilbo grumbles that it will soon be June) they cross an ancient stone bridge over a swollen river, and Gandalf is found to be missing. Position along the way interpolated.",
@@ -410,40 +378,236 @@
      "camp": true,
      "path": [
       [
-       -2.0557,
-       0.4262
+       -3.21409,
+       0.41039
       ],
       [
-       -2.0654,
-       0.4282
+       -3.15116,
+       0.38864
       ],
       [
-       -1.951,
-       0.401
+       -3.04257,
+       0.38792
       ],
       [
-       -1.9448,
-       0.3923
+       -3.00988,
+       0.39264
       ],
       [
-       -1.918,
-       0.3785
+       -2.9968,
+       0.39264
       ],
       [
-       -1.8599,
-       0.3716
+       -2.98119,
+       0.39482
       ],
       [
-       -1.8348,
-       0.3658
+       -2.93615,
+       0.40426
       ],
       [
-       -1.7645,
-       0.361
+       -2.92344,
+       0.40426
       ],
       [
-       -1.749,
-       0.4306
+       -2.89046,
+       0.41872
+      ],
+      [
+       -2.87841,
+       0.42133
+      ],
+      [
+       -2.84699,
+       0.42424
+      ],
+      [
+       -2.84045,
+       0.42896
+      ],
+      [
+       -2.82229,
+       0.43114
+      ],
+      [
+       -2.76727,
+       0.43041
+      ],
+      [
+       -2.72478,
+       0.42533
+      ],
+      [
+       -2.70081,
+       0.42533
+      ],
+      [
+       -2.68573,
+       0.43186
+      ],
+      [
+       -2.65159,
+       0.43985
+      ],
+      [
+       -2.6407,
+       0.4453
+      ],
+      [
+       -2.61891,
+       0.44893
+      ],
+      [
+       -2.58804,
+       0.44603
+      ],
+      [
+       -2.57641,
+       0.44276
+      ],
+      [
+       -2.5608,
+       0.44131
+      ],
+      [
+       -2.54663,
+       0.44203
+      ],
+      [
+       -2.52884,
+       0.43804
+      ],
+      [
+       -2.49615,
+       0.43913
+      ],
+      [
+       -2.47436,
+       0.44094
+      ],
+      [
+       -2.45366,
+       0.4453
+      ],
+      [
+       -2.43404,
+       0.44748
+      ],
+      [
+       -2.40971,
+       0.45329
+      ],
+      [
+       -2.3861,
+       0.45511
+      ],
+      [
+       -2.37775,
+       0.46128
+      ],
+      [
+       -2.36686,
+       0.46201
+      ],
+      [
+       -2.34652,
+       0.46746
+      ],
+      [
+       -2.32908,
+       0.46963
+      ],
+      [
+       -2.31692,
+       0.46746
+      ],
+      [
+       -2.28423,
+       0.47254
+      ],
+      [
+       -2.27479,
+       0.47181
+      ],
+      [
+       -2.25481,
+       0.45947
+      ],
+      [
+       -2.24101,
+       0.45947
+      ],
+      [
+       -2.23011,
+       0.45293
+      ],
+      [
+       -2.21196,
+       0.44566
+      ],
+      [
+       -2.20179,
+       0.44966
+      ],
+      [
+       -2.19216,
+       0.4493
+      ],
+      [
+       -2.15802,
+       0.43586
+      ],
+      [
+       -2.14495,
+       0.43259
+      ],
+      [
+       -2.12425,
+       0.43295
+      ],
+      [
+       -2.09919,
+       0.42968
+      ],
+      [
+       -2.08175,
+       0.43295
+      ],
+      [
+       -1.95101,
+       0.40099
+      ],
+      [
+       -1.94483,
+       0.39228
+      ],
+      [
+       -1.91796,
+       0.37848
+      ],
+      [
+       -1.8504,
+       0.37085
+      ],
+      [
+       -1.83479,
+       0.36576
+      ],
+      [
+       -1.81953,
+       0.36286
+      ],
+      [
+       -1.80755,
+       0.36395
+      ],
+      [
+       -1.75097,
+       0.36078
+      ],
+      [
+       -1.75038,
+       0.39143
       ]
      ],
      "summary": "Bilbo is sent toward a firelight in the trees and is caught by three trolls; Gandalf, hidden, imitates their voices and keeps them quarrelling until dawn turns them to stone.",
@@ -460,12 +624,12 @@
      "camp": true,
      "path": [
       [
-       -1.749,
-       0.4306
+       -1.75038,
+       0.39143
       ],
       [
-       -1.74728,
-       0.43146
+       -1.74862,
+       0.39231
       ]
      ],
      "summary": "Following the trolls' tracks the company opens their cave with a key Bilbo found, takes food, and buries the pots of gold near the track by the river. Thorin and Gandalf each take a sword, and Bilbo a knife in a leather sheath that serves him as a short sword.",
@@ -482,104 +646,188 @@
      "camp": true,
      "path": [
       [
-       -1.7473,
-       0.4315
+       -1.74862,
+       0.39231
       ],
       [
-       -1.7645,
-       0.361
+       -1.75097,
+       0.36078
       ],
       [
-       -1.6957,
+       -1.7271,
+       0.36032
+      ],
+      [
+       -1.71094,
+       0.36032
+      ],
+      [
+       -1.69568,
        0.3614
       ],
       [
-       -1.6352,
-       0.3759
+       -1.67317,
+       0.36613
       ],
       [
-       -1.6076,
-       0.3868
+       -1.63521,
+       0.37593
       ],
       [
-       -1.5802,
+       -1.62069,
+       0.38211
+      ],
+      [
+       -1.60761,
+       0.38683
+      ],
+      [
+       -1.59908,
+       0.39191
+      ],
+      [
+       -1.58019,
        0.393
       ],
       [
-       -1.5442,
-       0.3934
+       -1.56348,
+       0.39337
       ],
       [
-       -1.5226,
-       0.3981
+       -1.54423,
+       0.39337
       ],
       [
-       -1.4997,
-       0.3988
+       -1.53388,
+       0.39373
       ],
       [
-       -1.4522,
-       0.4101
+       -1.52263,
+       0.39809
+      ],
+      [
+       -1.51064,
+       0.39881
+      ],
+      [
+       -1.49974,
+       0.39881
+      ],
+      [
+       -1.48885,
+       0.40027
+      ],
+      [
+       -1.47686,
+       0.4039
+      ],
+      [
+       -1.46815,
+       0.40245
+      ],
+      [
+       -1.45979,
+       0.40717
+      ],
+      [
+       -1.45217,
+       0.41007
+      ],
+      [
+       -1.44091,
+       0.41007
+      ],
+      [
+       -1.43619,
+       0.41189
       ],
       [
        -1.4311,
-       0.4188
+       0.41879
       ],
       [
-       -1.4042,
+       -1.42493,
+       0.42242
+      ],
+      [
+       -1.41803,
+       0.42387
+      ],
+      [
+       -1.41113,
        0.4246
       ],
       [
-       -1.3803,
-       0.421
+       -1.40423,
+       0.4246
       ],
       [
-       -1.3498,
-       0.4101
+       -1.38026,
+       0.42097
       ],
       [
-       -1.3316,
-       0.4075
+       -1.36791,
+       0.41625
       ],
       [
-       -1.3073,
-       0.3988
+       -1.34975,
+       0.41007
+      ],
+      [
+       -1.33159,
+       0.40753
+      ],
+      [
+       -1.30726,
+       0.39881
+      ],
+      [
+       -1.28292,
+       0.39409
       ],
       [
        -1.2604,
-       0.3916
+       0.39155
+      ],
+      [
+       -1.2417,
+       0.39046
       ],
       [
        -1.2239,
-       0.3908
+       0.39082
       ],
       [
-       -1.1932,
-       0.3974
+       -1.21192,
+       0.39191
       ],
       [
-       -1.1622,
-       0.3974
+       -1.20284,
+       0.39591
       ],
       [
-       -1.1324,
-       0.3948
+       -1.19321,
+       0.39736
       ],
       [
-       -1.1012,
-       0.4155
+       -1.18996,
+       0.39762
       ],
       [
-       -1.0758,
-       0.426
+       -1.2,
+       0.44
       ],
       [
-       -1.066,
-       0.4257
+       -1.14,
+       0.5
       ],
       [
-       -1.068,
-       0.4889
+       -1.095,
+       0.505
+      ],
+      [
+       -1.06805,
+       0.48886
       ]
      ],
      "summary": "After days of camping under the stars, a river ford and a long climb over a broken heath, Gandalf follows a path marked with white stones to the edge of a steep drop. At dusk the company zigzags down into the hidden valley of Rivendell, is greeted by singing Elves, and crosses a narrow stone bridge to the Last Homely House. Position interpolated.",
@@ -602,6 +850,10 @@
       [
        -1.06717,
        0.48886
+      ],
+      [
+       -1.06805,
+       0.48886
       ]
      ],
      "summary": "The company stays at least fourteen days in the Last Homely House. Elrond names the swords from the trolls' lair Orcrist and Glamdring, and on Midsummer Eve, by a crescent moon, reads the moon-letters on Thorin's map, which tell of the grey stone and the last light of Durin's Day on the keyhole.",
@@ -618,24 +870,32 @@
      "camp": true,
      "path": [
       [
-       -1.0672,
-       0.4889
+       -1.06805,
+       0.48886
       ],
       [
-       -0.9,
-       0.58
+       -0.95,
+       0.53
       ],
       [
-       -0.7,
+       -0.8,
        0.57
       ],
       [
-       -0.6,
-       0.55
+       -0.59,
+       0.58
       ],
       [
-       -0.5,
-       0.5
+       -0.4,
+       0.64
+      ],
+      [
+       -0.25,
+       0.77
+      ],
+      [
+       -0.09014,
+       0.868
       ]
      ],
      "summary": "The company rides away from Rivendell on Midsummer morning. After long days of climbing a hard path a thunder-storm catches them high in a narrow place, with stone-giants hurling rocks across the valley, and they shelter for the night in a dry cave found by Fili and Kili. Position interpolated.",
@@ -652,28 +912,16 @@
      "camp": true,
      "path": [
       [
-       -0.5,
-       0.5
+       -0.09014,
+       0.868
       ],
       [
-       -0.45,
-       0.52
+       -0.12,
+       0.9
       ],
       [
-       -0.35,
-       0.62
-      ],
-      [
-       -0.3,
-       0.75
-      ],
-      [
-       -0.25,
-       0.82
-      ],
-      [
-       -0.1667,
-       0.9263
+       -0.16667,
+       0.92631
       ]
      ],
      "summary": "A crack opens at the back of the cave and goblins seize Bilbo, the Dwarves and the ponies; Gandalf's flash kills several and he slips in behind them. The prisoners are driven down to the Great Goblin's hall, where Thorin's sword is recognised and Gandalf kills the Great Goblin and leads them away through the tunnels. Bilbo, carried on Dori's back, is lost when Dori is grabbed in the dark; he knocks his head and remembers nothing. Position interpolated.",
@@ -690,8 +938,8 @@
      "camp": true,
      "path": [
       [
-       -0.1667,
-       0.9263
+       -0.16667,
+       0.92631
       ],
       [
        -0.1635,
@@ -734,16 +982,20 @@
      "camp": true,
      "path": [
       [
-       -0.119,
+       -0.11899,
        0.9218
       ],
       [
-       -0.1,
+       -0.08934,
+       0.91231
+      ],
+      [
+       0.05,
        0.9
       ],
       [
-       -0.0638,
-       0.8779
+       0.2,
+       0.88
       ]
      ],
      "summary": "Bilbo wanders until the sun sinks behind the mountains and rejoins the Dwarves and Gandalf, who tells him it is Thursday and that they were captured on Monday night or Tuesday morning. After dusk wargs gather and the company takes to the trees; Gandalf sets fire to them with burning pine-cones, goblins join the wargs, and the Eagles carry the company by night to an eyrie and the Great Shelf, where they eat and sleep. Position interpolated.",
@@ -760,12 +1012,16 @@
      "camp": true,
      "path": [
       [
-       -0.0638,
-       0.8779
+       0.2,
+       0.88
+      ],
+      [
+       0.28,
+       0.83
       ],
       [
        0.3419,
-       0.7858
+       0.78584
       ]
      ],
      "summary": "In the early morning the Eagles carry the company out over the lands and set them down on the Carrock, a great rock in a river with steps down to a stony ford. Gandalf says they are a few miles north of the path they meant to follow and that someone he knows lives not far away.",
@@ -783,11 +1039,19 @@
      "path": [
       [
        0.3419,
-       0.7858
+       0.78584
       ],
       [
-       0.4471,
-       0.8123
+       0.34463,
+       0.786
+      ],
+      [
+       0.4,
+       0.8
+      ],
+      [
+       0.44714,
+       0.81229
       ]
      ],
      "summary": "Gandalf leads them over the ford and through oak and elm land to the house of Beorn, who takes the dwarves in by twos as Gandalf tells the tale in pieces; they sup and sleep in his hall. Position between the Carrock and the house interpolated.",
@@ -804,16 +1068,24 @@
      "camp": true,
      "path": [
       [
-       0.4471,
-       0.8123
+       0.44714,
+       0.81229
       ],
       [
-       0.55,
-       0.79
+       0.5,
+       0.812
       ],
       [
-       0.7976,
-       0.7685
+       0.52,
+       1.1
+      ],
+      [
+       0.43,
+       1.45
+      ],
+      [
+       0.3419,
+       1.68
       ]
      ],
      "summary": "After two nights Beorn lends ponies and a horse and gives food for weeks, and they ride off soon after midday, north and then north-west. They camp two nights in the open, reach the eaves of Mirkwood on the afternoon of the fourth day of riding, and Gandalf leaves them the next morning while the ponies go back. Position of the ride interpolated.",
@@ -834,16 +1106,20 @@
      "camp": true,
      "path": [
       [
-       0.7976,
-       0.7685
+       0.3419,
+       1.68
       ],
       [
-       0.85,
-       0.77
+       0.9,
+       1.64
       ],
       [
-       0.93,
-       0.765
+       1.4,
+       1.55
+      ],
+      [
+       1.87981,
+       1.40131
       ]
      ],
      "summary": "The company follows the forest path for days of dark and stillness with food running low, and finds it barred by a black stream. They haul over a boat by rope and hook; a hart bowls Bombur into the water and he falls into an enchanted sleep. Position interpolated.",
@@ -860,12 +1136,12 @@
      "camp": true,
      "path": [
       [
-       0.93,
-       0.765
+       1.87981,
+       1.40131
       ],
       [
-       1.04294,
-       0.75972
+       2.00669,
+       1.37831
       ]
      ],
      "summary": "Days beyond the stream, once Bombur has woken in the oak valley, the company sees red lights and feasting among the trees to the left of the path. Each time they leave the path toward them the lights vanish and they are scattered in darkness. Position as placed in the map data.",
@@ -882,20 +1158,12 @@
      "camp": true,
      "path": [
       [
-       1.0429,
-       0.7597
+       2.00669,
+       1.37831
       ],
       [
-       1.2,
-       0.85
-      ],
-      [
-       1.4,
-       1.0
-      ],
-      [
-       1.52,
-       1.08
+       2.02868,
+       1.37433
       ]
      ],
      "summary": "Separated from the others, Bilbo kills a giant spider and names his sword Sting, then finds the Dwarves bound in webs. With the ring and taunting songs he draws the spiders away and, with Sting, frees them.",
@@ -912,16 +1180,12 @@
      "camp": true,
      "path": [
       [
-       1.52,
-       1.08
+       2.02868,
+       1.37433
       ],
       [
-       1.8,
-       1.24
-      ],
-      [
-       2.0494,
-       1.371
+       2.04898,
+       1.37065
       ]
      ],
      "summary": "The day after the spider-fight the starving company wanders on until Wood-elves take them prisoner and drive them across the bridge into the Elvenking's halls. Bilbo, invisible, slips in at the last moment and stays free; Thorin is already held in a separate cell. Position of the march interpolated.",
@@ -942,76 +1206,224 @@
      "camp": true,
      "path": [
       [
-       2.0503,
-       1.369
+       2.04898,
+       1.37065
       ],
       [
-       2.1365,
-       1.369
+       2.08088,
+       1.36893
       ],
       [
-       2.1689,
-       1.3726
+       2.16887,
+       1.37256
       ],
       [
-       2.1994,
-       1.3798
+       2.17606,
+       1.36897
       ],
       [
-       2.2138,
-       1.3887
+       2.18504,
+       1.36897
       ],
       [
-       2.2443,
-       1.3959
+       2.19582,
+       1.37795
       ],
       [
-       2.2659,
-       1.3887
+       2.2066,
+       1.38154
       ],
       [
-       2.282,
-       1.3654
+       2.21199,
+       1.38873
       ],
       [
-       2.2982,
-       1.3223
+       2.21378,
+       1.38873
       ],
       [
-       2.309,
-       1.3133
+       2.22636,
+       1.39951
       ],
       [
-       2.3287,
-       1.2917
+       2.23893,
+       1.39951
       ],
       [
-       2.3503,
-       1.245
+       2.24432,
+       1.39592
       ],
       [
-       2.3683,
-       1.2181
+       2.2569,
+       1.39592
       ],
       [
-       2.3773,
-       1.2091
+       2.26049,
+       1.39232
       ],
       [
-       2.3916,
-       1.1857
+       2.26768,
+       1.38873
       ],
       [
-       2.397,
-       1.1678
+       2.27486,
+       1.38154
       ],
       [
-       2.4222,
+       2.28025,
+       1.37256
+      ],
+      [
+       2.28025,
+       1.36897
+      ],
+      [
+       2.28384,
+       1.36358
+      ],
+      [
+       2.28384,
+       1.3546
+      ],
+      [
+       2.28923,
+       1.34741
+      ],
+      [
+       2.28923,
+       1.33124
+      ],
+      [
+       2.29283,
+       1.32406
+      ],
+      [
+       2.29462,
+       1.32226
+      ],
+      [
+       2.29822,
+       1.32226
+      ],
+      [
+       2.3036,
+       1.31687
+      ],
+      [
+       2.31977,
+       1.30789
+      ],
+      [
+       2.32696,
+       1.3007
+      ],
+      [
+       2.32875,
+       1.29172
+      ],
+      [
+       2.33414,
+       1.28454
+      ],
+      [
+       2.33594,
+       1.27196
+      ],
+      [
+       2.34133,
+       1.26657
+      ],
+      [
+       2.34133,
+       1.25939
+      ],
+      [
+       2.34852,
+       1.2504
+      ],
+      [
+       2.35031,
+       1.24142
+      ],
+      [
+       2.3557,
+       1.23064
+      ],
+      [
+       2.3557,
+       1.22525
+      ],
+      [
+       2.36289,
+       1.21807
+      ],
+      [
+       2.36828,
+       1.21807
+      ],
+      [
+       2.37726,
+       1.20908
+      ],
+      [
+       2.38444,
+       1.20729
+      ],
+      [
+       2.38983,
+       1.2019
+      ],
+      [
+       2.39163,
+       1.19831
+      ],
+      [
+       2.39163,
+       1.18573
+      ],
+      [
+       2.39522,
+       1.18214
+      ],
+      [
+       2.39522,
+       1.16956
+      ],
+      [
+       2.40061,
+       1.15878
+      ],
+      [
+       2.4078,
+       1.1516
+      ],
+      [
+       2.41319,
+       1.1516
+      ],
+      [
+       2.41499,
+       1.1498
+      ],
+      [
+       2.42217,
        1.1534
       ],
       [
+       2.43475,
+       1.15339
+      ],
+      [
+       2.43654,
+       1.15519
+      ],
+      [
+       2.44091,
+       1.15534
+      ],
+      [
        2.4409,
-       1.1553
+       1.16016
       ]
      ],
      "summary": "On the night of a great autumn feast Bilbo steals the butler's keys, frees the prisoners and packs the Dwarves into empty wine-barrels, which the Elves push through trapdoors into the underground stream; it joins the Forest River beyond the palace. Bilbo, wet and clinging to a barrel, floats out with them. The barrels are roped together near the forest's eastern edge, rafted to Lake-town next day and reach it at sunset. Position along the river interpolated.",
@@ -1029,7 +1441,15 @@
      "path": [
       [
        2.4409,
-       1.1553
+       1.16016
+      ],
+      [
+       2.4443,
+       1.16016
+      ],
+      [
+       2.4477,
+       1.16016
       ],
       [
        2.4501,
@@ -1051,23 +1471,143 @@
      "path": [
       [
        2.4501,
-       1.1602
+       1.16016
       ],
       [
-       2.4586,
-       1.2639
+       2.46,
+       1.25
       ],
       [
-       2.42,
-       1.45
+       2.455,
+       1.33
       ],
       [
-       2.36,
-       1.58
+       2.4445,
+       1.39232
       ],
       [
-       2.2947,
-       1.6605
+       2.44552,
+       1.40849
+      ],
+      [
+       2.44373,
+       1.41029
+      ],
+      [
+       2.44373,
+       1.41208
+      ],
+      [
+       2.44552,
+       1.41388
+      ],
+      [
+       2.44552,
+       1.42825
+      ],
+      [
+       2.44732,
+       1.43005
+      ],
+      [
+       2.44732,
+       1.43364
+      ],
+      [
+       2.44553,
+       1.43544
+      ],
+      [
+       2.44552,
+       1.44083
+      ],
+      [
+       2.44193,
+       1.44442
+      ],
+      [
+       2.44193,
+       1.44622
+      ],
+      [
+       2.43834,
+       1.44981
+      ],
+      [
+       2.43834,
+       1.45161
+      ],
+      [
+       2.43654,
+       1.4534
+      ],
+      [
+       2.43654,
+       1.4552
+      ],
+      [
+       2.43115,
+       1.46059
+      ],
+      [
+       2.43115,
+       1.48035
+      ],
+      [
+       2.43295,
+       1.48215
+      ],
+      [
+       2.43295,
+       1.48394
+      ],
+      [
+       2.43475,
+       1.48574
+      ],
+      [
+       2.43475,
+       1.48753
+      ],
+      [
+       2.43654,
+       1.48933
+      ],
+      [
+       2.43654,
+       1.49113
+      ],
+      [
+       2.43475,
+       1.49292
+      ],
+      [
+       2.43475,
+       1.49472
+      ],
+      [
+       2.43295,
+       1.49652
+      ],
+      [
+       2.43295,
+       1.49831
+      ],
+      [
+       2.43115,
+       1.50011
+      ],
+      [
+       2.42715,
+       1.50011
+      ],
+      [
+       2.35,
+       1.56
+      ],
+      [
+       2.27,
+       1.605
       ]
      ],
      "summary": "After the fortnight three boats leave the town although autumn is far on. In two days they row up the Long Lake into the River Running and at the end of the third day, some miles upriver, land on the western bank where the ponies wait. Next day they go north-west and make their first camp on the western side of the great southern spur ending in Ravenhill. Position interpolated.",
@@ -1084,16 +1624,32 @@
      "camp": true,
      "path": [
       [
-       2.2947,
-       1.6605
+       2.27,
+       1.605
       ],
       [
-       2.3297,
-       1.6605
+       2.268,
+       1.64
       ],
       [
-       2.312,
-       1.616
+       2.27305,
+       1.66626
+      ],
+      [
+       2.27743,
+       1.66976
+      ],
+      [
+       2.29,
+       1.65
+      ],
+      [
+       2.3,
+       1.63
+      ],
+      [
+       2.31202,
+       1.61605
       ]
      ],
      "summary": "After searching the western slopes the company finds a hidden path to a grassy bay under a smooth wall. On the evening of Durin's Day, with a thin new moon in the sky, the last ray of the setting sun lights the keyhole as the thrush knocks, and the door opens. That night Bilbo goes down alone and steals a great two-handled cup from the sleeping Smaug; next day he goes down again, speaks with Smaug and notices the bare place in his armour. Position inside the Mountain interpolated.",
@@ -1118,8 +1674,20 @@
        1.61605
       ],
       [
-       2.32974,
-       1.66052
+       2.318,
+       1.618
+      ],
+      [
+       2.32516,
+       1.61868
+      ],
+      [
+       2.31,
+       1.6
+      ],
+      [
+       2.2915,
+       1.5885
       ]
      ],
      "summary": "That evening Smaug smashes the tunnel door and flies in fury to Lake-town, where Bard shoots him by night. The Dwarves wait in the dark tunnel for days, then enter the hall, find Smaug away and Bilbo takes the Arkenstone. Two nights and a day after the door was smashed they leave by the Front Gate and take shelter in the guard-chamber on Ravenhill. Positions interpolated.",
@@ -1144,12 +1712,20 @@
      "camp": true,
      "path": [
       [
-       2.32974,
-       1.66052
+       2.2915,
+       1.5885
       ],
       [
-       2.31926,
-       1.6215
+       2.3,
+       1.605
+      ],
+      [
+       2.32516,
+       1.61868
+      ],
+      [
+       2.322,
+       1.601
       ]
      ],
      "summary": "On a black moonless night, with Dain's Dwarves less than two days' march off, Bilbo lets himself down the wall of the blocked Gate by rope and carries the Arkenstone to the camp of the Elves and Men, where he gives it to Bard and the Elvenking and meets Gandalf. He is back before midnight. Position of the camp interpolated.",
@@ -1166,8 +1742,20 @@
      "camp": false,
      "path": [
       [
-       2.31926,
-       1.6215
+       2.322,
+       1.601
+      ],
+      [
+       2.33067,
+       1.59233
+      ],
+      [
+       2.32516,
+       1.61868
+      ],
+      [
+       2.328,
+       1.64
       ],
       [
        2.32974,
@@ -1200,116 +1788,40 @@
      "camp": true,
      "path": [
       [
-       2.3297,
-       1.6605
+       2.32974,
+       1.66052
       ],
       [
-       2.3193,
-       1.6215
+       2.322,
+       1.601
       ],
       [
-       2.4586,
-       1.2639
+       2.2,
+       1.58
       ],
       [
-       2.4501,
-       1.1602
+       2.1,
+       1.6
       ],
       [
-       2.4409,
-       1.1553
+       2.02,
+       1.8
       ],
       [
-       2.4222,
-       1.1534
+       1.72,
+       2.0
       ],
       [
-       2.397,
-       1.1678
-      ],
-      [
-       2.3916,
-       1.1857
-      ],
-      [
-       2.3773,
-       1.2091
-      ],
-      [
-       2.3683,
-       1.2181
-      ],
-      [
-       2.3503,
-       1.245
-      ],
-      [
-       2.3287,
-       1.2917
-      ],
-      [
-       2.309,
-       1.3133
-      ],
-      [
-       2.2982,
-       1.3223
-      ],
-      [
-       2.282,
-       1.3654
-      ],
-      [
-       2.2659,
-       1.3887
-      ],
-      [
-       2.2443,
-       1.3959
-      ],
-      [
-       2.2138,
-       1.3887
-      ],
-      [
-       2.1994,
-       1.3798
-      ],
-      [
-       2.1689,
-       1.3726
-      ],
-      [
-       2.1365,
-       1.369
-      ],
-      [
-       2.0503,
-       1.369
-      ],
-      [
-       1.8,
-       1.24
+       1.72,
+       2.2
       ],
       [
        1.52,
-       1.08
+       2.32
       ],
       [
-       1.4,
-       1.0
-      ],
-      [
-       1.2,
-       0.85
-      ],
-      [
-       0.93,
-       0.765
-      ],
-      [
-       0.7976,
-       0.7685
+       1.38,
+       2.37
       ]
      ],
      "summary": "After some days Thorin is buried under the Mountain and Bilbo takes two small chests of silver and gold. He rides with Gandalf behind the Elvenking's host, with Beorn beside them, to the borders of Mirkwood north of where the Forest River runs out. They will not enter the wood but go along its edge and round its northern end, between the forest and the Grey Mountains; the text names no stops, so the line is not drawn from the text and every position is interpolated.",
@@ -1326,16 +1838,36 @@
      "camp": false,
      "path": [
       [
-       0.7976,
-       0.7685
+       1.38,
+       2.37
       ],
       [
-       0.55,
-       0.79
+       0.95,
+       2.35
       ],
       [
-       0.4471,
-       0.8123
+       0.52,
+       2.25
+      ],
+      [
+       0.4,
+       2.0
+      ],
+      [
+       0.3,
+       1.75
+      ],
+      [
+       0.32,
+       1.4
+      ],
+      [
+       0.36,
+       1.1
+      ],
+      [
+       0.44714,
+       0.81229
       ]
      ],
      "summary": "Gandalf and Bilbo come by midwinter, along both edges of the Forest, to Beorn's door and stay there. Yule-tide is warm and merry, with men coming from far and wide to feast at Beorn's bidding, and they remain until spring.",
@@ -1352,44 +1884,48 @@
      "camp": true,
      "path": [
       [
-       0.4471,
-       0.8123
+       0.44714,
+       0.81229
       ],
       [
-       0.3419,
-       0.7858
+       0.34463,
+       0.786
       ],
       [
-       0.1,
-       0.78
+       0.3,
+       0.82
       ],
       [
-       -0.2,
-       0.68
+       0.05,
+       0.86
       ],
       [
-       -0.35,
-       0.57
+       -0.09014,
+       0.868
       ],
       [
-       -0.5,
-       0.5
+       -0.25,
+       0.77
       ],
       [
-       -0.6,
-       0.55
+       -0.4,
+       0.64
       ],
       [
-       -0.7,
-       0.57
-      ],
-      [
-       -0.9,
+       -0.59,
        0.58
       ],
       [
-       -1.068,
-       0.4889
+       -0.8,
+       0.57
+      ],
+      [
+       -0.95,
+       0.53
+      ],
+      [
+       -1.06805,
+       0.48886
       ]
      ],
      "summary": "In spring they leave Beorn and come to the pass where the goblins had caught them, and at morning look back on Mirkwood and the Lonely Mountain. On May the First, in the evening, they come down to Rivendell to the singing of the Elves. Gandalf tells Elrond their tale, including the council that drove the Necromancer from the south of Mirkwood, and they rest a week. Positions in the mountains interpolated.",
@@ -1410,104 +1946,188 @@
      "camp": true,
      "path": [
       [
-       -1.068,
-       0.4889
+       -1.06805,
+       0.48886
       ],
       [
-       -1.066,
-       0.4257
+       -1.095,
+       0.505
       ],
       [
-       -1.0758,
-       0.426
+       -1.14,
+       0.5
       ],
       [
-       -1.1012,
-       0.4155
+       -1.2,
+       0.44
       ],
       [
-       -1.1324,
-       0.3948
+       -1.18996,
+       0.39762
       ],
       [
-       -1.1622,
-       0.3974
+       -1.19321,
+       0.39736
       ],
       [
-       -1.1932,
-       0.3974
+       -1.20284,
+       0.39591
+      ],
+      [
+       -1.21192,
+       0.39191
       ],
       [
        -1.2239,
-       0.3908
+       0.39082
+      ],
+      [
+       -1.2417,
+       0.39046
       ],
       [
        -1.2604,
-       0.3916
+       0.39155
       ],
       [
-       -1.3073,
-       0.3988
+       -1.28292,
+       0.39409
       ],
       [
-       -1.3316,
-       0.4075
+       -1.30726,
+       0.39881
       ],
       [
-       -1.3498,
-       0.4101
+       -1.33159,
+       0.40753
       ],
       [
-       -1.3803,
-       0.421
+       -1.34975,
+       0.41007
       ],
       [
-       -1.4042,
+       -1.36791,
+       0.41625
+      ],
+      [
+       -1.38026,
+       0.42097
+      ],
+      [
+       -1.40423,
        0.4246
       ],
       [
+       -1.41113,
+       0.4246
+      ],
+      [
+       -1.41803,
+       0.42387
+      ],
+      [
+       -1.42493,
+       0.42242
+      ],
+      [
        -1.4311,
-       0.4188
+       0.41879
       ],
       [
-       -1.4522,
-       0.4101
+       -1.43619,
+       0.41189
       ],
       [
-       -1.4997,
-       0.3988
+       -1.44091,
+       0.41007
       ],
       [
-       -1.5226,
-       0.3981
+       -1.45217,
+       0.41007
       ],
       [
-       -1.5442,
-       0.3934
+       -1.45979,
+       0.40717
       ],
       [
-       -1.5802,
+       -1.46815,
+       0.40245
+      ],
+      [
+       -1.47686,
+       0.4039
+      ],
+      [
+       -1.48885,
+       0.40027
+      ],
+      [
+       -1.49974,
+       0.39881
+      ],
+      [
+       -1.51064,
+       0.39881
+      ],
+      [
+       -1.52263,
+       0.39809
+      ],
+      [
+       -1.53388,
+       0.39373
+      ],
+      [
+       -1.54423,
+       0.39337
+      ],
+      [
+       -1.56348,
+       0.39337
+      ],
+      [
+       -1.58019,
        0.393
       ],
       [
-       -1.6076,
-       0.3868
+       -1.59908,
+       0.39191
       ],
       [
-       -1.6352,
-       0.3759
+       -1.60761,
+       0.38683
       ],
       [
-       -1.6957,
+       -1.62069,
+       0.38211
+      ],
+      [
+       -1.63521,
+       0.37593
+      ],
+      [
+       -1.67317,
+       0.36613
+      ],
+      [
+       -1.69568,
        0.3614
       ],
       [
-       -1.7645,
-       0.361
+       -1.71094,
+       0.36032
       ],
       [
-       -1.7473,
-       0.4315
+       -1.7271,
+       0.36032
+      ],
+      [
+       -1.75097,
+       0.36078
+      ],
+      [
+       -1.74862,
+       0.39231
       ]
      ],
      "summary": "After a week Bilbo and Gandalf leave Rivendell in wind and rain, cross the swollen ford at the edge of the Wild at evening and ride on over the old road, this time with no trolls. Not far from the road they dig up the trolls' gold, still hidden and untouched, and share it. Position interpolated.",
@@ -1524,300 +2144,228 @@
      "camp": false,
      "path": [
       [
-       -1.7473,
-       0.4315
+       -1.74862,
+       0.39231
       ],
       [
-       -1.7645,
-       0.361
+       -1.75097,
+       0.36078
       ],
       [
-       -1.8348,
-       0.3658
+       -1.81953,
+       0.36286
       ],
       [
-       -1.8599,
-       0.3716
+       -1.8504,
+       0.37085
       ],
       [
-       -1.918,
-       0.3785
+       -1.91796,
+       0.37848
       ],
       [
-       -1.9448,
-       0.3923
+       -1.94483,
+       0.39228
       ],
       [
-       -1.951,
-       0.401
+       -1.95101,
+       0.40099
       ],
       [
-       -2.0654,
-       0.4282
+       -2.08175,
+       0.43295
       ],
       [
-       -2.0886,
-       0.4319
+       -2.09919,
+       0.42968
       ],
       [
-       -2.113,
-       0.4308
+       -2.14495,
+       0.43259
       ],
       [
-       -2.1333,
-       0.4319
+       -2.19216,
+       0.4493
       ],
       [
-       -2.158,
-       0.4359
+       -2.21196,
+       0.44566
       ],
       [
-       -2.1769,
-       0.4439
+       -2.24101,
+       0.45947
       ],
       [
-       -2.2018,
-       0.4497
+       -2.25481,
+       0.45947
       ],
       [
-       -2.2301,
-       0.4529
+       -2.27479,
+       0.47181
       ],
       [
-       -2.2548,
-       0.4595
+       -2.28423,
+       0.47254
       ],
       [
-       -2.2842,
-       0.4725
+       -2.34652,
+       0.46746
       ],
       [
-       -2.3169,
-       0.4675
+       -2.37775,
+       0.46128
       ],
       [
-       -2.3465,
-       0.4675
+       -2.3861,
+       0.45511
       ],
       [
-       -2.3777,
-       0.4613
+       -2.49615,
+       0.43913
       ],
       [
-       -2.3984,
-       0.4536
+       -2.52884,
+       0.43804
       ],
       [
-       -2.4195,
-       0.4515
+       -2.61891,
+       0.44893
       ],
       [
-       -2.434,
-       0.4475
+       -2.70081,
+       0.42533
       ],
       [
-       -2.4744,
-       0.4409
+       -2.82229,
+       0.43114
       ],
       [
-       -2.4962,
-       0.4391
+       -2.89046,
+       0.41872
       ],
       [
-       -2.5288,
-       0.438
+       -2.92344,
+       0.40426
       ],
       [
-       -2.6062,
-       0.4482
+       -3.04257,
+       0.38792
       ],
       [
-       -2.6316,
-       0.4475
+       -3.15116,
+       0.38864
       ],
       [
-       -2.661,
-       0.437
+       -3.23215,
+       0.40535
       ],
       [
-       -2.6965,
-       0.4282
+       -3.28118,
+       0.39954
       ],
       [
-       -2.7248,
-       0.4253
+       -3.3224,
+       0.38864
       ],
       [
-       -2.7673,
-       0.4304
+       -3.34056,
+       0.38901
       ],
       [
-       -2.8223,
-       0.4311
+       -3.41229,
+       0.3999
       ],
       [
-       -2.847,
-       0.4242
+       -3.46568,
+       0.41661
       ],
       [
-       -2.8784,
-       0.4213
+       -3.58481,
+       0.40535
       ],
       [
-       -2.8905,
-       0.4187
+       -3.60042,
+       0.39845
       ],
       [
-       -2.9234,
-       0.4043
+       -3.74096,
+       0.43075
       ],
       [
-       -2.9474,
-       0.4024
+       -3.80252,
+       0.43511
       ],
       [
-       -2.9968,
-       0.3926
+       -3.82322,
+       0.43293
       ],
       [
-       -3.0426,
-       0.3879
+       -3.93844,
+       0.39207
       ],
       [
-       -3.1512,
-       0.3886
+       -3.95996,
+       0.3888
       ],
       [
-       -3.2321,
-       0.4053
+       -3.97086,
+       0.39098
       ],
       [
-       -3.2496,
-       0.4043
+       -3.97358,
+       0.39752
       ],
       [
-       -3.3155,
-       0.3897
+       -4.00872,
+       0.40297
       ],
       [
-       -3.3406,
-       0.389
+       -4.02506,
+       0.39861
       ],
       [
-       -3.3656,
-       0.3926
+       -4.08826,
+       0.39806
       ],
       [
-       -3.425,
-       0.405
+       -4.11876,
+       0.38771
       ],
       [
-       -3.4657,
-       0.4166
-      ],
-      [
-       -3.4878,
-       0.4166
-      ],
-      [
-       -3.5521,
-       0.4072
-      ],
-      [
-       -3.5848,
-       0.4053
-      ],
-      [
-       -3.6117,
-       0.4139
-      ],
-      [
-       -3.638,
-       0.409
-      ],
-      [
-       -3.6669,
-       0.4144
-      ],
-      [
-       -3.6908,
-       0.4209
-      ],
-      [
-       -3.7104,
-       0.4231
-      ],
-      [
-       -3.741,
-       0.4308
-      ],
-      [
-       -3.8025,
-       0.4351
-      ],
-      [
-       -3.8232,
-       0.4329
-      ],
-      [
-       -3.9474,
-       0.391
-      ],
-      [
-       -3.9978,
-       0.403
-      ],
-      [
-       -4.0087,
-       0.403
-      ],
-      [
-       -4.0365,
-       0.3986
-      ],
-      [
-       -4.0883,
-       0.3981
-      ],
-      [
-       -4.1046,
-       0.3921
-      ],
-      [
-       -4.1307,
-       0.3877
-      ],
-      [
-       -4.1427,
-       0.3915
-      ],
-      [
-       -4.1784,
-       0.3904
+       -4.15227,
+       0.39316
       ],
       [
        -4.1964,
-       0.385
+       0.38499
       ],
       [
-       -4.2204,
-       0.3828
+       -4.25251,
+       0.38281
       ],
       [
-       -4.2525,
-       0.3828
+       -4.2822,
+       0.3839
       ],
       [
-       -4.2947,
-       0.3877
+       -4.29248,
+       0.38703
       ],
       [
-       -4.319,
-       0.3855
+       -4.305,
+       0.3985
       ],
       [
-       -4.3306,
-       0.4189
+       -4.322,
+       0.4005
+      ],
+      [
+       -4.33209,
+       0.4071
+      ],
+      [
+       -4.33064,
+       0.41886
       ]
      ],
      "summary": "Bilbo and Gandalf come in sight of his own Hill, cross the bridge and pass the mill, and reach Bag End near lunchtime in the middle of the auction of his effects, advertised for June 22, as he has been presumed dead.",
@@ -1896,12 +2444,16 @@
      "camp": true,
      "path": [
       [
-       -4.3306,
-       0.4189
+       -4.33064,
+       0.41886
       ],
       [
-       -4.2981,
-       0.3975
+       -4.34499,
+       0.4105
+      ],
+      [
+       -4.34604,
+       0.37608
       ],
       [
        -4.228,
@@ -1926,8 +2478,12 @@
        0.3712
       ],
       [
-       -4.25583,
-       0.2503
+       -4.215,
+       0.335
+      ],
+      [
+       -4.18943,
+       0.29664
       ]
      ],
      "summary": "Next morning they follow the road over the hills towards the Woody End. A Black Rider comes up behind them and they hide beside the road, then keep off it. That night, on the lane through the oak-wood towards Woodhall, they fall in with Gildor Inglorion and his Elves, who feed them, give counsel and let them sleep. Appendix B has no entry for the day; the date is counted from the narrative. Position interpolated.",
@@ -1944,12 +2500,24 @@
      "camp": false,
      "path": [
       [
-       -4.25583,
-       0.2503
+       -4.18943,
+       0.29664
       ],
       [
-       -4.07658,
-       0.24888
+       -4.15789,
+       0.29051
+      ],
+      [
+       -4.14,
+       0.297
+      ],
+      [
+       -4.1,
+       0.28
+      ],
+      [
+       -4.05352,
+       0.26265
       ]
      ],
      "summary": "In the afternoon Farmer Maggot meets them on his land, tells them that a black-cloaked rider came to his door asking for Baggins, and gives them supper. Position interpolated from the stated route.",
@@ -1966,16 +2534,24 @@
      "camp": true,
      "path": [
       [
-       -4.0766,
-       0.2489
+       -4.05352,
+       0.26265
       ],
       [
-       -4.0089,
-       0.2905
+       -4.03,
+       0.2685
       ],
       [
-       -3.9806,
-       0.2841
+       -4.00894,
+       0.29051
+      ],
+      [
+       -3.995,
+       0.3
+      ],
+      [
+       -3.98495,
+       0.30974
       ]
      ],
      "summary": "After supper Maggot drives them in his waggon through the dark and fog to the Ferry lane, where they meet Merry. They cross the Brandywine on the ferry by night and walk on to Frodo's new house at Crickhollow, where Fatty Bolger opens the door. Position interpolated.",
@@ -1996,20 +2572,108 @@
      "camp": true,
      "path": [
       [
-       -3.9806,
-       0.2841
+       -3.98495,
+       0.30974
       ],
       [
        -3.9622,
        0.2911
       ],
       [
-       -3.8905,
-       0.2094
+       -3.95166,
+       0.28843
       ],
       [
-       -3.9975,
-       0.1614
+       -3.92,
+       0.245
+      ],
+      [
+       -3.89049,
+       0.20937
+      ],
+      [
+       -3.88708,
+       0.20937
+      ],
+      [
+       -3.88349,
+       0.21296
+      ],
+      [
+       -3.88169,
+       0.21296
+      ],
+      [
+       -3.8781,
+       0.21655
+      ],
+      [
+       -3.87271,
+       0.21655
+      ],
+      [
+       -3.87091,
+       0.21835
+      ],
+      [
+       -3.86552,
+       0.21835
+      ],
+      [
+       -3.86373,
+       0.22014
+      ],
+      [
+       -3.86013,
+       0.22014
+      ],
+      [
+       -3.85834,
+       0.22194
+      ],
+      [
+       -3.85654,
+       0.22194
+      ],
+      [
+       -3.85474,
+       0.22374
+      ],
+      [
+       -3.84397,
+       0.22374
+      ],
+      [
+       -3.84217,
+       0.22553
+      ],
+      [
+       -3.83678,
+       0.22553
+      ],
+      [
+       -3.83498,
+       0.22733
+      ],
+      [
+       -3.82959,
+       0.22733
+      ],
+      [
+       -3.8278,
+       0.22913
+      ],
+      [
+       -3.826,
+       0.22913
+      ],
+      [
+       -3.82061,
+       0.23452
+      ],
+      [
+       -3.82148,
+       0.23713
       ]
      ],
      "summary": "Early in the morning Merry leads them out through the tunnel-gate in the High Hay into the Old Forest. Old Man Willow traps Merry and Pippin; Tom Bombadil rescues them and brings them to his house after dark. Date from Appendix B; positions along the way interpolated.",
@@ -2034,12 +2698,12 @@
      "camp": true,
      "path": [
       [
-       -3.9975,
-       0.1614
+       -3.82148,
+       0.23713
       ],
       [
-       -3.99482,
-       0.16226
+       -3.82148,
+       0.23713
       ]
      ],
      "summary": "The hobbits stay a second night in Bombadil's house. It rains all day, and Tom tells long tales of the Forest, the Barrow-downs and the Barrow-wights.",
@@ -2060,20 +2724,28 @@
      "camp": true,
      "path": [
       [
-       -3.9948,
-       0.1623
+       -3.82148,
+       0.23713
       ],
       [
-       -3.9975,
-       0.1614
+       -3.79,
+       0.265
       ],
       [
-       -3.6721,
-       0.1899
+       -3.72,
+       0.215
       ],
       [
-       -3.6677,
-       0.1864
+       -3.67211,
+       0.18993
+      ],
+      [
+       -3.6616,
+       0.20132
+      ],
+      [
+       -3.66773,
+       0.18642
       ]
      ],
      "summary": "They leave Tom's house in the morning and ride on to the Barrow-downs. In the fog they rest at midday by a standing stone and sleep, then wake separated and the barrow-wight takes them. Frodo spends the night in the barrow. Positions on the downs interpolated.",
@@ -2094,16 +2766,28 @@
      "camp": false,
      "path": [
       [
-       -3.6677,
-       0.1864
+       -3.66773,
+       0.18642
       ],
       [
-       -3.64,
-       0.3
+       -3.665,
+       0.27
       ],
       [
-       -3.6088,
-       0.406
+       -3.64876,
+       0.41099
+      ],
+      [
+       -3.638,
+       0.40896
+      ],
+      [
+       -3.61564,
+       0.40271
+      ],
+      [
+       -3.60837,
+       0.40601
       ]
      ],
      "summary": "Bombadil frees them at dawn and gives each a dagger from the barrow hoard. They ride out of the Downs with him and reach the East Road at sunset, where Tom leaves them. They come to Bree after dark and lodge at the Prancing Pony, where they meet Strider.",
@@ -2128,20 +2812,44 @@
      "camp": true,
      "path": [
       [
-       -3.6088,
-       0.406
+       -3.60837,
+       0.40601
       ],
       [
-       -3.5559,
-       0.4197
+       -3.60474,
+       0.39966
       ],
       [
-       -3.5749,
-       0.4357
+       -3.60042,
+       0.39845
       ],
       [
-       -3.5409,
-       0.4793
+       -3.59207,
+       0.40063
+      ],
+      [
+       -3.58481,
+       0.40535
+      ],
+      [
+       -3.57427,
+       0.40572
+      ],
+      [
+       -3.57039,
+       0.40597
+      ],
+      [
+       -3.568,
+       0.43
+      ],
+      [
+       -3.565,
+       0.46
+      ],
+      [
+       -3.54087,
+       0.47934
       ]
      ],
      "summary": "The ponies are stolen in the night, and after a delay of over three hours Strider leads them out of Bree by the South-gate with Bill Ferny's pony. They follow the Road for some miles, then take a narrow track north into the wooded valley, steering towards Archet to pass it on the east and take a wandering course to shake off pursuit. Camp position interpolated.",
@@ -2166,24 +2874,28 @@
      "camp": true,
      "path": [
       [
-       -3.5409,
-       0.4793
+       -3.54087,
+       0.47934
       ],
       [
-       -3.46,
-       0.38
+       -3.36415,
+       0.46319
       ],
       [
-       -3.3641,
-       0.4632
+       -3.2,
+       0.47
       ],
       [
-       -3.1,
-       0.46
+       -3.0,
+       0.478
       ],
       [
-       -2.9366,
-       0.4409
+       -2.968,
+       0.455
+      ],
+      [
+       -2.93575,
+       0.44131
       ]
      ],
      "summary": "On the third day out from Bree they leave the Chetwood and enter the Midgewater Marshes, where midges and neekerbreekers torment them. They see lightning-like flashes in the east on the night of Oct 3. They leave the marshes on the fifth day, reach the line of hills on Oct 5 and follow an old path south along their feet, coming to Weathertop from the north at midday on Oct 6. Stage leg; camps interpolated.",
@@ -2205,12 +2917,12 @@
      "camp": true,
      "path": [
       [
-       -2.9366,
-       0.4409
+       -2.93575,
+       0.44131
       ],
       [
-       -2.93488,
-       0.44175
+       -2.94101,
+       0.44131
       ]
      ],
      "summary": "From the hill-top Strider finds Gandalf's runes G3 and sees Riders on the Road, so they shelter in the dell on the west flank. That night the Black Riders attack. Frodo puts on the Ring and is stabbed in the shoulder with a Morgul-knife; Strider and the hobbits drive the Riders off with fire.",
@@ -2231,24 +2943,32 @@
      "camp": true,
      "path": [
       [
-       -2.9349,
-       0.4417
+       -2.94101,
+       0.44131
       ],
       [
-       -2.7,
-       0.46
+       -2.95325,
+       0.40128
       ],
       [
-       -2.4,
-       0.4
+       -2.93,
+       0.385
       ],
       [
-       -2.2,
-       0.38
+       -2.75,
+       0.385
       ],
       [
-       -2.0557,
-       0.4262
+       -2.5,
+       0.395
+      ],
+      [
+       -2.3,
+       0.405
+      ],
+      [
+       -2.07272,
+       0.43034
       ]
      ],
      "summary": "At first light they leave Weathertop with Frodo on the pony and go south, crossing the Road for wood and cover. Strider uses athelas on the wound. After four more days, on the sixth day, they turn north-east and see the wooded valley of the Hoarwell. Stage leg; daily positions interpolated.",
@@ -2270,11 +2990,15 @@
      "camp": false,
      "path": [
       [
-       -2.0557,
-       0.4262
+       -2.07272,
+       0.43034
       ],
       [
-       -2.05395,
+       -2.06541,
+       0.42823
+      ],
+      [
+       -2.0557,
        0.4262
       ]
      ],
@@ -2296,12 +3020,32 @@
      "camp": true,
      "path": [
       [
-       -2.05395,
+       -2.0557,
        0.4262
       ],
       [
-       -1.74904,
-       0.43058
+       -2.04713,
+       0.4244
+      ],
+      [
+       -2.03,
+       0.47
+      ],
+      [
+       -1.93,
+       0.515
+      ],
+      [
+       -1.84,
+       0.46
+      ],
+      [
+       -1.8,
+       0.42
+      ],
+      [
+       -1.75038,
+       0.39143
       ]
      ],
      "summary": "North of the Road they wander for days through pathless hills, in rain, climbing out of narrow dales until Strider finds they have gone too far north. Frodo grows worse. They turn back to the Road and at midday on Oct 18 come on the stone trolls in a glade. Stage leg; positions interpolated.",
@@ -2322,12 +3066,56 @@
      "camp": true,
      "path": [
       [
-       -1.74904,
-       0.43058
+       -1.75038,
+       0.39143
       ],
       [
-       -1.45,
-       0.43
+       -1.735,
+       0.364
+      ],
+      [
+       -1.73507,
+       0.36047
+      ],
+      [
+       -1.7271,
+       0.36032
+      ],
+      [
+       -1.71094,
+       0.36032
+      ],
+      [
+       -1.69568,
+       0.3614
+      ],
+      [
+       -1.67317,
+       0.36613
+      ],
+      [
+       -1.63521,
+       0.37593
+      ],
+      [
+       -1.62069,
+       0.38211
+      ],
+      [
+       -1.60761,
+       0.38683
+      ],
+      [
+       -1.59908,
+       0.39191
+      ],
+      [
+       -1.58019,
+       0.393
+      ],
+      [
+       -1.56671,
+       0.3933
       ]
      ],
      "summary": "In the afternoon they go on down the woods and reach a high bank above the Road. At dusk Glorfindel, sent from Rivendell, meets them, heals Frodo's pain somewhat and gives him his white horse. They march on into the night and sleep in the heather. Appendix B dates the meeting Oct 18. Position interpolated.",
@@ -2348,12 +3136,80 @@
      "camp": true,
      "path": [
       [
-       -1.45,
-       0.43
+       -1.56671,
+       0.3933
       ],
       [
-       -1.28,
-       0.41
+       -1.56348,
+       0.39337
+      ],
+      [
+       -1.54423,
+       0.39337
+      ],
+      [
+       -1.53388,
+       0.39373
+      ],
+      [
+       -1.52263,
+       0.39809
+      ],
+      [
+       -1.51064,
+       0.39881
+      ],
+      [
+       -1.49974,
+       0.39881
+      ],
+      [
+       -1.48885,
+       0.40027
+      ],
+      [
+       -1.47686,
+       0.4039
+      ],
+      [
+       -1.46815,
+       0.40245
+      ],
+      [
+       -1.45979,
+       0.40717
+      ],
+      [
+       -1.45217,
+       0.41007
+      ],
+      [
+       -1.44091,
+       0.41007
+      ],
+      [
+       -1.43619,
+       0.41189
+      ],
+      [
+       -1.4311,
+       0.41879
+      ],
+      [
+       -1.42493,
+       0.42242
+      ],
+      [
+       -1.41803,
+       0.42387
+      ],
+      [
+       -1.41113,
+       0.4246
+      ],
+      [
+       -1.40423,
+       0.4246
       ]
      ],
      "summary": "After about five hours of sleep they take the Road again with Glorfindel urging them on, and cover almost twenty miles before nightfall, camping where the Road bends down towards the valley. Position interpolated.",
@@ -2370,16 +3226,72 @@
      "camp": false,
      "path": [
       [
-       -1.28,
-       0.41
+       -1.40423,
+       0.4246
       ],
       [
-       -1.19,
-       0.3976
+       -1.38026,
+       0.42097
       ],
       [
-       -1.0672,
-       0.4897
+       -1.36791,
+       0.41625
+      ],
+      [
+       -1.34975,
+       0.41007
+      ],
+      [
+       -1.33159,
+       0.40753
+      ],
+      [
+       -1.30726,
+       0.39881
+      ],
+      [
+       -1.28292,
+       0.39409
+      ],
+      [
+       -1.2604,
+       0.39155
+      ],
+      [
+       -1.2417,
+       0.39046
+      ],
+      [
+       -1.2239,
+       0.39082
+      ],
+      [
+       -1.21192,
+       0.39191
+      ],
+      [
+       -1.20284,
+       0.39591
+      ],
+      [
+       -1.19321,
+       0.39736
+      ],
+      [
+       -1.18996,
+       0.39762
+      ],
+      [
+       -1.15,
+       0.425
+      ],
+      [
+       -1.109,
+       0.467
+      ],
+      [
+       -1.06805,
+       0.48886
       ]
      ],
      "summary": "They go on early; in the late afternoon the Black Riders ride down on them. Frodo, on Glorfindel's horse, is carried across the Ford of Bruinen, and the river rises and sweeps the Riders away. He wakes in Rivendell on Oct 24.",
@@ -2462,24 +3374,24 @@
      "camp": true,
      "path": [
       [
-       -1.068,
-       0.4889
+       -1.06717,
+       0.48974
       ],
       [
-       -1.12,
-       0.25
+       -1.18996,
+       0.39762
       ],
       [
-       -1.25,
-       -0.05
+       -1.3,
+       0.13
       ],
       [
        -1.45,
-       -0.28
+       -0.13
       ],
       [
-       -1.55,
-       -0.33
+       -1.74562,
+       -0.47919
       ]
      ],
      "summary": "The Company leaves Rivendell at dusk, crosses the Ford of Bruinen, leaves the Road and goes south by narrow paths west of the Misty Mountains. They sleep through the middle of the day in hollows and thickets and march from the evening through the night. After a fortnight, at dawn on Jan 8 at the end of a night-march, they reach a ridge of ancient holly-trees on the border of Hollin. Daily positions interpolated.",
@@ -2501,16 +3413,16 @@
      "camp": true,
      "path": [
       [
-       -1.55,
-       -0.33
+       -1.74562,
+       -0.47919
+      ],
+      [
+       -1.64,
+       -0.47
       ],
       [
        -1.52,
-       -0.36
-      ],
-      [
-       -1.5,
-       -0.4
+       -0.45
       ]
      ],
      "summary": "They rest in the holly ridge on Jan 8 and watch the crebain pass overhead, so they put out the fire and set out at dusk, turning half east towards Caradhras along the remains of an ancient road. They march two more nights, climbing, and by the third morning (Jan 11) Caradhras stands before them. In the afternoon Gandalf and Aragorn decide to try the Redhorn Gate. Positions interpolated.",
@@ -2531,20 +3443,16 @@
      "camp": true,
      "path": [
       [
-       -1.5,
-       -0.4
-      ],
-      [
-       -1.4,
+       -1.52,
        -0.45
       ],
       [
-       -1.27,
+       -1.3,
        -0.5
       ],
       [
-       -1.16,
-       -0.55
+       -1.15914,
+       -0.55914
       ]
      ],
      "summary": "At dusk on Jan 11 they set out up the old road, each carrying wood, and by midnight reach the flanks of the mountain. Snow falls and then a blizzard; they halt under a cliff, light a fire and are snowed in until dawn on Jan 12. Appendix B gives Jan 11 and 12 for the snow. Positions on the slope interpolated.",
@@ -2565,16 +3473,36 @@
      "camp": true,
      "path": [
       [
-       -1.16,
-       -0.55
+       -1.15914,
+       -0.55914
       ],
       [
-       -1.25,
-       -0.6
+       -1.22,
+       -0.575
       ],
       [
-       -1.34,
-       -0.67
+       -1.42974,
+       -0.59039
+      ],
+      [
+       -1.455,
+       -0.655
+      ],
+      [
+       -1.49,
+       -0.7
+      ],
+      [
+       -1.49,
+       -0.735
+      ],
+      [
+       -1.43,
+       -0.725
+      ],
+      [
+       -1.38187,
+       -0.70606
       ],
       [
        -1.3742,
@@ -2607,6 +3535,14 @@
        -0.7095
       ],
       [
+       -1.32,
+       -0.695
+      ],
+      [
+       -1.25,
+       -0.69
+      ],
+      [
        -1.17004,
        -0.67128
       ]
@@ -2629,32 +3565,48 @@
      "camp": true,
      "path": [
       [
-       -1.17,
-       -0.6713
+       -1.17004,
+       -0.67128
       ],
       [
        -1.003,
        -0.64
       ],
       [
-       -0.9982,
-       -0.5988
+       -0.985,
+       -0.64912
       ],
       [
-       -0.965,
-       -0.62
+       -0.87972,
+       -0.76856
       ],
       [
-       -0.9516,
-       -0.6835
+       -0.87511,
+       -0.78107
       ],
       [
-       -0.9,
-       -0.82
+       -0.85785,
+       -0.7886
       ],
       [
-       -0.8597,
-       -0.8538
+       -0.85957,
+       -0.79629
+      ],
+      [
+       -0.84352,
+       -0.81498
+      ],
+      [
+       -0.84372,
+       -0.82125
+      ],
+      [
+       -0.8578,
+       -0.82956
+      ],
+      [
+       -0.85156,
+       -0.84014
       ]
      ],
      "summary": "On Jan 15 they find the Chamber of Mazarbul and Balin's tomb, are attacked by Orcs and a cave-troll, and flee down to the Second Hall and the Bridge of Khazad-dûm, where Gandalf falls with the Balrog. They leave by the Great Gates one hour after noon into Dimrill Dale, pass the Mirrormere, follow the Silverlode downstream and come after dark to the edge of Lothlórien and the stream Nimrodel.",
@@ -2679,20 +3631,128 @@
      "camp": true,
      "path": [
       [
-       -0.8597,
-       -0.8538
+       -0.85156,
+       -0.84014
       ],
       [
-       -0.8571,
-       -0.8485
+       -0.85513,
+       -0.84567
       ],
       [
-       -0.3708,
-       -0.5801
+       -0.8533,
+       -0.8375
       ],
       [
-       -0.276,
-       -0.7126
+       -0.83723,
+       -0.84207
+      ],
+      [
+       -0.83583,
+       -0.83639
+      ],
+      [
+       -0.81861,
+       -0.84622
+      ],
+      [
+       -0.80975,
+       -0.83781
+      ],
+      [
+       -0.79573,
+       -0.83933
+      ],
+      [
+       -0.78869,
+       -0.84723
+      ],
+      [
+       -0.74935,
+       -0.85725
+      ],
+      [
+       -0.73811,
+       -0.85108
+      ],
+      [
+       -0.71937,
+       -0.85214
+      ],
+      [
+       -0.7136,
+       -0.84596
+      ],
+      [
+       -0.69664,
+       -0.84677
+      ],
+      [
+       -0.67122,
+       -0.83093
+      ],
+      [
+       -0.65163,
+       -0.82794
+      ],
+      [
+       -0.65244,
+       -0.82044
+      ],
+      [
+       -0.64312,
+       -0.817
+      ],
+      [
+       -0.63507,
+       -0.8011
+      ],
+      [
+       -0.59603,
+       -0.78925
+      ],
+      [
+       -0.5816,
+       -0.77913
+      ],
+      [
+       -0.54494,
+       -0.80407
+      ],
+      [
+       -0.52773,
+       -0.7981
+      ],
+      [
+       -0.5075,
+       -0.81314
+      ],
+      [
+       -0.47188,
+       -0.82362
+      ],
+      [
+       -0.44477,
+       -0.82468
+      ],
+      [
+       -0.42662,
+       -0.81481
+      ],
+      [
+       -0.35636,
+       -0.81572
+      ],
+      [
+       -0.35211,
+       -0.80296
+      ],
+      [
+       -0.3,
+       -0.725
+      ],
+      [
+       -0.28264,
+       -0.70943
       ]
      ],
      "summary": "They spend the rest of the night in a tree by Nimrodel, where Haldir finds them. On Jan 16 Haldir and his brother Rúmil take them south along the Silverlode, across it on ropes into the Naith of Lórien, and on blindfold; they sleep a night in the wood. On Jan 17 the bandages are removed at Cerin Amroth and they reach Caras Galadhon at evening. Positions interpolated.",
@@ -2717,12 +3777,16 @@
      "camp": true,
      "path": [
       [
-       -0.276,
-       -0.7126
+       -0.28264,
+       -0.70943
       ],
       [
-       -0.28,
-       -0.7
+       -0.276,
+       -0.70169
+      ],
+      [
+       -0.27688,
+       -0.70826
       ]
      ],
      "summary": "The Company is lodged at Caras Galadhon and received by Celeborn and Galadriel. The text gives no count of days (Sam recalls three nights for certain, 'never a whole month'). Appendix B dates the Mirror of Galadriel Feb 15. Positions here are not tracked day by day; the leg marks the stay about Caras Galadhon.",
@@ -2747,20 +3811,48 @@
      "camp": true,
      "path": [
       [
-       -0.28,
-       -0.7
+       -0.27688,
+       -0.70826
       ],
       [
-       -0.276,
-       -0.7126
+       -0.23359,
+       -0.77676
       ],
       [
-       -0.2047,
-       -0.7937
+       -0.20484,
+       -0.79359
       ],
       [
-       -0.24,
-       -0.75
+       -0.19945,
+       -0.80437
+      ],
+      [
+       -0.18148,
+       -0.81695
+      ],
+      [
+       -0.15993,
+       -0.8421
+      ],
+      [
+       -0.15633,
+       -0.8403
+      ],
+      [
+       -0.14016,
+       -0.85108
+      ],
+      [
+       -0.14016,
+       -0.86365
+      ],
+      [
+       -0.12759,
+       -0.88162
+      ],
+      [
+       -0.13197,
+       -0.88205
       ]
      ],
      "summary": "After the morning meal on Feb 16 the Company leaves the fountain lawn with Haldir and walks about ten miles to the hythe on the Silverlode, where three grey boats wait. At noon the Lord and Lady hold a parting feast and give their gifts. The boats go down the Silverlode into the Great River and south, and the Company camps that night on the west bank. Appendix B dates the farewell Feb 16.",
@@ -2785,232 +3877,92 @@
      "camp": true,
      "path": [
       [
-       -0.24,
-       -0.75
+       -0.13197,
+       -0.88205
       ],
       [
-       -0.2428,
-       -0.7751
-      ],
-      [
-       -0.2162,
-       -0.7884
-      ],
-      [
-       -0.1725,
-       -0.8295
-      ],
-      [
-       -0.1402,
-       -0.8637
-      ],
-      [
-       -0.097,
-       -0.9283
-      ],
-      [
-       -0.0899,
-       -0.9463
-      ],
-      [
-       -0.0737,
-       -0.9697
-      ],
-      [
-       -0.0457,
+       -0.04575,
        -0.986
       ],
       [
-       -0.0041,
-       -0.9897
+       0.10865,
+       -0.99611
       ],
       [
-       0.0235,
-       -0.9953
+       0.15866,
+       -1.03596
       ],
       [
-       0.0715,
-       -1.001
+       0.15481,
+       -1.07621
       ],
       [
-       0.1086,
-       -0.9961
+       0.0718,
+       -1.13314
       ],
       [
-       0.1337,
-       -1.0092
+       0.04307,
+       -1.17803
       ],
       [
-       0.1587,
-       -1.036
+       0.07721,
+       -1.27684
       ],
       [
-       0.1551,
-       -1.0678
+       0.10415,
+       -1.30378
       ],
       [
-       0.1406,
-       -1.0832
+       0.179,
+       -1.33815
       ],
       [
-       0.1231,
-       -1.0982
+       0.24104,
+       -1.33815
       ],
       [
-       0.1085,
-       -1.1149
+       0.38447,
+       -1.2745
       ],
       [
-       0.0849,
-       -1.1285
+       0.45134,
+       -1.26845
       ],
       [
-       0.0646,
-       -1.1493
+       0.56496,
+       -1.34218
       ],
       [
-       0.0575,
-       -1.1583
+       0.57765,
+       -1.43917
       ],
       [
-       0.0449,
-       -1.1852
+       0.5019,
+       -1.51572
       ],
       [
-       0.0515,
-       -1.2131
+       0.51435,
+       -1.6182
       ],
       [
-       0.07,
-       -1.2517
+       0.57662,
+       -1.65589
       ],
       [
-       0.0772,
-       -1.2714
-      ],
-      [
-       0.0952,
-       -1.2948
-      ],
-      [
-       0.1491,
-       -1.3199
-      ],
-      [
-       0.1705,
-       -1.3325
-      ],
-      [
-       0.1911,
-       -1.3381
-      ],
-      [
-       0.2217,
-       -1.3381
-      ],
-      [
-       0.2471,
-       -1.3341
-      ],
-      [
-       0.3039,
-       -1.3116
-      ],
-      [
-       0.3353,
-       -1.3039
-      ],
-      [
-       0.351,
-       -1.2938
-      ],
-      [
-       0.3752,
-       -1.2842
-      ],
-      [
-       0.4127,
-       -1.2721
-      ],
-      [
-       0.4425,
-       -1.2693
-      ],
-      [
-       0.4671,
-       -1.2801
-      ],
-      [
-       0.4936,
-       -1.2967
-      ],
-      [
-       0.5126,
-       -1.3184
-      ],
-      [
-       0.5533,
-       -1.3377
-      ],
-      [
-       0.5698,
-       -1.3652
-      ],
-      [
-       0.5783,
-       -1.4115
-      ],
-      [
-       0.5748,
-       -1.4428
-      ],
-      [
-       0.5386,
-       -1.475
-      ],
-      [
-       0.5136,
-       -1.5012
-      ],
-      [
-       0.5011,
-       -1.5302
-      ],
-      [
-       0.4987,
-       -1.5532
-      ],
-      [
-       0.5055,
-       -1.583
-      ],
-      [
-       0.5263,
-       -1.6254
-      ],
-      [
-       0.5587,
-       -1.6397
-      ],
-      [
-       0.5892,
+       0.60536,
        -1.6505
       ],
       [
-       0.6179,
-       -1.6577
+       0.75986,
+       -1.71338
       ],
       [
-       0.6754,
-       -1.6757
+       0.77962,
+       -1.7529
       ],
       [
-       0.7024,
-       -1.681
-      ],
-      [
-       0.7295,
-       -1.6012
+       0.78029,
+       -1.82533
       ]
      ],
      "summary": "The boats go down the Anduin; the enemy shows no sign for two days. On the third day the trees fail and the Brown Lands lie to the east. At dusk on Feb 19 Sam sees a log with eyes, and that night Frodo and Aragorn watch Gollum come. After that the country turns stony and hilly as they near the Emyn Muil. They rest by day on Feb 23 and set out by night. Daily positions interpolated; the stage ends above the rapids of Sarn Gebir.",
@@ -3028,16 +3980,40 @@
      "camp": true,
      "path": [
       [
-       0.7295,
-       -1.6012
+       0.78029,
+       -1.82533
       ],
       [
-       0.7024,
-       -1.681
+       0.80118,
+       -1.84452
       ],
       [
-       0.7295,
-       -1.7064
+       0.80118,
+       -1.86787
+      ],
+      [
+       0.79219,
+       -1.9038
+      ],
+      [
+       0.81016,
+       -1.92715
+      ],
+      [
+       0.81016,
+       -1.93254
+      ],
+      [
+       0.8085,
+       -1.9342
+      ],
+      [
+       0.81288,
+       -1.9342
+      ],
+      [
+       0.80666,
+       -1.92963
       ]
      ],
      "summary": "On the eighth night, Feb 23, they venture down the river in the dark and are carried towards the eastern bank near the rapids. Orcs shoot at them from the shore. They get away upstream, and Legolas shoots down a winged creature in the night. Appendix B dates the attack Feb 23.",
@@ -3058,60 +4034,16 @@
      "camp": true,
      "path": [
       [
-       0.7295,
-       -1.7064
+       0.80666,
+       -1.92963
       ],
       [
-       0.7239,
-       -1.7008
+       0.80386,
+       -1.93358
       ],
       [
-       0.7527,
-       -1.7152
-      ],
-      [
-       0.7724,
-       -1.7313
-      ],
-      [
-       0.7778,
-       -1.7619
-      ],
-      [
-       0.776,
-       -1.7852
-      ],
-      [
-       0.7778,
-       -1.814
-      ],
-      [
-       0.7958,
-       -1.8391
-      ],
-      [
-       0.7994,
-       -1.8697
-      ],
-      [
-       0.7958,
-       -1.8912
-      ],
-      [
-       0.8048,
-       -1.9218
-      ],
-      [
-       0.8056,
-       -1.953
-      ],
-      [
-       0.8016,
-       -1.9664
-      ],
-      [
-       0.7295,
-       -1.9692
+       0.80298,
+       -1.94302
       ]
      ],
      "summary": "In the fog on Feb 24 Aragorn and Legolas scout and find the old portage-way. The Company carries the boats and baggage past the rapids, which are little more than a mile long, and spends the night at a pool at the south end of the portage. Camp position interpolated.",
@@ -3128,48 +4060,56 @@
      "camp": true,
      "path": [
       [
-       0.7295,
-       -1.9692
+       0.80298,
+       -1.94302
       ],
       [
-       0.8016,
-       -1.9664
+       0.80791,
+       -1.94931
       ],
       [
-       0.8026,
-       -1.9927
+       0.80146,
+       -1.96305
       ],
       [
-       0.7995,
-       -2.024
+       0.80044,
+       -1.98756
       ],
       [
-       0.7842,
-       -2.0485
+       0.81067,
+       -1.99919
       ],
       [
-       0.7524,
-       -2.0753
+       0.80959,
+       -2.01112
       ],
       [
-       0.7321,
-       -2.0998
+       0.77624,
+       -2.06001
       ],
       [
-       0.7175,
-       -2.1242
+       0.73628,
+       -2.08214
       ],
       [
-       0.7,
-       -2.17
+       0.73633,
+       -2.09274
       ],
       [
-       0.66,
+       0.7139,
+       -2.1373
+      ],
+      [
+       0.655,
        -2.21
       ],
       [
-       0.632,
-       -2.258
+       0.64,
+       -2.25
+      ],
+      [
+       0.63876,
+       -2.283
       ]
      ],
      "summary": "On Feb 25 they start at first light keeping close to the western side, pass the Argonath, the Pillars of the Kings, into the lake Nen Hithoel, and at nightfall land at Parth Galen on the western shore below Amon Hen. Appendix B dates the passage Feb 25.",
@@ -3190,16 +4130,28 @@
     },
     {
      "date": "TA 3019 Feb 26",
-     "to": "Parth Galen",
+     "to": "Amon Lhaw (southern slopes)",
      "camp": true,
      "path": [
       [
-       0.632,
-       -2.258
+       0.63876,
+       -2.283
       ],
       [
-       0.62149,
-       -2.24048
+       0.66,
+       -2.2915
+      ],
+      [
+       0.685,
+       -2.2905
+      ],
+      [
+       0.716,
+       -2.2778
+      ],
+      [
+       0.7284,
+       -2.28007
       ]
      ],
      "summary": "Boromir tries to take the Ring from Frodo; Frodo escapes with it and Sam follows. Boromir is slain defending Merry and Pippin, who are taken by Orcs. Frodo and Sam paddle down the western arm of the River past Tol Brandir and land on the southern slopes of Amon Lhaw. The Fellowship is broken. The leg marks the shore.",
@@ -3307,20 +4259,24 @@
      "camp": true,
      "path": [
       [
-       0.632,
-       -2.258
+       0.63876,
+       -2.283
       ],
       [
-       0.64,
-       -2.285
+       0.66,
+       -2.2915
       ],
       [
-       0.7,
-       -2.31
+       0.685,
+       -2.2905
       ],
       [
-       0.78,
-       -2.28
+       0.716,
+       -2.2778
+      ],
+      [
+       0.7284,
+       -2.28007
       ]
      ],
      "summary": "Frodo slips away alone in a boat. Sam, running after him, falls into the River; Frodo pulls him out and will not leave him. They paddle down the western arm past Tol Brandir, cross the current eastward and land on the southern slopes of Amon Lhaw. Appendix B has them enter the eastern Emyn Muil on Feb 26. Positions on the water interpolated.",
@@ -3337,24 +4293,32 @@
     },
     {
      "date": "TA 3019 Feb 27-28",
-     "to": "The Emyn Muil",
+     "to": "East edge of the Emyn Muil",
      "camp": true,
      "path": [
       [
-       0.78,
-       -2.28
+       0.7284,
+       -2.28007
       ],
       [
-       0.86,
-       -2.22
+       0.8,
+       -2.235
       ],
       [
-       0.95,
-       -2.1
+       0.87,
+       -2.19
       ],
       [
-       1.0,
-       -1.98
+       0.94,
+       -2.13
+      ],
+      [
+       1.02,
+       -2.11
+      ],
+      [
+       1.12,
+       -2.07
       ]
      ],
      "summary": "The hobbits climb into the tangled rocks of the Emyn Muil and wander its ridges and cliffs, finding no way down on the east side. Stage leg; daily positions interpolated.",
@@ -3371,16 +4335,20 @@
      "camp": true,
      "path": [
       [
-       1.0,
-       -1.98
-      ],
-      [
-       1.05,
-       -1.97
+       1.12,
+       -2.07
       ],
       [
        1.09,
-       -2.03
+       -2.01
+      ],
+      [
+       1.06,
+       -1.96
+      ],
+      [
+       1.02976,
+       -1.91058
       ]
      ],
      "summary": "Frodo and Sam climb down a cliff by Sam's elven rope and that night take Gollum, who has followed them since Moria, binding him with the rope; Frodo then takes him as their guide. Appendix B dates the meeting Feb 29. Position interpolated.",
@@ -3405,24 +4373,24 @@
      "camp": true,
      "path": [
       [
-       1.09,
-       -2.03
+       1.02976,
+       -1.91058
       ],
       [
-       1.15,
-       -2.1
+       1.08,
+       -1.89
       ],
       [
-       1.2468,
-       -2.1635
+       1.14,
+       -1.96
       ],
       [
-       1.3,
-       -2.28
+       1.2,
+       -2.07
       ],
       [
-       1.42,
-       -2.38
+       1.24677,
+       -2.16351
       ]
      ],
      "summary": "Gollum leads the way into the Dead Marshes, between pools where the faces of the dead lie under the water, and out the other side by Mar 2. Stage leg; daily positions interpolated.",
@@ -3443,16 +4411,24 @@
      "camp": true,
      "path": [
       [
-       1.42,
-       -2.38
+       1.24677,
+       -2.16351
+      ],
+      [
+       1.36,
+       -2.28
       ],
       [
        1.5,
-       -2.42
+       -2.4
       ],
       [
        1.6115,
-       -2.4834
+       -2.48337
+      ],
+      [
+       1.6297,
+       -2.49407
       ]
      ],
      "summary": "They cross the dry waste before Mordor; Appendix B has them at the slag-mounds on Mar 4. They rest through that day in a pit, go on at dusk and reach the Morannon before dawn on Mar 5, where they see the Gate shut and guarded. Days before Mar 4 are interpolated.",
@@ -3473,24 +4449,76 @@
      "camp": true,
      "path": [
       [
-       1.6115,
-       -2.4834
+       1.6297,
+       -2.49407
       ],
       [
-       1.52,
-       -2.6
+       1.56963,
+       -2.46409
       ],
       [
-       1.42,
-       -2.72
+       1.50925,
+       -2.49313
       ],
       [
-       1.32,
-       -2.82
+       1.47786,
+       -2.51461
       ],
       [
-       1.2606,
-       -2.8843
+       1.46238,
+       -2.53329
+      ],
+      [
+       1.41349,
+       -2.55811
+      ],
+      [
+       1.39693,
+       -2.57574
+      ],
+      [
+       1.4059,
+       -2.58534
+      ],
+      [
+       1.37932,
+       -2.61544
+      ],
+      [
+       1.36124,
+       -2.67122
+      ],
+      [
+       1.34867,
+       -2.69328
+      ],
+      [
+       1.34745,
+       -2.73986
+      ],
+      [
+       1.36001,
+       -2.77081
+      ],
+      [
+       1.36124,
+       -2.79532
+      ],
+      [
+       1.37166,
+       -2.81249
+      ],
+      [
+       1.37274,
+       -2.83046
+      ],
+      [
+       1.32928,
+       -2.83737
+      ],
+      [
+       1.26055,
+       -2.88428
       ]
      ],
      "summary": "At dusk on Mar 5 Frodo turns away from the Gate and Gollum leads him south, keeping the road on their left, then down on to it for the second night. At dawn on Mar 7 they reach the first fair country of Ithilien; Faramir's Rangers find them there and bring them blindfolded to Henneth Annûn in the evening of Mar 7. Intermediate positions interpolated.",
@@ -3519,12 +4547,24 @@
      "camp": true,
      "path": [
       [
-       1.2606,
-       -2.8843
+       1.26055,
+       -2.88428
       ],
       [
-       1.2623,
-       -2.8834
+       1.259,
+       -2.8845
+      ],
+      [
+       1.25792,
+       -2.88516
+      ],
+      [
+       1.259,
+       -2.8845
+      ],
+      [
+       1.26055,
+       -2.88428
       ]
      ],
      "summary": "Before dawn on Mar 8 Faramir takes Frodo to see Gollum fishing in the Forbidden Pool and declares his judgment. After morning food they leave the refuge, blindfolded, as Appendix B says on Mar 8.",
@@ -3553,20 +4593,28 @@
      "camp": true,
      "path": [
       [
-       1.2623,
-       -2.8834
+       1.26055,
+       -2.88428
       ],
       [
-       1.31,
-       -2.98
+       1.27,
+       -2.95
       ],
       [
-       1.4,
-       -3.12
+       1.3,
+       -3.03
       ],
       [
-       1.44,
-       -3.2
+       1.33,
+       -3.11
+      ],
+      [
+       1.37,
+       -3.19
+      ],
+      [
+       1.404,
+       -3.25
       ]
      ],
      "summary": "From the refuge Faramir sends them south through the woods of Ithilien. They march seven leagues or more on Mar 8, camp in the wood, and at dusk on Mar 9 reach its southern edge above the Morgul-road. Position of the camp interpolated.",
@@ -3591,16 +4639,28 @@
      "camp": true,
      "path": [
       [
-       1.44,
+       1.404,
+       -3.25
+      ],
+      [
+       1.43,
+       -3.245
+      ],
+      [
+       1.455,
+       -3.215
+      ],
+      [
+       1.47,
        -3.2
       ],
       [
-       1.4678,
-       -3.2571
+       1.472,
+       -3.23
       ],
       [
-       1.458,
-       -3.2683
+       1.46781,
+       -3.25705
       ]
      ],
      "summary": "At sunset on Mar 10 they come into the ring of trees at the Cross-roads, where the last light shows the broken statue's head crowned with flowers. They then take the road east towards the Morgul Vale. Appendix B gives Mar 10 for passing the Cross-roads.",
@@ -3621,12 +4681,48 @@
      "camp": true,
      "path": [
       [
-       1.458,
-       -3.2683
+       1.46781,
+       -3.25705
       ],
       [
-       1.6186,
-       -3.22818
+       1.46616,
+       -3.25333
+      ],
+      [
+       1.46914,
+       -3.252
+      ],
+      [
+       1.48492,
+       -3.25297
+      ],
+      [
+       1.50454,
+       -3.24648
+      ],
+      [
+       1.51327,
+       -3.24912
+      ],
+      [
+       1.516,
+       -3.2475
+      ],
+      [
+       1.52604,
+       -3.24421
+      ],
+      [
+       1.545,
+       -3.2415
+      ],
+      [
+       1.565,
+       -3.2395
+      ],
+      [
+       1.58274,
+       -3.23889
       ]
      ],
      "summary": "On the night of Mar 10 they come to the bridge before Minas Morgul and see the Morgul-host set out, as Appendix B records for Mar 10. Gollum leads them on a path beside the valley to the Stairs, and they climb the Straight Stair and the Winding Stair. Position on the slope interpolated.",
@@ -3647,12 +4743,24 @@
      "camp": true,
      "path": [
       [
-       1.6186,
-       -3.2282
+       1.58274,
+       -3.23889
       ],
       [
-       1.6624,
-       -3.2291
+       1.6,
+       -3.2375
+      ],
+      [
+       1.622,
+       -3.23521
+      ],
+      [
+       1.64,
+       -3.2335
+      ],
+      [
+       1.65599,
+       -3.23202
       ]
      ],
      "summary": "After the Winding Stair they come to the tunnel of Torech Ungol, where Gollum has led them to Shelob's lair. Appendix B places Shelob's lair on Mar 12.",
@@ -3677,8 +4785,16 @@
      "camp": true,
      "path": [
       [
-       1.6624,
-       -3.2291
+       1.65599,
+       -3.23202
+      ],
+      [
+       1.66472,
+       -3.2312
+      ],
+      [
+       1.67431,
+       -3.2303
       ],
       [
        1.67555,
@@ -3711,8 +4827,16 @@
        -3.22906
       ],
       [
-       1.67605,
-       -3.22906
+       1.6771,
+       -3.23061
+      ],
+      [
+       1.67418,
+       -3.22827
+      ],
+      [
+       1.67555,
+       -3.22862
       ]
      ],
      "summary": "Sam passes the Watchers at the gate with Galadriel's phial. He finds the courtyard strewn with Orcs slain in their quarrel, climbs the Tower and finds Frodo in the high chamber. Appendix B gives Mar 14.",
@@ -3733,12 +4857,24 @@
      "camp": true,
      "path": [
       [
-       1.67605,
-       -3.22906
+       1.67555,
+       -3.22862
       ],
       [
-       1.7106,
-       -3.2203
+       1.6771,
+       -3.2306
+      ],
+      [
+       1.67506,
+       -3.24422
+      ],
+      [
+       1.67853,
+       -3.24465
+      ],
+      [
+       1.69745,
+       -3.22643
       ]
      ],
      "summary": "Disguised as Orcs, Frodo and Sam leave the Tower and flee down the road past the way-meeting. They leap from the bridge into the thorns of the Morgai and go down into the valley, then turn north. Appendix B gives Mar 15.",
@@ -3759,24 +4895,40 @@
     },
     {
      "date": "TA 3019 Mar 16-18",
-     "to": "The Isenmouthe",
+     "to": "The orc-road below Durthang",
      "camp": true,
      "path": [
       [
-       1.7106,
-       -3.2203
+       1.69745,
+       -3.22643
       ],
       [
-       1.72,
-       -3.05
+       1.67678,
+       -3.22275
       ],
       [
-       1.74,
-       -2.88
+       1.67328,
+       -3.1877
       ],
       [
-       1.7623,
-       -2.7398
+       1.668,
+       -3.1
+      ],
+      [
+       1.655,
+       -3.0
+      ],
+      [
+       1.63,
+       -2.9
+      ],
+      [
+       1.6,
+       -2.8
+      ],
+      [
+       1.5877,
+       -2.7464
       ]
      ],
      "summary": "From the Morgai on Mar 16 they look out over Gorgoroth to Mount Doom. Finding the crest impassable they go back down into the trough and north along its eastern edge, passing an orc-hold. At dawn on Mar 18 they come in sight of the Isenmouthe and Durthang. Stage leg; daily positions interpolated.",
@@ -3797,16 +4949,44 @@
      "camp": true,
      "path": [
       [
-       1.7623,
-       -2.7398
+       1.5877,
+       -2.7464
       ],
       [
-       1.9,
-       -2.8
+       1.69277,
+       -2.74241
       ],
       [
-       2.0,
-       -2.86
+       1.76227,
+       -2.73828
+      ],
+      [
+       1.76217,
+       -2.73828
+      ],
+      [
+       1.8,
+       -2.745
+      ],
+      [
+       1.85993,
+       -2.75934
+      ],
+      [
+       1.87925,
+       -2.75734
+      ],
+      [
+       1.90476,
+       -2.76286
+      ],
+      [
+       1.9351,
+       -2.76631
+      ],
+      [
+       1.97906,
+       -2.78254
       ]
      ],
      "summary": "On the night of Mar 18 an Orc company overtakes them on the road from Durthang to Udûn and drives them along. In the jostling of troops before the gate of Udûn they slip away (Appendix B: Mar 19). They creep towards the northern foothills, then follow the most easterly road to the Dark Tower until Mar 22. Stage leg; daily positions interpolated.",
@@ -3831,16 +5011,20 @@
      "camp": true,
      "path": [
       [
-       2.0,
-       -2.86
+       1.97906,
+       -2.78254
       ],
       [
-       2.05,
-       -2.92
+       2.01,
+       -2.84
       ],
       [
-       2.08,
-       -2.98
+       2.045,
+       -2.9
+      ],
+      [
+       2.07,
+       -2.945
       ]
      ],
      "summary": "On Mar 22 they leave the road and turn south across Gorgoroth for the Mountain. On Mar 23 they cast away their Orc-gear, arms and the contents of their packs, keeping a cloak, a coil of rope, Sting, the phial, the last waybread and water. Positions interpolated.",
@@ -3861,8 +5045,36 @@
      "camp": true,
      "path": [
       [
-       2.08,
-       -2.98
+       2.07,
+       -2.945
+      ],
+      [
+       2.09,
+       -2.985
+      ],
+      [
+       2.10665,
+       -3.01302
+      ],
+      [
+       2.1085,
+       -3.0165
+      ],
+      [
+       2.1135,
+       -3.0215
+      ],
+      [
+       2.1215,
+       -3.0235
+      ],
+      [
+       2.115,
+       -3.0262
+      ],
+      [
+       2.11792,
+       -3.02825
       ],
       [
        2.11175,
@@ -3887,16 +5099,16 @@
      "camp": true,
      "path": [
       [
-       2.1117,
+       2.11175,
        -3.032
       ],
       [
-       1.75,
-       -3.02
+       1.95,
+       -3.03
       ],
       [
-       1.45,
-       -3.0
+       1.6,
+       -3.01
       ],
       [
        1.22,
@@ -3982,24 +5194,20 @@
      "camp": true,
      "path": [
       [
-       0.632,
-       -2.258
+       0.63876,
+       -2.283
       ],
       [
-       0.56,
-       -2.2
+       0.6,
+       -2.24
       ],
       [
-       0.58,
-       -2.15
+       0.57,
+       -2.17
       ],
       [
-       0.55,
-       -1.9
-      ],
-      [
-       0.54,
-       -1.64
+       0.53362,
+       -2.10089
       ]
      ],
      "summary": "The Uruk-hai seize the hobbits at Parth Galen and carry them west up on to the Emyn Muil, running through the night. Appendix B dates the capture Feb 26. Positions interpolated.",
@@ -4024,28 +5232,28 @@
      "camp": true,
      "path": [
       [
-       0.54,
-       -1.64
+       0.53362,
+       -2.10089
       ],
       [
-       0.4,
-       -1.68
+       0.3,
+       -2.08
       ],
       [
-       0.1895,
-       -1.6926
+       0.05,
+       -2.02
       ],
       [
-       -0.2,
-       -1.78
+       -0.25,
+       -1.94
       ],
       [
-       -0.6,
-       -1.84
+       -0.55934,
+       -1.80484
       ],
       [
-       -0.8453,
-       -1.8622
+       -0.81604,
+       -1.84333
       ]
      ],
      "summary": "The Orcs go on across the plains of Rohan towards Isengard and Fangorn, still driving their captives. Éomer's Riders overtake them outside Fangorn on Feb 28. Positions interpolated.",
@@ -4066,20 +5274,12 @@
      "camp": true,
      "path": [
       [
-       -0.8453,
-       -1.8622
+       -0.81604,
+       -1.84333
       ],
       [
-       -0.95,
-       -1.82
-      ],
-      [
-       -1.2,
-       -1.68
-      ],
-      [
-       -1.4415,
-       -1.5612
+       -0.83426,
+       -1.82221
       ]
      ],
      "summary": "When the Rohirrim ring the Orcs, Merry and Pippin slip away into Fangorn Forest and meet the Ent Treebeard. Appendix B gives Feb 29. Position of the escape interpolated.",
@@ -4104,8 +5304,56 @@
      "camp": true,
      "path": [
       [
-       -1.4415,
-       -1.5612
+       -0.83426,
+       -1.82221
+      ],
+      [
+       -0.85144,
+       -1.85222
+      ],
+      [
+       -0.9563,
+       -1.8185
+      ],
+      [
+       -1.02096,
+       -1.82081
+      ],
+      [
+       -1.08286,
+       -1.74182
+      ],
+      [
+       -1.09947,
+       -1.69361
+      ],
+      [
+       -1.18589,
+       -1.64077
+      ],
+      [
+       -1.25056,
+       -1.64898
+      ],
+      [
+       -1.30965,
+       -1.62535
+      ],
+      [
+       -1.40812,
+       -1.6916
+      ],
+      [
+       -1.44826,
+       -1.6799
+      ],
+      [
+       -1.48757,
+       -1.69509
+      ],
+      [
+       -1.49202,
+       -1.66057
       ],
       [
        -1.459,
@@ -4156,16 +5404,16 @@
        -1.629
       ],
       [
-       -1.38,
-       -1.64
+       -1.4,
+       -1.78
       ],
       [
-       -1.55,
-       -1.66
+       -1.62,
+       -1.78
       ],
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ]
      ],
      "summary": "The Ents march on Isengard, singing as they go, and reach it at night on Mar 2. They break its walls and, with the Isen dammed and loosed, flood the Ring; Appendix B has the destruction complete on Mar 3. Positions on the march interpolated.",
@@ -4190,8 +5438,12 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
+      ],
+      [
+       -1.74292,
+       -1.68875
       ],
       [
        -1.74292,
@@ -4220,52 +5472,216 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6844
+       -1.74292,
+       -1.68437
       ],
       [
-       -1.3,
-       -1.95
+       -1.73,
+       -1.8
       ],
       [
-       -0.8,
-       -2.3
+       -1.73187,
+       -1.81496
       ],
       [
-       -0.3,
-       -2.6
+       -1.74063,
+       -1.81496
       ],
       [
-       0.0243,
-       -2.8826
+       -1.73187,
+       -1.81496
       ],
       [
-       0.1755,
-       -2.9051
+       -1.735,
+       -1.84
       ],
       [
-       0.3847,
-       -2.9959
+       -1.754,
+       -1.878
       ],
       [
-       0.5442,
-       -3.0474
+       -1.768,
+       -1.93
       ],
       [
-       0.7086,
-       -3.1072
+       -1.7657,
+       -1.95625
       ],
       [
-       0.9016,
-       -3.1917
+       -0.92521,
+       -2.47047
       ],
       [
-       1.0478,
-       -3.2249
+       -0.93935,
+       -2.50076
       ],
       [
-       1.0846,
-       -3.4237
+       -0.8925,
+       -2.56232
+      ],
+      [
+       -0.84347,
+       -2.58466
+      ],
+      [
+       -0.82114,
+       -2.58466
+      ],
+      [
+       -0.78191,
+       -2.59828
+      ],
+      [
+       -0.74705,
+       -2.60046
+      ],
+      [
+       -0.74051,
+       -2.60918
+      ],
+      [
+       -0.72416,
+       -2.61408
+      ],
+      [
+       -0.65934,
+       -2.62171
+      ],
+      [
+       -0.60159,
+       -2.64077
+      ],
+      [
+       -0.47765,
+       -2.65058
+      ],
+      [
+       -0.45531,
+       -2.66365
+      ],
+      [
+       -0.36815,
+       -2.69253
+      ],
+      [
+       -0.2897,
+       -2.70942
+      ],
+      [
+       -0.28289,
+       -2.71813
+      ],
+      [
+       -0.14343,
+       -2.79004
+      ],
+      [
+       -0.03611,
+       -2.82273
+      ],
+      [
+       0.00121,
+       -2.826
+      ],
+      [
+       0.04262,
+       -2.8467
+      ],
+      [
+       0.15021,
+       -2.86522
+      ],
+      [
+       0.19243,
+       -2.88266
+      ],
+      [
+       0.23057,
+       -2.88592
+      ],
+      [
+       0.31501,
+       -2.91098
+      ],
+      [
+       0.43595,
+       -2.96437
+      ],
+      [
+       0.52475,
+       -2.99379
+      ],
+      [
+       0.5765,
+       -3.00414
+      ],
+      [
+       0.68655,
+       -3.04827
+      ],
+      [
+       0.8064,
+       -3.06843
+      ],
+      [
+       0.89683,
+       -3.07006
+      ],
+      [
+       0.93279,
+       -3.07932
+      ],
+      [
+       0.95512,
+       -3.08967
+      ],
+      [
+       0.96363,
+       -3.10573
+      ],
+      [
+       0.981,
+       -3.10711
+      ],
+      [
+       1.0017,
+       -3.13435
+      ],
+      [
+       1.01859,
+       -3.14742
+      ],
+      [
+       1.05155,
+       -3.16322
+      ],
+      [
+       1.10467,
+       -3.23023
+      ],
+      [
+       1.10358,
+       -3.26346
+      ],
+      [
+       1.11011,
+       -3.2907
+      ],
+      [
+       1.09704,
+       -3.33591
+      ],
+      [
+       1.10085,
+       -3.39312
+      ],
+      [
+       1.09377,
+       -3.41545
+      ],
+      [
+       1.08461,
+       -3.42369
       ]
      ],
      "summary": "From the camp at Dol Baran, on the night of Mar 5 after the palantír is seized, Gandalf takes Pippin on Shadowfax. They cross the Fords of Isen within the hour and reach Edoras at dawn, then ride on by night and day to Minas Tirith. Appendix B dates their departure Mar 5 and arrival Mar 9. Daily positions interpolated.",
@@ -4290,20 +5706,48 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6844
+       -1.74292,
+       -1.68437
       ],
       [
-       -1.55,
-       -2.0
+       -1.73,
+       -1.8
       ],
       [
-       -1.4,
-       -2.3
+       -1.73187,
+       -1.81496
       ],
       [
-       -1.224,
-       -2.4847
+       -1.74063,
+       -1.81496
+      ],
+      [
+       -1.73187,
+       -1.81496
+      ],
+      [
+       -1.735,
+       -1.84
+      ],
+      [
+       -1.754,
+       -1.878
+      ],
+      [
+       -1.768,
+       -1.93
+      ],
+      [
+       -1.7657,
+       -1.95625
+      ],
+      [
+       -1.755,
+       -2.02
+      ],
+      [
+       -1.74597,
+       -2.09224
       ]
      ],
      "summary": "Merry rides with Théoden's company from Isengard. Riding with Aragorn through the night of Mar 5, he passes the Fords of Isen and comes to the Hornburg at dawn on Mar 6, where he swears his service to the King. This leg begins again at Isengard, so the route divides here. Appendix B gives Mar 6 for Théoden setting out from the Hornburg; positions interpolated.",
@@ -4324,16 +5768,36 @@
      "camp": true,
      "path": [
       [
-       -1.224,
-       -2.4847
+       -1.74597,
+       -2.09224
       ],
       [
-       -1.2539,
-       -2.6873
+       -1.73,
+       -2.3
       ],
       [
-       -1.2758,
-       -2.7268
+       -1.62,
+       -2.5
+      ],
+      [
+       -1.45,
+       -2.64
+      ],
+      [
+       -1.3,
+       -2.62
+      ],
+      [
+       -1.18,
+       -2.58
+      ],
+      [
+       -1.05892,
+       -2.54481
+      ],
+      [
+       -1.08082,
+       -2.58424
       ]
      ],
      "summary": "From the Hornburg the King rides by mountain paths, not by Edoras, for nearly three days, and comes down into Harrowdale at dusk on Mar 9 and to Dunharrow. Appendix B gives Mar 6 for the King's setting out for Harrowdale and Mar 9 for his coming to Dunharrow.",
@@ -4411,24 +5875,20 @@
      "camp": true,
      "path": [
       [
-       0.632,
-       -2.258
+       0.63876,
+       -2.283
       ],
       [
-       0.56,
-       -2.2
+       0.6,
+       -2.24
       ],
       [
-       0.58,
-       -2.15
+       0.57,
+       -2.17
       ],
       [
-       0.55,
-       -1.9
-      ],
-      [
-       0.54,
-       -1.64
+       0.53362,
+       -2.10089
       ]
      ],
      "summary": "After Boromir dies the three hunters carry the last boat up among the trees, leave Parth Galen in the late afternoon of Feb 26 and follow the Orcs' trail on foot into the Emyn Muil. At sunrise on Feb 27 Aragorn stands on the western cliff. Positions interpolated.",
@@ -4453,24 +5913,24 @@
      "camp": true,
      "path": [
       [
-       0.54,
-       -1.64
+       0.53362,
+       -2.10089
       ],
       [
-       0.4,
-       -1.68
+       0.3,
+       -2.08
       ],
       [
-       0.1895,
-       -1.6926
+       0.05,
+       -2.02
       ],
       [
-       -0.2,
-       -1.78
+       -0.25,
+       -1.94
       ],
       [
-       -0.7314,
-       -1.8447
+       -0.55934,
+       -1.80484
       ]
      ],
      "summary": "They follow the trail of the Orcs north-west over the plains of Rohan towards Fangorn, taking little rest. On Feb 30 they meet Éomer and his Riders returning from the pursuit. Positions interpolated.",
@@ -4492,16 +5952,16 @@
      "camp": true,
      "path": [
       [
-       -0.7314,
-       -1.8447
+       -0.55934,
+       -1.80484
       ],
       [
-       -0.8453,
-       -1.8622
+       -0.81604,
+       -1.84333
       ],
       [
-       -0.8891,
-       -1.8622
+       -0.83426,
+       -1.82221
       ]
      ],
      "summary": "Éomer lends Aragorn and Legolas the horses Hasufel and Arod, and the hunters ride to the field where the Orcs were slain and camp under the eaves of Fangorn. On Mar 1 they enter the forest and on Treebeard's Hill Gandalf the White appears to them. Positions interpolated.",
@@ -4526,20 +5986,16 @@
      "camp": true,
      "path": [
       [
-       -0.8891,
-       -1.8622
+       -0.83426,
+       -1.82221
       ],
       [
-       -0.95,
-       -1.95
+       -0.85144,
+       -1.85222
       ],
       [
-       -1.05,
-       -2.25
-      ],
-      [
-       -1.224,
-       -2.4847
+       -0.92521,
+       -2.47047
       ]
      ],
      "summary": "Gandalf calls Shadowfax, who comes with Hasufel and Arod, and carries the hunters out of Fangorn, wading the river and riding south over the plain through the day and night. They come to Edoras at sunrise on Mar 2, and Appendix B records that Gandalf heals Théoden that day. Positions interpolated.",
@@ -4564,24 +6020,232 @@
      "camp": true,
      "path": [
       [
-       -1.224,
-       -2.4847
+       -0.92521,
+       -2.47047
       ],
       [
-       -1.5,
-       -2.3
+       -0.93935,
+       -2.50076
       ],
       [
-       -1.6,
-       -2.25
+       -0.95406,
+       -2.49586
       ],
       [
-       -1.7303,
-       -2.2556
+       -0.97531,
+       -2.49259
       ],
       [
-       -1.746,
-       -2.2622
+       -0.9941,
+       -2.49259
+      ],
+      [
+       -1.00445,
+       -2.49423
+      ],
+      [
+       -1.01589,
+       -2.49532
+      ],
+      [
+       -1.03278,
+       -2.49477
+      ],
+      [
+       -1.04913,
+       -2.49641
+      ],
+      [
+       -1.06302,
+       -2.49967
+      ],
+      [
+       -1.07073,
+       -2.49663
+      ],
+      [
+       -1.08753,
+       -2.48605
+      ],
+      [
+       -1.10824,
+       -2.47952
+      ],
+      [
+       -1.14092,
+       -2.47952
+      ],
+      [
+       -1.15944,
+       -2.48061
+      ],
+      [
+       -1.18015,
+       -2.48061
+      ],
+      [
+       -1.19976,
+       -2.47788
+      ],
+      [
+       -1.21501,
+       -2.47952
+      ],
+      [
+       -1.24825,
+       -2.49913
+      ],
+      [
+       -1.26132,
+       -2.49858
+      ],
+      [
+       -1.2684,
+       -2.50131
+      ],
+      [
+       -1.29237,
+       -2.5182
+      ],
+      [
+       -1.30218,
+       -2.51874
+      ],
+      [
+       -1.32233,
+       -2.51438
+      ],
+      [
+       -1.33568,
+       -2.51057
+      ],
+      [
+       -1.35148,
+       -2.50022
+      ],
+      [
+       -1.36891,
+       -2.48823
+      ],
+      [
+       -1.38526,
+       -2.47352
+      ],
+      [
+       -1.40814,
+       -2.44792
+      ],
+      [
+       -1.42176,
+       -2.43702
+      ],
+      [
+       -1.44191,
+       -2.4294
+      ],
+      [
+       -1.45962,
+       -2.42232
+      ],
+      [
+       -1.4716,
+       -2.41033
+      ],
+      [
+       -1.4825,
+       -2.39834
+      ],
+      [
+       -1.48795,
+       -2.38745
+      ],
+      [
+       -1.49558,
+       -2.36784
+      ],
+      [
+       -1.50266,
+       -2.35912
+      ],
+      [
+       -1.51464,
+       -2.34714
+      ],
+      [
+       -1.53861,
+       -2.33079
+      ],
+      [
+       -1.56422,
+       -2.31063
+      ],
+      [
+       -1.57157,
+       -2.30301
+      ],
+      [
+       -1.57266,
+       -2.29266
+      ],
+      [
+       -1.59118,
+       -2.27087
+      ],
+      [
+       -1.60753,
+       -2.2567
+      ],
+      [
+       -1.62768,
+       -2.24635
+      ],
+      [
+       -1.63858,
+       -2.23491
+      ],
+      [
+       -1.65002,
+       -2.21966
+      ],
+      [
+       -1.65834,
+       -2.20398
+      ],
+      [
+       -1.6759,
+       -2.19024
+      ],
+      [
+       -1.68952,
+       -2.17172
+      ],
+      [
+       -1.70314,
+       -2.15701
+      ],
+      [
+       -1.71076,
+       -2.14284
+      ],
+      [
+       -1.71594,
+       -2.12268
+      ],
+      [
+       -1.72629,
+       -2.11833
+      ],
+      [
+       -1.73773,
+       -2.10634
+      ],
+      [
+       -1.73964,
+       -2.09143
+      ],
+      [
+       -1.74597,
+       -2.09224
       ]
      ],
      "summary": "On Mar 2 the King and his people ride from Edoras towards the Fords of Isen and, on Gandalf's word, turn south to Helm's Deep. Aragorn, Legolas and Gimli fight in the battle of the Hornburg in the night of Mar 3. Positions interpolated.",
@@ -4606,32 +6270,36 @@
      "camp": true,
      "path": [
       [
-       -1.746,
-       -2.2622
+       -1.74597,
+       -2.09224
       ],
       [
-       -1.6,
-       -2.15
-      ],
-      [
-       -1.65,
-       -2.05
+       -1.755,
+       -2.02
       ],
       [
        -1.7657,
-       -1.9563
+       -1.95625
       ],
       [
-       -1.72,
-       -1.9
+       -1.768,
+       -1.93
       ],
       [
-       -1.71,
+       -1.754,
+       -1.878
+      ],
+      [
+       -1.735,
+       -1.84
+      ],
+      [
+       -1.73,
        -1.8
       ],
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ]
      ],
      "summary": "The King and Gandalf, with Aragorn, Legolas and Gimli, leave Helm's Deep in the afternoon of Mar 4, camp by the dry bed of the Isen, and on Mar 5 come to Isengard, which the Ents have broken. Appendix B dates the arrival Mar 5.",
@@ -4652,28 +6320,224 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ],
       [
-       -1.55,
-       -2.0
+       -1.73,
+       -1.8
       ],
       [
-       -1.4,
-       -2.3
+       -1.73187,
+       -1.81496
       ],
       [
-       -1.224,
-       -2.4847
+       -1.74063,
+       -1.81496
       ],
       [
-       -1.2539,
-       -2.6873
+       -1.73187,
+       -1.81496
       ],
       [
-       -1.2758,
-       -2.7268
+       -1.735,
+       -1.84
+      ],
+      [
+       -1.754,
+       -1.878
+      ],
+      [
+       -1.768,
+       -1.93
+      ],
+      [
+       -1.74597,
+       -2.09224
+      ],
+      [
+       -1.73964,
+       -2.09143
+      ],
+      [
+       -1.73773,
+       -2.10634
+      ],
+      [
+       -1.72629,
+       -2.11833
+      ],
+      [
+       -1.71594,
+       -2.12268
+      ],
+      [
+       -1.70314,
+       -2.15701
+      ],
+      [
+       -1.6759,
+       -2.19024
+      ],
+      [
+       -1.65834,
+       -2.20398
+      ],
+      [
+       -1.65002,
+       -2.21966
+      ],
+      [
+       -1.62768,
+       -2.24635
+      ],
+      [
+       -1.60753,
+       -2.2567
+      ],
+      [
+       -1.59118,
+       -2.27087
+      ],
+      [
+       -1.57266,
+       -2.29266
+      ],
+      [
+       -1.57157,
+       -2.30301
+      ],
+      [
+       -1.56422,
+       -2.31063
+      ],
+      [
+       -1.50266,
+       -2.35912
+      ],
+      [
+       -1.49558,
+       -2.36784
+      ],
+      [
+       -1.4825,
+       -2.39834
+      ],
+      [
+       -1.45962,
+       -2.42232
+      ],
+      [
+       -1.42176,
+       -2.43702
+      ],
+      [
+       -1.36891,
+       -2.48823
+      ],
+      [
+       -1.33568,
+       -2.51057
+      ],
+      [
+       -1.29237,
+       -2.5182
+      ],
+      [
+       -1.2684,
+       -2.50131
+      ],
+      [
+       -1.24825,
+       -2.49913
+      ],
+      [
+       -1.21501,
+       -2.47952
+      ],
+      [
+       -1.19976,
+       -2.47788
+      ],
+      [
+       -1.18015,
+       -2.48061
+      ],
+      [
+       -1.10824,
+       -2.47952
+      ],
+      [
+       -1.08753,
+       -2.48605
+      ],
+      [
+       -1.06302,
+       -2.49967
+      ],
+      [
+       -1.04913,
+       -2.49641
+      ],
+      [
+       -1.03278,
+       -2.49477
+      ],
+      [
+       -0.97531,
+       -2.49259
+      ],
+      [
+       -0.93935,
+       -2.50076
+      ],
+      [
+       -0.92521,
+       -2.47047
+      ],
+      [
+       -0.93958,
+       -2.46968
+      ],
+      [
+       -0.94677,
+       -2.47507
+      ],
+      [
+       -0.96114,
+       -2.47148
+      ],
+      [
+       -0.97012,
+       -2.47507
+      ],
+      [
+       -0.9809,
+       -2.46968
+      ],
+      [
+       -1.00246,
+       -2.47148
+      ],
+      [
+       -1.00785,
+       -2.47507
+      ],
+      [
+       -1.04572,
+       -2.47673
+      ],
+      [
+       -1.06082,
+       -2.51579
+      ],
+      [
+       -1.06505,
+       -2.55796
+      ],
+      [
+       -1.08082,
+       -2.58424
       ]
      ],
      "summary": "Aragorn, Legolas and Gimli ride back to the Hornburg with the King overnight; on the way Halbarad's Dúnedain, with Elladan and Elrohir, find them at the Fords of Isen. Aragorn sets out from the Hornburg on Mar 6 with the Grey Company, comes to Edoras in the afternoon of Mar 7, and reaches Dunharrow at nightfall that day (Appendix B). Positions interpolated.",
@@ -4694,16 +6558,28 @@
      "camp": true,
      "path": [
       [
-       -1.2758,
-       -2.7268
+       -1.08082,
+       -2.58424
       ],
       [
-       -1.295,
-       -2.7469
+       -1.03263,
+       -2.593
       ],
       [
-       -1.1115,
-       -2.8635
+       -1.02825,
+       -2.593
+      ],
+      [
+       -1.05,
+       -2.7
+      ],
+      [
+       -1.09,
+       -2.8
+      ],
+      [
+       -1.112,
+       -2.86302
       ]
      ],
      "summary": "At daybreak on Mar 8 Aragorn leads the Grey Company through the Door of the Dead under the Dwimorberg onto the Paths of the Dead, comes out into the Morthond vale, and reaches the Stone of Erech just before midnight, where he summons the Oathbreakers (Appendix B: midnight on Mar 8).",
@@ -4724,15 +6600,27 @@
      "camp": true,
      "path": [
       [
-       -1.1115,
-       -2.8635
+       -1.112,
+       -2.86302
       ],
       [
-       -0.6047,
-       -3.2066
+       -0.99633,
+       -2.88431
       ],
       [
-       -0.4624,
+       -0.80534,
+       -3.0337
+      ],
+      [
+       -0.73478,
+       -3.14677
+      ],
+      [
+       -0.60468,
+       -3.20664
+      ],
+      [
+       -0.46242,
        -3.4739
       ]
      ],
@@ -4758,144 +6646,12 @@
      "camp": true,
      "path": [
       [
-       -0.4624,
+       -0.46242,
        -3.4739
       ],
       [
-       -0.3884,
-       -3.361
-      ],
-      [
-       -0.36,
-       -3.3751
-      ],
-      [
-       -0.3379,
-       -3.383
-      ],
-      [
-       -0.3108,
-       -3.3968
-      ],
-      [
-       -0.2834,
-       -3.4501
-      ],
-      [
-       -0.2609,
-       -3.4851
-      ],
-      [
-       -0.2384,
-       -3.5145
-      ],
-      [
-       -0.1795,
-       -3.5793
-      ],
-      [
-       -0.1602,
-       -3.5972
-      ],
-      [
-       -0.1671,
-       -3.6216
-      ],
-      [
-       -0.1611,
-       -3.6487
-      ],
-      [
-       -0.1529,
-       -3.651
-      ],
-      [
-       -0.1326,
-       -3.6735
-      ],
-      [
-       -0.1165,
-       -3.6979
-      ],
-      [
-       -0.1083,
-       -3.7154
-      ],
-      [
-       -0.0963,
-       -3.7416
-      ],
-      [
-       -0.0931,
-       -3.7563
-      ],
-      [
-       -0.0811,
-       -3.7779
-      ],
-      [
-       -0.0784,
-       -3.7917
-      ],
-      [
-       -0.0752,
-       -3.8312
-      ],
-      [
-       -0.0807,
-       -3.8592
-      ],
-      [
-       -0.0789,
-       -3.8832
-      ],
-      [
-       -0.083,
-       -3.9172
-      ],
-      [
-       -0.0846,
-       -3.9663
-      ],
-      [
-       -0.0906,
-       -3.9944
-      ],
-      [
-       -0.0943,
-       -4.004
-      ],
-      [
-       -0.1319,
-       -4.0528
-      ],
-      [
-       -0.1522,
-       -4.0886
-      ],
-      [
-       -0.1696,
-       -4.1098
-      ],
-      [
-       -0.1797,
-       -4.1576
-      ],
-      [
-       -0.177,
-       -4.1994
-      ],
-      [
-       -0.1593,
-       -4.226
-      ],
-      [
-       -0.1358,
-       -4.227
-      ],
-      [
        -0.1397,
-       -4.1929
+       -4.19295
       ]
      ],
      "summary": "The company comes to Linhir above the mouth of the Gilrain on Mar 11. The men of Lamedon and the Umbar and Harad invaders who contest the fords flee at the cry that the King of the Dead is come, and Aragorn crosses the Gilrain into Lebennin.",
@@ -4917,107 +6673,15 @@
      "path": [
       [
        -0.1397,
-       -4.1929
+       -4.19295
       ],
       [
-       -0.1358,
-       -4.227
+       0.22354,
+       -4.27571
       ],
       [
-       -0.1092,
-       -4.2403
-      ],
-      [
-       -0.089,
-       -4.2546
-      ],
-      [
-       -0.0554,
-       -4.2877
-      ],
-      [
-       -0.0375,
-       -4.29
-      ],
-      [
-       -0.0173,
-       -4.289
-      ],
-      [
-       0.0368,
-       -4.2918
-      ],
-      [
-       0.068,
-       -4.2982
-      ],
-      [
-       0.1041,
-       -4.2991
-      ],
-      [
-       0.128,
-       -4.2973
-      ],
-      [
-       0.1606,
-       -4.29
-      ],
-      [
-       0.2071,
-       -4.2757
-      ],
-      [
-       0.2305,
-       -4.2743
-      ],
-      [
-       0.2946,
-       -4.2536
-      ],
-      [
-       0.3479,
-       -4.244
-      ],
-      [
-       0.3723,
-       -4.2352
-      ],
-      [
-       0.4197,
-       -4.2141
-      ],
-      [
-       0.4578,
-       -4.2118
-      ],
-      [
-       0.5401,
-       -4.193
-      ],
-      [
-       0.5723,
-       -4.1907
-      ],
-      [
-       0.6003,
-       -4.1916
-      ],
-      [
-       0.6187,
-       -4.1975
-      ],
-      [
-       0.6642,
-       -4.2058
-      ],
-      [
-       0.6876,
-       -4.2251
-      ],
-      [
-       0.6973,
-       -4.2684
+       0.69728,
+       -4.26836
       ]
      ],
      "summary": "On Mar 12 Aragorn drives the enemy before him over Lebennin towards Pelargir. On Mar 13 he reaches Pelargir, the Dead terrify the Umbar fleet's crews, and he captures the ships.",
@@ -5038,100 +6702,172 @@
      "camp": false,
      "path": [
       [
-       0.6973,
-       -4.2684
+       0.69728,
+       -4.26836
       ],
       [
-       0.7814,
-       -4.2374
+       0.72213,
+       -4.26254
       ],
       [
-       0.8245,
-       -4.2176
+       0.76165,
+       -4.24278
       ],
       [
-       0.9395,
-       -4.1601
+       0.7904,
+       -4.23559
       ],
       [
-       1.0024,
-       -4.1188
+       0.82812,
+       -4.21403
       ],
       [
-       1.0239,
-       -4.1027
+       0.85148,
+       -4.20685
       ],
       [
-       1.0473,
+       0.86765,
+       -4.19427
+      ],
+      [
+       0.88741,
+       -4.18529
+      ],
+      [
+       0.89998,
+       -4.1835
+      ],
+      [
+       0.91615,
+       -4.17092
+      ],
+      [
+       0.92513,
+       -4.17092
+      ],
+      [
+       0.97543,
+       -4.14038
+      ],
+      [
+       0.98621,
+       -4.1296
+      ],
+      [
+       1.01675,
+       -4.11164
+      ],
+      [
+       1.04729,
        -4.0793
       ],
       [
-       1.0545,
-       -4.0685
+       1.05448,
+       -4.06673
       ],
       [
-       1.076,
-       -4.0452
+       1.07603,
+       -4.04517
       ],
       [
-       1.1174,
-       -3.9823
+       1.08502,
+       -4.029
       ],
       [
-       1.1317,
-       -3.9554
+       1.10298,
+       -4.01104
+      ],
+      [
+       1.10298,
+       -4.00205
+      ],
+      [
+       1.12813,
+       -3.96972
+      ],
+      [
+       1.13532,
+       -3.94816
+      ],
+      [
+       1.13352,
+       -3.9302
+      ],
+      [
+       1.14071,
+       -3.91762
       ],
       [
        1.1425,
-       -3.9051
+       -3.90505
       ],
       [
-       1.1425,
-       -3.8673
+       1.14609,
+       -3.83678
       ],
       [
-       1.1443,
-       -3.8422
+       1.13891,
+       -3.81522
       ],
       [
-       1.1353,
-       -3.8116
+       1.12813,
+       -3.79905
       ],
       [
-       1.1156,
-       -3.7595
+       1.11915,
+       -3.76313
       ],
       [
-       1.0563,
-       -3.6446
+       1.07424,
+       -3.68588
       ],
       [
-       1.0455,
-       -3.6176
+       1.07244,
+       -3.6769
+      ],
+      [
+       1.06346,
+       -3.66791
+      ],
+      [
+       1.05807,
+       -3.64815
+      ],
+      [
+       1.04729,
+       -3.63019
       ],
       [
        1.0419,
-       -3.5979
+       -3.61043
       ],
       [
-       1.0383,
-       -3.544
+       1.03651,
+       -3.55294
       ],
       [
-       1.0383,
-       -3.5098
+       1.03831,
+       -3.50983
       ],
       [
-       1.0437,
-       -3.4973
+       1.04549,
+       -3.49007
       ],
       [
-       1.0653,
-       -3.4739
+       1.05986,
+       -3.47569
       ],
       [
-       1.0915,
-       -3.4656
+       1.07424,
+       -3.46851
+      ],
+      [
+       1.10506,
+       -3.46492
+      ],
+      [
+       1.10506,
+       -3.44414
       ]
      ],
      "summary": "The captured fleet sets out from Pelargir on the morning of Mar 14, with the Dúnedain aboard, and Aragorn reaches the Harlond in the third hour of the morning of Mar 15, unfurling the standard as the battle of the Pelennor Fields is fought. Gimli's account in V.9 places the sailing on the morning of Mar 14 and the arrival on Mar 15. Pelargir to the Harlond is forty-two leagues.",
@@ -5204,24 +6940,232 @@
      "camp": true,
      "path": [
       [
-       -1.224,
-       -2.4847
+       -0.92521,
+       -2.47047
       ],
       [
-       -1.5,
-       -2.3
+       -0.93935,
+       -2.50076
       ],
       [
-       -1.6,
-       -2.25
+       -0.95406,
+       -2.49586
       ],
       [
-       -1.7303,
-       -2.2556
+       -0.97531,
+       -2.49259
       ],
       [
-       -1.746,
-       -2.2622
+       -0.9941,
+       -2.49259
+      ],
+      [
+       -1.00445,
+       -2.49423
+      ],
+      [
+       -1.01589,
+       -2.49532
+      ],
+      [
+       -1.03278,
+       -2.49477
+      ],
+      [
+       -1.04913,
+       -2.49641
+      ],
+      [
+       -1.06302,
+       -2.49967
+      ],
+      [
+       -1.07073,
+       -2.49663
+      ],
+      [
+       -1.08753,
+       -2.48605
+      ],
+      [
+       -1.10824,
+       -2.47952
+      ],
+      [
+       -1.14092,
+       -2.47952
+      ],
+      [
+       -1.15944,
+       -2.48061
+      ],
+      [
+       -1.18015,
+       -2.48061
+      ],
+      [
+       -1.19976,
+       -2.47788
+      ],
+      [
+       -1.21501,
+       -2.47952
+      ],
+      [
+       -1.24825,
+       -2.49913
+      ],
+      [
+       -1.26132,
+       -2.49858
+      ],
+      [
+       -1.2684,
+       -2.50131
+      ],
+      [
+       -1.29237,
+       -2.5182
+      ],
+      [
+       -1.30218,
+       -2.51874
+      ],
+      [
+       -1.32233,
+       -2.51438
+      ],
+      [
+       -1.33568,
+       -2.51057
+      ],
+      [
+       -1.35148,
+       -2.50022
+      ],
+      [
+       -1.36891,
+       -2.48823
+      ],
+      [
+       -1.38526,
+       -2.47352
+      ],
+      [
+       -1.40814,
+       -2.44792
+      ],
+      [
+       -1.42176,
+       -2.43702
+      ],
+      [
+       -1.44191,
+       -2.4294
+      ],
+      [
+       -1.45962,
+       -2.42232
+      ],
+      [
+       -1.4716,
+       -2.41033
+      ],
+      [
+       -1.4825,
+       -2.39834
+      ],
+      [
+       -1.48795,
+       -2.38745
+      ],
+      [
+       -1.49558,
+       -2.36784
+      ],
+      [
+       -1.50266,
+       -2.35912
+      ],
+      [
+       -1.51464,
+       -2.34714
+      ],
+      [
+       -1.53861,
+       -2.33079
+      ],
+      [
+       -1.56422,
+       -2.31063
+      ],
+      [
+       -1.57157,
+       -2.30301
+      ],
+      [
+       -1.57266,
+       -2.29266
+      ],
+      [
+       -1.59118,
+       -2.27087
+      ],
+      [
+       -1.60753,
+       -2.2567
+      ],
+      [
+       -1.62768,
+       -2.24635
+      ],
+      [
+       -1.63858,
+       -2.23491
+      ],
+      [
+       -1.65002,
+       -2.21966
+      ],
+      [
+       -1.65834,
+       -2.20398
+      ],
+      [
+       -1.6759,
+       -2.19024
+      ],
+      [
+       -1.68952,
+       -2.17172
+      ],
+      [
+       -1.70314,
+       -2.15701
+      ],
+      [
+       -1.71076,
+       -2.14284
+      ],
+      [
+       -1.71594,
+       -2.12268
+      ],
+      [
+       -1.72629,
+       -2.11833
+      ],
+      [
+       -1.73773,
+       -2.10634
+      ],
+      [
+       -1.73964,
+       -2.09143
+      ],
+      [
+       -1.74799,
+       -2.09309
       ]
      ],
      "summary": "After healing Théoden at Edoras on Mar 2, Gandalf rides west with the King and his people. On the evening of Mar 3, as the host nears Helm's Deep, he leaves on Shadowfax to seek Erkenbrand, and returns with the Westfold men at dawn on Mar 4. The place of that errand is not stated, so it is not drawn. Positions on the ride interpolated.",
@@ -5246,32 +7190,36 @@
      "camp": true,
      "path": [
       [
-       -1.746,
-       -2.2622
+       -1.74799,
+       -2.09309
       ],
       [
-       -1.6,
-       -2.15
-      ],
-      [
-       -1.65,
-       -2.05
+       -1.755,
+       -2.02
       ],
       [
        -1.7657,
-       -1.9563
+       -1.95625
       ],
       [
-       -1.72,
-       -1.9
+       -1.768,
+       -1.93
       ],
       [
-       -1.71,
+       -1.754,
+       -1.878
+      ],
+      [
+       -1.735,
+       -1.84
+      ],
+      [
+       -1.73,
        -1.8
       ],
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ]
      ],
      "summary": "With Théoden, Aragorn and the rest Gandalf leaves Helm's Deep in the afternoon of Mar 4 and rides to the ruins of Isengard, where he parleys with Saruman at Orthanc. Appendix B gives Mar 5 for the arrival. Positions interpolated.",
@@ -5296,56 +7244,216 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ],
       [
-       -1.7429,
-       -1.6844
+       -1.73,
+       -1.8
       ],
       [
-       -1.3,
-       -1.95
+       -1.73187,
+       -1.81496
       ],
       [
-       -0.8,
-       -2.3
+       -1.74063,
+       -1.81496
       ],
       [
-       -0.3,
-       -2.6
+       -1.73187,
+       -1.81496
       ],
       [
-       0.0243,
-       -2.8826
+       -1.735,
+       -1.84
       ],
       [
-       0.1755,
-       -2.9051
+       -1.754,
+       -1.878
       ],
       [
-       0.3847,
-       -2.9959
+       -1.768,
+       -1.93
       ],
       [
-       0.5442,
-       -3.0474
+       -1.7657,
+       -1.95625
       ],
       [
-       0.7086,
-       -3.1072
+       -0.92521,
+       -2.47047
       ],
       [
-       0.9016,
-       -3.1917
+       -0.93935,
+       -2.50076
       ],
       [
-       1.0478,
-       -3.2249
+       -0.8925,
+       -2.56232
       ],
       [
-       1.0846,
-       -3.4237
+       -0.84347,
+       -2.58466
+      ],
+      [
+       -0.82114,
+       -2.58466
+      ],
+      [
+       -0.78191,
+       -2.59828
+      ],
+      [
+       -0.74705,
+       -2.60046
+      ],
+      [
+       -0.74051,
+       -2.60918
+      ],
+      [
+       -0.72416,
+       -2.61408
+      ],
+      [
+       -0.65934,
+       -2.62171
+      ],
+      [
+       -0.60159,
+       -2.64077
+      ],
+      [
+       -0.47765,
+       -2.65058
+      ],
+      [
+       -0.45531,
+       -2.66365
+      ],
+      [
+       -0.36815,
+       -2.69253
+      ],
+      [
+       -0.2897,
+       -2.70942
+      ],
+      [
+       -0.28289,
+       -2.71813
+      ],
+      [
+       -0.14343,
+       -2.79004
+      ],
+      [
+       -0.03611,
+       -2.82273
+      ],
+      [
+       0.00121,
+       -2.826
+      ],
+      [
+       0.04262,
+       -2.8467
+      ],
+      [
+       0.15021,
+       -2.86522
+      ],
+      [
+       0.19243,
+       -2.88266
+      ],
+      [
+       0.23057,
+       -2.88592
+      ],
+      [
+       0.31501,
+       -2.91098
+      ],
+      [
+       0.43595,
+       -2.96437
+      ],
+      [
+       0.52475,
+       -2.99379
+      ],
+      [
+       0.5765,
+       -3.00414
+      ],
+      [
+       0.68655,
+       -3.04827
+      ],
+      [
+       0.8064,
+       -3.06843
+      ],
+      [
+       0.89683,
+       -3.07006
+      ],
+      [
+       0.93279,
+       -3.07932
+      ],
+      [
+       0.95512,
+       -3.08967
+      ],
+      [
+       0.96363,
+       -3.10573
+      ],
+      [
+       0.981,
+       -3.10711
+      ],
+      [
+       1.0017,
+       -3.13435
+      ],
+      [
+       1.01859,
+       -3.14742
+      ],
+      [
+       1.05155,
+       -3.16322
+      ],
+      [
+       1.10467,
+       -3.23023
+      ],
+      [
+       1.10358,
+       -3.26346
+      ],
+      [
+       1.11011,
+       -3.2907
+      ],
+      [
+       1.09704,
+       -3.33591
+      ],
+      [
+       1.10085,
+       -3.39312
+      ],
+      [
+       1.09377,
+       -3.41545
+      ],
+      [
+       1.08461,
+       -3.42369
       ]
      ],
      "summary": "Gandalf takes Pippin on Shadowfax and sets out on Mar 5 from the camp at Dol Baran. At dawn on Mar 6 they pass the silent town of Edoras, and they come to Minas Tirith on Mar 9 according to Appendix B. Daily positions interpolated.",
@@ -5407,16 +7515,36 @@
      "camp": true,
      "path": [
       [
-       -1.224,
-       -2.4847
+       -1.74597,
+       -2.09224
       ],
       [
-       -1.2539,
-       -2.6873
+       -1.73,
+       -2.3
       ],
       [
-       -1.2758,
-       -2.7268
+       -1.62,
+       -2.5
+      ],
+      [
+       -1.45,
+       -2.64
+      ],
+      [
+       -1.3,
+       -2.62
+      ],
+      [
+       -1.18,
+       -2.58
+      ],
+      [
+       -1.05892,
+       -2.54481
+      ],
+      [
+       -1.08082,
+       -2.58424
       ]
      ],
      "summary": "Théoden sets out from the Hornburg for Harrowdale on Mar 6, riding by mountain paths, and comes to Dunharrow at dusk on Mar 9, where Éowyn awaits him and the Rohirrim are gathered. Positions interpolated.",
@@ -5441,20 +7569,212 @@
      "camp": true,
      "path": [
       [
-       -1.2758,
-       -2.7268
+       -1.08082,
+       -2.58424
       ],
       [
-       -0.102,
-       -2.841
+       -1.06505,
+       -2.55796
       ],
       [
-       0.005,
-       -2.77
+       -1.06082,
+       -2.51579
       ],
       [
-       0.3675,
-       -3.0048
+       -1.04572,
+       -2.47673
+      ],
+      [
+       -1.00785,
+       -2.47507
+      ],
+      [
+       -1.00246,
+       -2.47148
+      ],
+      [
+       -0.9809,
+       -2.46968
+      ],
+      [
+       -0.97012,
+       -2.47507
+      ],
+      [
+       -0.96114,
+       -2.47148
+      ],
+      [
+       -0.94677,
+       -2.47507
+      ],
+      [
+       -0.93958,
+       -2.46968
+      ],
+      [
+       -0.92521,
+       -2.47047
+      ],
+      [
+       -0.9274,
+       -2.46827
+      ],
+      [
+       -0.91264,
+       -2.45351
+      ],
+      [
+       -0.90366,
+       -2.45531
+      ],
+      [
+       -0.89288,
+       -2.45172
+      ],
+      [
+       -0.87312,
+       -2.42118
+      ],
+      [
+       -0.86054,
+       -2.41579
+      ],
+      [
+       -0.84976,
+       -2.40501
+      ],
+      [
+       -0.83,
+       -2.39782
+      ],
+      [
+       -0.80844,
+       -2.39603
+      ],
+      [
+       -0.80485,
+       -2.39962
+      ],
+      [
+       -0.79587,
+       -2.39962
+      ],
+      [
+       -0.77252,
+       -2.39064
+      ],
+      [
+       -0.75814,
+       -2.39064
+      ],
+      [
+       -0.74737,
+       -2.38166
+      ],
+      [
+       -0.73479,
+       -2.38345
+      ],
+      [
+       -0.71144,
+       -2.37806
+      ],
+      [
+       -0.68269,
+       -2.38704
+      ],
+      [
+       -0.67191,
+       -2.38166
+      ],
+      [
+       -0.62341,
+       -2.38165
+      ],
+      [
+       -0.65934,
+       -2.62171
+      ],
+      [
+       -0.60159,
+       -2.64077
+      ],
+      [
+       -0.47765,
+       -2.65058
+      ],
+      [
+       -0.45531,
+       -2.66365
+      ],
+      [
+       -0.41473,
+       -2.674
+      ],
+      [
+       -0.36815,
+       -2.69253
+      ],
+      [
+       -0.2897,
+       -2.70942
+      ],
+      [
+       -0.28289,
+       -2.71813
+      ],
+      [
+       -0.14343,
+       -2.79004
+      ],
+      [
+       -0.11619,
+       -2.79549
+      ],
+      [
+       -0.08296,
+       -2.80965
+      ],
+      [
+       -0.03611,
+       -2.82273
+      ],
+      [
+       0.00121,
+       -2.826
+      ],
+      [
+       0.04262,
+       -2.8467
+      ],
+      [
+       0.15021,
+       -2.86522
+      ],
+      [
+       0.19243,
+       -2.88266
+      ],
+      [
+       0.23057,
+       -2.88592
+      ],
+      [
+       0.27796,
+       -2.90281
+      ],
+      [
+       0.31501,
+       -2.91098
+      ],
+      [
+       0.38947,
+       -2.94675
+      ],
+      [
+       0.36748,
+       -3.00476
       ]
      ],
      "summary": "The muster is held on Mar 10 and the host rides from Dunharrow to Edoras, which it reaches at noon, and on east, camping that night in the willow-thickets where the Snowbourn joins the Entwash, twelve leagues east of Edoras. On Mar 12 the King makes camp beneath Min-Rimmon, as Appendix B records. Positions between are interpolated.",
@@ -5479,12 +7799,68 @@
      "camp": true,
      "path": [
       [
-       0.3675,
-       -3.0048
+       0.36748,
+       -3.00476
       ],
       [
-       0.5442,
-       -3.0474
+       0.38947,
+       -2.94675
+      ],
+      [
+       0.43595,
+       -2.96437
+      ],
+      [
+       0.47354,
+       -2.97745
+      ],
+      [
+       0.50786,
+       -2.98507
+      ],
+      [
+       0.52475,
+       -2.99379
+      ],
+      [
+       0.56234,
+       -3.00251
+      ],
+      [
+       0.5765,
+       -3.00414
+      ],
+      [
+       0.60483,
+       -3.01613
+      ],
+      [
+       0.63261,
+       -3.02484
+      ],
+      [
+       0.65168,
+       -3.03683
+      ],
+      [
+       0.68655,
+       -3.04827
+      ],
+      [
+       0.72305,
+       -3.05753
+      ],
+      [
+       0.8064,
+       -3.06843
+      ],
+      [
+       0.8429,
+       -3.06952
+      ],
+      [
+       0.84693,
+       -3.06938
       ],
       [
        0.85,
@@ -5513,12 +7889,12 @@
        -3.16
       ],
       [
-       0.95,
-       -3.28
+       0.98787,
+       -3.18636
       ],
       [
-       1.055,
-       -3.295
+       1.07409,
+       -3.18106
       ]
      ],
      "summary": "On Mar 14, led by the Woses over the wooded ridges and down the Stonewain Valley, the host comes late in the afternoon to the grey thickets of the Grey Wood beyond Amon Dîn, where it rests until night. Appendix B puts the arrival at the Grey Wood on Mar 14.",
@@ -5539,8 +7915,64 @@
      "camp": false,
      "path": [
       [
-       1.055,
-       -3.295
+       1.07409,
+       -3.18106
+      ],
+      [
+       1.07007,
+       -3.18337
+      ],
+      [
+       1.07634,
+       -3.19427
+      ],
+      [
+       1.08505,
+       -3.20789
+      ],
+      [
+       1.09813,
+       -3.21988
+      ],
+      [
+       1.10467,
+       -3.23023
+      ],
+      [
+       1.10685,
+       -3.24385
+      ],
+      [
+       1.10358,
+       -3.26346
+      ],
+      [
+       1.11011,
+       -3.2907
+      ],
+      [
+       1.10576,
+       -3.30595
+      ],
+      [
+       1.09922,
+       -3.31739
+      ],
+      [
+       1.09704,
+       -3.33591
+      ],
+      [
+       1.09922,
+       -3.3686
+      ],
+      [
+       1.09963,
+       -3.3813
+      ],
+      [
+       1.08943,
+       -3.38163
       ],
       [
        1.1328,
@@ -5608,48 +8040,232 @@
      "camp": true,
      "path": [
       [
-       1.0846,
-       -3.4237
+       1.09377,
+       -3.41545
       ],
       [
-       1.0478,
-       -3.2249
+       1.10085,
+       -3.39312
       ],
       [
-       0.9016,
-       -3.1917
+       1.09704,
+       -3.33591
       ],
       [
-       0.7086,
-       -3.1072
+       1.09922,
+       -3.31739
       ],
       [
-       0.5442,
-       -3.0474
+       1.11011,
+       -3.2907
       ],
       [
-       0.3847,
-       -2.9959
+       1.10358,
+       -3.26346
       ],
       [
-       0.1755,
-       -2.9051
+       1.10685,
+       -3.24385
       ],
       [
-       0.0243,
-       -2.8826
+       1.10467,
+       -3.23023
       ],
       [
-       -0.3,
-       -2.6
+       1.08505,
+       -3.20789
       ],
       [
-       -0.8,
-       -2.3
+       1.06599,
+       -3.17629
       ],
       [
-       -1.224,
-       -2.4847
+       1.05155,
+       -3.16322
+      ],
+      [
+       1.01859,
+       -3.14742
+      ],
+      [
+       1.0017,
+       -3.13435
+      ],
+      [
+       0.981,
+       -3.10711
+      ],
+      [
+       0.96363,
+       -3.10573
+      ],
+      [
+       0.95512,
+       -3.08967
+      ],
+      [
+       0.93279,
+       -3.07932
+      ],
+      [
+       0.89683,
+       -3.07006
+      ],
+      [
+       0.8064,
+       -3.06843
+      ],
+      [
+       0.72305,
+       -3.05753
+      ],
+      [
+       0.68655,
+       -3.04827
+      ],
+      [
+       0.65168,
+       -3.03683
+      ],
+      [
+       0.63261,
+       -3.02484
+      ],
+      [
+       0.5765,
+       -3.00414
+      ],
+      [
+       0.52475,
+       -2.99379
+      ],
+      [
+       0.50786,
+       -2.98507
+      ],
+      [
+       0.43595,
+       -2.96437
+      ],
+      [
+       0.3575,
+       -2.93278
+      ],
+      [
+       0.31501,
+       -2.91098
+      ],
+      [
+       0.27796,
+       -2.90281
+      ],
+      [
+       0.23057,
+       -2.88592
+      ],
+      [
+       0.19243,
+       -2.88266
+      ],
+      [
+       0.15021,
+       -2.86522
+      ],
+      [
+       0.04262,
+       -2.8467
+      ],
+      [
+       0.00121,
+       -2.826
+      ],
+      [
+       -0.03611,
+       -2.82273
+      ],
+      [
+       -0.08296,
+       -2.80965
+      ],
+      [
+       -0.11619,
+       -2.79549
+      ],
+      [
+       -0.14343,
+       -2.79004
+      ],
+      [
+       -0.28289,
+       -2.71813
+      ],
+      [
+       -0.2897,
+       -2.70942
+      ],
+      [
+       -0.36815,
+       -2.69253
+      ],
+      [
+       -0.41473,
+       -2.674
+      ],
+      [
+       -0.45531,
+       -2.66365
+      ],
+      [
+       -0.47765,
+       -2.65058
+      ],
+      [
+       -0.60159,
+       -2.64077
+      ],
+      [
+       -0.65934,
+       -2.62171
+      ],
+      [
+       -0.69802,
+       -2.61953
+      ],
+      [
+       -0.72416,
+       -2.61408
+      ],
+      [
+       -0.74051,
+       -2.60918
+      ],
+      [
+       -0.74705,
+       -2.60046
+      ],
+      [
+       -0.78191,
+       -2.59828
+      ],
+      [
+       -0.82114,
+       -2.58466
+      ],
+      [
+       -0.84347,
+       -2.58466
+      ],
+      [
+       -0.8925,
+       -2.56232
+      ],
+      [
+       -0.93935,
+       -2.50076
+      ],
+      [
+       -0.92521,
+       -2.47047
       ]
      ],
      "summary": "The escort bearing King Théoden sets out from Minas Tirith on Jul 22, with the hobbits among the guests, and after fifteen days of journey reaches Edoras on Aug 7. Positions interpolated.",
@@ -5670,12 +8286,12 @@
      "camp": true,
      "path": [
       [
-       -1.224,
-       -2.4847
+       -0.92521,
+       -2.47047
       ],
       [
-       -1.2235,
-       -2.4847
+       -0.92521,
+       -2.47047
       ]
      ],
      "summary": "The funeral of King Théoden is held on Aug 10 and the guests take their leave on Aug 14. The hobbits stay at Edoras until then.",
@@ -5696,24 +8312,172 @@
      "camp": true,
      "path": [
       [
-       -1.2235,
-       -2.4847
+       -0.92521,
+       -2.47047
       ],
       [
-       -1.5,
-       -2.3
+       -0.93935,
+       -2.50076
       ],
       [
-       -1.6,
-       -2.25
+       -0.95406,
+       -2.49586
       ],
       [
-       -1.7303,
-       -2.2556
+       -0.97531,
+       -2.49259
       ],
       [
-       -1.746,
-       -2.2622
+       -1.03278,
+       -2.49477
+      ],
+      [
+       -1.06302,
+       -2.49967
+      ],
+      [
+       -1.08753,
+       -2.48605
+      ],
+      [
+       -1.10824,
+       -2.47952
+      ],
+      [
+       -1.18015,
+       -2.48061
+      ],
+      [
+       -1.19976,
+       -2.47788
+      ],
+      [
+       -1.21501,
+       -2.47952
+      ],
+      [
+       -1.24825,
+       -2.49913
+      ],
+      [
+       -1.26132,
+       -2.49858
+      ],
+      [
+       -1.2684,
+       -2.50131
+      ],
+      [
+       -1.29237,
+       -2.5182
+      ],
+      [
+       -1.30218,
+       -2.51874
+      ],
+      [
+       -1.33568,
+       -2.51057
+      ],
+      [
+       -1.36891,
+       -2.48823
+      ],
+      [
+       -1.40814,
+       -2.44792
+      ],
+      [
+       -1.42176,
+       -2.43702
+      ],
+      [
+       -1.45962,
+       -2.42232
+      ],
+      [
+       -1.4716,
+       -2.41033
+      ],
+      [
+       -1.4825,
+       -2.39834
+      ],
+      [
+       -1.49558,
+       -2.36784
+      ],
+      [
+       -1.50266,
+       -2.35912
+      ],
+      [
+       -1.51464,
+       -2.34714
+      ],
+      [
+       -1.56422,
+       -2.31063
+      ],
+      [
+       -1.57157,
+       -2.30301
+      ],
+      [
+       -1.57266,
+       -2.29266
+      ],
+      [
+       -1.59118,
+       -2.27087
+      ],
+      [
+       -1.60753,
+       -2.2567
+      ],
+      [
+       -1.62768,
+       -2.24635
+      ],
+      [
+       -1.63858,
+       -2.23491
+      ],
+      [
+       -1.65834,
+       -2.20398
+      ],
+      [
+       -1.6759,
+       -2.19024
+      ],
+      [
+       -1.70314,
+       -2.15701
+      ],
+      [
+       -1.71076,
+       -2.14284
+      ],
+      [
+       -1.71594,
+       -2.12268
+      ],
+      [
+       -1.72629,
+       -2.11833
+      ],
+      [
+       -1.73773,
+       -2.10634
+      ],
+      [
+       -1.73956,
+       -2.09201
+      ],
+      [
+       -1.74799,
+       -2.09309
       ]
      ],
      "summary": "The travellers ride west from Edoras and reach Helm's Deep on Aug 18, where they rest for two days. Positions interpolated.",
@@ -5734,32 +8498,104 @@
      "camp": true,
      "path": [
       [
-       -1.746,
-       -2.2622
+       -1.74799,
+       -2.09309
       ],
       [
-       -1.6,
-       -2.15
+       -1.71411,
+       -2.07871
       ],
       [
-       -1.65,
-       -2.05
+       -1.70512,
+       -2.05401
       ],
       [
        -1.7657,
-       -1.9563
+       -1.95625
       ],
       [
-       -1.72,
-       -1.9
+       -1.76965,
+       -1.93393
       ],
       [
-       -1.71,
-       -1.8
+       -1.76411,
+       -1.92634
       ],
       [
-       -1.7429,
-       -1.6887
+       -1.76685,
+       -1.91217
+      ],
+      [
+       -1.76627,
+       -1.88841
+      ],
+      [
+       -1.75368,
+       -1.87789
+      ],
+      [
+       -1.75356,
+       -1.86514
+      ],
+      [
+       -1.73582,
+       -1.84896
+      ],
+      [
+       -1.73283,
+       -1.83009
+      ],
+      [
+       -1.73442,
+       -1.82441
+      ],
+      [
+       -1.72745,
+       -1.81174
+      ],
+      [
+       -1.72999,
+       -1.80551
+      ],
+      [
+       -1.72855,
+       -1.79824
+      ],
+      [
+       -1.73047,
+       -1.78686
+      ],
+      [
+       -1.71431,
+       -1.77035
+      ],
+      [
+       -1.70825,
+       -1.75598
+      ],
+      [
+       -1.71033,
+       -1.72925
+      ],
+      [
+       -1.71952,
+       -1.71784
+      ],
+      [
+       -1.72465,
+       -1.70581
+      ],
+      [
+       -1.71667,
+       -1.69758
+      ],
+      [
+       -1.71681,
+       -1.69385
+      ],
+      [
+       -1.74292,
+       -1.68437
       ]
      ],
      "summary": "After the two days at Helm's Deep the company rides through Deeping-coomb to Isengard, where Treebeard greets them, and on Aug 22 they take leave of the King of the West at sunset. Positions interpolated.",
@@ -5780,32 +8616,140 @@
      "camp": true,
      "path": [
       [
-       -1.7429,
-       -1.6887
+       -1.74292,
+       -1.68437
       ],
       [
-       -1.7429,
-       -1.6844
+       -1.71681,
+       -1.69385
       ],
       [
-       -1.8338,
-       -2.0177
+       -1.71667,
+       -1.69758
       ],
       [
-       -2.3,
-       -1.9
+       -1.72465,
+       -1.70581
       ],
       [
-       -2.3,
-       -1.5
+       -1.71952,
+       -1.71784
       ],
       [
-       -2.25,
-       -1.2
+       -1.71033,
+       -1.72925
       ],
       [
-       -2.15,
-       -1.0
+       -1.70825,
+       -1.75598
+      ],
+      [
+       -1.71431,
+       -1.77035
+      ],
+      [
+       -1.73047,
+       -1.78686
+      ],
+      [
+       -1.72855,
+       -1.79824
+      ],
+      [
+       -1.72999,
+       -1.80551
+      ],
+      [
+       -1.72745,
+       -1.81174
+      ],
+      [
+       -1.73442,
+       -1.82441
+      ],
+      [
+       -1.73283,
+       -1.83009
+      ],
+      [
+       -1.73582,
+       -1.84896
+      ],
+      [
+       -1.75356,
+       -1.86514
+      ],
+      [
+       -1.75368,
+       -1.87789
+      ],
+      [
+       -1.76627,
+       -1.88841
+      ],
+      [
+       -1.76685,
+       -1.91217
+      ],
+      [
+       -1.76411,
+       -1.92634
+      ],
+      [
+       -1.76965,
+       -1.93393
+      ],
+      [
+       -1.76797,
+       -1.9559
+      ],
+      [
+       -1.78055,
+       -1.96668
+      ],
+      [
+       -1.78414,
+       -1.97925
+      ],
+      [
+       -1.77516,
+       -1.99901
+      ],
+      [
+       -1.77336,
+       -2.00979
+      ],
+      [
+       -1.77695,
+       -2.02057
+      ],
+      [
+       -1.78773,
+       -2.03674
+      ],
+      [
+       -1.78953,
+       -2.04572
+      ],
+      [
+       -1.79855,
+       -2.05294
+      ],
+      [
+       -1.83381,
+       -2.01771
+      ],
+      [
+       -1.93,
+       -1.8
+      ],
+      [
+       -1.97,
+       -1.6
+      ],
+      [
+       -2.0,
+       -1.4
       ]
      ],
      "summary": "From Isengard the company follows the Isen west and through the Gap of Rohan, then turns north along the borders of Dunland with the Misty Mountains on their right hand. On the sixth day since parting from the King, Aug 28, at sundown they overtake Saruman and Wormtongue. The text does not name the place, so the position is interpolated.",
@@ -5826,32 +8770,24 @@
      "camp": true,
      "path": [
       [
-       -2.15,
-       -1.0
-      ],
-      [
-       -2.15,
-       -0.85
-      ],
-      [
        -2.0,
-       -0.7
+       -1.4
       ],
       [
-       -2.0,
-       -0.45
+       -1.99,
+       -1.25
       ],
       [
-       -1.9,
-       -0.3
+       -1.85098,
+       -1.13184
       ],
       [
        -1.7,
-       -0.3
+       -0.93
       ],
       [
-       -1.55,
-       -0.33
+       -1.45,
+       -0.71
       ]
      ],
      "summary": "The next day they go on into northern Dunland and in early September come to the old ford of the Swanfleet, east of its falls. They pass into Eregion (Hollin) and on Sep 6 see Caradhras, Celebdil and Fanuidhol from a camp on a low hill, near the Gates of Moria. Positions interpolated.",
@@ -5872,24 +8808,20 @@
      "camp": true,
      "path": [
       [
-       -1.55,
-       -0.33
-      ],
-      [
        -1.45,
-       -0.28
+       -0.71
       ],
       [
-       -1.25,
-       -0.05
+       -1.32,
+       -0.2
       ],
       [
-       -1.12,
-       0.25
+       -1.18,
+       0.2
       ],
       [
-       -1.068,
-       0.4889
+       -1.06805,
+       0.48886
       ]
      ],
      "summary": "The company tarries seven days at that camp. On Sep 13 Celeborn and Galadriel part from the others, who ride on to Rivendell and reach it one evening on Sep 21. Positions interpolated.",
@@ -5910,8 +8842,12 @@
      "camp": true,
      "path": [
       [
-       -1.068,
-       0.4889
+       -1.06805,
+       0.48886
+      ],
+      [
+       -1.11,
+       0.45
       ],
       [
        -1.18996,
@@ -5940,288 +8876,224 @@
      "camp": true,
      "path": [
       [
-       -1.19,
-       0.3976
+       -1.18996,
+       0.39762
       ],
       [
        -1.2239,
-       0.3908
+       0.39082
       ],
       [
-       -1.2417,
-       0.3905
+       -1.28292,
+       0.39409
       ],
       [
-       -1.2829,
-       0.3941
+       -1.34975,
+       0.41007
       ],
       [
-       -1.3073,
-       0.3988
+       -1.38026,
+       0.42097
       ],
       [
-       -1.3316,
-       0.4075
-      ],
-      [
-       -1.3498,
-       0.4101
-      ],
-      [
-       -1.3803,
-       0.421
-      ],
-      [
-       -1.4042,
+       -1.41113,
        0.4246
       ],
       [
-       -1.4311,
-       0.4188
+       -1.42493,
+       0.42242
       ],
       [
-       -1.4522,
-       0.4101
+       -1.43619,
+       0.41189
       ],
       [
-       -1.4997,
-       0.3988
+       -1.45217,
+       0.41007
       ],
       [
-       -1.5226,
-       0.3981
+       -1.46815,
+       0.40245
       ],
       [
-       -1.5442,
-       0.3934
+       -1.52263,
+       0.39809
       ],
       [
-       -1.5802,
-       0.393
+       -1.53388,
+       0.39373
       ],
       [
-       -1.6076,
-       0.3868
+       -1.59908,
+       0.39191
       ],
       [
-       -1.6352,
-       0.3759
+       -1.63521,
+       0.37593
       ],
       [
-       -1.6957,
+       -1.69568,
        0.3614
       ],
       [
-       -1.7271,
-       0.3603
+       -1.81953,
+       0.36286
       ],
       [
-       -1.7827,
-       0.3621
+       -1.8504,
+       0.37085
       ],
       [
-       -1.8348,
-       0.3658
+       -1.91796,
+       0.37848
       ],
       [
-       -1.8599,
-       0.3716
+       -1.94483,
+       0.39228
       ],
       [
-       -1.918,
-       0.3785
+       -1.95101,
+       0.40099
       ],
       [
-       -1.9448,
-       0.3923
+       -2.08175,
+       0.43295
       ],
       [
-       -1.951,
-       0.401
+       -2.09919,
+       0.42968
       ],
       [
-       -2.0654,
-       0.4282
+       -2.14495,
+       0.43259
       ],
       [
-       -2.0886,
-       0.4319
+       -2.19216,
+       0.4493
       ],
       [
-       -2.113,
-       0.4308
+       -2.21196,
+       0.44566
       ],
       [
-       -2.1333,
-       0.4319
+       -2.24101,
+       0.45947
       ],
       [
-       -2.158,
-       0.4359
+       -2.25481,
+       0.45947
       ],
       [
-       -2.1769,
-       0.4439
+       -2.27479,
+       0.47181
       ],
       [
-       -2.2018,
-       0.4497
+       -2.28423,
+       0.47254
       ],
       [
-       -2.2301,
-       0.4529
+       -2.31692,
+       0.46746
       ],
       [
-       -2.2548,
-       0.4595
+       -2.34652,
+       0.46746
       ],
       [
-       -2.2842,
-       0.4725
+       -2.37775,
+       0.46128
       ],
       [
-       -2.3169,
-       0.4675
+       -2.3861,
+       0.45511
       ],
       [
-       -2.3465,
-       0.4675
+       -2.49615,
+       0.43913
       ],
       [
-       -2.3777,
-       0.4613
+       -2.52884,
+       0.43804
       ],
       [
-       -2.3984,
-       0.4536
+       -2.61891,
+       0.44893
       ],
       [
-       -2.4195,
-       0.4515
+       -2.6407,
+       0.4453
       ],
       [
-       -2.434,
-       0.4475
+       -2.70081,
+       0.42533
       ],
       [
-       -2.4744,
-       0.4409
+       -2.82229,
+       0.43114
       ],
       [
-       -2.4962,
-       0.4391
+       -2.84045,
+       0.42896
       ],
       [
-       -2.5288,
-       0.438
+       -2.84699,
+       0.42424
       ],
       [
-       -2.6062,
-       0.4482
+       -2.89046,
+       0.41872
       ],
       [
-       -2.6316,
-       0.4475
+       -2.92344,
+       0.40426
       ],
       [
-       -2.661,
-       0.437
+       -3.04257,
+       0.38792
       ],
       [
-       -2.6965,
-       0.4282
+       -3.15116,
+       0.38864
       ],
       [
-       -2.7248,
-       0.4253
+       -3.23215,
+       0.40535
       ],
       [
-       -2.7673,
-       0.4304
+       -3.28118,
+       0.39954
       ],
       [
-       -2.8223,
-       0.4311
+       -3.3224,
+       0.38864
       ],
       [
-       -2.847,
-       0.4242
+       -3.34056,
+       0.38901
       ],
       [
-       -2.8784,
-       0.4213
+       -3.39559,
+       0.3999
       ],
       [
-       -2.8905,
-       0.4187
+       -3.41229,
+       0.3999
       ],
       [
-       -2.9234,
-       0.4043
+       -3.46568,
+       0.41661
       ],
       [
-       -2.9474,
-       0.4024
+       -3.58481,
+       0.40535
       ],
       [
-       -2.9968,
-       0.3926
+       -3.60042,
+       0.39845
       ],
       [
-       -3.0426,
-       0.3879
-      ],
-      [
-       -3.1512,
-       0.3886
-      ],
-      [
-       -3.2321,
-       0.4053
-      ],
-      [
-       -3.2496,
-       0.4043
-      ],
-      [
-       -3.3155,
-       0.3897
-      ],
-      [
-       -3.3406,
-       0.389
-      ],
-      [
-       -3.3656,
-       0.3926
-      ],
-      [
-       -3.425,
-       0.405
-      ],
-      [
-       -3.4657,
-       0.4166
-      ],
-      [
-       -3.4878,
-       0.4166
-      ],
-      [
-       -3.5278,
-       0.4101
-      ],
-      [
-       -3.5743,
-       0.4057
-      ],
-      [
-       -3.6057,
-       0.4
-      ],
-      [
-       -3.6084,
-       0.406
+       -3.60837,
+       0.40601
       ]
      ],
      "summary": "They ride west from the ford at leisure, pass Weathertop and the Chetwood, and come in rain to the South-gate of Bree at nightfall on Oct 28. Positions between the ford and Bree are interpolated.",
@@ -6242,48 +9114,76 @@
      "camp": true,
      "path": [
       [
-       -3.6084,
-       0.406
+       -3.60837,
+       0.40601
       ],
       [
-       -3.6057,
-       0.4
-      ],
-      [
-       -3.6117,
-       0.4139
+       -3.61564,
+       0.40271
       ],
       [
        -3.638,
-       0.409
+       0.40896
       ],
       [
-       -3.6669,
-       0.4144
+       -3.66687,
+       0.41441
       ],
       [
-       -3.6908,
-       0.4209
+       -3.69084,
+       0.42095
       ],
       [
-       -3.7104,
-       0.4231
+       -3.71045,
+       0.42312
       ],
       [
-       -3.741,
-       0.4308
+       -3.74096,
+       0.43075
       ],
       [
-       -3.8025,
-       0.4351
+       -3.76112,
+       0.43293
       ],
       [
-       -3.8232,
-       0.4329
+       -3.77637,
+       0.43239
       ],
       [
-       -3.9482,
-       0.3908
+       -3.80252,
+       0.43511
+      ],
+      [
+       -3.82322,
+       0.43293
+      ],
+      [
+       -3.84774,
+       0.4253
+      ],
+      [
+       -3.88505,
+       0.41168
+      ],
+      [
+       -3.90793,
+       0.40515
+      ],
+      [
+       -3.92646,
+       0.39807
+      ],
+      [
+       -3.93844,
+       0.39207
+      ],
+      [
+       -3.94743,
+       0.39098
+      ],
+      [
+       -3.94816,
+       0.39085
       ]
      ],
      "summary": "The hobbits stay a day at Bree and leave on Oct 30. Where the Road passes the place where they took leave of Tom Bombadil, Gandalf turns aside to visit him, and the four hobbits ride on to the Brandywine Bridge, which they reach after nightfall and find barred by gates.",
@@ -6308,32 +9208,64 @@
      "camp": true,
      "path": [
       [
-       -3.9482,
-       0.3908
+       -3.94816,
+       0.39085
       ],
       [
-       -3.9978,
-       0.403
+       -3.95996,
+       0.3888
       ],
       [
-       -4.0087,
-       0.403
+       -3.97086,
+       0.39098
+      ],
+      [
+       -3.97358,
+       0.39752
+      ],
+      [
+       -3.99782,
+       0.40297
+      ],
+      [
+       -4.00872,
+       0.40297
+      ],
+      [
+       -4.02506,
+       0.39861
       ],
       [
        -4.0365,
-       0.3986
+       0.39861
       ],
       [
-       -4.0883,
-       0.3981
+       -4.05612,
+       0.39807
       ],
       [
-       -4.1188,
-       0.3877
+       -4.08826,
+       0.39806
       ],
       [
-       -4.1203,
-       0.3906
+       -4.1046,
+       0.39207
+      ],
+      [
+       -4.11876,
+       0.38771
+      ],
+      [
+       -4.13075,
+       0.38771
+      ],
+      [
+       -4.14042,
+       0.39079
+      ],
+      [
+       -4.14048,
+       0.39059
       ]
      ],
      "summary": "The travellers ride on along the Road into the Shire and are stopped and arrested by Shirriffs at the east end of Frogmorton on Nov 1.",
@@ -6354,40 +9286,56 @@
      "camp": true,
      "path": [
       [
-       -4.1203,
-       0.3906
+       -4.14048,
+       0.39059
       ],
       [
-       -4.1188,
-       0.3877
+       -4.14274,
+       0.39153
       ],
       [
-       -4.1427,
-       0.3915
+       -4.15227,
+       0.39316
       ],
       [
-       -4.1784,
-       0.3904
+       -4.16425,
+       0.39044
+      ],
+      [
+       -4.17842,
+       0.39044
       ],
       [
        -4.1964,
-       0.385
+       0.38499
       ],
       [
-       -4.2204,
-       0.3828
+       -4.22037,
+       0.38281
       ],
       [
-       -4.2525,
-       0.3828
+       -4.25251,
+       0.38281
       ],
       [
-       -4.2947,
-       0.3877
+       -4.26858,
+       0.38444
+      ],
+      [
+       -4.2822,
+       0.3839
+      ],
+      [
+       -4.29473,
+       0.38771
       ],
       [
        -4.2981,
-       0.3975
+       0.38771
+      ],
+      [
+       -4.2981,
+       0.39748
       ]
      ],
      "summary": "The hobbits are marched from Frogmorton towards Bywater and ride on ahead of the Shirriffs, coming to Bywater at sunset on Nov 2. On Nov 3 the Battle of Bywater ends the Scouring.",
@@ -6409,11 +9357,15 @@
      "path": [
       [
        -4.2981,
-       0.3975
+       0.39748
       ],
       [
-       -4.3277,
-       0.4063
+       -4.228,
+       0.3712
+      ],
+      [
+       -4.24,
+       0.31
       ],
       [
        -4.256,
@@ -6442,168 +9394,32 @@
        0.25
       ],
       [
-       -4.2525,
-       0.3828
+       -4.45,
+       0.2
       ],
       [
-       -4.2947,
-       0.3877
+       -4.67,
+       0.18
       ],
       [
-       -4.319,
-       0.3855
+       -5.0,
+       0.18
       ],
       [
-       -4.3348,
-       0.3817
+       -5.15,
+       0.35
       ],
       [
-       -4.35,
-       0.3741
+       -5.2006,
+       0.47288
       ],
       [
-       -4.3925,
-       0.3469
+       -5.45,
+       0.42
       ],
       [
-       -4.4149,
-       0.336
-      ],
-      [
-       -4.4636,
-       0.3261
-      ],
-      [
-       -4.4941,
-       0.3174
-      ],
-      [
-       -4.5423,
-       0.3087
-      ],
-      [
-       -4.6017,
-       0.2891
-      ],
-      [
-       -4.6192,
-       0.2864
-      ],
-      [
-       -4.6813,
-       0.2586
-      ],
-      [
-       -4.7115,
-       0.2488
-      ],
-      [
-       -4.7643,
-       0.2488
-      ],
-      [
-       -4.7921,
-       0.2526
-      ],
-      [
-       -4.8254,
-       0.2504
-      ],
-      [
-       -4.8526,
-       0.2537
-      ],
-      [
-       -4.9288,
-       0.2504
-      ],
-      [
-       -4.9512,
-       0.2515
-      ],
-      [
-       -4.9812,
-       0.2613
-      ],
-      [
-       -5.0013,
-       0.2651
-      ],
-      [
-       -5.0226,
-       0.2657
-      ],
-      [
-       -5.1141,
-       0.2837
-      ],
-      [
-       -5.186,
-       0.3185
-      ],
-      [
-       -5.2268,
-       0.3354
-      ],
-      [
-       -5.3064,
-       0.3583
-      ],
-      [
-       -5.3388,
-       0.3626
-      ],
-      [
-       -5.3595,
-       0.3599
-      ],
-      [
-       -5.3906,
-       0.3616
-      ],
-      [
-       -5.4314,
-       0.3463
-      ],
-      [
-       -5.4461,
-       0.3305
-      ],
-      [
-       -5.4747,
-       0.3256
-      ],
-      [
-       -5.4998,
-       0.3327
-      ],
-      [
-       -5.5194,
-       0.3419
-      ],
-      [
-       -5.5434,
-       0.3507
-      ],
-      [
-       -5.5668,
-       0.355
-      ],
-      [
-       -5.6289,
-       0.3752
-      ],
-      [
-       -5.6502,
-       0.3806
-      ],
-      [
-       -5.676,
-       0.3801
-      ],
-      [
-       -5.6781,
-       0.3782
+       -5.67985,
+       0.37775
       ]
      ],
      "summary": "Frodo and Sam ride on west with Elrond, Galadriel, Bilbo and the Elves, through the Shire by night, to the Grey Havens, which they reach on Sep 29. Círdan and Gandalf await them at Mithlond, Merry and Pippin ride up as they are about to depart, and Frodo sails with Gandalf, Elrond, Galadriel and Bilbo.",
