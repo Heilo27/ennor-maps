@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import argparse
 import ctypes
+import hashlib
+import inspect
 import json
 import math
 import os
@@ -13,11 +15,14 @@ import cv2
 import numpy as np
 from osgeo import gdal
 from scipy import ndimage as ndi
+from scipy.interpolate import PchipInterpolator
+from scipy.spatial import cKDTree
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
 
@@ -37,6 +42,7 @@ DEM_ZMIN = 4
 
 ERODE = dict(iters=150, kd=0.03, uplift=1.5, eps=1.0, jitter=0.3, amax=2500.0, dif=0.15, kvar=0.4, noise_amp=300.0, noise_wl=60.0, halo=48, seed=7)
 HALF = 0.17
+SHAPE_SEED = 31
 
 P_F = ctypes.POINTER(ctypes.c_float)
 P_D = ctypes.POINTER(ctypes.c_double)
@@ -127,16 +133,230 @@ def merc_bounds():
     return (ox + X0 * MPX, math.pi * R_EARTH - (Y0 + NY) * MPX, ox + (X0 + NX) * MPX, math.pi * R_EARTH - Y0 * MPX)
 
 
-def load_base():
+def warp_raw_base():
     path = os.path.join(WORK, "base.npy")
     if os.path.exists(path) and os.path.getmtime(path) > os.path.getmtime(DEM_SRC):
-        return np.load(path)
+        return path
     log("warping DEM to web mercator z10")
     ds = gdal.Warp("", DEM_SRC, format="MEM", dstSRS="EPSG:3857", outputBounds=merc_bounds(), width=NX, height=NY,
                    resampleAlg="cubicspline", outputType=gdal.GDT_Float32)
     b = ds.GetRasterBand(1).ReadAsArray().astype(np.float32)
     b[b < 0.5] = 0.0
     np.save(path, b)
+    return path
+
+
+class Guide:
+    def __init__(self, pts, smooth_px):
+        seg = np.hypot(*np.diff(pts, axis=0).T)
+        s = np.concatenate([[0.0], np.cumsum(seg)])
+        t = np.append(np.arange(0.0, s[-1], 1.0), s[-1])
+        dense = np.stack([np.interp(t, s, pts[:, 0]), np.interp(t, s, pts[:, 1])], axis=1)
+        if smooth_px > 0:
+            dense = ndi.gaussian_filter1d(dense, smooth_px, axis=0, mode="nearest")
+        step = np.hypot(*np.diff(dense, axis=0).T)
+        tan = np.gradient(dense, axis=0)
+        tan /= np.hypot(tan[:, 0], tan[:, 1])[:, None] + 1e-9
+        self.pts = dense
+        self.s = np.concatenate([[0.0], np.cumsum(step)])
+        self.tan = tan
+        self.tree = cKDTree(dense)
+
+    def window(self, margin):
+        lo = self.pts.min(axis=0) - margin
+        hi = self.pts.max(axis=0) + margin
+        return max(int(lo[0]), 0), min(int(hi[0]) + 1, NX), max(int(lo[1]), 0), min(int(hi[1]) + 1, NY)
+
+    def field(self, win, dmax):
+        xa, xb, ya, yb = win
+        yy, xx = np.mgrid[ya:yb, xa:xb]
+        q = np.stack([xx.ravel() + 0.5, yy.ravel() + 0.5], axis=1)
+        d, i = self.tree.query(q, distance_upper_bound=dmax, workers=-1)
+        d[~np.isfinite(d)] = 1e9
+        i = np.minimum(i, len(self.pts) - 1)
+        rel = q - self.pts[i]
+        cross = self.tan[i, 0] * rel[:, 1] - self.tan[i, 1] * rel[:, 0]
+        along = np.clip(i + rel[:, 0] * self.tan[i, 0] + rel[:, 1] * self.tan[i, 1], 0, len(self.pts) - 1)
+        shape = (yb - ya, xb - xa)
+        return d.reshape(shape).astype(np.float32), along.reshape(shape).astype(np.float32), (cross >= 0).reshape(shape)
+
+    def at(self, values, along):
+        return np.interp(along, np.arange(len(self.pts)), values).astype(np.float32)
+
+
+def px_array(lonlat):
+    a = np.asarray(lonlat, dtype=np.float64)
+    x, y = px_of(a[:, 0], a[:, 1])
+    return np.stack([x - X0, y - Y0], axis=1)
+
+
+def snap_polyline(pts, snap_km, snap_min, small):
+    s = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(pts, axis=0).T))])
+    t = np.linspace(0.0, s[-1], max(int(s[-1] // 26.0) + 1, 3))
+    line = np.stack([np.interp(t, s, pts[:, 0]), np.interp(t, s, pts[:, 1])], axis=1)
+    tan = np.gradient(line, axis=0)
+    tan /= np.hypot(tan[:, 0], tan[:, 1])[:, None] + 1e-9
+    nrm = np.stack([-tan[:, 1], tan[:, 0]], axis=1)
+    offs = np.arange(-snap_km * 1000.0 / MPX, snap_km * 1000.0 / MPX + 0.5, 1.0)
+    cx = line[:, 0, None] + nrm[:, 0, None] * offs[None, :]
+    cy = line[:, 1, None] + nrm[:, 1, None] * offs[None, :]
+    vals = ndi.map_coordinates(small, [(cy + 0.5) / 8.0 - 0.5, (cx + 0.5) / 8.0 - 0.5], order=1, mode="nearest")
+    pick = offs[(vals - 0.5 * np.abs(offs)[None, :]).argmax(axis=1)]
+    pick[vals.max(axis=1) < snap_min] = 0.0
+    pick = ndi.gaussian_filter1d(ndi.median_filter(pick, size=5, mode="nearest"), 1.5, mode="nearest")
+    return line + nrm * pick[:, None]
+
+
+def soft_max(a, b, k):
+    return (0.5 * (a + b + np.sqrt((a - b) ** 2 + k * k))).astype(np.float32)
+
+
+def apply_range(b, spec, small, seed):
+    pts = px_array(spec["pts"])
+    chord = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(pts, axis=0).T))])
+    snapped = spec["snap"] > 0
+    if snapped:
+        pts = snap_polyline(pts, spec["snap"], spec["snap_min"], small)
+    g = Guide(pts, 6.0 if snapped else 3.0)
+    height = np.interp(g.s / g.s[-1], chord / chord[-1], spec["h"])
+    wmax = max(spec["w_pos"], spec["w_neg"])
+    dmax = wmax * 1000.0 / MPX / (1.0 - spec["spur"])
+    win = g.window(dmax)
+    xa, xb, ya, yb = win
+    d, i, pos = g.field(win, dmax)
+    w, h = xb - xa, yb - ya
+    noise = np.clip(fbm(w, h, xa + X0, ya + Y0, 48.0, 4, 0, seed) / HALF, -1.0, 1.0)
+    rid = fbm(w, h, xa + X0, ya + Y0, 24.0, 3, 1, seed + 1)
+    u = d * (MPX / 1000.0) * (1.0 + spec["spur"] * noise) / np.where(pos, spec["w_pos"], spec["w_neg"]).astype(np.float32)
+    t = g.at(height, i) * np.clip(1.0 - u, 0.0, 1.0) ** spec["q"] * (1.0 + spec["jag"] * (rid - 0.7))
+    sub = b[ya:yb, xa:xb]
+    np.copyto(sub, soft_max(sub, t, 40.0), where=sub > 0)
+    log("range", spec["name"], "window", w, "x", h)
+
+
+def apply_wall(b, spec, seed):
+    key = spec["key"]
+    g = Guide(px_array([k["pt"] for k in key]), 3.0)
+    ki = g.tree.query(px_array([k["pt"] for k in key]))[1]
+    step = 0.05
+    reach = spec["flat_reach_km"]
+    grid = np.arange(0.0, max(k["plain_off"] for k in key) + step, step)
+    table = np.empty((len(key), len(grid)))
+    for j, k in enumerate(key):
+        o = [0.0, k["trough_off"], k["morgai_off"], k["plain_off"]]
+        v = [k["crest"], k["trough_h"], k["morgai_h"], k["plain_h"]]
+        table[j] = np.where(grid <= o[-1], PchipInterpolator(o, v)(np.minimum(grid, o[-1])), v[-1])
+
+    def along(name):
+        return np.interp(np.arange(len(g.pts)), ki, [k[name] for k in key]).astype(np.float32)
+
+    crest, plain_h, plain_off, morgai_off = along("crest"), along("plain_h"), along("plain_off"), along("morgai_off")
+    kidx = np.interp(np.arange(len(g.pts)), ki, np.arange(len(key))).astype(np.float32)
+    dmax = (max(k["plain_off"] for k in key) + reach) * 1000.0 / MPX
+    win = g.window(dmax)
+    xa, xb, ya, yb = win
+    d, i, pos = g.field(win, dmax)
+    w, h = xb - xa, yb - ya
+    dk = d * (MPX / 1000.0)
+    sub = b[ya:yb, xa:xb]
+    rid = fbm(w, h, xa + X0, ya + Y0, 14.0, 4, 1, seed)
+    jit = spec["jag_m"] * (2.0 * rid - 1.0) * (0.6 * np.exp(-(dk / 1.2) ** 2) + np.exp(-((dk - g.at(morgai_off, i)) / 0.6) ** 2))
+    prof = ndi.map_coordinates(table, [g.at(kidx, i), dk / step], order=1, mode="nearest").astype(np.float32)
+    ph, po = g.at(plain_h, i), g.at(plain_off, i)
+    flat = np.minimum(sub, ph + (sub - ph) * smooth(dk, po, po + reach))
+    east_val = np.where(dk <= po, prof + jit, flat)
+    sa = g.at(g.s, i)
+    fade = smooth(np.minimum(sa, g.s[-1] - sa), 0.0, spec["fade_km"] * 1000.0 / MPX)
+    east = lerp(sub, east_val, fade)
+    west = g.at(crest, i) * np.clip(1.0 - dk / spec["west_w"], 0.0, 1.0) ** spec["west_q"] + jit
+    out = np.where(~pos, east, np.maximum(sub, np.where(dk < spec["west_w"], west, 0.0)))
+    np.copyto(sub, out.astype(np.float32), where=sub > 0)
+    log("wall", spec["name"], "window", w, "x", h)
+
+
+def apply_gap(b, lon, lat, r_km, floor):
+    cx, cy = px_of(lon, lat)
+    cx -= X0
+    cy -= Y0
+    r = r_km * 1000.0 / MPX
+    xa, xb, ya, yb = int(cx - r - 2), int(cx + r + 3), int(cy - r - 2), int(cy + r + 3)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    gate = 1.0 - smooth(np.hypot(xx + 0.5 - cx, yy + 0.5 - cy), 0.0, r)
+    sub = b[ya:yb, xa:xb]
+    np.copyto(sub, lerp(sub, np.minimum(sub, floor), gate).astype(np.float32), where=sub > 0)
+
+
+def apply_summit(b, spec, seed):
+    cx, cy = px_of(*spec["pt"])
+    cx -= X0
+    cy -= Y0
+    r = spec["r"] * 1000.0 / MPX
+    xa, xb, ya, yb = int(cx - r - 2), int(cx + r + 3), int(cy - r - 2), int(cy + r + 3)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    t = np.clip(1.0 - np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) / r, 0.0, 1.0)
+    rid = fbm(xb - xa, yb - ya, xa + X0, ya + Y0, max(r * 0.45, 8.0), 4, 1, seed)
+    sub = b[ya:yb, xa:xb]
+    np.maximum(sub, np.where(sub > 0, spec["h"] * t ** spec["p"] * (0.8 + 0.4 * rid), 0.0), out=sub)
+
+
+def apply_volcano(b, v):
+    cx, cy = px_of(*v["pt"])
+    cx -= X0
+    cy -= Y0
+    r = v["mound_r"] * 1000.0 / MPX
+    xa, xb, ya, yb = int(cx - r - 2), int(cx + r + 3), int(cy - r - 2), int(cy + r + 3)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    dk = np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) * (MPX / 1000.0)
+    dd = np.maximum(dk, v["rim_r"])
+    z = v["mound_h"] * np.clip(1.0 - dd / v["mound_r"], 0.0, 1.0) ** 1.6
+    z += v["cone_h"] * np.clip((1.0 - dd / v["cone_r"]) / (1.0 - v["rim_r"] / v["cone_r"]), 0.0, 1.0) ** 1.1
+    z = np.where(dk < v["rim_r"], v["rim_total"] - v["crater_depth"] * (1.0 - (dk / v["rim_r"]) ** 2), z)
+    sub = b[ya:yb, xa:xb]
+    np.copyto(sub, np.maximum(sub, z).astype(np.float32), where=sub > 0)
+
+
+def shape_base(raw):
+    log("shaping base")
+    b = raw.copy()
+    small = cv2.GaussianBlur(cv2.resize(raw, (NX // 8, NY // 8), interpolation=cv2.INTER_AREA), (0, 0), 1.2,
+                             borderType=cv2.BORDER_REFLECT)
+    for k, spec in enumerate(RANGES):
+        apply_range(b, spec, small, SHAPE_SEED + 3 * k)
+    apply_wall(b, WALL, SHAPE_SEED + 97)
+    for lon, lat, r_km, floor in GAPS:
+        apply_gap(b, lon, lat, r_km, floor)
+    for k, spec in enumerate(SUMMITS):
+        apply_summit(b, spec, SHAPE_SEED + 201 + k)
+    apply_volcano(b, VOLCANO)
+    return b
+
+
+def shape_digest():
+    h = hashlib.sha1()
+    with open(os.path.join(HERE, "terrain_specs.py"), "rb") as f:
+        h.update(f.read())
+    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_gap, apply_summit, apply_volcano, px_array, Guide):
+        h.update(inspect.getsource(fn).encode())
+    return h.hexdigest()
+
+
+def base_stamp():
+    return {"spec": shape_digest(), "raw": os.path.getmtime(warp_raw_base())}
+
+
+def load_base():
+    raw_path = warp_raw_base()
+    path = os.path.join(WORK, "base_shaped.npy")
+    meta = os.path.join(WORK, "base_shaped.json")
+    stamp = base_stamp()
+    if os.path.exists(path) and os.path.exists(meta):
+        with open(meta) as f:
+            if json.load(f) == stamp:
+                return np.load(path)
+    b = shape_base(np.load(raw_path))
+    np.save(path, b)
+    with open(meta, "w") as f:
+        json.dump(stamp, f)
     return b
 
 
@@ -253,7 +473,7 @@ def stage_erode(force):
     global BASE
     path = os.path.join(WORK, "eroded.npy")
     meta = os.path.join(WORK, "eroded.json")
-    stamp = {"erode": ERODE, "base": os.path.getmtime(os.path.join(WORK, "base.npy")),
+    stamp = {"erode": ERODE, "base": base_stamp(),
              "kernel": os.path.getmtime(os.path.join(HERE, "terrain_kernel.c"))}
     if not force and os.path.exists(path) and os.path.exists(meta):
         with open(meta) as f:
@@ -306,6 +526,8 @@ def place_features():
 def raise_summits(fin, places):
     count = {"peak": 0, "hill": 0, "beacon": 0}
     for kind, rank, name, (lon, lat) in places:
+        if name in SUMMIT_NAMES:
+            continue
         cx, cy = px_of(lon, lat)
         cx -= X0
         cy -= Y0
@@ -551,7 +773,7 @@ def render_tile(tx, ty):
     ground = lerp(ground, C["grass_mid"] * 0.92, n3(hillw * 0.4))
 
     rock_edge = 31.0 + 5.0 * mid
-    rockf = np.maximum(smooth(slope, rock_edge - 6.0, rock_edge + 7.0), smooth(e, 2300.0, 3300.0) * 0.55)
+    rockf = np.maximum(smooth(slope, rock_edge - 6.0, rock_edge + 7.0), smooth(e, 1900.0, 2900.0) * 0.55)
     rock_c = lerp(C["rock"], C["rock_hi"], n3(np.clip(0.5 + 0.35 * mid, 0, 1)))
     rock_c = lerp(rock_c, C["rock_dry"], n3(aridity * 0.8))
     ground = lerp(ground, rock_c, n3(rockf))
@@ -579,6 +801,9 @@ def render_tile(tx, ty):
 
     ashw = lcm("ash")
     volc = smooth(ashw + 1.2 * mid * ashw * (1.0 - ashw), 0.4, 0.6)
+    cone = smooth(lcm("cinder"), 0.15, 0.6)
+    massif = np.maximum(smooth(slope, 20.0, 36.0), smooth(e, 800.0, 1500.0)) * (1.0 - cone)
+    volc = volc * (1.0 - 0.7 * massif)
     flows = fbm(S, S, X0w, Y0w, 110.0, 3, 1, 49)
     tuff = np.clip(0.5 + 0.22 * mid + 1.1 * (flows - 0.4), 0, 1)
     ash = lerp(C["ash"], C["tuff"], n3(tuff))
@@ -591,9 +816,9 @@ def render_tile(tx, ty):
     ground = ground * n3(tex)
     color = ground * n3(shade)
 
-    sline = 3400.0 + 380.0 * (fbm(S, S, X0w, Y0w, 160.0, 3, 0, 48) / HALF) - 220.0 * np.clip(gy / (np.hypot(gx, gy) + 1e-6), -1, 1)
+    sline = 2550.0 + 300.0 * (fbm(S, S, X0w, Y0w, 160.0, 3, 0, 48) / HALF) - 200.0 * np.clip(gy / (np.hypot(gx, gy) + 1e-6), -1, 1)
     snow = smooth(e - sline, -120.0, 260.0) * (1.0 - smooth(slope, 40.0, 60.0) * 0.85)
-    snow *= (1.0 - volc * 0.8)
+    snow *= (1.0 - cone) * (1.0 - 0.6 * volc)
     snow_c = C["snow"] * n3(np.clip(0.42 + 0.7 * shade, 0.3, 1.08)) * n3(1.0 + 0.03 * speck)
     color = lerp(color, snow_c, n3(snow))
 
@@ -717,7 +942,7 @@ def main():
     global LIB
     ap = argparse.ArgumentParser(description="Earth mode terrain and imagery tiles")
     ap.add_argument("stages", nargs="*", default=["erode", "elevation", "dem", "imagery"],
-                    choices=["erode", "elevation", "dem", "imagery"])
+                    choices=["shape", "erode", "elevation", "dem", "imagery"])
     ap.add_argument("--reerode", action="store_true")
     ap.add_argument("--quant", type=float, default=1.0)
     ap.add_argument("--quality", type=int, default=72)
@@ -728,8 +953,9 @@ def main():
     set_extent()
     LIB = load_kernel()
     log("extent tiles x%d..%d y%d..%d" % (X0T, X0T + NTX - 1, Y0T, Y0T + NTY - 1))
-    if "erode" in args.stages:
+    if "shape" in args.stages:
         load_base()
+    if "erode" in args.stages:
         stage_erode(args.reerode)
     if "elevation" in args.stages:
         stage_elevation()
