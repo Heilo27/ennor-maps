@@ -1,0 +1,1241 @@
+{
+  "region": "peaks",
+  "places": [
+    {
+      "id": "peaks-caradhras",
+      "name": "Caradhras",
+      "alt_names": [
+        "Barazinbar",
+        "Redhorn",
+        "Cruel Caradhras"
+      ],
+      "kind": "peak",
+      "rank": 3,
+      "coords": [
+        -1.146,
+        -0.546
+      ],
+      "positioning": "canon-map",
+      "summary": "The Redhorn, northernmost of the three Mountains of Moria, with the Redhorn Gate beneath its far side. The Fellowship was driven back from its snows.",
+      "details": "The Dwarvish name is Barazinbar. Gandalf's plan was to climb the pass called the Redhorn Gate under the far side of Caradhras and come down by the Dimrill Stair. No height is given in the text.",
+      "quote": "Caradhras was called the Cruel, and had an ill name",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.3 The Ring Goes South"
+        }
+      ]
+    },
+    {
+      "id": "peaks-celebdil",
+      "name": "Celebdil",
+      "alt_names": [
+        "Silvertine",
+        "Zirakzigil",
+        "Celebdil the White"
+      ],
+      "kind": "peak",
+      "rank": 3,
+      "coords": [
+        -1.161,
+        -0.66
+      ],
+      "positioning": "canon-map",
+      "summary": "Silvertine, the white mountain above Moria, with the Doors of Durin in its western flank; on its summit Gandalf fought the Balrog.",
+      "details": "Gimli names the Dwarvish form Zirakzigil. The Balrog fight ends on the peak, which Appendix B calls the Battle of the Peak.",
+      "quote": "There upon Celebdil was a lonely window in the snow",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.3 The Ring Goes South"
+        },
+        {
+          "work": "TT",
+          "ref": "III.5 The White Rider"
+        },
+        {
+          "work": "App",
+          "ref": "B The Tale of Years"
+        }
+      ]
+    },
+    {
+      "id": "peaks-fanuidhol",
+      "name": "Fanuidhol",
+      "alt_names": [
+        "Cloudyhead",
+        "Bundushathûr",
+        "Fanuidhol the Grey"
+      ],
+      "kind": "peak",
+      "rank": 3,
+      "coords": [
+        -1.1535,
+        -0.603
+      ],
+      "positioning": "inferred",
+      "position_note": "FR II.6 Lothlorien: standing high on the west side of the Dimrill Dale and looking north, Gandalf's company sees three white peaks in the order Celebdil, Fanuidhol, Caradhras, with Caradhras the furthest. The viewer faces north, so the order is nearest to furthest, south to north, which puts Fanuidhol between the other two. Placed at their midpoint. The base map label stands east of Caradhras, which cannot give this order from the dale's west side, so the text overrides it.",
+      "summary": "Cloudyhead, the grey peak between Celebdil and Caradhras, one of the three Mountains of Moria above Dimrill Dale.",
+      "details": "The Misty Mountains divide at the three peaks, and between their arms lies the Dimrill Dale.",
+      "quote": "Yonder stands Barazinbar, the Redhorn, cruel Caradhras; and beyond him are Silvertine and Cloudyhead: Celebdil the White, and Fanuidhol the Grey",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.3 The Ring Goes South"
+        },
+        {
+          "work": "FR",
+          "ref": "II.6 Lothlórien"
+        }
+      ]
+    },
+    {
+      "id": "peaks-methedras",
+      "name": "Methedras",
+      "alt_names": [
+        "Last Peak",
+        "Methedras the last peak"
+      ],
+      "kind": "peak",
+      "rank": 4,
+      "coords": [
+        -1.709,
+        -1.542
+      ],
+      "positioning": "canon-map",
+      "summary": "The last peak of the Misty Mountains, at the southern end of the range above the green roots where Nan Curunir opens towards Isengard.",
+      "details": "Merry reasons that Isengard lies in a fork or deep cleft at the end of the mountains, and the Ents come to the green roots of Methedras. Silmarillion lore gives ras as horn, as in Caradhras and Methedras.",
+      "quote": "the white head of tall Methedras, the last peak of the Misty Mountains",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "III.2 The Riders of Rohan"
+        },
+        {
+          "work": "TT",
+          "ref": "III.4 Treebeard"
+        }
+      ]
+    },
+    {
+      "id": "peaks-gundabad",
+      "name": "Mount Gundabad",
+      "alt_names": [
+        "Gundabad",
+        "Gundabad of the North"
+      ],
+      "kind": "peak",
+      "rank": 4,
+      "coords": [
+        -0.54458,
+        2.28784
+      ],
+      "positioning": "canon-map",
+      "summary": "The great mountain of the North where the goblins had their capital; the Hobbit's goblin hosts gathered beneath it before the Battle of Five Armies.",
+      "details": "The text gives no distance or bearing; the base map position at the northern end of the Misty Mountains is kept. Appendix A has the Dwarves sacking Orc strongholds from Gundabad to the Gladden.",
+      "quote": "around and beneath the great mountain Gundabad of the North, where was their capital",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "XVII The Clouds Burst"
+        },
+        {
+          "work": "App",
+          "ref": "A III Durin's Folk"
+        }
+      ]
+    },
+    {
+      "id": "peaks-mount-gram",
+      "name": "Mount Gram",
+      "alt_names": [
+        "Gram"
+      ],
+      "kind": "peak",
+      "rank": 6,
+      "coords": [
+        -1.4,
+        2.25
+      ],
+      "positioning": "inferred",
+      "position_note": "The Hobbit names the goblins of Mount Gram only, as Bullroarer's foes at the Battle of Green Fields in the Northfarthing. The text gives no location. Placed in the northern Misty Mountains near the base map's Angmar label because the goblins that came down on the Shire must have come from the northern range; this is a guess and the Angmar link rests on no passage in the five books on this machine.",
+      "summary": "A goblin mountain of the north, home of Golfimbul's host, which Bullroarer Took routed at the Battle of Green Fields.",
+      "details": "Appendix B dates the battle to 2747, when Bandobras Took defeated an Orc-band in the Northfarthing.",
+      "quote": "the goblins of Mount Gram in the Battle of the Green Fields",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "I An Unexpected Party"
+        },
+        {
+          "work": "FR",
+          "ref": "Prologue"
+        },
+        {
+          "work": "App",
+          "ref": "B The Tale of Years"
+        }
+      ]
+    },
+    {
+      "id": "peaks-carrock",
+      "name": "The Carrock",
+      "alt_names": [
+        "Carrock"
+      ],
+      "kind": "rock",
+      "rank": 5,
+      "coords": [
+        0.3419,
+        0.78584
+      ],
+      "positioning": "canon-map",
+      "summary": "The great rock standing in the Anduin where Beorn's steps climb from the river, on which Gandalf and the company were set down by the eagles.",
+      "details": "Beorn's word carrock means a rock of this kind, and this one is the Carrock because it is the only one near his home.",
+      "quote": "That Somebody made the steps on the great rock—the Carrock I believe he calls it.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "VII Queer Lodgings"
+        }
+      ]
+    },
+    {
+      "id": "peaks-weathertop",
+      "name": "Weathertop",
+      "alt_names": [
+        "Amon Sûl",
+        "Amon Sul"
+      ],
+      "kind": "hill",
+      "rank": 4,
+      "coords": [
+        -2.93575,
+        0.44131
+      ],
+      "positioning": "canon-map",
+      "summary": "Amon Sul, the old watch-hill of the Dunedain, crowned with the tumbled ring of its burned tower; the hobbits were attacked by the Ringwraiths on its western flank.",
+      "details": "On the western flank the company found a sheltered hollow; the base map position is kept and the dell is already placed 0.4 mi west of the summit.",
+      "quote": "nothing remains of it now but a tumbled ring, like a rough crown on the old hill's head",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "I.11 A Knife in the Dark"
+        }
+      ]
+    },
+    {
+      "id": "peaks-tower-hills",
+      "name": "Tower Hills",
+      "alt_names": [
+        "Emyn Beraid"
+      ],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        -5.2006,
+        0.46762
+      ],
+      "positioning": "canon-map",
+      "position_note": "FR Prologue: the Tower Hills lie beyond the western marches of the Shire. Base map position kept, offset 0.6 mi south of the tower marker so the summit and the tower stay distinct.",
+      "summary": "The Emyn Beraid, low hills west of the Shire bearing the three Elf-towers.",
+      "quote": "Three Elf-towers of immemorial age were still to be seen on the Tower Hills beyond the western marches.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "Prologue"
+        },
+        {
+          "work": "Silm",
+          "ref": "Of the Rings of Power and the Third Age"
+        }
+      ]
+    },
+    {
+      "id": "peaks-barrow-down-hill-top",
+      "name": "Hill-top of the Great Barrow",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        -3.66598,
+        0.18642
+      ],
+      "positioning": "inferred",
+      "position_note": "FR I.8 Fog on the Barrow-downs: Frodo passes between the two stones at the north gate, then goes east and steeply uphill to a round hill-top, which he climbed from the north, and facing south he sees the great barrow to his right, on the west. The hill-top is therefore just east of the barrow, which is already placed; this hill lies 0.2 mi east of it.",
+      "summary": "A round hill-top in the Barrow-downs, climbed from the north, with the great barrow standing on its western side.",
+      "quote": "A glance showed him that he was now facing southwards and was on a round hill-top, which he must have climbed from the north.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "I.8 Fog on the Barrow-downs"
+        }
+      ]
+    },
+    {
+      "id": "peaks-tol-brandir",
+      "name": "Tol Brandir",
+      "alt_names": [
+        "Tindrock"
+      ],
+      "kind": "peak",
+      "rank": 4,
+      "coords": [
+        0.704,
+        -2.277
+      ],
+      "positioning": "canon-map",
+      "summary": "The Tindrock, a tall island of rock in the Anduin above the falls of Rauros, never trodden by man or beast.",
+      "details": "Aragorn says no foot of man or beast has ever been set upon Tol Brandir. Amon Lhaw lies on the left bank and Amon Hen on the right as the Company goes down river.",
+      "quote": "the tall island of the Tindrock, that we call Tol Brandir.",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.9 The Great River"
+        },
+        {
+          "work": "FR",
+          "ref": "II.8 Farewell to Lórien"
+        }
+      ]
+    },
+    {
+      "id": "peaks-cerin-amroth",
+      "name": "Cerin Amroth",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 6,
+      "coords": [
+        -0.37078,
+        -0.58014
+      ],
+      "positioning": "canon-map",
+      "summary": "The green hill in Lothlorien crowned with mallorn trees and the white elanor, where Aragorn plighted troth with Arwen.",
+      "quote": "You are come to Cerin Amroth",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.6 Lothlórien"
+        }
+      ]
+    },
+    {
+      "id": "peaks-erebor",
+      "name": "Erebor",
+      "alt_names": [
+        "The Lonely Mountain",
+        "Lonely Mountain"
+      ],
+      "kind": "peak",
+      "rank": 3,
+      "coords": [
+        2.32974,
+        1.66052
+      ],
+      "positioning": "canon-map",
+      "summary": "The Lonely Mountain, whose southern spur ends in Ravenhill and whose great spurs reach south and east either side of the Front Gate.",
+      "details": "Ravenhill and the two spurs are placed in the Wilderland file.",
+      "quote": "the Lonely Mountain in the East where Smaug lies on our treasure",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "I An Unexpected Party"
+        },
+        {
+          "work": "H",
+          "ref": "XV The Gathering of the Clouds"
+        },
+        {
+          "work": "H",
+          "ref": "III A Short Rest"
+        }
+      ]
+    },
+    {
+      "id": "peaks-cirith-ungol-north-horn",
+      "name": "North horn of Cirith Ungol",
+      "alt_names": [],
+      "kind": "rock",
+      "rank": 7,
+      "coords": [
+        1.67536,
+        -3.22742
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.1 The Tower of Cirith Ungol: from the pass top, facing east, Sam sees the topmost horn of the Tower on the left hand of the Cleft, so the north side. TT IV.9: the Cleft has horns of rock on either side. Placed 0.35 mi north-north-east of the pass; the distance is a judgment.",
+      "summary": "The northern horn of rock at the Cleft, on which the orc-tower of Cirith Ungol stands.",
+      "quote": "The Cleft, Cirith Ungol, was before him, a dim notch in the black ridge, and the horns of rock darkling in the sky on either side.",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "IV.9 Shelob's Lair"
+        },
+        {
+          "work": "RK",
+          "ref": "VI.1 The Tower of Cirith Ungol"
+        }
+      ]
+    },
+    {
+      "id": "peaks-cirith-ungol-south-horn",
+      "name": "South horn of Cirith Ungol",
+      "alt_names": [],
+      "kind": "rock",
+      "rank": 7,
+      "coords": [
+        1.67363,
+        -3.23284
+      ],
+      "positioning": "inferred",
+      "position_note": "TT IV.9: the Cleft has horns of rock darkling in the sky on either side. The north horn bears the tower (RK VI.1, left of the Cleft facing east), so the other horn is on the south side. Placed 0.3 mi south-south-west of the pass; the distance is a judgment.",
+      "summary": "The southern horn of rock at the Cleft of Cirith Ungol.",
+      "quote": "the horns of rock darkling in the sky on either side",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "IV.9 Shelob's Lair"
+        }
+      ]
+    },
+    {
+      "id": "peaks-ephel-duath-peaks-south",
+      "name": "High peaks of the Ephel Duath south of the Cleft",
+      "alt_names": [
+        "Mountains of Shadow"
+      ],
+      "kind": "peak",
+      "rank": 5,
+      "coords": [
+        1.63975,
+        -3.30216
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.2 The Land of Shadow: in the trough between the Ephel Duath and the Morgai, the hobbits look west when the cloud lifts, and away to their left, southward, the peaks and high ridges of the great range appear. Facing west, left is south, so the peaks lie south-south-west along the range; placed 10 mi from the gully on bearing 205 as the first crest above the trough. Distance is a judgment.",
+      "summary": "Peaks and high ridges of the Ephel Duath that rise south of the Cleft, seen from the trough on the second night.",
+      "quote": "the peaks and high ridges of the great range began to appear",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-star-tor",
+      "name": "Dark tor under the white star",
+      "alt_names": [],
+      "kind": "peak",
+      "rank": 6,
+      "coords": [
+        1.65407,
+        -3.23253
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.2 The Land of Shadow: Sam in the trough, looking west, sees a white star peeping among the cloud-wrack above a dark tor high up in the mountains. The viewer faces west, the tor is in the Ephel Duath crest across the trough; placed 5 mi west of the trough floor on bearing 262, so high behind the pass ridge. Pure inference: the text gives no distance and no name.",
+      "summary": "A dark tor high in the Ephel Duath over which Sam saw a white star twinkle, the sign that Sauron's shadow could not endure for ever.",
+      "quote": "peeping among the cloud-wrack above a dark tor high up in the mountains, Sam saw a white star twinkle for a while.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-morgai-crag-north",
+      "name": "North crag of the Morgai cleft",
+      "alt_names": [],
+      "kind": "rock",
+      "rank": 8,
+      "coords": [
+        1.68028,
+        -3.19515
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.2: the hobbits climb to the Morgai crest and come to a cleft between two dark crags on the very edge of the last fence of Mordor, a camp lying barely a mile out into the plain below. The camp is already placed, so the cleft is taken as 1 mi west of it; the two crags stand north and south of the cleft, 0.15 mi each side.",
+      "summary": "One of the two dark crags either side of the cleft by which the hobbits passed the Morgai crest.",
+      "details": "Below the cleft lay a fall of some fifteen hundred feet to the plain of Gorgoroth.",
+      "quote": "They came to a cleft between two dark crags",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-morgai-crag-south",
+      "name": "South crag of the Morgai cleft",
+      "alt_names": [],
+      "kind": "rock",
+      "rank": 8,
+      "coords": [
+        1.68028,
+        -3.19777
+      ],
+      "positioning": "inferred",
+      "position_note": "Companion to the north crag. RK VI.2: a cleft between two dark crags, so the second crag lies on the far side of the cleft, here 0.15 mi south of it.",
+      "summary": "The southern of the two dark crags at the Morgai cleft.",
+      "quote": "passing through found themselves on the very edge of the last fence of Mordor",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-durthang-spur",
+      "name": "High barren spur of the Ephel Duath",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 6,
+      "coords": [
+        1.66,
+        -2.737
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.2: at the head of the trough the water-course ends in broken steps, and out from the main range there sprang a high barren spur, thrusting eastward like a wall. Durthang stands high in the angle where the spur branches from the range, a few miles north, and the road turns east along a shelf in the spur, one or two miles from the hobbits. Crest placed on the line of the Isenmouthe, east of the road turn; the summit position along it is a judgment.",
+      "summary": "The wall-like spur that runs east from the Ephel Duath to the Isenmouthe, bearing the shelf road from Durthang.",
+      "quote": "there sprang a high barren spur, thrusting eastward like a wall",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-ashen-foothills",
+      "name": "Foothills of the Ashen Mountains",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 6,
+      "coords": [
+        1.79325,
+        -2.70879
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.3 Mount Doom: from a hollow near the Isenmouthe, whose wall is a furlong north, Sam looks north-east and sees a few miles away the foothills of the Ashen Mountains, behind them the misty northern heights, and south-east far off the Mountain. The sweep runs north, north-east, south-east, with the foothills at a few miles; placed 5 mi on bearing 45.",
+      "summary": "Grey foothills of the Ered Lithui a few miles north-east of the Isenmouthe, seen as sombre ghosts.",
+      "quote": "the foothills of the Ashen Mountains stood like sombre grey ghosts",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.3 Mount Doom"
+        }
+      ]
+    },
+    {
+      "id": "peaks-ashen-heights",
+      "name": "Northern heights of the Ered Lithui",
+      "alt_names": [
+        "Ashen Mountains"
+      ],
+      "kind": "peak",
+      "rank": 5,
+      "coords": [
+        1.87283,
+        -2.58187
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.3 Mount Doom: behind the foothills, farther north-east, the misty northern heights rise like a line of distant cloud. No distance is given; placed 22 mi on bearing 35 from the Isenmouthe, on the base map's Ered Lithui line, so the peaks stand well beyond the foothills.",
+      "summary": "The misty high peaks of the Ered Lithui, the broken peaks and barren ridges grey as ash that bound Mordor on the north.",
+      "quote": "the misty northern heights rose like a line of distant cloud hardly darker than the lowering sky",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.3 Mount Doom"
+        },
+        {
+          "work": "TT",
+          "ref": "IV.3 The Black Gate Is Closed"
+        }
+      ]
+    },
+    {
+      "id": "peaks-barad-dur-spur",
+      "name": "Spur of Barad-dur",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 6,
+      "coords": [
+        2.27514,
+        -2.91011
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.2: Barad-dur was reared far away upon a long spur of the Ashen Mountains thrust down from the North. The spur ends under the tower, so its summit is placed 5 mi north of it. The length is a judgment.",
+      "summary": "The long spur of the Ashen Mountains on which Barad-dur stands.",
+      "quote": "reared far away upon a long spur of the Ashen Mountains thrust down from the North",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.2 The Land of Shadow"
+        }
+      ]
+    },
+    {
+      "id": "peaks-hill-of-narchost",
+      "name": "Hill of Narchost",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        1.62815,
+        -2.47986
+      ],
+      "positioning": "inferred",
+      "position_note": "TT IV.3: two sheer hills, black-boned and bare, are thrust forward from the mouth of Cirith Gorgor, and upon them stand the Teeth of Mordor. The north tower is placed already; the hill underlies it, 0.3 mi west.",
+      "summary": "The northern of the two sheer hills before the Black Gate, bearing the Teeth of Mordor.",
+      "quote": "two sheer hills, black-boned and bare",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "IV.3 The Black Gate Is Closed"
+        }
+      ]
+    },
+    {
+      "id": "peaks-hill-of-carchost",
+      "name": "Hill of Carchost",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 7,
+      "coords": [
+        1.62815,
+        -2.49388
+      ],
+      "positioning": "inferred",
+      "position_note": "TT IV.3: the second of the two hills at the mouth of Cirith Gorgor, bearing the south tower. Placed 0.3 mi west of the tower marker.",
+      "summary": "The southern of the two sheer hills before the Black Gate, bearing the Teeth of Mordor.",
+      "quote": "thrust forward from its mouth were two sheer hills",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "IV.3 The Black Gate Is Closed"
+        }
+      ]
+    },
+    {
+      "id": "peaks-road-bend-crag",
+      "name": "Crag at the bend of Sauron's Road",
+      "alt_names": [],
+      "kind": "rock",
+      "rank": 8,
+      "coords": [
+        2.13772,
+        -3.01889
+      ],
+      "positioning": "inferred",
+      "position_note": "RK VI.3: where Sauron's Road bends round the foot of the Mountain, it is cut deep through a crag of old weathered stone, where Gollum attacks. Placed on the base road line at its third vertex, east of the Sammath Naur; the exact bend is a judgment.",
+      "summary": "The weathered crag of old lava through which Sauron's Road is cut, where Gollum fell upon Frodo and Sam.",
+      "quote": "There at the bend it was cut deep through a crag of old weathered stone once long ago vomited from the Mountain's furnaces.",
+      "sources": [
+        {
+          "work": "RK",
+          "ref": "VI.3 Mount Doom"
+        }
+      ]
+    },
+    {
+      "id": "peaks-weather-hills",
+      "name": "Weather Hills",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 4,
+      "coords": [
+        -3.12,
+        0.6
+      ],
+      "positioning": "inferred",
+      "position_note": "The name occurs only in Appendix A, as the southern edge of the land north of the Great Road and as a bound of Rhudaur. Weathertop is one of these hills, so the summit sits on the range just north-west of Weathertop, inside the base-map label to its north-west.",
+      "summary": "The range of hills in Eriador north of the Great Road, of which Weathertop is the southernmost height; named in the Appendices as the bound of Arthedain and Rhudaur.",
+      "details": "Arthedain held the land north of the Great Road as far as the Weather Hills. Rhudaur lay between the Ettenmoors, the Weather Hills and the Misty Mountains. Strider says there is no barrow on Weathertop, nor on any of these hills.",
+      "quote": "also the land north of the Great Road as far as the Weather Hills",
+      "sources": [
+        {
+          "work": "App",
+          "ref": "A.I The Númenórean Kings"
+        },
+        {
+          "work": "FR",
+          "ref": "I.11 A Knife in the Dark"
+        }
+      ]
+    },
+    {
+      "id": "peaks-north-downs",
+      "name": "North Downs",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 4,
+      "coords": [
+        -3.505,
+        1.14
+      ],
+      "positioning": "text-derived",
+      "position_note": "The Silmarillion says Fornost stood upon the North Downs and the Appendices say Arvedui held out there after Fornost fell, so the summit is placed 2 mi north of Fornost rather than at the base-map label, which lies about 0.3 degrees to the north. Text wins over the label.",
+      "summary": "The downs of Arnor on which Fornost was built; Arvedui held out here in 1974 and the Host of the West won its battle on the plain between Nenuial and the Downs.",
+      "details": "Fornost lay upon the Downs and was captured by the Witch-king in 1974.",
+      "quote": "At Fornost upon the North Downs also the Númenóreans dwelt",
+      "sources": [
+        {
+          "work": "Silm",
+          "ref": "Of the Rings of Power and the Third Age"
+        },
+        {
+          "work": "App",
+          "ref": "A.I The Númenórean Kings"
+        }
+      ]
+    },
+    {
+      "id": "peaks-emyn-uial",
+      "name": "Hills of Evendim",
+      "alt_names": [
+        "Emyn Uial"
+      ],
+      "kind": "hill",
+      "rank": 4,
+      "coords": [
+        -4.25,
+        1.4
+      ],
+      "positioning": "inferred",
+      "position_note": "The Appendices place the Hills of Evendim as the land from which the Host of the West came down upon the plain between Nenuial and the North Downs; the index gives the Elvish name Emyn Uial. No direction is stated, so the summit sits near the base-map label.",
+      "summary": "The Hills of Evendim, out of which the Host of the West came down against the Witch-king in 1974.",
+      "details": "The index of The Return of the King gives Emyn Uial as the Elvish name.",
+      "quote": "the Host of the West came down on him out of the Hills of Evendim",
+      "sources": [
+        {
+          "work": "App",
+          "ref": "A.I The Númenórean Kings"
+        }
+      ]
+    },
+    {
+      "id": "peaks-hill-at-bag-end",
+      "name": "The Hill (Bag End)",
+      "alt_names": [
+        "Hobbiton Hill"
+      ],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        -4.3306,
+        0.4225
+      ],
+      "positioning": "inferred",
+      "position_note": "Bag End is dug into the Hill above Hobbiton, with Bagshot Row just below. The summit is put 0.4 mi north of Bag End.",
+      "summary": "The Hill at Bag End above Hobbiton, where Bilbo and Frodo lived and Sam and the Gaffer in Bagshot Row just below.",
+      "details": "Carts and visitors went up the Hill to Bag End before the Party.",
+      "quote": "toiled up the Hill to Bag End",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "I.1 A Long-Expected Party"
+        }
+      ]
+    },
+    {
+      "id": "peaks-green-hills",
+      "name": "Green Hills",
+      "alt_names": [
+        "Green Hill Country"
+      ],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        -4.1,
+        0.33
+      ],
+      "positioning": "inferred",
+      "position_note": "FR I.3 says the road wound over the skirts of the Green Hills towards Woody End; the index calls the whole country the Green Hill Country. No bearing from Hobbiton is given, so the summit sits east of Hobbiton on the way to Woody End. Low confidence.",
+      "summary": "The rolling hills of the middle Shire round Hobbiton and Bywater, whose skirts the walkers passed on the way to Woody End.",
+      "details": "The hobbits skirted them on the first night out of Hobbiton.",
+      "quote": "wound over the skirts of the Green Hills towards Woody End",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "I.3 Three Is Company"
+        }
+      ]
+    },
+    {
+      "id": "peaks-mount-dolmed",
+      "name": "Mount Dolmed",
+      "alt_names": [
+        "Dolmed"
+      ],
+      "kind": "peak",
+      "rank": 4,
+      "coords": [
+        -5.6,
+        1.4
+      ],
+      "positioning": "inferred",
+      "position_note": "The Silmarillion puts Belegost north of Mount Dolmed, a great height in the eastern side of Ered Luin, which implies a summit inside the range. Its Third Age position is not given; the point sits on the range line at this latitude, north of the Gulf of Lune. Low confidence.",
+      "summary": "The great height of the Blue Mountains beside which the Dwarves of Belegost and Nogrod delved their cities in the First Age.",
+      "details": "The Dwarf-road passed under the shoulders of Mount Dolmed; the name means Wet Head. It is a First Age name for a peak of the Ered Luin of the later map.",
+      "quote": "To the north of the great height of Mount Dolmed was Gabilgathol",
+      "sources": [
+        {
+          "work": "Silm",
+          "ref": "Of the Sindar"
+        }
+      ]
+    },
+    {
+      "id": "peaks-iron-hills-height",
+      "name": "Iron Hills",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 4,
+      "coords": [
+        3.35,
+        1.72
+      ],
+      "positioning": "inferred",
+      "position_note": "The Iron Hills lie east of Erebor beyond the Running River, and Dáin was nearest of the Dwarf kin. No peak is named; this summit stands on the base-map range 80 mi east of the Mountain.",
+      "summary": "The hills of Dáin Ironfoot, nearest dwelling of the Dwarf-kin to Erebor.",
+      "details": "Grór took the Dwarves of the Grey Mountains there; the people of the Iron Hills turned the day at Azanulbizar; Dáin came to the Mountain from them with five hundred Dwarves in the Battle of Five Armies.",
+      "quote": "my cousin Dain in the Iron Hills",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "XV The Gathering of the Clouds"
+        },
+        {
+          "work": "App",
+          "ref": "A.III Durin's Folk"
+        }
+      ]
+    },
+    {
+      "id": "peaks-dol-guldur-hill",
+      "name": "Hill of Dol Guldur",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        0.638,
+        -0.628
+      ],
+      "positioning": "text-derived",
+      "position_note": "The Silmarillion says Sauron made his dwelling in a dark hill in the south of Mirkwood; the index glosses Dol Guldur as the Hill of Sorcery. The name Amon Lanc is not in any text read here. Placed at the base-map point of Dol Guldur.",
+      "summary": "The dark hill in south Mirkwood where the Necromancer dwelt, later fled by Sauron when Gandalf and the White Council came.",
+      "details": "Gandalf entered it twice: the second time he found the truth of Sauron.",
+      "quote": "in a dark hill he made his dwelling and wrought there his sorcery",
+      "sources": [
+        {
+          "work": "Silm",
+          "ref": "Of the Rings of Power and the Third Age"
+        },
+        {
+          "work": "FR",
+          "ref": "II.2 The Council of Elrond"
+        }
+      ]
+    },
+    {
+      "id": "peaks-brown-lands-wolds",
+      "name": "Wolds of the Brown Lands",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        0.58,
+        -1.4
+      ],
+      "positioning": "inferred",
+      "position_note": "FR II.9 describes long formless brown slopes on the east bank, then bleak wolds before the Emyn Muil. The summit sits on the east bank about 12 mi from the river, between the base-map Brown Lands and Emyn Muil.",
+      "summary": "The bleak brown uplands east of the Anduin between south Mirkwood and the Emyn Muil.",
+      "details": "The Fellowship saw them rise on the left as the boats drifted south, with a chill air from the East.",
+      "quote": "The Brown Lands rose into bleak wolds",
+      "sources": [
+        {
+          "work": "FR",
+          "ref": "II.9 The Great River"
+        }
+      ]
+    },
+    {
+      "id": "peaks-emyn-muil-first-ridge",
+      "name": "Crest of the first ridge of the Emyn Muil",
+      "alt_names": [],
+      "kind": "hill",
+      "rank": 5,
+      "coords": [
+        0.6,
+        -2.14
+      ],
+      "positioning": "inferred",
+      "position_note": "In TT III.2 the Emyn Muil run north to south in two ridges, steep on the west side. Aragorn climbed to the crest of the first and tallest, coming from the Anduin, so it lies on the east side of the East Wall.",
+      "summary": "The tallest of the two ridges crossed by Aragorn, Legolas and Gimli, whose west scarp falls away to the shelf above the East Wall of Rohan.",
+      "details": "They scrambled over the bony land all night, from the river to the brink of the second ridge.",
+      "quote": "the highlands of the Emyn Muil ran from North to South in two long tumbled ridges",
+      "sources": [
+        {
+          "work": "TT",
+          "ref": "III.2 The Riders of Rohan"
+        }
+      ]
+    },
+    {
+      "id": "peaks-eagles-pinnacle",
+      "name": "Pinnacle of the Lord of the Eagles",
+      "alt_names": [],
+      "kind": "peak",
+      "rank": 5,
+      "coords": [
+        0.19,
+        0.89
+      ],
+      "positioning": "inferred",
+      "position_note": "H VI puts the Lord of the Eagles on a lonely pinnacle at the eastern edge of the mountains. Placed beside wild-eagles-eyrie, which marks the shelf the Company was set on; this marks the pinnacle itself.",
+      "summary": "The lonely rock on which the Lord of the Eagles sat when Gandalf spoke to him.",
+      "details": "The shelf (the Great Shelf) is a separate place, wild-eagles-eyrie.",
+      "quote": "a lonely pinnacle of rock at the eastern edge of the mountains",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "VI Out of the Frying-Pan into the Fire"
+        }
+      ]
+    },
+    {
+      "id": "peaks-misty-mountains-high-pass",
+      "name": "The high pass of the Misty Mountains",
+      "alt_names": [],
+      "kind": "pass",
+      "rank": 5,
+      "coords": [
+        -0.709,
+        0.556
+      ],
+      "positioning": "inferred",
+      "position_note": "H IV does not locate the pass. The company went east from Rivendell by the Great East Road; the point is where the base-map road crosses the range. Low confidence.",
+      "summary": "The high pass where the company was caught in the stone-giants' storm before the goblin cave.",
+      "details": "Their path ran along a narrow place with a dreadful fall into a dim valley at one side.",
+      "quote": "They were high up in a narrow place, with a dreadful fall into a dim valley at one side of them.",
+      "sources": [
+        {
+          "work": "H",
+          "ref": "IV Over Hill and Under Hill"
+        }
+      ]
+    }
+  ],
+  "features": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-ephel-duath-highest-ridge",
+          "name": "Highest ridge of the Ephel Duath at Cirith Ungol",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "RK VI.1: the highest ridge falls steeply in great cliffs into a dark trough. Drawn through the Cleft along the range, 6 mi each way.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "VI.1 The Tower of Cirith Ungol"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.67889,
+              -3.17793
+            ],
+            [
+              1.67431,
+              -3.2303
+            ],
+            [
+              1.66973,
+              -3.28267
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-morgai-crest",
+          "name": "Crest of the Morgai",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "RK VI.1: the lower ridge across the trough, its edge notched and jagged with crags like fangs; the cleft between two dark crags lies on it. Drawn 6 mi along the crest through the cleft.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "VI.1 The Tower of Cirith Ungol"
+            },
+            {
+              "work": "RK",
+              "ref": "VI.2 The Land of Shadow"
+            }
+          ],
+          "place_id": "mordor-morgai"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.68028,
+              -3.14389
+            ],
+            [
+              1.68028,
+              -3.19646
+            ],
+            [
+              1.68028,
+              -3.24903
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-durthang-spur-ridge",
+          "name": "Spur thrust eastward like a wall",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "RK VI.2: a high barren spur thrusts east from the main range to meet the arm of the Ered Lithui, leaving the gap of Carach Angren.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "VI.2 The Land of Shadow"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.57,
+              -2.737
+            ],
+            [
+              1.66,
+              -2.737
+            ],
+            [
+              1.745,
+              -2.74
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-ered-lithui-arm",
+          "name": "Arm of the Ered Lithui",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "RK VI.2: to meet the spur there stretches from the northern range a long jutting arm, and between the ends is the Isenmouthe. Drawn from the base map's Ered Lithui line south to the gap.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "VI.2 The Land of Shadow"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.8,
+              -2.51
+            ],
+            [
+              1.78,
+              -2.64
+            ],
+            [
+              1.775,
+              -2.728
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-barad-dur-spur-ridge",
+          "name": "Spur of Barad-dur",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "RK VI.2: the long spur thrust down from the north on which the tower stands. Drawn from 12 mi north of the tower to the tower.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "VI.2 The Land of Shadow"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              2.27514,
+              -2.84878
+            ],
+            [
+              2.27514,
+              -2.91011
+            ],
+            [
+              2.27514,
+              -2.95392
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-emyn-muil-east-cliff",
+          "name": "Great grey cliff of the Emyn Muil",
+          "kind": "cliff",
+          "positioning": "inferred",
+          "note": "TT IV.1: the hobbits stand on the brink of a tall cliff cut sheer down as if by a knife stroke, at the east face of the Emyn Muil. Drawn north-south through the placed undercut, 4 mi each way; the line is a judgment.",
+          "sources": [
+            {
+              "work": "TT",
+              "ref": "IV.1 The Taming of Sméagol"
+            }
+          ],
+          "place_id": "tt4-cliff-undercut"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              1.12018,
+              -2.03495
+            ],
+            [
+              1.12018,
+              -2.07
+            ],
+            [
+              1.12018,
+              -2.10505
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-grey-mountains-ridge",
+          "name": "Grey Mountains",
+          "kind": "ridge",
+          "positioning": "inferred",
+          "note": "Drawn along the base-map label for the Ered Mithrin. H places them north of Mirkwood and the Waste; the Dwarves left them for the Iron Hills and Erebor.",
+          "sources": [
+            {
+              "work": "H",
+              "ref": "III A Short Rest"
+            },
+            {
+              "work": "App",
+              "ref": "A.III Durin's Folk"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -0.326,
+              2.381
+            ],
+            [
+              1.399,
+              2.466
+            ],
+            [
+              3.351,
+              2.655
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-firienfeld-brink",
+          "name": "Brink of the Firienfeld",
+          "kind": "cliff",
+          "positioning": "inferred",
+          "note": "RK V.3: the camp seemed to huddle towards the brink of the cliff above the Snowbourn; the road climbed to a sharp brink and through a cutting. Drawn along the east edge of the field, 2.5 mi long.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.3 The Muster of Rohan"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.083,
+              -2.575
+            ],
+            [
+              -1.083,
+              -2.612
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "id": "peaks-erech-mountain-wall",
+          "name": "Sheer southern faces above the Morthond Vale",
+          "kind": "cliff",
+          "positioning": "inferred",
+          "note": "RK V.2: the Morthond Vale made a great bay that beat up against the sheer southern faces of the mountains. Drawn 7 mi north of Erech along the foot of the range.",
+          "sources": [
+            {
+              "work": "RK",
+              "ref": "V.2 The Passing of the Grey Company"
+            }
+          ],
+          "place_id": null
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -1.21,
+              -2.8
+            ],
+            [
+              -1.0,
+              -2.78
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "routes": []
+}
