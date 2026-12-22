@@ -1638,8 +1638,8 @@
       "kind": "ford",
       "rank": 4,
       "coords": [
-        1.13087,
-        -4.57704
+        1.2173,
+        -4.5382
       ],
       "positioning": "inferred",
       "summary": "The crossings of the river Poros, where the Haradrim have crossed into Gondor.",
@@ -1653,7 +1653,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "Placed on the base-map river Poros; the texts name the river but give no position for a crossing. The name is descriptive, not Tolkien's.",
+      "position_note": "Placed where the base-map Harad road crosses the Poros; the texts name the river and the crossings but give no other position. The name is descriptive.",
       "details": "Eärnil destroyed the army of Harad that had crossed the Poros in TA 1944; the Haradrim crossed it again in 2885, and in Túrin II's days there was much fighting along the Poros."
     },
     {

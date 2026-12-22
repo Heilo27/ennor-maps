@@ -185,8 +185,8 @@
       "kind": "ford",
       "rank": 5,
       "coords": [
-        0.28478,
-        0.57099
+        0.27346,
+        0.52023
       ],
       "positioning": "inferred",
       "summary": "Beorn's advice described a deep ford where a stream from the mountain pass joined the great river miles south of the Carrock; beyond it a track led to the skirts of the wood and the entrance of the old forest road. The name Old Ford is from the Wilderland map.",
@@ -200,7 +200,7 @@
           "ref": "Wilderland map"
         }
       ],
-      "position_note": "H VII: the stream from the pass joined the great river 'miles south of the Carrock' and there 'was a deep ford'. The point is on the Anduin 13.8 mi south of the moved Carrock; the text gives no distance, so the position is inferred and the name Old Ford is from the Wilderland map.",
+      "position_note": "H VII: the stream from the pass joined the great river 'miles south of the Carrock' and there 'was a deep ford'. The point is where the line of the Old Forest Road crosses the Anduin, about 20 mi south of the Carrock; the text gives no distance, so the position is inferred and the name Old Ford is from the Wilderland map.",
       "quote": "a stream from the mountains that joined the great river miles south of the Carrock"
     },
     {
