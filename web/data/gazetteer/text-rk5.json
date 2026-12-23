@@ -358,8 +358,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.18172,
-        -3.33735
+        1.21818,
+        -3.32143
       ],
       "positioning": "inferred",
       "position_note": "Text: Gandalf and Pippin, coming by the Anórien road, reach a partly ruinous wall of stone and pass a narrow gate; Gandalf calls it the Rammas Echor in the next paragraph. Placed where the existing Anórien road crosses the northern stretch of the Rammas ring; the text gives no distance.",
@@ -1567,8 +1567,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.18181,
-        -3.33647
+        1.21827,
+        -3.32055
       ],
       "positioning": "inferred",
       "position_note": "Text: the king halted before the ruin of the north-gate in the Rammas. The existing Anórien-side gate in the Rammas is taken to be this gate.",
@@ -1589,8 +1589,8 @@
       "kind": "gate",
       "rank": 7,
       "coords": [
-        1.19793,
-        -3.33155
+        1.23411,
+        -3.31489
       ],
       "positioning": "inferred",
       "position_note": "Text: Grimbold's men turned aside and passed round to a great gap in the wall further eastward. Placed east of the north-gate along the wall; the text gives no distance. Snapped onto the modelled line of the Rammas Echor.",
@@ -1610,8 +1610,8 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.20579,
-        -3.35313
+        1.224,
+        -3.345
       ],
       "positioning": "inferred",
       "position_note": "Text: after a while the king led his men somewhat eastward to come between the fires of the siege and the outer fields, and halted again, facing the City and the dawn. Placed inside the wall, east of the north-gate.",
@@ -2592,39 +2592,6 @@
       {
         "type": "Feature",
         "properties": {
-          "id": "rk5-pelennor-causeway",
-          "name": "Walled causeway from Osgiliath",
-          "kind": "causeway",
-          "positioning": "inferred",
-          "note": "Text: at the furthest point of the Rammas the road came in from the fords and bridges of Osgiliath on a walled causeway and passed through a guarded gate between embattled towers. Drawn as a straight line from Osgiliath to the Causeway Forts; the actual line is not given.",
-          "sources": [
-            {
-              "work": "RK",
-              "ref": "V.1 Minas Tirith"
-            }
-          ]
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              1.303,
-              -3.30079
-            ],
-            [
-              1.27798,
-              -3.30804
-            ],
-            [
-              1.2512,
-              -3.31599
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
           "id": "rk5-south-road-riding-track",
           "name": "Riding-track and wall beside the south road",
           "kind": "path",
@@ -2641,20 +2608,64 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.0797,
-              -3.43596
+              1.11825,
+              -3.43518
             ],
             [
-              1.11316,
-              -3.41139
+              1.1234,
+              -3.43072
             ],
             [
-              1.13602,
-              -3.3982
+              1.12855,
+              -3.42721
             ],
             [
-              1.15888,
-              -3.38489
+              1.1337,
+              -3.42464
+            ],
+            [
+              1.13885,
+              -3.42301
+            ],
+            [
+              1.14401,
+              -3.42232
+            ],
+            [
+              1.14916,
+              -3.42052
+            ],
+            [
+              1.15431,
+              -3.41761
+            ],
+            [
+              1.15946,
+              -3.41358
+            ],
+            [
+              1.16461,
+              -3.40844
+            ],
+            [
+              1.16832,
+              -3.40342
+            ],
+            [
+              1.17059,
+              -3.39852
+            ],
+            [
+              1.17142,
+              -3.39374
+            ],
+            [
+              1.17081,
+              -3.38909
+            ],
+            [
+              1.17036,
+              -3.38559
             ]
           ]
         }
@@ -2909,7 +2920,7 @@
           "name": "Road east from Edoras through Folde and Fenmarch",
           "kind": "road",
           "positioning": "inferred",
-          "note": "Text: from Edoras east, camping where Snowbourn flows into Entwash, twelve leagues east of Edoras, then through the Folde and the Fenmarch with oakwoods on skirts of the hills to the right under Halifirien and mists on the marshes to the left, to the Firienwood. Drawn through the existing places.",
+          "note": "Text: from Edoras east, camping where Snowbourn flows into Entwash, twelve leagues east of Edoras, then through the Folde and the Fenmarch with oakwoods on skirts of the hills to the right under Halifirien and mists on the marshes to the left, to the Firienwood. Drawn through the existing places. After the camp it turns south to the Great West Road, keeping south of the Entwash (inferred).",
           "sources": [
             {
               "work": "RK",
@@ -2957,64 +2968,156 @@
               -2.4337
             ],
             [
-              -0.64963,
-              -2.4494
+              -0.645,
+              -2.495
             ],
             [
-              -0.61489,
-              -2.46383
+              -0.62,
+              -2.55
             ],
             [
-              -0.58005,
-              -2.47807
+              -0.59,
+              -2.6
             ],
             [
-              -0.54459,
-              -2.49208
+              -0.55449,
+              -2.64676
             ],
             [
-              -0.50904,
-              -2.5059
+              -0.51621,
+              -2.64895
             ],
             [
-              -0.47339,
-              -2.51953
+              -0.48199,
+              -2.64676
             ],
             [
-              -0.43833,
-              -2.5446
+              -0.46652,
+              -2.64207
             ],
             [
-              -0.4026,
-              -2.56891
+              -0.45543,
+              -2.63379
             ],
             [
-              -0.36677,
-              -2.59284
+              -0.45476,
+              -2.63084
             ],
             [
-              -0.33005,
-              -2.61616
+              -0.45699,
+              -2.62926
             ],
             [
-              -0.29283,
-              -2.63893
+              -0.45199,
+              -2.63176
             ],
             [
-              -0.25851,
-              -2.66829
+              -0.45,
+              -2.64
             ],
             [
-              -0.22378,
-              -2.69751
+              -0.44499,
+              -2.64343
             ],
             [
-              -0.18803,
-              -2.72698
+              -0.44499,
+              -2.64843
             ],
             [
-              -0.15229,
-              -2.75606
+              -0.44772,
+              -2.64398
+            ],
+            [
+              -0.44702,
+              -2.65109
+            ],
+            [
+              -0.44343,
+              -2.65718
+            ],
+            [
+              -0.44042,
+              -2.658
+            ],
+            [
+              -0.43249,
+              -2.65593
+            ],
+            [
+              -0.3729,
+              -2.62792
+            ],
+            [
+              -0.35499,
+              -2.62093
+            ],
+            [
+              -0.34249,
+              -2.61863
+            ],
+            [
+              -0.3328,
+              -2.61905
+            ],
+            [
+              -0.31999,
+              -2.62343
+            ],
+            [
+              -0.31737,
+              -2.62595
+            ],
+            [
+              -0.31823,
+              -2.63333
+            ],
+            [
+              -0.31474,
+              -2.64511
+            ],
+            [
+              -0.30688,
+              -2.66128
+            ],
+            [
+              -0.29405,
+              -2.67905
+            ],
+            [
+              -0.27478,
+              -2.69384
+            ],
+            [
+              -0.2556,
+              -2.70466
+            ],
+            [
+              -0.24249,
+              -2.70843
+            ],
+            [
+              -0.22417,
+              -2.71046
+            ],
+            [
+              -0.16499,
+              -2.71093
+            ],
+            [
+              -0.15763,
+              -2.71003
+            ],
+            [
+              -0.15499,
+              -2.70593
+            ],
+            [
+              -0.15411,
+              -2.7078
+            ],
+            [
+              -0.14999,
+              -2.70843
             ],
             [
               -0.11697,

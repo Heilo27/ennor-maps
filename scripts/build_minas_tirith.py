@@ -530,19 +530,17 @@ def gate_on_ring(fid, p, note, positioning, place_id=None, sources=SRC):
 
 
 gp_ne = gate_on_ring("mt-rammas-gate-ne", (9.99, 7.44), "Guarded gate of the walled causeway from Osgiliath, between embattled towers (RK V.1, line 227).", "text-derived", "gondor-causeway-forts")
-gp_n = gate_on_ring("mt-rammas-gate-north", (2.06, 5.03), "Gate of the Rammas Echor where the Anorien road enters (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
+gp_n = gate_on_ring("mt-rammas-gate-north", (6.22, 6.81), "Gate of the Rammas Echor where the Anorien road enters (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
 gp_s = gate_on_ring("mt-rammas-gate-south", (-0.66, -3.65), "Gate of the Rammas Echor where the road to the south passes the out-wall. The text names a north-gate but no south gate, so this one is inferred from the road.", "inferred", None, SRC)
-gp_g = gate_on_ring("mt-rammas-grimbold-breach", (3.94, 5.59), "Gap in the Rammas Echor where Grimbold's company held the line before the host of Mordor broke in (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
+gp_g = gate_on_ring("mt-rammas-grimbold-breach", (8.04, 7.56), "Gap in the Rammas Echor where Grimbold's company held the line before the host of Mordor broke in (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
 
 new_roads = {
     "mt-road-anorien-link": [(0.55, 0.00), (0.82, 0.37), (1.23, 0.86)],
     "mt-road-harlond": [(0.55, 0.00), (0.85, -0.86), (1.27, -1.83), (1.65, -2.37), (2.11, -2.77)],
-    "mt-road-south-approach": [(-0.55, -0.48), (-0.12, -0.69), (0.33, -0.62), (0.61, -0.26), (0.57, -0.02)],
 }
 road_notes = {
     "mt-road-anorien-link": "Road from the Great Gate to the Anorien road, along which the fire-pits and the muster of the Rohirrim lay (RK V.4, V.5).",
     "mt-road-harlond": "Road from the Great Gate south-east to the quays of the Harlond (RK V.1, line 227; V.9).",
-    "mt-road-south-approach": "Southern approach by which the South Road reaches the Great Gate under the wall of the City (RK V.4).",
 }
 road_geoms = {}
 for rid, pts in new_roads.items():

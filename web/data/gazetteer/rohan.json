@@ -988,8 +988,8 @@
       "kind": "landmark",
       "rank": 5,
       "coords": [
-        -0.96969,
-        -2.56302
+        -0.976,
+        -2.5625
       ],
       "positioning": "inferred",
       "summary": "The stream that issues from the vale of Harrowdale and flows at the foot of the hill of Edoras.",
@@ -1276,10 +1276,10 @@
       "kind": "marsh",
       "rank": 5,
       "coords": [
-        -0.47339,
-        -2.51953
+        -0.42,
+        -2.62
       ],
-      "positioning": "text-derived",
+      "positioning": "inferred",
       "summary": "The region between the Folde and the Firienwood, with oakwoods under Halifirien on the right of the road and mist-laid marshes fed by the mouths of the Entwash on the left.",
       "sources": [
         {
@@ -1287,7 +1287,7 @@
           "ref": "V.3 The Muster of Rohan"
         }
       ],
-      "position_note": "“And then on again through the Folde; and through the Fenmarch, where to their right great oakwoods climbed on the skirts of the hills” (RK V.3 The Muster of Rohan). The Folde, Fenmarch and Firienwood come in that order eastward, so Fenmarch lies west of the Firienwood; placed on the base wetland the Entwash crosses, the marshes fed by its mouths."
+      "position_note": "“And then on again through the Folde; and through the Fenmarch, where to their right great oakwoods climbed on the skirts of the hills” while “away to their left the mists lay on the marshes fed by the mouths of Entwash” (RK V.3 The Muster of Rohan). Placed beside the road east, south of the Entwash marshes and west of the Firienwood."
     },
     {
       "id": "rohan-riders-camp-min-rimmon",
@@ -1398,11 +1398,11 @@
       "kind": "peak",
       "rank": 5,
       "coords": [
-        -1.09698,
-        -2.59581
+        -1.064,
+        -2.672
       ],
       "positioning": "inferred",
-      "position_note": "“the Starkhorn southwards, and northwards the saw-toothed mass of Írensaga” (RK V.3 The Muster of Rohan). North of the Dwimorberg and the Firienfeld; distance inferred. Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the Snowbourn line is drawn down this valley from below the Starkhorn (RK V.3: the white Snowbourn rushed down the dale to Edoras), and the text's ride times govern (see Dunharrow).",
+      "position_note": "“the Starkhorn southwards, and northwards the saw-toothed mass of Írensaga” (RK V.3 The Muster of Rohan). Set just north of the Firienfeld and west of the Dwimorberg, above the valley of the Snowbourn; the exact spot is inferred.",
       "summary": "The saw-toothed mountain mass north of the Firienfeld, one of the three great heights behind the Hold of Dunharrow.",
       "sources": [
         {
@@ -1506,8 +1506,8 @@
       "kind": "region",
       "rank": 5,
       "coords": [
-        -0.57927,
-        -2.47801
+        -0.6,
+        -2.575
       ],
       "positioning": "inferred",
       "position_note": "“And then on again through the Folde; and through the Fenmarch” (RK V.3 The Muster of Rohan). Between the Snowbourn–Entwash confluence and the Fenmarch, which follow in that order; extent not stated.",
@@ -1575,13 +1575,13 @@
       "kind": "village",
       "rank": 5,
       "coords": [
-        -0.54956,
-        -2.47451
+        -0.69,
+        -2.605
       ],
       "positioning": "inferred",
       "summary": "The seat Eorl built for himself in the Folde, the first royal dwelling of the Mark before the Kings moved to Edoras.",
       "details": "Unfinished Tales says Eorl dwelt at Aldburg and that Brego later built Meduseld at Edoras. The Lord of the Rings itself does not name Aldburg and credits Brego with the Golden Hall.",
-      "position_note": "In the Folde, per Unfinished Tales (not checked against the book), which states no distance or bearing; placed in the middle of the Folde as drawn here.",
+      "position_note": "In the Folde, per Unfinished Tales (not checked against the book), which states no distance or bearing; placed in the Folde as drawn here, south of the Entwash near the road east of Edoras.",
       "sources": [
         {
           "work": "UT",

@@ -1558,10 +1558,10 @@
    "kind": "harbour",
    "rank": 5,
    "coords": [
-    -4.06304,
-    -1.67073
+    -4.1055,
+    -1.7025
    ],
-   "positioning": "canon-map",
+   "positioning": "inferred",
    "alt_names": [
     "Vinyalondë",
     "Great Haven"
@@ -1574,7 +1574,8 @@
      "ref": "Part Two, II Aldarion and Erendis",
      "checked": false
     }
-   ]
+   ],
+   "position_note": "Unfinished Tales sets the haven at the mouth of the Gwathló (not checked against the book). Placed at the mouth of the drawn river; which bank it stood on is inferred."
   },
   {
    "id": "eriador-bridge-inn",

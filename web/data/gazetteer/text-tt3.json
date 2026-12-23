@@ -681,8 +681,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    -0.96576,
-    -2.55961
+    -0.9686,
+    -2.5575
    ],
    "positioning": "inferred",
    "position_note": "Text: after a wide bend flowing east to the Entwash, the stream was crossed at a ford between low banks trampled by horses. The Snowbourn is north of Edoras on the gazetteer, matching the travellers' approach from the north; ford placed on its line north-east of the gate.",
@@ -702,8 +702,8 @@
    "kind": "tree",
    "rank": 8,
    "coords": [
-    -0.96742,
-    -2.55997
+    -0.9705,
+    -2.5587
    ],
    "positioning": "inferred",
    "position_note": "Text: many willow-trees in the wet meads and along the grassy borders of the stream, already reddening at their tips. Placed beside the ford.",
@@ -1038,8 +1038,8 @@
    "kind": "camp",
    "rank": 8,
    "coords": [
-    -1.20616,
-    -2.58453
+    -1.18355,
+    -2.50179
    ],
    "positioning": "inferred",
    "position_note": "Text: the host rode from Edoras with the sun westering and halted after some five hours, still far out on the western plain, with more than half the journey ahead. At about 6 miles an hour that is roughly 32 miles; placed that far along the host's route (the Edoras-to-Helm's Deep path in the journeys file).",
@@ -1059,8 +1059,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    -1.06325,
-    -2.60415
+    -1.05976,
+    -2.53723
    ],
    "positioning": "inferred",
    "position_note": "Text: the beaten way north-westward along the foot-hills of the White Mountains was followed, up and down in a green country, crossing small swift streams by many fords. Streams and fords are not individually named or located; one marker is set early in the first day's ride.",
@@ -1080,8 +1080,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.66034,
-    -2.2097
+    -1.62947,
+    -2.17693
    ],
    "positioning": "inferred",
    "position_note": "Text: on the evening of the second day, as the sun went down blood-red, the host was now very near the hills; a man of Westfold named Ceorl met them with word that Saruman's Orcs and wolf-riders were abroad. Distance is not stated; placed about 17 miles before the Dike on the route.",
@@ -1101,8 +1101,8 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    -1.69542,
-    -2.18434
+    -1.66157,
+    -2.14715
    ],
    "positioning": "inferred",
    "position_note": "Text: at night, the Thrihyrne still dim and some miles away, the host turned away from the road to the Fords of Isen and bent southward toward Helm's Deep. Placed about 12 miles before the Dike on the route; the text gives no figure.",
@@ -4582,19 +4582,19 @@
      "type": "LineString",
      "coordinates": [
       [
-       -0.96576,
-       -2.55961
+       -0.9686,
+       -2.5575
       ],
       [
-       -0.96449,
-       -2.5611
+       -0.9655,
+       -2.56
       ],
       [
-       -0.96559,
-       -2.56373
+       -0.9656,
+       -2.5637
       ],
       [
-       -0.96641,
+       -0.9664,
        -2.5648
       ]
      ]
