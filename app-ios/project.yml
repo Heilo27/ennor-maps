@@ -31,6 +31,8 @@ targets:
       path: Resources/Info.plist
       properties:
         CFBundleDisplayName: "Ennor Maps"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         LSRequiresIPhoneOS: true
         ITSAppUsesNonExemptEncryption: false
         UIUserInterfaceStyle: Light
