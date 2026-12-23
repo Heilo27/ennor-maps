@@ -4,6 +4,8 @@ ROOT = Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
 sys.path.insert(0, str(ROOT / 'scripts'))
 import geo
+import numpy as np
+import build_terrain as bt
 from geo import catmull
 from shapely.geometry import Point, Polygon, LineString, MultiLineString, MultiPoint, MultiPolygon, box, mapping, shape
 from shapely.ops import unary_union, voronoi_diagram, substring, nearest_points
@@ -46,6 +48,16 @@ def to_local_geom(gj):
 
 
 FEATS = []
+bt.set_extent()
+ELEVATION = np.load(ROOT / "build" / "terrain" / "elevation_z10.npy", mmap_mode="r")
+TILTH_MAX_SLOPE = 10.0
+
+
+def tillable(x, y):
+    px, py = bt.px_of(C[0] + x * K, C[1] + y * K)
+    i, j = int(py - bt.Y0), int(px - bt.X0)
+    rise = math.hypot(float(ELEVATION[i, j + 1]) - float(ELEVATION[i, j - 1]), float(ELEVATION[i + 1, j]) - float(ELEVATION[i - 1, j]))
+    return math.degrees(math.atan(rise / (2 * bt.MPX))) <= TILTH_MAX_SLOPE
 
 
 def F(fid, kind, geom, note, sources=SRC_REF, name=None, positioning="inferred", **extra):
@@ -66,6 +78,11 @@ def F(fid, kind, geom, note, sources=SRC_REF, name=None, positioning="inferred",
         gjson = {"type": sg.geom_type, "coordinates": json.loads(json.dumps(mapping(sg)["coordinates"]))}
         gjson["coordinates"] = cmap(gjson["coordinates"], lambda a, b: [round(a, 5), round(b, 5)])
     FEATS.append({"type": "Feature", "properties": props, "geometry": gjson})
+
+
+def tilth(at, *args, **kwargs):
+    if tillable(*at):
+        F(*args, **kwargs)
 
 
 def pol(r, a):
@@ -677,19 +694,19 @@ for n_, (fi, (cx, cy)) in enumerate(zip(farm_blocks, farm_pts)):
     ch, sh_ = math.cos(math.radians(hdg)), math.sin(math.radians(hdg))
     yard = Point(cx, cy).buffer(0.055, 12)
     yards.append(yard)
-    F(f"mt-farmyard-{n_:02d}", "area", yard, "Farmyard of a homestead of the townlands, with oast and garner, fold and byre (RK V.1, line 227).", SRC, sub="yard")
+    tilth((cx, cy), f"mt-farmyard-{n_:02d}", "area", yard, "Farmyard of a homestead of the townlands, with oast and garner, fold and byre (RK V.1, line 227).", SRC, sub="yard")
     specs = [("house", 0.016, 0.009, -0.02, 0.0), ("garner", 0.012, 0.008, 0.016, 0.014), ("oast", 0.007, 0.007, 0.022, -0.016), ("byre", 0.018, 0.008, -0.01, -0.026), ("fold", 0.016, 0.016, 0.0, 0.03)]
     for nm_, w_, h_, ox, oy in specs:
         b = Point(0, 0).buffer(0.0045, 6) if nm_ == "oast" else box(-w_ / 2, -h_ / 2, w_ / 2, h_ / 2)
         b = affinity.translate(affinity.rotate(b, hdg, origin=(0, 0)), cx + ox * ch - oy * sh_, cy + ox * sh_ + oy * ch)
         farm_buildings += 1
-        F(f"mt-farm-{n_:02d}-{nm_}", "building", b, f"{nm_.capitalize()} of a Pelennor homestead.", SRC, sub="farm", tone=rnd.randint(0, 2))
+        tilth((cx, cy), f"mt-farm-{n_:02d}-{nm_}", "building", b, f"{nm_.capitalize()} of a Pelennor homestead.", SRC, sub="farm", tone=rnd.randint(0, 2))
     if not ROADS_IN.is_empty:
         a, b = nearest_points(Point(cx, cy), ROADS_IN)
         tr = LineString([(cx, cy), (b.x, b.y)])
         if tr.length > 0.02:
             tracks.append(tr)
-            F(f"mt-farmtrack-{n_:02d}", "track", tr, "Farm track from a homestead to the nearest road.", SRC, part="farmtrack")
+            tilth((cx, cy), f"mt-farmtrack-{n_:02d}", "track", tr, "Farm track from a homestead to the nearest road.", SRC, part="farmtrack")
 TRACKS = unary_union(tracks) if tracks else Point(0, 0).buffer(0)
 KEEPOUT = unary_union([ROADS.buffer(0.02), TRACKS.buffer(0.012), RILLS.buffer(0.02)])
 
@@ -708,7 +725,7 @@ for n_, (cx, cy) in enumerate(farm_pts):
             orchards.append(ob)
             orchard_n += 1
             placed += 1
-            F(f"mt-orchard-{orchard_n:02d}", "garden", ob, "Orchard of the townlands (RK V.1, line 227).", SRC, sub="orchard")
+            tilth((ox, oy), f"mt-orchard-{orchard_n:02d}", "garden", ob, "Orchard of the townlands (RK V.1, line 227).", SRC, sub="orchard")
             pts = []
             u = -0.07
             rowi = 0
@@ -720,7 +737,7 @@ for n_, (cx, cy) in enumerate(farm_pts):
                     v += 0.03
                 u += 0.03
                 rowi += 1
-            F(f"mt-orchard-trees-{orchard_n:02d}", "garden", MultiPoint(pts), "Trees of an orchard of the townlands.", SRC, sub="orchardtree")
+            tilth((ox, oy), f"mt-orchard-trees-{orchard_n:02d}", "garden", MultiPoint(pts), "Trees of an orchard of the townlands.", SRC, sub="orchardtree")
             break
         if placed:
             break
@@ -752,7 +769,7 @@ for blk, hdg in zip(blocks, headings):
                     if q.area < 0.006:
                         continue
                     field_n += 1
-                    F(f"mt-field-{field_n:04d}", "field", q.simplify(0.003), FIELD_NOTE, SRC, sub="field", tone=rnd.randint(0, 3))
+                    tilth((q.centroid.x, q.centroid.y), f"mt-field-{field_n:04d}", "field", q.simplify(0.003), FIELD_NOTE, SRC, sub="field", tone=rnd.randint(0, 3))
         y += w
 print("fields", field_n, "orchards", orchard_n, "bld", bld_count, "farm bld", farm_buildings)
 

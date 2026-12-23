@@ -70,6 +70,8 @@ The terrain is a facsimile of real mountain ranges built on the original maps. `
 
 Every mapped river and stream is graded to run downhill to the sea or a lake, with at most 10 m of tolerance; where the mapped line crosses a ridge, the terrain gets a gap. The vale of Anduin above Rauros stands raised by 85 to 112 m, so that Nen Hithoel (108 m) falls to the Nindalf. The books give no height for the falls; this one is invented. No peak of the map stands above Caradhras.
 
+Tol Brandir stands on the island of the mapped lake, between Amon Hen and Amon Lhaw and just above Rauros, with water on both sides. Its cliffs and its height (about 510 m above the lake) are invented. The farms, orchards and fields of the Pelennor lie only on ground with a slope of 10° or less, so `scripts/build_minas_tirith.py` reads the built terrain and must run after it.
+
 ```sh
 python3.14 scripts/build_terrain.py                      # all stages (about 15 min: erosion 12, elevation 1, tiles 2); reads the gazetteer places at build time
 python3.14 scripts/build_terrain.py elevation dem imagery  # after new peaks land in web/data/gazetteer/peaks.json (the erosion is cached)

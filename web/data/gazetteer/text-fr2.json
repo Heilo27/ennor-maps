@@ -1605,8 +1605,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    0.72796,
-    -2.2787
+    0.6879,
+    -2.2835
    ],
    "positioning": "inferred",
    "position_note": "Base map and peaks agent hold the island itself. These are details of its flanks.",
@@ -1665,11 +1665,11 @@
    "kind": "landmark",
    "rank": 8,
    "coords": [
-    0.75655,
-    -2.28861
+    0.7335,
+    -2.2826
    ],
    "positioning": "inferred",
-   "position_note": "Text says southern slopes of Amon Lhaw. Placed a mile south of the hill.",
+   "position_note": "Text says southern slopes of Amon Lhaw. Placed on the lake shore below the south-west foot of the hill, across the current from the southward end of Tol Brandir.",
    "summary": "Frodo and Sam land on a shelving shore and drag their boat out high above the water, hiding it behind a great boulder before they set out over the Emyn Muil.",
    "quote": "hid it as well as they could behind a great boulder",
    "sources": [
@@ -2781,20 +2781,24 @@
        -2.27833
       ],
       [
-       0.6763,
-       -2.28309
+       0.6735,
+       -2.282
       ],
       [
-       0.71527,
-       -2.28346
+       0.684,
+       -2.2875
       ],
       [
-       0.72711,
-       -2.29106
+       0.698,
+       -2.2872
       ],
       [
-       0.75655,
-       -2.28861
+       0.7215,
+       -2.2838
+      ],
+      [
+       0.7335,
+       -2.2826
       ]
      ]
     }

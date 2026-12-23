@@ -62,7 +62,6 @@ SUMMITS = [
     dict(name="Celebdil", pt=(-1.237, -0.857), h=4700.0, r=8.0, p=1.4, pin=0.966,
          snow=dict(r=7.0, floor=2700.0, soft=500.0, flat=0.92, cliff=0.15, gain=1.0)),
     dict(name="Methedras", pt=(-1.817, -1.579), h=4300.0, r=7.0, p=1.4, pin=0.95),
-    dict(name="Tol Brandir", pt=(0.728, -2.277), h=700.0, r=2.5, p=1.1),
     dict(name="Hill of Narchost", pt=(1.7328, -2.5111), h=2000.0, r=2.0, p=1.2, pin=0.9),
     dict(name="Hill of Carchost", pt=(1.7354, -2.5251), h=2000.0, r=2.0, p=1.2, pin=0.9),
     dict(name="Mount Gram", pt=(-1.3900, 2.2692), h=1700.0, r=3.0, p=1.2, pin=0.9),
@@ -170,6 +169,8 @@ TORS = [
     dict(name="Weathertop", pt=(-2.94391, 0.46456), foot=300.0, top=540.0, flat_km=0.18, r_km=2.2, p=1.35),
     dict(name="Amon Hen", pt=(0.63640, -2.28242), foot=112.0, top=415.0, flat_km=0.20, r_km=1.85, p=1.2),
     dict(name="Amon Lhaw", pt=(0.75521, -2.28077), foot=112.0, top=395.0, flat_km=0.15, r_km=1.85, p=1.2),
+    dict(name="Tol Brandir cliffs", pt=(0.6879, -2.2799), foot=112.0, top=330.0, flat_km=0.65, r_km=1.30, p=0.8),
+    dict(name="Tol Brandir", pt=(0.6879, -2.2799), foot=112.0, top=620.0, flat_km=0.05, r_km=0.75, p=1.2),
 ]
 
 INDIVIDUAL = dict(cell=4, seed_sigma_km=2.4, spacing_km=6.7, min_h=1300.0, amp_lo=0.55, amp_hi=1.0, radius_km=7.0, stretch=1.8,
@@ -200,7 +201,7 @@ WALL = dict(
 
 LAKE_LEVELS = [dict(name="Nen Hithoel", pt=(0.70, -2.21), level=108.0)]
 
-ISLANDS = [(0.728, -2.277, 1.5)]
+ISLANDS = []
 
 EASE = [
     dict(pt=(-1.400, -1.139), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=4000.0),
