@@ -1763,8 +1763,8 @@
       "kind": "battlefield",
       "rank": 7,
       "coords": [
-        1.16158,
-        -3.38784
+        1.16542,
+        -3.38647
       ],
       "positioning": "inferred",
       "position_note": "Text: under the south walls of the City the footmen of Gondor drove against the legions of Morgul still gathered there. Placed south of the first wall.",
@@ -3027,14 +3027,18 @@
         "type": "Feature",
         "properties": {
           "id": "rk5-siege-fire-trenches",
-          "name": "Ring of fire-trenches about the City",
+          "name": "Crescent of fire-trenches before the wall",
           "kind": "earthwork",
           "positioning": "inferred",
-          "note": "Text: orcs dug deep trenches in a huge ring just out of bowshot from the walls, each filled with fire, with devious paths left between them. Radius is a guess: the outer wall is about 0.55 miles from the centre and a bowshot is a few hundred yards.",
+          "note": "Text: Orcs dug deep trenches in a huge ring just out of bowshot from the walls, each filled with fire, with devious paths left between them (V.4). From the north the king of Rohan saw the lines of fire as a vast crescent (V.5). The ring is open: it follows the outer wall on the Pelennor side only and stops where the wall meets the mountain, because Mindolluin covers the rear of the City. Radius is a guess: the outer wall is about 0.55 miles from the centre and a bowshot is a few hundred yards. V.5 puts the nearest fire less than a league from the king; this line is farther from the king's halt on this map, because V.4 keeps the trenches near the walls.",
           "sources": [
             {
               "work": "RK",
               "ref": "V.4 The Siege of Gondor"
+            },
+            {
+              "work": "RK",
+              "ref": "V.5 The Ride of the Rohirrim"
             }
           ]
         },
@@ -3042,152 +3046,88 @@
           "type": "LineString",
           "coordinates": [
             [
-              1.16506,
-              -3.37503
+              1.16543,
+              -3.37508
             ],
             [
-              1.16611,
-              -3.37524
+              1.16626,
+              -3.37529
             ],
             [
-              1.16707,
+              1.16706,
               -3.37562
             ],
             [
-              1.16793,
-              -3.37618
+              1.1678,
+              -3.37608
             ],
             [
-              1.16867,
-              -3.37689
+              1.16846,
+              -3.37666
             ],
             [
-              1.16925,
-              -3.37771
+              1.16901,
+              -3.37734
             ],
             [
-              1.16966,
-              -3.37866
+              1.16944,
+              -3.37811
             ],
             [
-              1.1699,
-              -3.37967
+              1.16974,
+              -3.37893
+            ],
+            [
+              1.16991,
+              -3.37977
             ],
             [
               1.16994,
-              -3.38073
+              -3.38063
             ],
             [
-              1.1698,
-              -3.38181
+              1.16987,
+              -3.38146
             ],
             [
-              1.16946,
-              -3.38287
+              1.16968,
+              -3.38227
             ],
             [
-              1.16896,
-              -3.38387
+              1.16939,
+              -3.38304
             ],
             [
-              1.16829,
-              -3.38478
+              1.16903,
+              -3.38376
             ],
             [
-              1.16748,
-              -3.38559
+              1.16859,
+              -3.38442
             ],
             [
-              1.16657,
-              -3.38626
+              1.16808,
+              -3.38502
             ],
             [
-              1.16555,
-              -3.38677
+              1.16751,
+              -3.38557
             ],
             [
-              1.16449,
-              -3.38712
+              1.16689,
+              -3.38605
             ],
             [
-              1.1634,
-              -3.38728
+              1.16622,
+              -3.38646
             ],
             [
-              1.16231,
-              -3.38726
+              1.16549,
+              -3.38679
             ],
             [
-              1.16127,
-              -3.38704
-            ],
-            [
-              1.1603,
-              -3.38666
-            ],
-            [
-              1.15945,
-              -3.3861
-            ],
-            [
-              1.15871,
-              -3.38539
-            ],
-            [
-              1.15813,
-              -3.38456
-            ],
-            [
-              1.15772,
-              -3.38362
-            ],
-            [
-              1.15748,
-              -3.38261
-            ],
-            [
-              1.15744,
-              -3.38155
-            ],
-            [
-              1.15758,
-              -3.38048
-            ],
-            [
-              1.15792,
-              -3.37942
-            ],
-            [
-              1.15842,
-              -3.37843
-            ],
-            [
-              1.15909,
-              -3.37752
-            ],
-            [
-              1.1599,
-              -3.3767
-            ],
-            [
-              1.16081,
-              -3.37604
-            ],
-            [
-              1.16183,
-              -3.37552
-            ],
-            [
-              1.16289,
-              -3.37517
-            ],
-            [
-              1.16398,
-              -3.37501
-            ],
-            [
-              1.16506,
-              -3.37503
+              1.16473,
+              -3.38706
             ]
           ]
         }
@@ -3241,79 +3181,6 @@
             [
               1.16834,
               -3.13774
-            ]
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "id": "rk5-siege-fire-crescent",
-          "name": "Crescent of fires seen from the king's halt",
-          "kind": "earthwork",
-          "positioning": "inferred",
-          "note": "Text: far off a great burning, between it and the Riders lines of fire in a vast crescent, at the nearest point less than a league distant. Drawn on the north side of the siege ring from the king's halt.",
-          "sources": [
-            {
-              "work": "RK",
-              "ref": "V.5 The Ride of the Rohirrim"
-            }
-          ]
-        },
-        "geometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              1.1589,
-              -3.37736
-            ],
-            [
-              1.15767,
-              -3.37936
-            ],
-            [
-              1.15718,
-              -3.38156
-            ],
-            [
-              1.15746,
-              -3.38373
-            ],
-            [
-              1.15851,
-              -3.38557
-            ],
-            [
-              1.16016,
-              -3.38689
-            ],
-            [
-              1.16226,
-              -3.38751
-            ],
-            [
-              1.16452,
-              -3.38737
-            ],
-            [
-              1.16668,
-              -3.38647
-            ],
-            [
-              1.16848,
-              -3.38494
-            ],
-            [
-              1.1697,
-              -3.38293
-            ],
-            [
-              1.1702,
-              -3.38072
-            ],
-            [
-              1.16991,
-              -3.37855
             ]
           ]
         }
