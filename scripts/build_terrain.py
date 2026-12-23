@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
-from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE, PLAIN, VALES, PADS, TORS
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GRADE, ISLANDS, LAKE_LEVELS, RELAX, EASE, EASE_BOX, UPLAND, PLAIN, VALES, PADS, TORS
 import geo
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
@@ -44,6 +44,7 @@ DEM_ZMIN = 4
 ERODE = dict(iters=150, kd=0.03, uplift=1.5, eps=1.0, jitter=0.3, amax=2500.0, dif=0.15, kvar=0.4, noise_amp=300.0, noise_wl=60.0, halo=48, seed=7)
 HALF = 0.17
 SHAPE_SEED = 31
+RAW_SIGMA_PX = 9.0
 SNOW_BASE_PX = 41
 SNOW_REL_STEP = 8.0
 
@@ -210,7 +211,8 @@ def snap_polyline(pts, snap_km, snap_min, small):
     return line + nrm * pick[:, None]
 
 
-def soft_max(a, b, k):
+def soft_max(a, b, k_max):
+    k = k_max * np.clip(b / 200.0, 0.0, 1.0)
     return (0.5 * (a + b + np.sqrt((a - b) ** 2 + k * k))).astype(np.float32)
 
 
@@ -266,7 +268,8 @@ def apply_wall(b, spec, seed):
     jit = spec["jag_m"] * (2.0 * rid - 1.0) * (0.6 * np.exp(-(dk / 1.2) ** 2) + np.exp(-((dk - g.at(morgai_off, i)) / 0.6) ** 2))
     prof = ndi.map_coordinates(table, [g.at(kidx, i), dk / step], order=1, mode="nearest").astype(np.float32)
     ph, po = g.at(plain_h, i), g.at(plain_off, i)
-    flat = np.minimum(sub, ph + (sub - ph) * smooth(dk, po, po + reach))
+    far = lerp(ph, np.minimum(ph, spec["far_h"]), smooth(dk, po, po + spec["far_km"]))
+    flat = np.minimum(sub, far + (sub - far) * smooth(dk, po, po + reach))
     east_val = np.where(dk <= po, prof + jit, flat)
     sa = g.at(g.s, i)
     fade = smooth(np.minimum(sa, g.s[-1] - sa), 0.0, spec["fade_km"] * 1000.0 / MPX)
@@ -333,6 +336,50 @@ def apply_ease(b, spec):
     np.copyto(sub, eased.astype(np.float32), where=sub > knee)
 
 
+def soften_raw(b, sigma_px):
+    land = (b > 0).astype(np.float32)
+    num = cv2.GaussianBlur(b, (0, 0), sigma_px, borderType=cv2.BORDER_REFLECT)
+    den = cv2.GaussianBlur(land, (0, 0), sigma_px, borderType=cv2.BORDER_REFLECT)
+    np.copyto(b, (num / np.maximum(den, 1e-3)).astype(np.float32), where=b > 0)
+    np.copyto(b, np.float32(0.5), where=(land > 0) & (b < 0.5))
+
+
+def apply_ease_box(b, spec):
+    xa, ya = px_of(spec["lon0"], spec["lat1"])
+    xb, yb = px_of(spec["lon1"], spec["lat0"])
+    xa, xb = max(int(xa - X0), 0), min(int(xb - X0) + 1, NX)
+    ya, yb = max(int(ya - Y0), 0), min(int(yb - Y0) + 1, NY)
+    f = spec["feather_km"] * 1000.0 / MPX
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    edge = np.minimum(xx - xa, yb - 1 - yy).astype(np.float32)
+    gain = 1.0 - (1.0 - spec["gain"]) * smooth(edge, 0.0, f)
+    sub = b[ya:yb, xa:xb]
+    knee = spec["knee"]
+    np.copyto(sub, (knee + (sub - knee) * gain).astype(np.float32), where=sub > knee)
+
+
+def apply_upland(b, spec):
+    outer = px_array(spec["outer"])
+    inner = px_array(spec["inner"])
+    xa, ya = np.floor(outer.min(axis=0)).astype(int) - 2
+    xb, yb = np.ceil(outer.max(axis=0)).astype(int) + 3
+    shape = (yb - ya, xb - xa)
+    masks = []
+    for poly in (outer, inner):
+        m = np.zeros(shape, np.uint8)
+        ring = ((poly - [xa, ya]) * 16.0).round().astype(np.int32).reshape(-1, 1, 2)
+        cv2.fillPoly(m, [ring], 255, lineType=cv2.LINE_8, shift=4)
+        masks.append(m)
+    d_out = cv2.distanceTransform(masks[0], cv2.DIST_L2, 5)
+    d_in = cv2.distanceTransform(255 - masks[1], cv2.DIST_L2, 5)
+    f = d_out / np.maximum(d_out + d_in, 1e-3)
+    f = f * f * (3.0 - 2.0 * f)
+    lat = lonlat_of(np.zeros(shape[0]), np.arange(ya, yb) + 0.5 + Y0)[1]
+    level = np.interp(lat, spec["lat"], spec["rise"]).astype(np.float32)[:, None]
+    sub = b[ya:yb, xa:xb]
+    np.copyto(sub, (sub + f * level).astype(np.float32), where=sub > 0)
+
+
 def apply_summit(b, spec, seed):
     cx, cy = px_of(*spec["pt"])
     cx -= X0
@@ -390,8 +437,9 @@ def apply_tors(fin):
         xa, xb, ya, yb, dk = disc_window(spec["pt"], spec["r_km"])
         t = np.clip((dk - spec["flat_km"]) / (spec["r_km"] - spec["flat_km"]), 0.0, 1.0)
         noise = np.clip(fbm(xb - xa, yb - ya, xa + X0, ya + Y0, 7.0, 3, 0, 51 + k) / HALF, -1.0, 1.0)
-        z = spec["foot"] + (spec["top"] - spec["foot"]) * (1.0 - t) ** spec["p"] * (1.0 + 0.5 * noise * t * (1.0 - t))
         sub = fin[ya:yb, xa:xb]
+        foot = np.minimum(sub, spec["foot"])
+        z = foot + (spec["top"] - foot) * (1.0 - t) ** spec["p"] * (1.0 + 0.5 * noise * t * (1.0 - t))
         np.copyto(sub, np.maximum(sub, z).astype(np.float32), where=sub > 0)
     return len(TORS)
 
@@ -478,6 +526,7 @@ def individualize(b, spec, seed):
 def shape_base(raw):
     log("shaping base")
     b = raw.copy()
+    soften_raw(b, RAW_SIGMA_PX)
     small = cv2.GaussianBlur(cv2.resize(raw, (NX // 8, NY // 8), interpolation=cv2.INTER_AREA), (0, 0), 1.2,
                              borderType=cv2.BORDER_REFLECT)
     for spec in RELAX:
@@ -492,6 +541,9 @@ def shape_base(raw):
         apply_gap(b, lon, lat, r_km, floor)
     for spec in EASE:
         apply_ease(b, spec)
+    for spec in EASE_BOX:
+        apply_ease_box(b, spec)
+    apply_upland(b, UPLAND)
     for k, spec in enumerate(SUMMITS):
         apply_summit(b, spec, SHAPE_SEED + 201 + k)
     for k, spec in enumerate(VALES):
@@ -502,9 +554,8 @@ def shape_base(raw):
 
 def shape_digest():
     h = hashlib.sha1()
-    with open(os.path.join(HERE, "terrain_specs.py"), "rb") as f:
-        h.update(f.read())
-    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, disc_window, px_array, Guide):
+    h.update(repr([RANGES, SUMMITS, VOLCANO, WALL, GAPS, DALES, INDIVIDUAL, RELAX, EASE, EASE_BOX, UPLAND, VALES, RAW_SIGMA_PX]).encode())
+    for fn in (shape_base, soften_raw, soft_max, apply_ease_box, apply_upland, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, disc_window, px_array, Guide):
         h.update(inspect.getsource(fn).encode())
     return h.hexdigest()
 
@@ -575,7 +626,7 @@ def soft(m, sigma):
 
 
 WASTE_ASH = [
-    [(1.83, -2.64), (2.16, -2.62), (2.58, -2.68), (3.11, -2.77), (3.16, -3.36), (2.88, -3.68), (2.31, -3.72), (1.94, -3.55), (1.82, -3.33), (1.82, -3.00)],
+    [(1.83, -2.64), (2.16, -2.62), (2.58, -2.68), (3.11, -2.77), (3.16, -3.36), (2.88, -3.68), (2.31, -3.72), (1.94, -3.55), (1.79, -3.33), (1.80, -3.00)],
 ]
 WASTE_BARREN = [
     [(1.20, -2.05), (1.89, -2.01), (2.09, -2.47), (1.71, -2.54), (1.35, -2.45)],
@@ -708,7 +759,12 @@ def pin_summits(fin):
         yy, xx = np.mgrid[ya:yb, xa:xb]
         t = np.clip(1.0 - np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) / r, 0.0, 1.0)
         sub = fin[ya:yb, xa:xb]
-        np.maximum(sub, np.where(sub > 0, spec["h"] * pin * t ** spec["p"], 0.0), out=sub)
+        cone = spec["h"] * pin * t ** spec["p"]
+        if spec.get("pin_km"):
+            rid = fbm(xb - xa, yb - ya, xa + X0, ya + Y0, 14.0, 4, 1, 77)
+            cone *= 1.0 - spec["pin_rough"] * (1.0 - rid) * smooth(1.0 - t, 0.02, 0.2)
+            cone *= 1.0 - smooth((1.0 - t) * spec["r"], spec["pin_km"] * 0.65, spec["pin_km"])
+        np.maximum(sub, np.where(sub > 0, cone, 0.0), out=sub)
         count += 1
     return count
 
@@ -823,47 +879,175 @@ def apply_plain(fin, rivers, places):
     return before, float(sub[land].mean())
 
 
-def cut_gorges(fin, rivers):
-    probe = cv2.erode(fin, np.ones((5, 5), np.uint8))
-    wall = GORGE["wall_m_per_px"]
-    cut_total = 0
-    reaches = 0
+def river_lines(rivers):
+    out = []
     for f in rivers:
-        if f["properties"].get("cls") not in ("river", "major"):
-            continue
         g = f["geometry"]
-        lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
-        for line in lines:
+        for line in [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]:
             pts = px_array(line)
             seg = np.hypot(*np.diff(pts, axis=0).T)
             s = np.concatenate([[0.0], np.cumsum(seg)])
-            if s[-1] < 8.0:
+            if s[-1] < 2.0:
                 continue
-            t = np.arange(0.0, s[-1], 1.0)
-            x = np.interp(t, s, pts[:, 0])
-            y = np.interp(t, s, pts[:, 1])
-            ok = (x > 12) & (y > 12) & (x < NX - 12) & (y < NY - 12)
-            if ok.sum() < 8:
+            t = np.linspace(0.0, s[-1], int(math.ceil(s[-1])) + 1)
+            xy = np.stack([np.interp(t, s, pts[:, 0]), np.interp(t, s, pts[:, 1])], axis=1)
+            keep = (xy[:, 0] > 12) & (xy[:, 1] > 12) & (xy[:, 0] < NX - 12) & (xy[:, 1] < NY - 12)
+            if keep.all():
+                out.append((f["properties"], xy))
+    return out
+
+
+def orient_rivers(lines, z, sea, lake_id):
+    n = len(lines)
+    first = np.concatenate([[0], np.cumsum([len(xy) for _, xy in lines])])
+    allxy = np.concatenate([xy for _, xy in lines])
+    owner = np.repeat(np.arange(n), np.diff(first))
+    tree = cKDTree(allxy)
+    ends = [(first[k], first[k + 1] - 1) for k in range(n)]
+    touch = []
+    for k in range(n):
+        pair = []
+        for node in ends[k]:
+            near = [j for j in tree.query_ball_point(allxy[node], GRADE["join_px"]) if owner[j] != k]
+            best = {}
+            for j in near:
+                d = float(np.hypot(*(allxy[j] - allxy[node])))
+                if owner[j] not in best or d < best[owner[j]][0]:
+                    best[owner[j]] = (d, j)
+            pair.append([j for _, j in best.values()])
+        touch.append(pair)
+    by_line = [set() for _ in range(n)]
+    for k in range(n):
+        for side in (0, 1):
+            for j in touch[k][side]:
+                by_line[owner[j]].add((k, side))
+
+    def at(a, node):
+        x, y = allxy[node]
+        return a[int(y), int(x)]
+
+    mouth = np.full(n, -1)
+    queue = []
+
+    def settle(k, side):
+        mouth[k] = side
+        queue.append(k)
+
+    def spread():
+        while queue:
+            k = queue.pop(0)
+            lake = at(lake_id, ends[k][1 - mouth[k]])
+            for other, side in sorted(by_line[k]):
+                if mouth[other] < 0:
+                    settle(other, side)
+            for side in (0, 1):
+                for j in touch[k][side]:
+                    o = owner[j]
+                    if mouth[o] < 0 and side != mouth[k] and j in ends[o]:
+                        settle(o, ends[o].index(j))
+            if lake:
+                for other in lake_ends.get(lake, []):
+                    if mouth[other[0]] < 0:
+                        settle(*other)
+
+    lake_ends = {}
+    for k in range(n):
+        for side in (0, 1):
+            lake = at(lake_id, ends[k][side])
+            if lake:
+                lake_ends.setdefault(lake, []).append((k, side))
+    rank = {"major": 0, "river": 1, "stream": 2}
+    order = sorted(range(n), key=lambda k: (rank.get(lines[k][0].get("cls"), 2), -len(lines[k][1])))
+    for k in order:
+        hit = [bool(at(sea, e)) for e in ends[k]]
+        if hit[0] != hit[1] and mouth[k] < 0:
+            settle(k, int(hit[1]))
+    spread()
+    while (mouth < 0).any():
+        rest = [k for k in order if mouth[k] < 0]
+        lakes = [(len(v), lake) for lake, v in lake_ends.items() if any(mouth[k] < 0 for k, _ in v)]
+        if lakes:
+            for k, side in lake_ends[max(lakes)[1]]:
+                if mouth[k] < 0:
+                    settle(k, side)
+        else:
+            k, side = min(((k, side) for k in rest for side in (0, 1)), key=lambda e: z[ends[e[0]][e[1]]])
+            settle(k, side)
+        spread()
+    return allxy, first, owner, ends, touch, mouth, lake_ends
+
+
+def grade_rivers(fin, rivers, lake_raw):
+    lines = river_lines(rivers)
+    lake_id, _ = ndi.label((lake_raw > 127) & ~island_mask(lake_raw.shape))
+    sea = cv2.dilate((fin <= 0).astype(np.uint8), np.ones((9, 9), np.uint8))
+    low = cv2.erode(fin, np.ones((3, 3), np.uint8))
+    allxy = np.concatenate([xy for _, xy in lines])
+    ix, iy = allxy[:, 0].astype(int), allxy[:, 1].astype(int)
+    z = low[iy, ix].astype(np.float64)
+    allxy, first, owner, ends, touch, mouth, lake_ends = orient_rivers(lines, z, sea, lake_id)
+    n_nodes = len(allxy)
+    down = [[] for _ in range(n_nodes)]
+    for k in range(len(lines)):
+        a, b = ends[k]
+        if mouth[k] == 1:
+            for i in range(a, b):
+                down[i].append(i + 1)
+        else:
+            for i in range(b, a, -1):
+                down[i].append(i - 1)
+    for k in range(len(lines)):
+        for side in (0, 1):
+            node = ends[k][side]
+            for j in touch[k][side]:
+                if side == mouth[k]:
+                    down[node].append(j)
+                elif j != ends[owner[j]][1 - mouth[owner[j]]]:
+                    down[j].append(node)
+    for lake, members in lake_ends.items():
+        exits = [ends[k][s] for k, s in members if s != mouth[k]]
+        for k, s in members:
+            if s == mouth[k]:
+                down[ends[k][s]].extend(exits)
+    bed = np.full(n_nodes, np.inf)
+    for i in np.argsort(z, kind="stable"):
+        if z[i] <= 0.0 or np.isfinite(bed[i]):
+            continue
+        stack = [i]
+        while stack:
+            j = stack.pop()
+            if np.isfinite(bed[j]):
                 continue
-            x, y = x[ok], y[ok]
-            z = probe[np.round(y).astype(int), np.round(x).astype(int)].astype(np.float64)
-            bed = np.maximum(np.minimum.accumulate(z), np.minimum.accumulate(z[::-1])[::-1])
-            cut = np.clip(z - bed, 0.0, GORGE["max_cut_m"])
-            hit = np.nonzero((cut > GORGE["min_cut_m"]) & (z > 0))[0]
-            if len(hit) == 0:
-                continue
-            reaches += 1
-            for k in hit:
-                half = int(cut[k] / wall) + 3
-                cx, cy = int(round(x[k])), int(round(y[k]))
-                ys, xs = slice(cy - half, cy + half + 1), slice(cx - half, cx + half + 1)
-                yy, xx = np.mgrid[cy - half:cy + half + 1, cx - half:cx + half + 1]
-                d = np.hypot(xx - x[k], yy - y[k])
-                target = (z[k] - cut[k]) + wall * np.maximum(d - 1.0, 0.0)
-                sub = fin[ys, xs]
-                np.copyto(sub, np.minimum(sub, target).astype(np.float32), where=sub > 0)
-            cut_total += len(hit)
-    log("gorges", reaches, "reaches", cut_total, "samples")
+            bed[j] = z[i]
+            stack.extend(down[j])
+    guard = np.zeros(fin.shape, bool)
+    for spec in SUMMITS:
+        if spec.get("pin") or spec["name"] in GRADE["guard"]:
+            xa, xb, ya, yb, dk = disc_window(spec["pt"], GRADE["guard_km"])
+            guard[ya:yb, xa:xb] |= dk <= GRADE["guard_km"]
+    for spec in PADS:
+        xa, xb, ya, yb, dk = disc_window(spec["pt"], spec["r_km"])
+        guard[ya:yb, xa:xb] |= dk <= spec["flat_km"] * 0.8
+    cut = np.where((z > 0.0) & ~guard[iy, ix], z - np.where(np.isfinite(bed), np.minimum(bed + GRADE["slack_m"], z), z), 0.0)
+    limit = np.array([GRADE["max_named_m"] if p.get("name") or p.get("cls") != "stream" else GRADE["max_stream_m"] for p, _ in lines])[owner]
+    over = cut > limit
+    cut = np.minimum(cut, limit)
+    proud = (z > 0.0) & ~guard[iy, ix] & (fin[iy, ix] - (z - cut) > GRADE["proud_m"])
+    hit = np.nonzero((cut > GRADE["min_cut_m"]) | proud)[0]
+    for i in hit[np.argsort(cut[hit], kind="stable")]:
+        target = z[i] - cut[i]
+        wall = lerp(GRADE["wall_m_per_px"], GRADE["wide_wall_m_per_px"], float(smooth(cut[i], 100.0, 600.0)))
+        half = int(cut[i] * 1.4 / wall) + 4
+        if i % max(half // 8, 1):
+            half = 4
+        cx, cy = ix[i], iy[i]
+        xa, xb, ya, yb = max(cx - half, 0), min(cx + half + 1, NX), max(cy - half, 0), min(cy + half + 1, NY)
+        yy, xx = np.mgrid[ya:yb, xa:xb]
+        d = np.hypot(xx + 0.5 - allxy[i, 0], yy + 0.5 - allxy[i, 1])
+        side = wall * np.maximum(d - 1.5, 0.0)
+        sub = fin[ya:yb, xa:xb]
+        np.copyto(sub, np.minimum(sub, target + side).astype(np.float32), where=(sub > 0) & ~guard[ya:yb, xa:xb])
+    log("graded", len(lines), "lines", len(hit), "samples, deepest", round(float(cut.max())), "over the limit", len(set(owner[over])))
 
 
 def carve_rivers(fin, w, lc):
@@ -896,6 +1080,9 @@ def flatten_lakes(fin, lake_raw):
     idx = np.arange(1, n + 1)
     level = ndi.minimum(fin, labels, idx)
     table = np.concatenate([[0.0], level - 1.5]).astype(np.float32)
+    for spec in LAKE_LEVELS:
+        x, y = px_array([spec["pt"]])[0].astype(int)
+        table[labels[y, x]] = spec["level"]
     table = np.maximum(table, 0.5)
     lw = table[labels]
     fin[lake] = lw[lake]
@@ -935,8 +1122,9 @@ def stage_elevation():
     log("plain", apply_plain(fin, read_geojson("rivers"), places))
     apply_volcano(fin, VOLCANO, SHAPE_SEED + 601, crown=True)
     log("tors", apply_tors(fin), "pads", apply_pads(fin))
-    cut_gorges(fin, read_geojson("rivers"))
     carve_rivers(fin, w, lc)
+    flatten_lakes(fin, lc["lake"])
+    grade_rivers(fin, read_geojson("rivers"), lc["lake"])
     log("pinned summits", pin_summits(fin))
     log("lakes flattened", flatten_lakes(fin, lc["lake"]))
     sea = (base <= 0).astype(np.uint8)

@@ -36,6 +36,10 @@ RANGES = [
     dict(name="misty_crest", snap=0.0, snap_min=0.0, w_pos=15.0, w_neg=16.0, q=1.1, jag=0.3, spur=0.4,
          pts=[(-1.219, -0.653), (-1.115, -0.382), (-0.967, -0.089), (-0.748, 0.277), (-0.564, 0.531), (-0.420, 0.833), (-0.370, 1.119), (-0.407, 1.549), (-0.456, 1.853)],
          h=[3500, 3500, 3600, 3800, 3900, 4000, 4100, 3700, 3300]),
+    dict(name="high_pass_south", snap=0.0, snap_min=0.0, w_pos=8.0, w_neg=8.0, q=1.1, jag=0.35, spur=0.4,
+         pts=[(-0.150, 0.768), (-0.105, 0.762), (-0.085, 0.720), (-0.070, 0.660)], h=[2500, 3100, 2900, 2300]),
+    dict(name="tarlang_north", snap=0.0, snap_min=0.0, w_pos=4.0, w_neg=6.0, q=0.9, jag=0.3, spur=0.3,
+         pts=[(-0.905, -3.050), (-0.880, -3.062), (-0.840, -3.073), (-0.800, -3.092)], h=[1300, 1650, 1650, 1200]),
     dict(name="misty_south", snap=0.0, snap_min=0.0, w_pos=14.0, w_neg=16.0, q=1.1, jag=0.3, spur=0.4,
          pts=[(-1.237, -0.961), (-1.378, -1.098), (-1.609, -1.350), (-1.817, -1.579)],
          h=[3600, 3400, 3200, 3000]),
@@ -46,7 +50,7 @@ SUMMITS = [
     dict(name="Starkhorn", pt=(-1.08482, -2.79342), h=3800.0, r=10.0, p=1.5, pin=1.0),
     dict(name="Dwimorberg", pt=(-1.05338, -2.70368), h=3300.0, r=9.0, p=1.5),
     dict(name="Thrihyrne", pt=(-1.78581, -2.14638), h=3000.0, r=9.0, p=1.5),
-    dict(name="Erebor", pt=(2.26331, 1.57468), h=3300.0, r=7.0, p=1.2),
+    dict(name="Erebor", pt=(2.26331, 1.57468), h=3300.0, r=7.0, p=1.2, pin=1.0, pin_km=4.2, pin_rough=0.3),
     dict(name="Erebor south spur west", pt=(2.232, 1.494), h=1900.0, r=5.0, p=1.2),
     dict(name="Erebor south spur east", pt=(2.292, 1.493), h=1900.0, r=5.0, p=1.2),
     dict(name="Caradhras", pt=(-1.237, -0.725), h=4650.0, r=7.5, p=1.4, pin=1.0,
@@ -84,7 +88,24 @@ RELAX = [
     dict(lon0=-1.454, lon1=-0.002, lat0=-1.193, lat1=1.705, knee=1800.0, sigma_km=3.0, warp_km=9.0, warp_wl_km=30.0, feather=0.08),
 ]
 
-GORGE = dict(wall_m_per_px=120.0, max_cut_m=450.0, min_cut_m=15.0)
+GRADE = dict(join_px=2.5, wall_m_per_px=120.0, wide_wall_m_per_px=55.0, max_named_m=2300.0, max_stream_m=2300.0, min_cut_m=1.0, slack_m=10.0, proud_m=15.0,
+             guard_km=2.5, guard=("Dwimorberg", "Mindolluin", "Erebor", "Thrihyrne"))
+
+UPLAND = dict(
+    outer=[(0.497, -2.300), (0.520, -2.320), (0.600, -2.330), (0.660, -2.306), (0.6927, -2.2965), (0.735, -2.306), (0.800, -2.310), (0.850, -2.240),
+           (0.960, -2.090), (1.060, -2.000), (1.130, -1.900), (1.350, -1.500), (1.500, -0.800), (1.500, 0.200), (1.450, 1.000), (1.400, 1.700),
+           (1.300, 2.250), (0.800, 2.650), (0.000, 2.650), (-0.600, 2.500), (-0.800, 2.200), (-0.700, 1.700), (-0.650, 1.100), (-0.780, 0.700),
+           (-1.050, 0.150), (-1.250, -0.300), (-1.450, -0.700), (-1.450, -1.050), (-1.700, -1.330), (-1.850, -1.620), (-1.700, -1.900), (-1.450, -2.180),
+           (-1.100, -2.330), (-0.700, -2.430), (-0.300, -2.400), (0.100, -2.330), (0.380, -2.230), (0.485, -2.120), (0.500, -2.200)],
+    inner=[(0.590, -2.290), (0.640, -2.298), (0.6927, -2.2935), (0.755, -2.294), (0.810, -2.200), (0.920, -2.020), (1.000, -1.930), (0.960, -1.700),
+           (0.900, -1.200), (0.800, -0.500), (0.700, 0.300), (0.700, 1.100), (0.750, 1.700), (0.600, 2.300), (0.100, 2.380), (-0.350, 2.250),
+           (-0.450, 1.700), (-0.350, 1.100), (-0.500, 0.550), (-0.740, 0.200), (-1.000, -0.350), (-1.200, -0.750), (-1.220, -1.000), (-1.350, -1.300),
+           (-1.450, -1.600), (-1.300, -1.700), (-0.500, -1.650), (0.350, -1.600), (0.560, -1.850), (0.575, -2.100)],
+    lat=[-2.5, -1.95, -1.3, 1.7], rise=[85.0, 88.0, 95.0, 112.0])
+
+EASE_BOX = [
+    dict(name="far_north_east", lon0=4.6, lon1=9.2, lat0=2.2, lat1=9.2, feather_km=40.0, knee=1800.0, gain=0.46),
+]
 
 DALES = [
     dict(name="dimrill", reach=22.0, floor_w=1.0, slope_pos=140.0, slope_neg=100.0, noise=0.25,
@@ -102,32 +123,53 @@ VALES = [
          pts=[(-1.7775, -2.1300), (-1.7722, -2.1250), (-1.7672, -2.1214), (-1.7636, -2.1197), (-1.7605, -2.1168)],
          floor=[640, 550, 480, 440, 410]),
     dict(name="dale", reach=4.5, floor_w=1.5, slope_pos=450.0, slope_neg=450.0, noise=0.25,
-         pts=[(2.2583, 1.5325), (2.2500, 1.5160), (2.2480, 1.5020), (2.2600, 1.4895), (2.3000, 1.4760)],
-         floor=[330, 275, 262, 252, 246]),
+         pts=[(2.2580, 1.5323), (2.2525, 1.5240), (2.2575, 1.5228), (2.2625, 1.5210), (2.2652, 1.5165), (2.2645, 1.5105), (2.2600, 1.5065),
+              (2.2500, 1.5000), (2.2554, 1.4905), (2.2800, 1.4810), (2.3047, 1.4751)],
+         floor=[330, 290, 284, 280, 274, 268, 264, 258, 252, 246, 238]),
     dict(name="morgul_vale", reach=6.0, floor_w=0.3, slope_pos=480.0, slope_neg=480.0, noise=0.25,
          pts=[(1.698, -3.229), (1.664, -3.234), (1.643, -3.231), (1.626, -3.237), (1.609, -3.244), (1.568, -3.254), (1.522, -3.273), (1.474, -3.285)],
          floor=[950, 780, 700, 650, 590, 420, 160, 43]),
     dict(name="rivendell", reach=3.0, floor_w=0.2, slope_pos=620.0, slope_neg=620.0, noise=0.2,
          pts=[(-1.034, 0.505), (-1.056, 0.497), (-1.083, 0.479), (-1.104, 0.483), (-1.1315, 0.470), (-1.152, 0.476)],
          floor=[58, 57, 55, 53, 50, 47]),
+    dict(name="rauros_foot", reach=6.0, floor_w=0.55, slope_pos=60.0, slope_neg=60.0, noise=0.3,
+         pts=[(0.7020, -2.3055), (0.7038, -2.3107), (0.7089, -2.3428), (0.7300, -2.3900)], floor=[28, 28, 27, 26]),
+    dict(name="harrowdale", reach=7.0, floor_w=0.5, slope_pos=330.0, slope_neg=330.0, noise=0.3,
+         pts=[(-1.104, -2.752), (-1.120, -2.715), (-1.108, -2.660), (-1.128, -2.631), (-1.117, -2.617), (-1.094, -2.596), (-1.074, -2.585),
+              (-1.044, -2.583), (-1.017, -2.577), (-0.985, -2.5695), (-0.971, -2.565), (-0.951, -2.544), (-0.929, -2.526)],
+         floor=[1500, 1100, 830, 730, 690, 620, 570, 490, 420, 340, 300, 150, 60]),
+    dict(name="isen_gap", reach=5.0, floor_w=1.2, slope_pos=260.0, slope_neg=260.0, noise=0.3,
+         pts=[(-1.829, -1.966), (-1.821, -2.040), (-1.822, -2.080), (-1.850, -2.140), (-1.900, -2.172), (-1.980, -2.180), (-2.080, -2.200)],
+         floor=[58, 52, 48, 44, 40, 36, 32]),
+    dict(name="high_pass", reach=6.0, floor_w=0.35, slope_pos=330.0, slope_neg=330.0, noise=0.3,
+         pts=[(-0.2050, 0.8000), (-0.1650, 0.8050), (-0.1384, 0.8135), (-0.1164, 0.8146), (-0.0931, 0.8193), (-0.0690, 0.8070), (-0.0390, 0.7716)],
+         floor=[1150, 1500, 1880, 2000, 1850, 1600, 1250]),
+    dict(name="tarlangs_neck", reach=6.0, floor_w=1.7, slope_pos=300.0, slope_neg=300.0, noise=0.25,
+         pts=[(-0.9750, -3.0700), (-0.9300, -3.0850), (-0.8890, -3.1030), (-0.8450, -3.1100), (-0.8050, -3.1300)],
+         floor=[800, 1000, 1150, 1000, 800]),
     dict(name="edoras_stream", reach=1.6, floor_w=0.1, slope_pos=600.0, slope_neg=600.0, noise=0.2,
          pts=[(-0.988, -2.574), (-0.981, -2.567), (-0.966, -2.560), (-0.956, -2.545)], floor=[430, 360, 310, 255]),
 ]
 
 PADS = [
+    dict(name="Parth Galen", pt=(0.6546, -2.2792), level=113.0, flat_km=0.30, r_km=0.95),
+    dict(name="Boromir", pt=(0.6480, -2.2720), level=113.0, flat_km=0.15, r_km=0.60),
     dict(name="Minas Tirith", pt=(1.16369, -3.38114), level=200.0, flat_km=0.56, r_km=0.95),
     dict(name="Isengard", pt=(-1.85724, -1.72482), level=332.0, flat_km=0.60, r_km=1.10),
     dict(name="Edoras", pt=(-0.96758, -2.56458), level=460.0, flat_km=0.35, r_km=0.70),
     dict(name="Minas Morgul", pt=(1.63640, -3.24080), level=860.0, flat_km=0.32, r_km=0.75),
     dict(name="Barad-dur", pt=(2.42059, -3.03822), level=2000.0, flat_km=0.60, r_km=1.40),
     dict(name="Dale", pt=(2.25462, 1.51447), level=290.0, flat_km=0.70, r_km=1.15),
-    dict(name="Dol Amroth", pt=(-1.31717, -4.25545), level=60.0, flat_km=0.30, r_km=0.60),
+    dict(name="Dol Amroth", pt=(-1.30889, -4.25439), level=60.0, flat_km=0.30, r_km=0.60),
 ]
 
 TORS = [
+    dict(name="Trollshaws ridge north", pt=(-1.8455, 0.6170), foot=60.0, top=400.0, flat_km=0.15, r_km=3.6, p=1.2),
+    dict(name="Trollshaws ridge south", pt=(-1.8520, 0.5450), foot=60.0, top=400.0, flat_km=0.15, r_km=3.6, p=1.2),
+    dict(name="Death Down", pt=(-1.75699, -2.11435), foot=430.0, top=650.0, flat_km=0.10, r_km=0.75, p=1.0),
     dict(name="Weathertop", pt=(-2.94391, 0.46456), foot=300.0, top=540.0, flat_km=0.18, r_km=2.2, p=1.35),
-    dict(name="Amon Hen", pt=(0.63640, -2.28242), foot=40.0, top=330.0, flat_km=0.20, r_km=2.4, p=1.2),
-    dict(name="Amon Lhaw", pt=(0.75521, -2.28077), foot=40.0, top=310.0, flat_km=0.15, r_km=2.4, p=1.2),
+    dict(name="Amon Hen", pt=(0.63640, -2.28242), foot=112.0, top=415.0, flat_km=0.20, r_km=1.85, p=1.2),
+    dict(name="Amon Lhaw", pt=(0.75521, -2.28077), foot=112.0, top=395.0, flat_km=0.15, r_km=1.85, p=1.2),
 ]
 
 INDIVIDUAL = dict(cell=4, seed_sigma_km=2.4, spacing_km=6.7, min_h=1300.0, amp_lo=0.55, amp_hi=1.0, radius_km=7.0, stretch=1.8,
@@ -138,6 +180,8 @@ WALL = dict(
     name="ephel_duath_cirith_ungol",
     fade_km=6.0,
     flat_reach_km=30.0,
+    far_h=330.0,
+    far_km=12.0,
     west_w=8.0,
     west_q=1.3,
     jag_m=200.0,
@@ -145,14 +189,16 @@ WALL = dict(
         dict(pt=(1.734, -2.809), crest=1900, trough_off=0.8, trough_h=1800, morgai_off=1.6, morgai_h=1700, plain_off=6.0, plain_h=1500),
         dict(pt=(1.765, -2.915), crest=2200, trough_off=0.6, trough_h=2000, morgai_off=1.2, morgai_h=1850, plain_off=3.6, plain_h=700),
         dict(pt=(1.793, -3.004), crest=2400, trough_off=0.5, trough_h=2200, morgai_off=1.0, morgai_h=2000, plain_off=2.8, plain_h=420),
-        dict(pt=(1.807, -3.093), crest=2500, trough_off=0.3, trough_h=2350, morgai_off=0.6, morgai_h=2250, plain_off=2.0, plain_h=340),
-        dict(pt=(1.817, -3.164), crest=2500, trough_off=0.25, trough_h=2150, morgai_off=0.5, morgai_h=2000, plain_off=1.8, plain_h=330),
-        dict(pt=(1.811, -3.189), crest=2450, trough_off=0.4, trough_h=1300, morgai_off=0.75, morgai_h=1650, plain_off=1.75, plain_h=330),
-        dict(pt=(1.801, -3.212), crest=2400, trough_off=0.4, trough_h=1100, morgai_off=0.75, morgai_h=1450, plain_off=1.75, plain_h=330),
-        dict(pt=(1.783, -3.261), crest=2300, trough_off=0.5, trough_h=1050, morgai_off=1.0, morgai_h=1400, plain_off=2.2, plain_h=330),
-        dict(pt=(1.762, -3.314), crest=2100, trough_off=1.5, trough_h=1000, morgai_off=2.6, morgai_h=1350, plain_off=4.0, plain_h=350),
+        dict(pt=(1.807, -3.093), crest=2400, trough_off=0.8, trough_h=1450, morgai_off=1.2, morgai_h=1500, plain_off=2.0, plain_h=600),
+        dict(pt=(1.806, -3.164), crest=2000, trough_off=0.9, trough_h=880, morgai_off=1.25, morgai_h=1230, plain_off=1.75, plain_h=620),
+        dict(pt=(1.803, -3.189), crest=1950, trough_off=0.9, trough_h=860, morgai_off=1.3, morgai_h=1220, plain_off=1.8, plain_h=620),
+        dict(pt=(1.799, -3.212), crest=1950, trough_off=0.75, trough_h=950, morgai_off=1.1, morgai_h=1190, plain_off=1.7, plain_h=610),
+        dict(pt=(1.782, -3.261), crest=1950, trough_off=0.8, trough_h=950, morgai_off=1.2, morgai_h=1160, plain_off=2.1, plain_h=600),
+        dict(pt=(1.762, -3.314), crest=2000, trough_off=1.5, trough_h=950, morgai_off=2.6, morgai_h=1100, plain_off=4.0, plain_h=500),
     ],
 )
+
+LAKE_LEVELS = [dict(name="Nen Hithoel", pt=(0.70, -2.21), level=108.0)]
 
 ISLANDS = [(0.728, -2.277, 1.5)]
 
@@ -164,6 +210,9 @@ EASE = [
     dict(pt=(-0.376, 1.195), r_in_km=15.0, r_out_km=30.0, knee=2000.0, top_h=3950.0),
     dict(pt=(-0.406, 1.428), r_in_km=12.0, r_out_km=26.0, knee=2000.0, top_h=3950.0),
     dict(pt=(-0.135, 0.547), r_in_km=12.0, r_out_km=26.0, knee=2000.0, top_h=3900.0),
+    dict(pt=(-0.529, 0.604), r_in_km=8.0, r_out_km=20.0, knee=2000.0, top_h=3800.0),
+    dict(pt=(-0.834, 0.142), r_in_km=8.0, r_out_km=20.0, knee=2000.0, top_h=3850.0),
+    dict(pt=(-0.977, 2.093), r_in_km=12.0, r_out_km=26.0, knee=2000.0, top_h=3700.0),
 ]
 
 PLAIN = dict(

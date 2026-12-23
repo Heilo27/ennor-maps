@@ -30,6 +30,7 @@ LOW_KINDS = set(SLOPE_LIMIT)
 LOCAL_KINDS = {"valley", "glade", "lake", "ford", "bridge"}
 LOCAL_CREST = {"valley": 60.0, "glade": 80.0, "lake": 25.0, "ford": 60.0, "bridge": 120.0}
 ACCEPTED = {
+    "fr2-caradhras-cliff-path": "a path along the flank of Caradhras under its cliffs, not a saddle, so the pass test does not apply; the saddle is the Redhorn Gate",
     "gondor-minas-tirith": "built into the Mindolluin spur, tiers finer than the 153 m grid",
     "gondor-court-of-the-fountain": "tier of Minas Tirith, finer than the 153 m grid",
     "rk5-minas-tirith-wide-court": "tier of Minas Tirith, finer than the 153 m grid",
@@ -37,25 +38,14 @@ ACCEPTED = {
     "rk5-minas-tirith-gate-approach": "tier of Minas Tirith, finer than the 153 m grid",
     "rk6-coronation-wide-space": "tier of Minas Tirith, finer than the 153 m grid",
     "rk5-pelennor-muster-east-of-city": "tier of Minas Tirith, finer than the 153 m grid",
-    "gondor-pelennor-townlands": "gazetteer point sits on the Mindolluin spur under Minas Tirith, not on the Pelennor floor; gazetteer owns the position",
     "rk5-eomer-green-hillock": "a 70 m hillock on the Pelennor plain by the Harlond; the 3-6 km ring takes in the Mindolluin foot, which stands higher, so the local-relief test cannot pass on a plain",
     "rk6-mindolluin-high-field": "high pasture on Mindolluin's flank, steep by design",
-    "rk5-dimholt-glen": "gazetteer point lies within 1 km of the Dwimorberg summit; the glen is a mountain-side feature",
-    "gondor-harlond": "quay cut into the foot of the Mindolluin south slope, finer than the 153 m grid",
-    "rk5-harlond-quays": "quay cut into the foot of the Mindolluin south slope, finer than the 153 m grid",
-    "fr1-ridge-pass-wind": "gazetteer point lies on the low plain west of the ridge, not on the pass; gazetteer owns the position",
     "rohan-irensaga": "ridge crest on the Dunharrow flank of the White Mountains; jagged by design, the gazetteer point sits on the ridge shoulder and owns the position",
-    "tt3-orc-heaps": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
-    "rk5-hornburg-green": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
-    "tt3-meeting-by-deeping-stream": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
-    "tt3-coomb-orc-trap": "Helm's Deep foothills stand near 1000 m in the source DEM; the plain at 500 m lies 5 km east",
 }
 
 ACCEPTED_RIVERS = {
     "-1.4704,2.3159": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
     "-1.3596,2.3064": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
-    "-0.1857,0.2767": "the source river layer starts on the Misty Mountains crest and runs along it for about 20 km before descending east, so its first reach sits on the range; the hump is that reach, not a river crossing a ridge",
-    "3.4482,1.0292": "the source river layer starts on the Iron Hills crest and runs west along it for about 15 km before turning south, so its first reach sits on the range; the hump is that reach, not a river crossing a ridge",
 }
 
 
