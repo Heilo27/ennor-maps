@@ -792,6 +792,88 @@ for whn in range(1, 7):
     b = affinity.translate(affinity.rotate(box(-0.022, -0.008, 0.022, 0.008), ang, origin=(0, 0)), pt.x, pt.y)
     F(f"mt-warehouse-{whn}", "building", b, "Warehouse of the Harlond haven.", SRC, sub="farm", tone=1)
 
+
+def ground(k):
+    return 3 + 35 * (k - 1)
+
+
+def shoulder_top(x):
+    return max(0, round(ground(5) - max(0, (-0.55 - x) / 0.15) * 103))
+
+
+def lift(props, x):
+    sub, lvl, tone = props.get("sub"), props.get("lvl", 0), props.get("tone", 0)
+    base = ground(lvl) if lvl else 0
+    if sub == "terrace":
+        return 0, base, "citypave"
+    if sub in ("prowlit", "prowshade", "prow"):
+        return 0, ground(7), "rock"
+    if sub == "court":
+        return base, base + 0.5, "whitemarble"
+    if sub == "greensward":
+        return base, base + 0.8, "turf"
+    if sub == "pool":
+        return base, base + 1.2, "water"
+    if sub == "house":
+        return base, base + 6 + tone, "cityhouse"
+    if sub == "grand":
+        return base, base + 9 + tone, "whitemarble"
+    if sub in ("hall", "dome") and not lvl:
+        base = shoulder_top(x)
+        return base, base + (10 if sub == "hall" else 9), "gondorstone"
+    if sub == "hall":
+        return base, base + 16, "whitemarble"
+    if sub == "gatehouse":
+        return base, base + (16 if lvl == 1 else 13), "gondorstone"
+    if sub == "gatetower":
+        return base, base + 26, "gondorstone"
+    if sub == "whitetower":
+        return base, base + 62, "whitemarble"
+    return None
+
+
+for feature in FEATS:
+    props = feature["properties"]
+    lifted = lift(props, to_local_geom(feature["geometry"]).centroid.x) if feature["geometry"]["type"].endswith("Polygon") else None
+    if lifted:
+        eb, eh, props["mat"] = lifted
+        if eb:
+            props["eb"] = eb
+        props["eh"] = eh
+
+
+def mass(fid, kind, geom, eb, eh, mat, note):
+    F(fid, kind, geom, note, SRC, sub="mass", mat=mat, eh=eh, **({"eb": eb} if eb else {}))
+
+
+for k in range(1, 8):
+    line = LineString(arc(R[k], -180, 180, 2.0))
+    line = line if k == 7 else line.intersection(EF)
+    line = line.difference(PIER.buffer(0.002)) if k > 1 else line
+    line = line.difference(Point(GATES[k] if k < 7 else CIT_GATE).buffer(gap))
+    if k == 6:
+        line = line.difference(Point(FEN_GATE).buffer(gap))
+    note = "The main wall, its outward face 'like to the Tower of Orthanc, hard and dark and smooth' (RK V.4). Height above the ground inside is invented." if k == 1 else f"Wall {k} standing above the level below. Height above the ground inside is invented."
+    mass(f"mt-mass-wall-{k}", "wall", line.buffer(0.006 if k == 1 else 0.004, cap_style=2), 0, ground(k) + (15 if k == 1 else 8), "orthanc" if k == 1 else "gondorstone", note)
+    if k < 7:
+        way = paved.buffer(0.004, cap_style=2).intersection(TERR[k])
+        mass(f"mt-mass-way-{k}", "area", way, ground(k), ground(k) + 0.8, "paveochre", f"The paved way across level {k}, climbing from gate to gate (RK V.1).")
+mass("mt-mass-prow-battlement", "wall", PROW.boundary.buffer(0.002).intersection(PIER).difference(DISC[7]), ground(7), ground(7) + 3, "gondorstone", "Battlement that crowns the bastion at the level of the topmost circle (RK V.1).")
+RIDGE = unary_union([SHOULDER, box(-1.02, -0.065, -0.9, 0.065)]).difference(DISC[6])
+mass("mt-mass-shoulder", "ridge", RIDGE, 0, ground(5), "rock", "The narrow shoulder joining the Hill of Guard to the mountain at the height of the fifth wall (RK V.1). Form and width are invented.")
+mass("mt-mass-rath-dinen", "road", descent.buffer(0.005).intersection(RIDGE), ground(5), ground(5) + 0.8, "pavegrey", "The winding road down from Fen Hollen, then Rath Dínen between its halls (RK V.4).")
+for s in (1, -1):
+    for i in range(6):
+        x = -0.3 - 0.1 * i
+        top = shoulder_top(x - 0.05)
+        mass(f"mt-mass-rampart-{'n' if s > 0 else 's'}{i + 1}", "wall", box(x - 0.1, s * 0.063 - 0.003, x, s * 0.063 + 0.003), top, top + 6, "gondorstone", "Great ramparts hedging the shoulder up to the precipice (RK V.1).")
+TOWER = NAMED["tower"]
+for i, (scale, low, high) in enumerate(((0.82, 62, 72), (0.6, 72, 79), (0.38, 79, 86), (0.16, 86, 91.4))):
+    mass(f"mt-mass-tower-{i + 1}", "tower", affinity.scale(TOWER, scale, scale), ground(7) + low, ground(7) + high, "whitemarble", "Stage of the White Tower, fifty fathoms from its base to the pinnacle, a thousand feet above the plain (RK V.1). The stages are invented.")
+HALL = NAMED["hall"]
+for i in range(3):
+    mass(f"mt-mass-hall-roof-{i + 1}", "building", affinity.scale(HALL, 1.02, 0.95 - 0.3 * i), ground(7) + 16 + 2.5 * i, ground(7) + 18.5 + 2.5 * i, "gondorroof", "Roof of the Hall of the Tower. Its form is invented.")
+
 doc = {"region": "minas-tirith", "places": [], "features": {"type": "FeatureCollection", "features": FEATS}, "routes": []}
 with open(OUT, "w") as fh:
     json.dump(doc, fh, separators=(",", ":"))
