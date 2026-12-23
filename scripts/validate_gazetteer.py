@@ -5,6 +5,7 @@ from pathlib import Path
 from shapely.geometry import shape, Point
 
 sys.path.insert(0, str(Path(__file__).parent))
+from build_index import base_id
 from geo import miles
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,7 +104,29 @@ def on_land(land, lonlat):
     return any(g.contains(p) or g.distance(p) < 0.01 for g in land)
 
 
-def validate_file(path, land, all_ids):
+def check_notes(errors, warnings, name, notes, land, base_ids):
+    for pid, note in notes.items():
+        where = f"{name} note {pid}"
+        if pid not in base_ids:
+            err(errors, where, "no base place has this id")
+        if "same_as" in note:
+            if note["same_as"] not in notes:
+                err(errors, where, "same_as must name another note")
+            continue
+        if not note.get("summary"):
+            err(errors, where, "missing summary")
+        if "coords" in note:
+            if note.get("positioning") == "canon-map" or not note.get("position_note"):
+                err(errors, where, "a moved base place needs a positioning and a position_note")
+            if not on_land(land, note["coords"]):
+                warnings.append(f"{where}: coords {note['coords']} are not on land")
+        if "kind" in note and note["kind"] not in PLACE_KINDS:
+            err(errors, where, f"kind {note['kind']!r} not in {sorted(PLACE_KINDS)}")
+        check_sources(errors, where, note.get("sources"))
+        check_text(errors, where, note)
+
+
+def validate_file(path, land, all_ids, base_ids):
     errors, warnings = [], []
     doc = json.load(open(path))
     for i, p in enumerate(doc.get("places", [])):
@@ -130,6 +153,7 @@ def validate_file(path, land, all_ids):
         check_sources(errors, where, p.get("sources"))
         check_text(errors, where, p)
         check_state(errors, where, p)
+    check_notes(errors, warnings, path.name, doc.get("notes", {}), land, base_ids)
     fc = doc.get("features", {"type": "FeatureCollection", "features": []})
     for i, f in enumerate(fc.get("features", [])):
         pr = f.get("properties", {})
@@ -173,9 +197,10 @@ def main():
     files = [Path(a) for a in sys.argv[1:]] or sorted((DATA / "gazetteer").glob("*.json"))
     land = load_land()
     ids = {}
+    base_ids = {base_id(f["properties"]["name"]) for f in json.load(open(DATA / "places.geojson"))["features"]}
     total_e = 0
     for f in files:
-        e, w = validate_file(f, land, ids)
+        e, w = validate_file(f, land, ids, base_ids)
         total_e += len(e)
         doc = json.load(open(f))
         print(f"{f.name}: {len(doc.get('places', []))} places, "

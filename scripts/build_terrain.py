@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import ctypes
+import glob
 import hashlib
 import inspect
 import json
@@ -22,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
-from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GRADE, ISLANDS, LAKE_LEVELS, RELAX, EASE, EASE_BOX, UPLAND, PLAIN, VALES, PADS, TORS
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, DISSECT, CROWN, HEIGHT_CAP, GRADE, ISLANDS, LAKE_LEVELS, RELAX, EASE, EASE_BOX, UPLAND, PLAIN, VALES, PADS, TORS, CLIFFS
 import geo
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
@@ -444,6 +445,32 @@ def apply_tors(fin):
     return len(TORS)
 
 
+def apply_cliffs(fin):
+    for k, spec in enumerate(CLIFFS):
+        key = spec["key"]
+        pts = px_array([e["pt"] for e in key])
+        g = Guide(pts, 2.0)
+        ki = g.tree.query(pts)[1]
+        crest = np.interp(np.arange(len(g.pts)), ki, [e["crest"] for e in key]).astype(np.float32)
+        foot = np.interp(np.arange(len(g.pts)), ki, [e["foot"] for e in key]).astype(np.float32)
+        dmax = spec["reach_km"] * 1000.0 / MPX
+        win = g.window(dmax)
+        xa, xb, ya, yb = win
+        d, i, pos = g.field(win, dmax)
+        dk = d * (MPX / 1000.0)
+        sub = fin[ya:yb, xa:xb]
+        sa = g.at(g.s, i)
+        fade = smooth(np.minimum(sa, g.s[-1] - sa), 0.0, spec["fade_km"] * 1000.0 / MPX)
+        jag = spec["jag_m"] * np.clip(fbm(xb - xa, yb - ya, xa + X0, ya + Y0, 5.0, 3, 0, 71 + k) / HALF, -1.0, 1.0)
+        top, low = g.at(crest, i) + jag, g.at(foot, i)
+        west = np.where(dk < spec["west_km"], np.maximum(sub, top - spec["west_drop"] * dk / spec["west_km"]), sub)
+        drop = low + (top - low) * np.clip(1.0 - dk / spec["east_km"], 0.0, 1.0)
+        east = np.where(dk < spec["east_km"], drop, np.minimum(sub, low + np.maximum(sub - low, 0.0) * smooth(dk, spec["reach_km"] * 0.6, spec["reach_km"])))
+        z = lerp(sub, np.where(pos, west, east), fade)
+        np.copyto(sub, z.astype(np.float32), where=(sub > 0) & (dk < spec["reach_km"]))
+    return len(CLIFFS)
+
+
 def apply_dale(b, spec, seed):
     pts = px_array(spec["pts"])
     chord = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(pts, axis=0).T))])
@@ -455,12 +482,17 @@ def apply_dale(b, spec, seed):
     xa, xb, ya, yb = win
     d, i, pos = g.field(win, dmax)
     w, h = xb - xa, yb - ya
-    dk = d * (MPX / 1000.0)
+    dk = np.minimum(d * (MPX / 1000.0), reach)
     noise = np.clip(fbm(w, h, xa + X0, ya + Y0, 30.0, 4, 0, seed) / HALF, -1.0, 1.0)
     slope = np.where(pos, spec["slope_pos"], spec["slope_neg"]).astype(np.float32)
     rise = np.maximum(dk - spec["floor_w"], 0.0)
     target = g.at(floor, i) + slope * rise * (1.0 + spec["noise"] * noise)
+    target = lerp(target, cv2.GaussianBlur(target, (0, 0), 7.0, borderType=cv2.BORDER_REPLICATE), smooth(dk, 1.5, 4.0))
     gate = 1.0 - smooth(dk, reach * 0.55, reach)
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    for px, py in px_array([summit["pt"] for summit in SUMMITS if summit["name"] in SUMMIT_NAMES]):
+        if xa - 14 < px < xb + 14 and ya - 14 < py < yb + 14:
+            gate = gate * smooth(np.hypot(xx - px, yy - py) * (MPX / 1000.0), 0.6, 2.0)
     sub = b[ya:yb, xa:xb]
     np.copyto(sub, lerp(sub, np.minimum(sub, target), gate).astype(np.float32), where=sub > 0)
     log("dale", spec["name"], "window", w, "x", h)
@@ -523,9 +555,46 @@ def individualize(b, spec, seed):
     log("individual peaks", len(seeds))
 
 
+def dissect(b, spec, seed):
+    f = spec["cell"]
+    h, w = b.shape
+    sw, sh = w // f, h // f
+    small = cv2.resize(b, (sw, sh), interpolation=cv2.INTER_AREA)
+    noise = fbm(sw, sh, X0 // f, Y0 // f, spec["noise_wl"], 5, 0, seed) / HALF
+    z = (small + noise * spec["noise_amp"] * np.clip(small / 1200.0, 0.0, 1.0)).astype(np.float64)
+    fixed = (small <= spec["foot"]).astype(np.uint8)
+    LIB.fill_pits(ptr(z, P_D), ptr(fixed, P_B), sw, sh, ctypes.c_double(0.5))
+    uplift = (np.clip(small - spec["foot"], 0.0, None) / 1000.0 * spec["uplift"]).astype(np.float32)
+    LIB.stream_power(ptr(z, P_D), ptr(fixed, P_B), ptr(uplift, P_F), None, sw, sh, spec["iters"], ctypes.c_double(spec["kd"]),
+                     ctypes.c_double(0.5), ctypes.c_double(1.0), ctypes.c_double(0.3), ctypes.c_double(spec["amax"]), None,
+                     ctypes.c_double(spec["dif"]))
+    cut = z.astype(np.float32)
+    ps = MPX * f / 1000.0
+    mean_b = cv2.GaussianBlur(small, (0, 0), spec["level_km"] / ps, borderType=cv2.BORDER_REFLECT)
+    mean_c = cv2.GaussianBlur(cut, (0, 0), spec["level_km"] / ps, borderType=cv2.BORDER_REFLECT)
+    cut *= np.clip(spec["gain"] * mean_b / np.maximum(mean_c, 1.0), 0.2, 2.5)
+    over = np.maximum(cut - spec["knee"], 0.0)
+    cut = np.minimum(cut, spec["knee"]) + spec["head"] * np.tanh(over / spec["knee_scale"])
+    sway = [np.clip(fbm(sw, sh, X0 // f, Y0 // f, spec["sway_wl"], 3, 0, seed + 1 + k) / HALF, -1.0, 1.0) * spec["sway"] for k in range(2)]
+    gy, gx = np.mgrid[0:sh, 0:sw].astype(np.float32)
+    cut = cv2.remap(cv2.GaussianBlur(cut, (0, 0), 0.6), gx + sway[0].astype(np.float32), gy + sway[1].astype(np.float32), cv2.INTER_CUBIC,
+                    borderMode=cv2.BORDER_REPLICATE)
+    delta = cv2.resize((cut - small) * smooth(small, spec["w0"], spec["w1"]), (w, h), interpolation=cv2.INTER_CUBIC)
+    delta = cv2.GaussianBlur(delta, (0, 0), 2.0)
+    np.copyto(b, np.maximum(b + delta, np.minimum(b, spec["foot"])), where=b > spec["foot"])
+    log("dissected massifs")
+
+
+def align_coast(b):
+    land = poly_mask(read_geojson("land")) > 0
+    np.copyto(b, np.float32(0.0), where=~land)
+    np.copyto(b, np.float32(1.0), where=land & (b <= 0))
+
+
 def shape_base(raw):
     log("shaping base")
     b = raw.copy()
+    align_coast(b)
     soften_raw(b, RAW_SIGMA_PX)
     small = cv2.GaussianBlur(cv2.resize(raw, (NX // 8, NY // 8), interpolation=cv2.INTER_AREA), (0, 0), 1.2,
                              borderType=cv2.BORDER_REFLECT)
@@ -533,6 +602,7 @@ def shape_base(raw):
         relax_massifs(b, spec)
     for k, spec in enumerate(RANGES):
         apply_range(b, spec, small, SHAPE_SEED + 3 * k)
+    dissect(b, DISSECT, SHAPE_SEED + 701)
     apply_wall(b, WALL, SHAPE_SEED + 97)
     individualize(b, INDIVIDUAL, SHAPE_SEED + 313)
     for k, spec in enumerate(DALES):
@@ -554,8 +624,8 @@ def shape_base(raw):
 
 def shape_digest():
     h = hashlib.sha1()
-    h.update(repr([RANGES, SUMMITS, VOLCANO, WALL, GAPS, DALES, INDIVIDUAL, RELAX, EASE, EASE_BOX, UPLAND, VALES, RAW_SIGMA_PX]).encode())
-    for fn in (shape_base, soften_raw, soft_max, apply_ease_box, apply_upland, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, disc_window, px_array, Guide):
+    h.update(repr([RANGES, SUMMITS, VOLCANO, WALL, GAPS, DALES, INDIVIDUAL, DISSECT, RELAX, EASE, EASE_BOX, UPLAND, VALES, RAW_SIGMA_PX]).encode())
+    for fn in (shape_base, align_coast, soften_raw, soft_max, apply_ease_box, apply_upland, snap_polyline, apply_range, apply_wall, apply_dale, dissect, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, disc_window, px_array, Guide):
         h.update(inspect.getsource(fn).encode())
     return h.hexdigest()
 
@@ -630,9 +700,11 @@ WASTE_ASH = [
 ]
 WASTE_BARREN = [
     [(1.20, -2.05), (1.89, -2.01), (2.09, -2.47), (1.71, -2.54), (1.35, -2.45)],
-    [(-0.43, -0.90), (0.52, -1.01), (0.72, -1.74), (0.24, -1.91), (-0.31, -1.51)],
-    [(2.20, -3.75), (3.22, -3.76), (3.27, -4.53), (2.44, -4.62), (2.03, -4.20)],
+    [(0.25, -1.00), (0.75, -0.98), (1.05, -1.35), (1.00, -1.75), (0.74, -1.85), (0.71, -1.825), (0.655, -1.75), (0.463, -1.675), (0.39, -1.60), (0.40, -1.525), (0.443, -1.45), (0.40, -1.375), (0.00, -1.30), (-0.06, -1.20), (0.02, -1.08)],
     [(1.70, -2.49), (2.94, -2.57), (3.06, -2.78), (1.83, -2.67)],
+]
+WASTE_DUN = [
+    [(2.20, -3.75), (3.22, -3.76), (3.27, -4.53), (2.44, -4.62), (2.03, -4.20)],
 ]
 
 
@@ -657,7 +729,8 @@ def build_landcover(base):
         "hills": soft(poly_mask(read_geojson("hills")), 2.0),
         "lake": poly_mask(read_geojson("lakes")),
         "ash": soft(region_mask(WASTE_ASH), 14.0),
-        "barren": soft(region_mask(WASTE_BARREN), 16.0),
+        "barren": soft(region_mask(WASTE_BARREN), 32.0),
+        "dun": soft(region_mask(WASTE_DUN), 40.0),
         "cinder": soft(region_mask([circle(2.26, -3.09, 0.2)]), 18.0),
     }
     rivers = read_geojson("rivers")
@@ -745,6 +818,16 @@ def place_features():
     return out
 
 
+def gazetteer_peaks():
+    out = []
+    for path in sorted(glob.glob(os.path.join(DATA, "gazetteer", "*.json"))):
+        with open(path) as f:
+            for place in json.load(f).get("places", []):
+                if place.get("kind") == "peak":
+                    out.append((place["id"], place["coords"]))
+    return out
+
+
 def pin_summits(fin):
     count = 0
     for spec in SUMMITS:
@@ -765,6 +848,46 @@ def pin_summits(fin):
             cone *= 1.0 - spec["pin_rough"] * (1.0 - rid) * smooth(1.0 - t, 0.02, 0.2)
             cone *= 1.0 - smooth((1.0 - t) * spec["r"], spec["pin_km"] * 0.65, spec["pin_km"])
         np.maximum(sub, np.where(sub > 0, cone, 0.0), out=sub)
+        count += 1
+    return count
+
+
+def cap_heights(fin, knee, head):
+    fin[:] = np.where(fin > knee, knee + head * np.tanh((fin - knee) / head), fin)
+
+
+def crown_peaks(fin):
+    spec = CROWN
+    count = 0
+    for name, (lon, lat) in gazetteer_peaks():
+        if name in spec["skip"]:
+            continue
+        cx, cy = px_of(lon, lat)
+        cx -= X0
+        cy -= Y0
+        r = spec["r1"] * 1000.0 / MPX
+        xa, xb, ya, yb = int(cx - r - 2), int(cx + r + 3), int(cy - r - 2), int(cy + r + 3)
+        if xa < 0 or ya < 0 or xb > NX or yb > NY:
+            continue
+        yy, xx = np.mgrid[ya:yb, xa:xb]
+        km = np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) * MPX / 1000.0
+        sub = fin[ya:yb, xa:xb]
+        top = float(sub[km < 0.6].max())
+        high = float(sub[km < spec["r0"]].max())
+        if top <= 0 or high <= top - spec["margin"]:
+            continue
+        rid = fbm(xb - xa, yb - ya, xa + X0, ya + Y0, 14.0, 4, 1, 78)
+        lift = max(spec["share"] * (high - top), 0.0)
+        t = np.clip(1.0 - km / spec["cone"], 0.0, 1.0)
+        sub += np.where(sub > 0, lift * t ** 1.3 * (1.0 - 0.3 * (1.0 - rid) * smooth(1.0 - t, 0.02, 0.2)), 0.0)
+        top += lift
+        limit = top - spec["margin"] * smooth(km, 0.3, 1.5)
+        head = spec["head"]
+        knee = limit - head
+        capped = np.where(sub > knee, knee + head * np.tanh((sub - knee) / head), sub)
+        w = (1.0 - smooth(km, spec["r0"], spec["r1"])) * smooth(km, 0.2, 1.2)
+        sub += w * (capped - sub)
+        log("  crowned", name, "%d -> %d m, ground was %d m" % (top - lift, top, high))
         count += 1
     return count
 
@@ -1117,15 +1240,15 @@ def stage_elevation():
     fin[base <= 0] = 0.0
     places = place_features()
     log("summits", raise_summits(fin, places))
-    knee = 4600.0
-    fin[:] = np.where(fin > knee, knee + 1200.0 * np.tanh((fin - knee) / 1200.0), fin)
+    cap_heights(fin, **HEIGHT_CAP)
     log("plain", apply_plain(fin, read_geojson("rivers"), places))
     apply_volcano(fin, VOLCANO, SHAPE_SEED + 601, crown=True)
-    log("tors", apply_tors(fin), "pads", apply_pads(fin))
+    log("cliffs", apply_cliffs(fin), "tors", apply_tors(fin), "pads", apply_pads(fin))
     carve_rivers(fin, w, lc)
     flatten_lakes(fin, lc["lake"])
     grade_rivers(fin, read_geojson("rivers"), lc["lake"])
     log("pinned summits", pin_summits(fin))
+    log("crowned peaks", crown_peaks(fin))
     log("lakes flattened", flatten_lakes(fin, lc["lake"]))
     sea = (base <= 0).astype(np.uint8)
     log("thermal pass")
@@ -1269,7 +1392,8 @@ def render_tile(tx, ty):
     aridity = np.maximum(smooth(-lat_a[:, None], 4.6, 7.2) * np.ones((1, S)), smooth(lon_a[None, :], 4.2, 6.6) * np.ones((S, 1)))
     broad = fbm(S, S, X0w, Y0w, 240.0, 3, 0, 41) / HALF
     aridity = np.clip(aridity + 0.18 * broad, 0, 1) * (1.0 - 0.55 * smooth(e, 900.0, 2200.0))
-    aridity = np.maximum(aridity, 0.85 * smooth(up(LC["barren"]) / 255.0, 0.2, 0.7))
+    aridity = np.maximum(aridity, 0.85 * smooth(up(LC["barren"]) / 255.0 + 0.3 * broad, 0.25, 0.85))
+    aridity = np.maximum(aridity, 0.32 * smooth(up(LC["dun"]) / 255.0 + 0.3 * broad, 0.2, 0.8))
 
     patch = np.clip(0.5 + 0.28 * fbm(S, S, X0w, Y0w, 90.0, 3, 0, 42) / HALF, 0, 1)
     speck = fbm(S, S, X0w, Y0w, 3.2, 2, 0, 43) / HALF

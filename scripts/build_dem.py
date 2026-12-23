@@ -208,16 +208,22 @@ def tiles(relief_tif):
     dest = WEB / "tiles" / "relief"
     subprocess.run(["gdal2tiles.py", "--xyz", "-z", "4-10", "-r", "bilinear", "-w", "none", "--processes=8",
                     "-q", str(relief_tif), str(dest)], check=True)
+    fill_gaps(dest)
 
 
-def write_elevation_lookup(dem):
-    ds = gdal.Open(str(dem))
-    z = ds.GetRasterBand(1).ReadAsArray()
-    small = z[::8, ::8]
-    gt = ds.GetGeoTransform()
-    payload = {"west": gt[0], "north": gt[3], "step": gt[1] * 8, "w": small.shape[1], "h": small.shape[0],
-               "data": [int(v) for v in np.clip(small, 0, None).astype(int).ravel()]}
-    (WEB / "data" / "elevation.json").write_text(json.dumps(payload, separators=(",", ":")))
+def fill_gaps(dest):
+    blank = BUILD / "blank.png"
+    gdal.GetDriverByName("PNG").CreateCopy(str(blank), gdal.GetDriverByName("MEM").Create("", 256, 256, 4))
+    blank_png = blank.read_bytes()
+    for zoom in (d for d in dest.iterdir() if d.is_dir()):
+        columns = [int(d.name) for d in zoom.iterdir() if d.is_dir()]
+        rows = [int(p.stem) for p in zoom.glob("*/*.png")]
+        for x in range(min(columns), max(columns) + 1):
+            (zoom / str(x)).mkdir(exist_ok=True)
+            for y in range(min(rows), max(rows) + 1):
+                tile = zoom / str(x) / f"{y}.png"
+                if not tile.exists():
+                    tile.write_bytes(blank_png)
 
 
 def main():
@@ -228,10 +234,8 @@ def main():
     dem = BUILD / "dem.tif"
     if stage in ("all", "relief", "dem"):
         relief(dem)
-        write_elevation_lookup(BUILD / "dem_sculpt.tif")
     if stage == "reshade":
         relief_from(BUILD / "dem_sculpt.tif")
-        write_elevation_lookup(BUILD / "dem_sculpt.tif")
     if stage in ("all", "tiles", "relief", "dem", "reshade"):
         tiles(BUILD / "relief.tif")
 

@@ -8619,8 +8619,16 @@
        -2.27817
       ],
       [
-       0.69298,
-       -2.28622
+       0.6735,
+       -2.2845
+      ],
+      [
+       0.684,
+       -2.289
+      ],
+      [
+       0.6955,
+       -2.289
       ],
       [
        0.7335,
@@ -8738,8 +8746,16 @@
        -2.27817
       ],
       [
-       0.69298,
-       -2.28622
+       0.6735,
+       -2.2845
+      ],
+      [
+       0.684,
+       -2.289
+      ],
+      [
+       0.6955,
+       -2.289
       ],
       [
        0.7335,
@@ -16759,7 +16775,7 @@
     "The Riders of Rohan"
    ],
    "color": "#b06000",
-   "summary": "King Théoden rides from the Hornburg by mountain paths to Dunharrow, where the Rohirrim gather, then leads the host by Edoras and east along the Great West Road, camps under Min-Rimmon, passes through the Drúadan Forest and the Grey Wood and charges into the Pelennor Fields at dawn on Mar 15. Dates follow Appendix B; positions between stated stops are interpolated.",
+   "summary": "King Théoden rides from the Hornburg by mountain paths to Dunharrow, where the Rohirrim gather, then leads the host by Edoras and east along the West Road, camps under Min-Rimmon, passes through the Drúadan Forest and the Grey Wood and charges into the Pelennor Fields at dawn on Mar 15. Dates follow Appendix B; positions between stated stops are interpolated.",
    "sources": [
     {
      "work": "App",
@@ -17456,7 +17472,7 @@
       }
      ],
      "terrain": "off-road",
-     "terrain_note": "From Edoras down the Snowbourn to the camp in the willow-thickets, then south through the Folde to the Great West Road and on through the Fenmarch (RK V.3). The line between these places is inferred."
+     "terrain_note": "From Edoras down the Snowbourn to the camp in the willow-thickets, then south through the Folde to the West Road and on through the Fenmarch (RK V.3). The line between these places is inferred."
     },
     {
      "date": "TA 3019 Mar 13",
@@ -17636,8 +17652,40 @@
        -2.99093
       ],
       [
-       0.958,
-       -3.08386
+       1.01253,
+       -2.99216
+      ],
+      [
+       1.01517,
+       -2.99265
+      ],
+      [
+       1.01897,
+       -2.99415
+      ],
+      [
+       1.02501,
+       -2.99843
+      ],
+      [
+       1.03444,
+       -3.00706
+      ],
+      [
+       1.05894,
+       -3.03089
+      ],
+      [
+       1.07001,
+       -3.04093
+      ],
+      [
+       1.07463,
+       -3.04433
+      ],
+      [
+       1.03,
+       -3.105
       ]
      ],
      "summary": "On Mar 13 the host comes to the Drúadan Forest and bivouacs in the pine-woods about Eilenach Beacon. That night Ghân-buri-Ghân of the Woses offers to guide the Riders by a hidden way, the Stonewain Valley, around the road held by the enemy. Position within the forest interpolated.",
@@ -17659,20 +17707,12 @@
      "camp": true,
      "path": [
       [
-       0.958,
-       -3.08386
+       1.03,
+       -3.105
       ],
       [
-       1.00777,
-       -3.12935
-      ],
-      [
-       1.00822,
-       -3.12274
-      ],
-      [
-       1.00777,
-       -3.12935
+       1.01805,
+       -3.13364
       ],
       [
        1.03355,
@@ -17743,7 +17783,6 @@
       }
      ],
      "via": [
-      "Eilenach",
       "Stonewain Valley"
      ],
      "terrain": "road",

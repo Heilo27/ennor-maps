@@ -1,7 +1,7 @@
 import { h, clear, icon, iconButton, toast, formatSource, positioningInfo, copyText } from "./ui.js";
 import { glyphCanvas } from "./icons.js";
-import { fmtCoord, fmtMiles, fmtElevation, sampleElevation, nearestPlaces } from "./geo.js";
-import { loadElevation } from "./data.js";
+import { fmtCoord, fmtMiles, fmtElevation, nearestPlaces } from "./geo.js";
+import { elevationAt } from "./data.js";
 
 const BADGE_CLASS = { "canon-map": "badge-canon", "text-derived": "badge-text", inferred: "badge-inferred" };
 const STATE_TEXT = {
@@ -94,9 +94,8 @@ export function createPlaceCard(ctx) {
       h("div", { class: "fact" }, h("span", { class: "fact-label", text: "Elevation (approx., modelled)" }), elevation)));
     root.append(section("Nearby", nearby(place)));
 
-    loadElevation(ctx.base).then((grid) => {
+    elevationAt(ctx.base, place.coords).then((metres) => {
       if (id !== renderId) return;
-      const metres = sampleElevation(grid, place.coords[0], place.coords[1]);
       elevation.textContent = metres === null ? "Not available" : fmtElevation(metres);
     }).catch((error) => {
       console.error("Elevation failed", error);

@@ -1055,8 +1055,8 @@
       "kind": "region",
       "rank": 4,
       "coords": [
-        -0.0458,
-        -1.23298
+        0.6,
+        -1.3
       ],
       "positioning": "inferred",
       "summary": "The vast, desolate lands east of Anduin between Southern Mirkwood and the hills of the Emyn Muil, brown and withered as if fire had passed over them; the company first saw them on the third day of their voyage.",
@@ -1066,7 +1066,7 @@
           "ref": "II.9 The Great River"
         }
       ],
-      "position_note": "One point on the east bank, between the base map's Lórien and the Emyn Muil. The text names the Brown Lands as the whole region east of the River between Southern Mirkwood and the Emyn Muil.",
+      "position_note": "One point on the east bank, between the south edge of Mirkwood and the Emyn Muil. The text names the Brown Lands as the whole region east of the River between Southern Mirkwood and the Emyn Muil.",
       "details": "Aragorn could not tell what pestilence or war had blasted the region. There were long formless slopes, no broken tree or bold stone; stony beaches lay along the east bank and the land later rose into bleak wolds under a chill east wind. The west bank was treeless but flat and green with plains of grass and great reeds, with the Misty Mountains far away.",
       "quote": "They had come to the Brown Lands that lay, vast and desolate, between Southern Mirkwood and the hills of the Emyn Muil."
     },

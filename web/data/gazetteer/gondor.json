@@ -2104,7 +2104,7 @@
           "name": null,
           "kind": "causeway",
           "positioning": "text-derived",
-          "note": "The walled causeway from Osgiliath, on which the road came in to a guarded gate between embattled towers at the furthest point of the Rammas Echor, four leagues north-east of the Great Gate. Drawn straight from the Great Gate to Osgiliath by way of the Causeway Forts; the text gives no exact line.",
+          "note": "The walled causeway from Osgiliath, on which the road came in to a guarded gate between embattled towers at the furthest point of the Rammas Echor, four leagues north-east of the Great Gate. Drawn straight from the Great Gate by way of the Causeway Forts to the west gate of Osgiliath and over the Great Bridge; the text gives no exact line.",
           "sources": [
             {
               "work": "RK",
@@ -2140,12 +2140,16 @@
               -3.31599
             ],
             [
-              1.27701,
-              -3.30842
+              1.2665,
+              -3.3197
             ],
             [
-              1.303,
-              -3.30079
+              1.28197,
+              -3.31942
+            ],
+            [
+              1.3149,
+              -3.31077
             ]
           ]
         }

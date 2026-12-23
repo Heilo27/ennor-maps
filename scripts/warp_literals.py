@@ -16,7 +16,7 @@ CITY_OLD = (1.08461, -3.42369)
 CITY_CORE = 0.55
 CITY_FEATHER = 1.0
 
-TERRAIN_SPEC_NAMES = ["RANGES", "SUMMITS", "VOLCANO", "GAPS", "DALES", "WALL", "ISLANDS", "EASE", "VALES", "PADS", "TORS", "UPLAND", "LAKE_LEVELS"]
+TERRAIN_SPEC_NAMES = ["RANGES", "SUMMITS", "VOLCANO", "GAPS", "DALES", "WALL", "ISLANDS", "EASE", "VALES", "PADS", "TORS", "UPLAND", "LAKE_LEVELS", "CLIFFS"]
 
 
 class Edit:
@@ -155,7 +155,7 @@ def canon(w, source):
 
 def build_terrain(w, source):
     tree = ast.parse(source)
-    values = assignment_values(tree, ["WASTE_ASH", "WASTE_BARREN"])
+    values = assignment_values(tree, ["WASTE_ASH", "WASTE_BARREN", "WASTE_DUN"])
     edits = []
     for node in values.values():
         for pair in collect_pairs(node):

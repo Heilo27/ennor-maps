@@ -9,7 +9,7 @@ from shapely.ops import unary_union, substring, nearest_points, transform
 from shapely import affinity
 
 GAZ = ROOT / 'web' / 'data' / 'gazetteer'
-GENERATED = {str(GAZ / 'ruins.json'), str(GAZ / 'towns.json')}
+GENERATED = {str(GAZ / 'ruins.json'), str(GAZ / 'towns.json'), str(GAZ / 'falls.json')}
 K = geo.MAP_M_PER_MILE / geo.M_PER_DEG
 rnd = random.Random(2026)
 

@@ -135,7 +135,7 @@ MAJOR_RIVERS = {"Anduin (Great River)", "Brandywine (Baranduin)", "Gwathló (Gre
                 "Forest River", "Celebrant (Silverlode)", "Limlight", "Gilrain", "Lefnui", "Adorn", "Glanduin"}
 
 ROADS = {"Great East Road": ("Great East Road", "primary"), "Greenway": ("Greenway (North-South Road)", "primary"),
-         "Old Forest Road": ("Old Forest Road", "primary"), "Old South Road": ("Old South Road", "primary"),
+         "Old Forest Road": ("Old Forest Road", "primary"), "Old South Road": ("North-South Road", "primary"),
          "Sauron's Road": ("Sauron's Road", "primary"), "South Road": ("Harad Road", "primary"),
          None: (None, "primary")}
 

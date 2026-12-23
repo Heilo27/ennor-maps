@@ -9,7 +9,7 @@ const MATERIALS = {
   pavered: "#c58f77", paveochre: "#d9bd84", pavegrey: "#b9b5aa", paveblue: "#93a5ae",
   hedge: "#4f6d3a", earth: "#8c7a55", greenwall: "#5f8a45",
   citypave: "#cfc6b2", cityhouse: "#f1ebdc",
-  bark: "#a9a79d", mallorn: "#d6b63f", leaf: "#587f3c", eye: "#c8381e",
+  bark: "#a9a79d", mallorn: "#d6b63f", leaf: "#587f3c", whitewater: "#eaf4f8", fallblue: "#bfe0f0", foam: "#fbfdfe", eye: "#c8381e",
 };
 
 const MATERIAL_COLOR = ["match", ["get", "mat"], ...Object.entries(MATERIALS).flat(), "#cfc7b8"];

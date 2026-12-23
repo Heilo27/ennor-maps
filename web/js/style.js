@@ -57,6 +57,7 @@ export function buildStyle(base) {
     glyphs: `${base}fonts/{fontstack}/{range}.pbf`,
     sources: {
       land: src("land.geojson"),
+      edge: { type: "geojson", data: `${base}data/edge.geojson`, tolerance: 0 },
       lakes: src("lakes.geojson"),
       wetlands: src("wetlands.geojson"),
       forests: src("forests.geojson"),
@@ -77,6 +78,7 @@ export function buildStyle(base) {
     },
     layers: [
       { id: "sea", type: "background", paint: { "background-color": COLORS.water } },
+      { id: "edge", type: "fill", source: "edge", paint: { "fill-color": COLORS.land, "fill-opacity": ["get", "alpha"], "fill-antialias": false } },
       { id: "land", type: "fill", source: "land", paint: { "fill-color": COLORS.land, "fill-antialias": true } },
       { id: "hills", type: "fill", source: "hills", paint: { "fill-color": COLORS.hills, "fill-opacity": ["interpolate", ["linear"], ["zoom"], 4, 0.5, 9, 0.8] } },
       { id: "volcanic", type: "fill", source: "volcanic", paint: { "fill-color": COLORS.volcanic, "fill-opacity": 0.8 } },
@@ -155,12 +157,6 @@ export function buildStyle(base) {
         paint: { "circle-radius": ["case", ["boolean", ["get", "active"], false], 7, ["boolean", ["get", "camp"], false], 4.5, 3.5],
           "circle-color": ["case", ["boolean", ["get", "active"], false], ["get", "color"], "#ffffff"],
           "circle-stroke-color": ["get", "color"], "circle-stroke-width": 2 } },
-      { id: "line-labels", type: "symbol", source: "labels", minzoom: 3.6, maxzoom: 7.5,
-        layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": FONT_MED,
-          "text-size": ["interpolate", ["linear"], ["zoom"], 4, ["match", ["get", "kind"], "realm", 13, 11], 7, ["match", ["get", "kind"], "realm", 22, 15]],
-          "text-letter-spacing": 0.35, "text-transform": "uppercase", "text-max-angle": 30, "text-keep-upright": true, "symbol-spacing": 600 },
-        paint: { "text-color": ["match", ["get", "kind"], "mountains", COLORS.mountainLabel, COLORS.regionLabel], "text-halo-color": COLORS.halo, "text-halo-width": 1.4,
-          "text-opacity": 0.85 } },
       { id: "river-labels", type: "symbol", source: "rivers", minzoom: 6.5, filter: ["has", "name"],
         layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": FONT_IT, "text-size": 11.5,
           "symbol-spacing": 420, "text-max-angle": 35, "text-letter-spacing": 0.05 },
@@ -178,6 +174,7 @@ export function buildStyle(base) {
         layout: { "text-field": ["get", "label"], "text-font": FONT_MED, "text-size": 11.5, "text-anchor": "left", "text-offset": [0.9, 0], "text-optional": true },
         paint: { "text-color": "#202124", "text-halo-color": "#fff", "text-halo-width": 1.6 } },
       ...labelLayers(),
+      rangeLabelLayer(),
       { id: "traveller", type: "symbol", source: "traveller",
         layout: { "icon-image": "traveller", "icon-size": 0.6, "icon-allow-overlap": true, "text-field": ["get", "label"], "text-font": FONT_MED,
           "text-size": 12, "text-offset": [0, 1.6], "text-anchor": "top", "text-allow-overlap": true },
@@ -284,17 +281,51 @@ function mtLineLayers() {
   ];
 }
 
+const LINE_LABEL_MINZOOM = 5;
+const LINE_LABEL_MAXZOOM = 8;
+
+const RANGE_NAMES = {
+  "Hithaeglir (Misty Mountains)": "Misty Mountains",
+  "Ered Mithrin (Grey Mountains)": "Grey Mountains",
+  "Ered Lithui (Ash Mountains)": "Ered Lithui",
+  "Ephel Duath (Mountains of Shadow)": "Ephel Dúath",
+  "Ered Luin (Blue Mountains)": "Ered Luin",
+  "Ered Nimrais (White Mountains)": "White Mountains",
+};
+
+function rangeLabelLayer() {
+  return {
+    id: "line-labels", type: "symbol", source: "labels", minzoom: LINE_LABEL_MINZOOM, maxzoom: LINE_LABEL_MAXZOOM,
+    filter: ["!=", ["get", "name"], "Erebor The Lonely Mountain"],
+    layout: {
+      "symbol-placement": "line-center",
+      "text-field": ["match", ["get", "name"], ...Object.entries(RANGE_NAMES).flat(), ["get", "name"]],
+      "text-font": FONT_MED,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 4, ["match", ["get", "kind"], "realm", 12, 10], 7, ["match", ["get", "kind"], "realm", 22, 15]],
+      "text-letter-spacing": 0.2, "text-transform": "uppercase", "text-max-angle": 75, "text-keep-upright": true,
+    },
+    paint: {
+      "text-color": ["match", ["get", "kind"], "mountains", COLORS.mountainLabel, COLORS.regionLabel],
+      "text-halo-color": COLORS.halo, "text-halo-width": 1.4, "text-opacity": 0.85,
+    },
+  };
+}
+
 function areaLayer(rank) {
   return {
     id: `area-labels-${rank}`, type: "symbol", source: "places", minzoom: RANK_MINZOOM[rank] - 0.6, maxzoom: AREA_MAXZOOM[rank],
-    filter: ["all", ["==", ["get", "area"], true], ["==", TIERED_RANK, rank]],
+    filter: ["all", ["==", ["get", "area"], true], ["==", TIERED_RANK, rank],
+      ["any", ["!", ["has", "line_label"]], ["<", ["zoom"], LINE_LABEL_MINZOOM], [">=", ["zoom"], LINE_LABEL_MAXZOOM]]],
     layout: {
       "text-field": ["get", "name"],
       "text-size": ["interpolate", ["linear"], ["zoom"], 3, Math.max(10, 15 - rank), 9, Math.max(12, 24 - rank * 2.5)],
       "text-font": ["match", ["get", "kind"], ["sea", "lake", "marsh"], ["literal", FONT_IT], ["literal", FONT_MED]],
       "text-transform": ["match", ["get", "kind"], ["region", "mountains"], "uppercase", "none"],
       "text-letter-spacing": ["match", ["get", "kind"], ["region", "mountains"], 0.25, 0.04],
-      "text-max-width": 8, "text-padding": 6,
+      "text-max-width": 8, "text-padding": rank === 1 ? 2 : 6,
+      ...(rank === 1 && { "text-variable-anchor-offset": ["match", ["get", "name"], ["Rohan", "Gondor"],
+        ["literal", ["center", [0, 0], "bottom", [0, -1.2], "left", [1, 0], "right", [2, 0], "top", [0, 0.6]]],
+        ["literal", ["center", [0, 0], "top", [0, 1.6], "left", [1.6, 0], "right", [-1.6, 0]]]] }),
     },
     paint: {
       "text-color": ["match", ["get", "kind"], ["sea", "lake"], COLORS.waterLabel, ["mountains", "hills"], COLORS.mountainLabel,

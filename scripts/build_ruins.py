@@ -1297,4 +1297,18 @@ def build_old_lake_town():
 build_old_lake_town()
 
 
+def build_death_down():
+    pid = "rohan-death-down"
+    s = Site(at(pid))
+    note = "The hill of piled stones over the pit of the slain Orcs; no grass would grow there. The size of the hill and each stone are invented."
+    n = 0
+    for r, count, size, h in ((0.0, 1, 0.075, 15), (0.07, 7, 0.045, 11), (0.13, 12, 0.042, 8), (0.19, 17, 0.038, 5), (0.25, 20, 0.032, 3)):
+        for i in range(count):
+            x, y = pol(r * rnd.uniform(0.92, 1.08), 360 * (i + rnd.uniform(-0.3, 0.3)) / count)
+            n += 1
+            F(s, "ruins-death-down-%d" % n, "site", blob(x, y, size * rnd.uniform(0.8, 1.2), 9, 0.28), note, S("III8"), place_id=pid, h=False,
+              positioning="text-derived", kind="area", extra={"mat": "blackstone" if rnd.random() < 0.35 else "rock", "eh": round(h * rnd.uniform(0.75, 1.25), 1)})
+
+
+build_death_down()
 write("ruins")

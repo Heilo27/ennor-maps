@@ -32,9 +32,27 @@ def keys_for(name, alts=()):
     return {k for k in out if k}
 
 
+def base_id(name):
+    return "base-" + norm(name).replace(" ", "-")
+
+
+def apply_notes(features, notes):
+    by_id = {f["properties"]["id"]: f for f in features if f["properties"]["src"] == "base"}
+    unknown = sorted(set(notes) - set(by_id))
+    if unknown:
+        sys.exit(f"notes for places that are not in the index: {unknown}")
+    for pid, note in notes.items():
+        note = dict(note)
+        coords = note.pop("coords", None)
+        if coords:
+            by_id[pid]["geometry"] = {"type": "Point", "coordinates": coords}
+        by_id[pid]["properties"].update(note)
+    return [f for f in features if "same_as" not in f["properties"]]
+
+
 def main():
     base = json.load(open(DATA / "places.geojson"))["features"]
-    gaz_places, gaz_features, routes = [], [], []
+    gaz_places, gaz_features, routes, notes = [], [], [], {}
     for path in sorted((DATA / "gazetteer").glob("*.json")):
         doc = json.load(open(path))
         region = doc.get("region") or path.stem
@@ -46,6 +64,7 @@ def main():
             f["properties"]["region"] = region
             gaz_features.append(f)
         routes += doc.get("routes", [])
+        notes |= doc.get("notes", {})
 
     gaz_keys = {}
     for p in gaz_places:
@@ -53,7 +72,6 @@ def main():
             gaz_keys.setdefault(k, []).append(p)
 
     out = []
-    seen_ids = set()
     for f in base:
         pr = f["properties"]
         cands = [g for k in keys_for(pr["name"]) for g in gaz_keys.get(k, [])]
@@ -64,12 +82,16 @@ def main():
             if pr["kind"] in BASE_KIND_MAP and match["kind"] in AREA_CAPABLE:
                 match["_area"] = True
             continue
-        pid = "base-" + norm(pr["name"]).replace(" ", "-")
-        seen_ids.add(pid)
+        pid = base_id(pr["name"])
         out.append({"type": "Feature", "geometry": f["geometry"], "properties": {
             "id": pid, "name": pr["name"], "kind": BASE_KIND_MAP.get(pr["kind"], pr["kind"]),
             "area": pr["kind"] in BASE_KIND_MAP, "rank": pr["rank"], "positioning": "canon-map",
             "summary": "", "src": "base"}})
+    out = apply_notes(out, notes)
+    lined = {}
+    for f in json.load(open(DATA / "line_labels.geojson"))["features"]:
+        for k in keys_for(f["properties"]["name"]):
+            lined[k.removeprefix("the ")] = f["properties"]["name"]
     kept = []
     for p in gaz_places:
         twin = next((q for q in kept if p.get("name") and q.get("name") == p["name"] and miles(q["coords"], p["coords"]) < 15), None)
@@ -83,6 +105,13 @@ def main():
         props["area"] = bool(p.get("_area")) or (p["kind"] in ("region", "valley", "wood", "marsh", "field") and p["rank"] <= 4)
         props["src"] = "text"
         out.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": p["coords"]}, "properties": props})
+
+    for f in out:
+        pr = f["properties"]
+        if pr["area"]:
+            label = next((lined[k] for k in map(lambda k: k.removeprefix("the "), keys_for(pr["name"], pr.get("alt_names", []))) if k in lined), None)
+            if label:
+                pr["line_label"] = label
 
     (DATA / "places_all.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": out},
                                                         ensure_ascii=False, separators=(",", ":")))

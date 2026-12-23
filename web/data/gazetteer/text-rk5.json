@@ -1416,11 +1416,11 @@
       "kind": "camp",
       "rank": 7,
       "coords": [
-        1.00777,
-        -3.12935
+        1.03,
+        -3.105
       ],
       "positioning": "inferred",
-      "position_note": "Text: the host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien. Placed at the foot of the existing hill.",
+      "position_note": "Text: the host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien. Placed at the north-east foot of the hill, on the side that faces the road.",
       "summary": "The host was bivouacked in the pine-woods that clustered about Eilenach Beacon, a tall hill standing up from the long ridges of the Drúadan Forest beside the great road in East Anórien.",
       "details": "The ground was covered with pine-needles. The camp lay less than a day's ride from the out-walls of Minas Tirith. Hill-ridges, thickly wooded, stood behind it.",
       "quote": "The host was bivouacked in the pine-woods that clustered about Eilenach Beacon",
@@ -1438,8 +1438,8 @@
       "kind": "glade",
       "rank": 8,
       "coords": [
-        1.01035,
-        -3.13066
+        1.0325,
+        -3.1063
       ],
       "positioning": "inferred",
       "position_note": "Text: in an open space a small tent had been set up for the king under a great tree, with a covered lantern hung from a bough; there Théoden and Éomer sat before the Wild Man. Placed in the camp.",
@@ -2920,7 +2920,7 @@
           "name": "Road east from Edoras through Folde and Fenmarch",
           "kind": "road",
           "positioning": "inferred",
-          "note": "Text: from Edoras east, camping where Snowbourn flows into Entwash, twelve leagues east of Edoras, then through the Folde and the Fenmarch with oakwoods on skirts of the hills to the right under Halifirien and mists on the marshes to the left, to the Firienwood. Drawn through the existing places. After the camp it turns south to the Great West Road, keeping south of the Entwash (inferred).",
+          "note": "Text: from Edoras east, camping where Snowbourn flows into Entwash, twelve leagues east of Edoras, then through the Folde and the Fenmarch with oakwoods on skirts of the hills to the right under Halifirien and mists on the marshes to the left, to the Firienwood. Drawn through the existing places. After the camp it turns south to the West Road, keeping south of the Entwash (inferred).",
           "sources": [
             {
               "work": "RK",

@@ -44,8 +44,6 @@ ACCEPTED = {
 }
 
 ACCEPTED_RIVERS = {
-    "-1.4704,2.3159": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
-    "-1.3596,2.3064": "unnamed tributary in the source river layer runs straight through the Mount Gram massif; the layer is not aligned with the ridge and the gorge cut is capped",
 }
 
 

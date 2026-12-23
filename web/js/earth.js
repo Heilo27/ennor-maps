@@ -1,4 +1,5 @@
 import { EARTH_ONLY_LAYERS } from "./buildings.js";
+import { loadEarthMeta } from "./data.js";
 import { createSightline } from "./sightline.js";
 
 const FLAT_LAYERS = [
@@ -7,6 +8,7 @@ const FLAT_LAYERS = [
   "detail-mt-mountain", "detail-mt-rock", "detail-mt-shoulder", "detail-mt-hachure", "detail-mt-cliff", "detail-mt-castshadow",
 ];
 const EARTH_FILLS = {
+  edge: { "fill-color": "#b79f68" },
   "detail-ruin-water": { "fill-color": "#6f9fae" },
   "detail-ruin-ground": { "fill-color": "#a39a7c", "fill-opacity": 0.55 },
 };
@@ -17,12 +19,6 @@ const EXAGGERATION = 1.5;
 const DRAG_SLOP = 4;
 
 export const isEarthSource = (id) => typeof id === "string" && id.startsWith("earth-");
-
-async function loadMeta(base) {
-  const response = await fetch(`${base}tiles/earth.json`);
-  if (!response.ok) throw new Error(`earth.json ${response.status}`);
-  return response.json();
-}
 
 export function createEarth(map, base) {
   let meta = null;
@@ -35,7 +31,7 @@ export function createEarth(map, base) {
   const flatLines = {};
   const flatFills = {};
 
-  const ready = loadMeta(base).then((m) => {
+  const ready = loadEarthMeta(base).then((m) => {
     meta = m;
     return true;
   }).catch(() => false);

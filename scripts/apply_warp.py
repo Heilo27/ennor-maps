@@ -37,7 +37,7 @@ def field_hash():
 
 def vector_sources():
     out = [DATA / f"{n}.geojson" for n in GEOJSON_LAYERS]
-    out += [DATA / "routes.json", DATA / "meta.json", DATA / "elevation.json"]
+    out += [DATA / "routes.json", DATA / "meta.json"]
     out += sorted(GAZ.glob("*.json"))
     out += [SCALE / n for n in SCALE_FILES]
     return out
@@ -200,7 +200,7 @@ def apply_vectors(w):
     for src in sources:
         snap = snapshot_path(src)
         name = src.name
-        if name == "elevation.json" or (src.parent == GAZ and name in WARPED_GAZETTEER_EXCLUDE):
+        if src.parent == GAZ and name in WARPED_GAZETTEER_EXCLUDE:
             continue
         raw = snap.read_text(encoding="utf-8")
         kw, tail = detect_format(raw)

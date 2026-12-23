@@ -71,23 +71,6 @@ export function normalize(text) {
     .toLowerCase();
 }
 
-export function sampleElevation(grid, lon, lat) {
-  if (!grid) return null;
-  const fx = (lon - grid.west) / grid.step;
-  const fy = (grid.north - lat) / grid.step;
-  if (fx < 0 || fy < 0 || fx > grid.w - 1 || fy > grid.h - 1) return null;
-  const x0 = Math.floor(fx);
-  const y0 = Math.floor(fy);
-  const x1 = Math.min(x0 + 1, grid.w - 1);
-  const y1 = Math.min(y0 + 1, grid.h - 1);
-  const tx = fx - x0;
-  const ty = fy - y0;
-  const at = (x, y) => grid.data[y * grid.w + x];
-  const top = at(x0, y0) * (1 - tx) + at(x1, y0) * tx;
-  const bottom = at(x0, y1) * (1 - tx) + at(x1, y1) * tx;
-  return top * (1 - ty) + bottom * ty;
-}
-
 export function fmtElevation(metres) {
   if (metres === null || metres === undefined) return null;
   const rounded = Math.round(metres / 10) * 10;

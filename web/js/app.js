@@ -1,6 +1,6 @@
 import { installPinchZoom } from "./pinch.js";
 import { buildStyle, POI_LAYERS, AREA_LAYERS } from "./style.js";
-import { loadCore, loadElevation } from "./data.js";
+import { elevationAt, loadCore } from "./data.js";
 import { registerIcons } from "./icons.js";
 import { h, clear, icon, iconButton, toast } from "./ui.js";
 import { buildSearchIndex, attachAutocomplete, describeKind } from "./search.js";
@@ -13,10 +13,10 @@ import { createZoomControls, createScaleBar, createLayerSwitcher } from "./contr
 import { createEarth, isEarthSource } from "./earth.js";
 import { createHashSync, parseHash } from "./hash.js";
 import { createAboutDialog } from "./dialogs.js";
-import { boundsOf, clamp, fmtCoord, fmtElevation, fmtMiles, nearestPlaces, sampleElevation, scaleFactor } from "./geo.js";
+import { boundsOf, clamp, fmtCoord, fmtElevation, fmtMiles, nearestPlaces, scaleFactor } from "./geo.js";
 
 const INITIAL_BOUNDS = [[-8.6, -7.8], [8.6, 8.4]];
-const MAX_BOUNDS = [[-60, -45], [60, 45]];
+const MAX_BOUNDS = [[-19, -16], [19, 16]];
 const NARROW = 700;
 const LONG_PRESS_MS = 600;
 const LONG_PRESS_SLOP = 10;
@@ -289,8 +289,7 @@ async function main() {
     popup.on("close", () => {
       popup = null;
     });
-    loadElevation(base).then((grid) => {
-      const metres = sampleElevation(grid, lonlat[0], lonlat[1]);
+    elevationAt(base, lonlat).then((metres) => {
       elevation.textContent = metres === null ? "Not available" : fmtElevation(metres);
     }).catch((error) => {
       console.error("Elevation failed", error);
@@ -368,12 +367,12 @@ async function main() {
   canvasContainer.addEventListener("touchend", cancelPress, { passive: true });
   canvasContainer.addEventListener("touchcancel", cancelPress, { passive: true });
 
-  const interactiveLayers = () => [...POI_LAYERS, ...AREA_LAYERS].filter((id) => map.getLayer(id));
+  const interactiveLayers = () => [...POI_LAYERS, ...AREA_LAYERS, "line-labels"].filter((id) => map.getLayer(id));
 
   function placeAt(point) {
     const features = map.queryRenderedFeatures(point, { layers: interactiveLayers() });
     for (const feature of features) {
-      const place = core.byId.get(feature.properties?.id);
+      const place = feature.layer.id === "line-labels" ? core.byLineLabel.get(feature.properties?.name) : core.byId.get(feature.properties?.id);
       if (place) return place;
     }
     return null;

@@ -1,0 +1,1553 @@
+{
+ "region": "notes",
+ "places": [
+  {
+   "id": "realm-gondor",
+   "name": "Gondor",
+   "kind": "region",
+   "rank": 1,
+   "coords": [
+    -0.35,
+    -3.5
+   ],
+   "positioning": "canon-map",
+   "alt_names": [
+    "South-kingdom",
+    "Stoningland"
+   ],
+   "summary": "The South-kingdom of the Dúnedain, founded by Isildur and Anárion, the sons of Elendil. The Stewards rule it from Minas Tirith until King Elessar comes back.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  {
+   "id": "realm-lindon",
+   "name": "Lindon",
+   "kind": "region",
+   "rank": 2,
+   "coords": [
+    -7.27,
+    1.35
+   ],
+   "positioning": "canon-map",
+   "summary": "Land of the Elves west of the Blue Mountains, all that is left of Beleriand. Gil-galad ruled it in the Second Age. Círdan keeps the Grey Havens at its edge.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    },
+    {
+     "work": "Silm",
+     "ref": "Of the Rings of Power and the Third Age"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "base-forlond": {
+   "summary": "Northern haven of the Elves on the Gulf of Lhûn. In the war against Angmar the fleet of Gondor was so large that it filled this haven and Harlond also.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-harlond": {
+   "summary": "Southern haven of the Elves on the Gulf of Lhûn. The fleet that Eärnur brought from Gondor filled it, together with Forlond and the Grey Havens. It is not the Harlond near Minas Tirith.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-moria": {
+   "summary": "The great mansions of the Dwarves under the Misty Mountains, called Khazad-dûm in their own tongue. It is at least forty miles in a direct line from the West-door to the East-gate. The Balrog drove the Dwarves out, and Balin's colony did not last.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "FR",
+     "ref": "II.4 A Journey in the Dark"
+    },
+    {
+     "work": "App",
+     "ref": "A.III Durin's Folk"
+    }
+   ]
+  },
+  "base-rivendell": {
+   "alt_names": [
+    "Imladris"
+   ],
+   "summary": "The house of Elrond in a deep, hidden valley at the feet of the Misty Mountains. The Elves call it Imladris. The Council that sent the Ring to the Fire met here.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "3 A Short Rest"
+    },
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  "base-caras-galadhon": {
+   "summary": "City of the Galadhrim in Lothlórien, built in giant mallorn-trees on a green hill. Celeborn and Galadriel lived here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  "base-umbar": {
+   "summary": "Haven and peninsula far south of Gondor. Ar-Pharazôn landed here before the fall of Númenor. Gondor won it, then lost it to the rebels of the Kin-strife, and the Corsairs sailed from it.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-elvenking-s-halls": {
+   "summary": "Underground palace of the king of the Wood-elves near the eastern edge of Mirkwood. Its gates shut by magic. Bilbo freed the Dwarves from its cells in barrels on the Forest River.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    },
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    }
+   ]
+  },
+  "base-goblin-town": {
+   "summary": "Caves of the goblins under the Misty Mountains, near the High Pass. The Great Goblin ruled here until Gandalf killed him.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    }
+   ]
+  },
+  "base-carn-dum": {
+   "summary": "Stronghold of the Witch-king in Angmar. After his defeat he tried to reach it, but the cavalry of Gondor overtook him.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-dol-guldur": {
+   "summary": "Hill-fortress in the south of Mirkwood, where Sauron hid as the Necromancer. Gandalf went into it in secret and learned who its master was.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-annuminas": {
+   "summary": "First city of Arnor, on the shore of Lake Evendim. It fell into ruin when the people grew few, and the kings moved to Fornost. King Elessar later had a house here in the city restored.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-ost-in-edhil": {
+   "summary": "City of the Elven-smiths in Eregion, where the Rings of Power were made. A highroad went from it to the west gate of Moria.",
+   "sources": [
+    {
+     "work": "Silm",
+     "ref": "Of the Rings of Power and the Third Age"
+    }
+   ]
+  },
+  "base-longbottom": {
+   "summary": "Village in the Southfarthing. Tobold Hornblower first grew true pipe-weed in his gardens here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  "base-waymeet": {
+   "summary": "Village at a meeting of roads in the Shire. The ruffians had sheds here; it is about fifteen miles from Bywater by the count of Farmer Cotton.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-hobbiton": {
+   "summary": "Village under the Hill in the Westfarthing. Bag End, the home of Bilbo and then of Frodo, is in the side of the Hill.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "1 An Unexpected Party"
+    },
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  "base-pincup": {
+   "summary": "Village in the Green Hill Country. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-tookbank": {
+   "summary": "Village in the Tookland. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-haysend": {
+   "summary": "Southern end of the High Hay in Buckland, where the Withywindle flows out of the Old Forest into the Brandywine.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    },
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    }
+   ]
+  },
+  "base-willowbottom": {
+   "summary": "Village in the south of the Eastfarthing. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-scary": {
+   "summary": "Village near hills and old quarries in the Eastfarthing. Fredegar Bolger's band of rebels hid in the hills nearby, and the ruffians kept stolen goods in the quarries.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-whitfurrows": {
+   "summary": "Village on the East Road in the Eastfarthing. A runner of the Quick Post came from here with the news of the travellers' return.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-rushey": {
+   "summary": "Village at the edge of the Marish. The farmers between Stock and Rushey still respected the authority of the Master of Buckland.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    },
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-stock": {
+   "summary": "Village on the causeway road near the Brandywine. The Golden Perch, the inn that Pippin wanted to visit, is here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    },
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ]
+  },
+  "base-bucklebury": {
+   "summary": "Chief village of Buckland. It lies in the banks and slopes behind Brandy Hall, the great home of the Brandybucks.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ]
+  },
+  "base-brockenborings": {
+   "summary": "Village by the hills of Scary. In the Brockenbores near here the ruffians smoked out Fredegar Bolger's band of rebels.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    },
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-newbury": {
+   "summary": "Village in the north of Buckland. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-staddle": {
+   "summary": "Village on the gentle south-eastern slopes of Bree-hill. Most of the hobbits of the Bree-land live here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ]
+  },
+  "base-archet": {
+   "summary": "Village of the Bree-land on the edge of the Chetwood.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ]
+  },
+  "base-bree": {
+   "summary": "Chief village of the Bree-land, where the Great East Road meets the old North Road. Big Folk and Little Folk live together here. The Prancing Pony is its inn.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.7 Homeward Bound"
+    }
+   ]
+  },
+  "base-combe": {
+   "summary": "Village of the Bree-land in a deep valley a little to the east of Staddle.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ]
+  },
+  "base-greenholm": {
+   "summary": "Village on the Far Downs. Fastred of Greenholm married Elanor, the daughter of Sam.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-little-delving": {
+   "summary": "Village in the Westfarthing. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-hardbottle": {
+   "summary": "Home of the Bracegirdles. Lobelia Sackville-Baggins went back to her family here after the War.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    }
+   ]
+  },
+  "base-gamwich": {
+   "summary": "Village from which the family name Gamgee comes, by way of Gammidge.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "C Family Trees"
+    },
+    {
+     "work": "App",
+     "ref": "F The Languages and Peoples of the Third Age"
+    }
+   ]
+  },
+  "base-tighfield": {
+   "summary": "Village where the Gaffer's eldest brother, and then Sam's uncle Andy, had a rope-walk.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.1 The Taming of Sméagol"
+    }
+   ]
+  },
+  "base-oatbarton": {
+   "summary": "Village in the Northfarthing. The story and its appendices do not give this name; its place here comes from the ME-GIS base map.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "ME-GIS base map"
+    }
+   ]
+  },
+  "base-greenfields": {
+   "kind": "battlefield",
+   "summary": "Site of the only battle fought in the Shire before the Scouring. In S.R. 1147 Bandobras Took, the Bullroarer, defeated a band of Orcs here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "H",
+     "ref": "1 An Unexpected Party"
+    }
+   ]
+  },
+  "base-bywater": {
+   "summary": "Village on the Water, about a mile from Hobbiton Hill. The Green Dragon inn is here, and the last battle in the Shire was fought here in 1419.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "1 An Unexpected Party"
+    },
+    {
+     "work": "FR",
+     "ref": "I.1 A Long-expected Party"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  "base-overhill": {
+   "summary": "Village north of the Hill of Hobbiton. Sam's cousin Hal worked here for Mr. Boffin.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    }
+   ]
+  },
+  "base-nobottle": {
+   "summary": "Village in the Westfarthing. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-whitwell": {
+   "summary": "Place near Tuckborough where Pippin's father farmed the land.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    }
+   ]
+  },
+  "base-long-cleeve": {
+   "summary": "Home of the North-tooks. Pippin married Diamond of Long Cleeve.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "App",
+     "ref": "C Family Trees"
+    }
+   ]
+  },
+  "base-needlehole": {
+   "summary": "Village on the Water below Rushock Bog. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-ethring": {
+   "summary": "Town at the crossing of the Ringló in Lamedon. The name is on the map of the book; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-lake-town": {
+   "summary": "Town of Men built on piles in the Long Lake, joined to the shore by a wooden bridge. Smaug destroyed it, and Bard killed him above it. The town was built again.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "10 A Warm Welcome"
+    },
+    {
+     "work": "H",
+     "ref": "14 Fire and Water"
+    }
+   ]
+  },
+  "base-woodmen-town": {
+   "summary": "Home of the Woodmen inside western Mirkwood. The name is on the map of the book; the text speaks only of the people.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    },
+    {
+     "work": "App",
+     "ref": "F The Languages and Peoples of the Third Age"
+    }
+   ]
+  },
+  "base-bay-of-belfalas": {
+   "summary": "Great bay on the south coast of Gondor, into which the Anduin flows.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    },
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    }
+   ]
+  },
+  "base-belegaer": {
+   "alt_names": [
+    "The Great Sea"
+   ],
+   "summary": "The Great Sea between Middle-earth and the lands of the West.",
+   "sources": [
+    {
+     "work": "Silm",
+     "ref": "Of Beleriand and its Realms"
+    },
+    {
+     "work": "FR",
+     "ref": "I.3 Three is Company"
+    }
+   ]
+  },
+  "base-sea-of-rhun": {
+   "summary": "Inland sea far to the east. At its height the realm of Gondor reached this shore. Wild white kine lived near it.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-gulf-of-lhun": {
+   "alt_names": [
+    "Gulf of Lune"
+   ],
+   "summary": "Long gulf that cuts through the Blue Mountains. The Grey Havens are at its inner end.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-tolfalas": {
+   "summary": "Large island in the Bay of Belfalas, off the mouths of the Anduin. The story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-tol-fuin": {
+   "summary": "Island in the northern sea. It is held to be a high part of drowned Beleriand that stayed above the water. The name is not in The Lord of the Rings.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    }
+   ]
+  },
+  "base-himling": {
+   "summary": "Island off the north-west coast. It is held to be the top of the Hill of Himring, where Maedhros had his citadel in the First Age.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    },
+    {
+     "work": "Silm",
+     "ref": "Of Beleriand and its Realms"
+    }
+   ]
+  },
+  "base-the-marish": {
+   "summary": "Rich, wet farm land on the west bank of the Brandywine. Farmer Maggot lives here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "FR",
+     "ref": "I.4 A Short Cut to Mushrooms"
+    }
+   ]
+  },
+  "base-overbourne-marshes": {
+   "name": "Overbourn Marshes",
+   "summary": "Marshes along the lower Shirebourn in the south of the Shire. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-rushock-bog": {
+   "summary": "Bog on the upper Water in the Westfarthing. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-midgewater-marshes": {
+   "summary": "Wide, trackless marshes east of Bree, full of midges. Strider led the hobbits through them on the way to Weathertop.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ]
+  },
+  "base-eryn-vorn": {
+   "summary": "Dark wood on the cape at the mouth of the Brandywine. The name is not in The Lord of the Rings.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    }
+   ]
+  },
+  "base-old-forest": {
+   "summary": "Remnant of the ancient forest that covered Eriador. Its trees watch and move. The High Hay divides it from Buckland, and Old Man Willow stands by the Withywindle.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    },
+    {
+     "work": "FR",
+     "ref": "I.6 The Old Forest"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  "base-chetwood": {
+   "summary": "Woodland on the eastern side of the Bree-land. Strider took the hobbits through it to hide their trail.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.9 At the Sign of the Prancing Pony"
+    },
+    {
+     "work": "FR",
+     "ref": "I.11 A Knife in the Dark"
+    }
+   ]
+  },
+  "base-fangorn": {
+   "alt_names": [
+    "Entwood"
+   ],
+   "summary": "Ancient forest at the south-eastern end of the Misty Mountains, kept by Treebeard and the Ents.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    },
+    {
+     "work": "TT",
+     "ref": "III.4 Treebeard"
+    }
+   ]
+  },
+  "base-lothlorien": {
+   "alt_names": [
+    "Lórien",
+    "The Golden Wood"
+   ],
+   "summary": "The Golden Wood between the Silverlode and the Anduin, where Galadriel and Celeborn rule. Its mallorn-trees keep their golden leaves until spring.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    },
+    {
+     "work": "FR",
+     "ref": "II.7 The Mirror of Galadriel"
+    }
+   ]
+  },
+  "base-mirkwood": {
+   "alt_names": [
+    "Greenwood the Great"
+   ],
+   "summary": "The greatest forest of the North. Its name was Greenwood the Great until a shadow fell on it from Dol Guldur.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "8 Flies and Spiders"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-shire": {
+   "alt_names": [
+    "The Shire"
+   ],
+   "summary": "Land of the Hobbits between the Far Downs and the Brandywine. It is divided into four Farthings.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  "base-girdley-island": {
+   "summary": "Island in the Brandywine above the Bridge. The name is on the map of the Shire; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "A Part of the Shire"
+    }
+   ]
+  },
+  "base-bridgefields": {
+   "summary": "District of the Eastfarthing near the Brandywine Bridge. The family of Fredegar Bolger comes from Budgeford here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.5 A Conspiracy Unmasked"
+    }
+   ]
+  },
+  "base-forlindon": {
+   "summary": "The part of Lindon north of the Gulf of Lhûn.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-harlindon": {
+   "summary": "The part of Lindon south of the Gulf of Lhûn.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-andrast": {
+   "summary": "Long cape at the western end of the White Mountains. The name is not in The Lord of the Rings.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    }
+   ]
+  },
+  "base-minhiriath": {
+   "summary": "Land between the Brandywine and the Greyflood. The plague emptied most of it, and great floods ruined it in 2912.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-arthedain": {
+   "summary": "North-western of the three kingdoms made from Arnor. It kept the line of Isildur until the Witch-king took Fornost.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-cardolan": {
+   "summary": "Southern of the three kingdoms made from Arnor, between the Brandywine, the Greyflood and the Great Road.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-druwaith-iaur": {
+   "summary": "Land between the Isen and the western end of the White Mountains, the old country of the Drúedain. The name is not in The Lord of the Rings.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    }
+   ]
+  },
+  "base-enedwaith": {
+   "summary": "Wide land between the Greyflood and the Isen. Great floods ruined it in 2912, and few people live there.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-angmar": {
+   "summary": "Kingdom of the Witch-king in the far North, on both sides of the Misty Mountains. It fought the kingdoms of Arnor until its defeat in the Battle of Fornost.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "App",
+     "ref": "B The Tale of Years"
+    }
+   ]
+  },
+  "base-rhudaur": {
+   "summary": "North-eastern of the three kingdoms made from Arnor. It had few Dúnedain, and a lord of the Hill-men in league with Angmar took power.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-trollshaws": {
+   "summary": "Woods north of the East Road between the Hoarwell and the Loudwater. The three stone trolls that Bilbo met are here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-rohan": {
+   "alt_names": [
+    "The Mark",
+    "Riddermark",
+    "Calenardhon"
+   ],
+   "summary": "Grassland of the Rohirrim between the Misty Mountains and the White Mountains. Gondor gave it to Eorl the Young after the battle on the Field of Celebrant.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    },
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    },
+    {
+     "work": "App",
+     "ref": "A.II The House of Eorl"
+    }
+   ]
+  },
+  "base-eregion": {
+   "alt_names": [
+    "Hollin"
+   ],
+   "summary": "Land of the Elven-smiths west of Moria, called Hollin by Men. The Rings of Power were made here. In the Third Age it is empty, but the holly-trees still grow.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    },
+    {
+     "work": "Silm",
+     "ref": "Of the Rings of Power and the Third Age"
+    }
+   ]
+  },
+  "base-dimrill-dale": {
+   "name": "Dimrill Dale",
+   "alt_names": [
+    "Azanulbizar",
+    "Nanduhirion"
+   ],
+   "summary": "Deep valley between the arms of the mountains outside the East-gate of Moria. The Mirrormere lies in it. The war of the Dwarves and Orcs ended in a battle here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    },
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    },
+    {
+     "work": "App",
+     "ref": "A.III Durin's Folk"
+    }
+   ]
+  },
+  "base-nanduhirion": {
+   "same_as": "base-dimrill-dale"
+  },
+  "base-dor-en-ernil": {
+   "summary": "Land of the Prince in the south of Gondor, in Belfalas. The story does not use the name.",
+   "sources": [
+    {
+     "work": "UT",
+     "ref": "Map of the West of Middle-earth",
+     "checked": false
+    }
+   ]
+  },
+  "base-dagorlad": {
+   "alt_names": [
+    "Battle Plain"
+   ],
+   "summary": "Bare, stony plain before the gates of Mordor. The Last Alliance won a great battle here at the end of the Second Age.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-withered-heath": {
+   "summary": "Waste land in the Grey Mountains where the great dragons bred.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "1 An Unexpected Party"
+    }
+   ]
+  },
+  "base-rhun": {
+   "summary": "The lands of the East, beyond the maps of the West. Easterlings came from here to attack Gondor. Aragorn travelled there in his youth.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-eriador": {
+   "summary": "All the land between the Misty Mountains and the Blue Mountains. The kingdom of Arnor was here; at the end of the Third Age most of it is empty.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-dunland": {
+   "coords": [
+    -2.1,
+    -1.35
+   ],
+   "positioning": "text-derived",
+   "position_note": "Moved south from the base label, which lay on Eregion: Dunland is west of Isengard and north of the Gap of Rohan.",
+   "summary": "Hill country west of the Misty Mountains, near Isengard. Its people, the Dunlendings, are old enemies of the Rohirrim, and Saruman used them in his war.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.6 Many Partings"
+    },
+    {
+     "work": "App",
+     "ref": "A.II The House of Eorl"
+    },
+    {
+     "work": "App",
+     "ref": "F The Languages and Peoples of the Third Age"
+    }
+   ]
+  },
+  "base-dorwinion": {
+   "summary": "Land with great gardens on the north-west side of the Sea of Rhûn. The Elvenking bought its strong wine for his feasts.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "9 Barrels Out of Bond"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-rhovanion": {
+   "alt_names": [
+    "Wilderland"
+   ],
+   "summary": "Wilderland, the wide country east of the Misty Mountains. Vidugavia called himself its king and was a friend of Gondor.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-khand": {
+   "summary": "Country south-east of Mordor. Its people, the Variags, fought for Mordor at the Pelennor Fields.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.6 The Battle of the Pelennor Fields"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-haradwaith": {
+   "alt_names": [
+    "Harad"
+   ],
+   "summary": "The land and people of the South, beyond the Harnen. King Ciryandil of Gondor died in battle here.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-far-harad": {
+   "summary": "The most distant lands of the South. Soldiers from here fought for Mordor at the Pelennor Fields.",
+   "sources": [
+    {
+     "work": "RK",
+     "ref": "V.6 The Battle of the Pelennor Fields"
+    }
+   ]
+  },
+  "base-harondor": {
+   "alt_names": [
+    "South Gondor"
+   ],
+   "summary": "South Gondor, between the Poros and the Harnen. Gondor and the Corsairs fought for it after the loss of Umbar.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-mordor": {
+   "summary": "The Black Land of Sauron, closed by mountains on the north, the west and the south. Mount Doom and Barad-dûr are in its north-west.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    },
+    {
+     "work": "Silm",
+     "ref": "Of the Rings of Power and the Third Age"
+    }
+   ]
+  },
+  "base-haudh-in-gwanur": {
+   "name": "Haudh in Gwanûr",
+   "summary": "Mound of Folcred and Fastred of Rohan, twin brothers who died in the battle at the crossing of the Poros. They were buried in one mound there.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-rhosgobel": {
+   "summary": "Old home of Radagast the Brown near the borders of Mirkwood. He was not there when the scouts of Elrond came.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    }
+   ]
+  },
+  "base-tuckborough": {
+   "summary": "Chief village of the Tooks in the Green Hill Country. The Great Smials are here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "Prologue"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.8 The Scouring of the Shire"
+    }
+   ]
+  },
+  "base-ered-luin": {
+   "alt_names": [
+    "Blue Mountains"
+   ],
+   "summary": "The Blue Mountains, the western wall of Eriador. Dwarves work mines there, most of them south of the Gulf of Lhûn. Thorin lived there before the quest of Erebor.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.2 The Shadow of the Past"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "App",
+     "ref": "A.III Durin's Folk"
+    }
+   ]
+  },
+  "base-ered-nimrais": {
+   "alt_names": [
+    "White Mountains"
+   ],
+   "summary": "The White Mountains, which divide Rohan from the south of Gondor. The beacons of Gondor stand on their northern foothills.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "RK",
+     "ref": "V.1 Minas Tirith"
+    },
+    {
+     "work": "RK",
+     "ref": "V.5 The Ride of the Rohirrim"
+    }
+   ]
+  },
+  "base-misty-mountains": {
+   "alt_names": [
+    "Hithaeglir"
+   ],
+   "summary": "The great range between Eriador and the valley of the Anduin. It goes from Angmar in the north to Methedras in the south. The Elves call it Hithaeglir.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    },
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    },
+    {
+     "work": "TT",
+     "ref": "III.2 The Riders of Rohan"
+    }
+   ]
+  },
+  "base-ered-mithrin": {
+   "alt_names": [
+    "Grey Mountains"
+   ],
+   "summary": "The Grey Mountains, north of Mirkwood. Fram killed the dragon Scatha here. Gandalf warned that its slopes were full of goblins and orcs.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "7 Queer Lodgings"
+    },
+    {
+     "work": "App",
+     "ref": "A.II The House of Eorl"
+    },
+    {
+     "work": "App",
+     "ref": "A.III Durin's Folk"
+    }
+   ]
+  },
+  "base-ephel-duath": {
+   "name": "Ephel Dúath",
+   "alt_names": [
+    "Mountains of Shadow"
+   ],
+   "summary": "The Mountains of Shadow, the western and southern wall of Mordor.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.2 The Land of Shadow"
+    }
+   ]
+  },
+  "base-ered-lithui": {
+   "alt_names": [
+    "Ash Mountains"
+   ],
+   "summary": "The Ash Mountains, the northern wall of Mordor: broken peaks and bare ridges, grey as ash.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "IV.3 The Black Gate is Closed"
+    }
+   ]
+  },
+  "base-barrow-downs": {
+   "alt_names": [
+    "Tyrn Gorthad"
+   ],
+   "summary": "Hills east of the Old Forest with the burial mounds of the old kings and lords. Evil spirits from Angmar came into the mounds. Frodo and his friends were caught by a wight here.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.8 Fog on the Barrow-downs"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    }
+   ]
+  },
+  "base-south-downs": {
+   "summary": "Low hills south of the East Road between Bree and Weathertop. The name is on the map of the book; the story does not go there.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-coldfells": {
+   "summary": "Hill country north of Rivendell. Hill-trolls caught and killed Arador, the grandfather of Aragorn, here.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(v) The Tale of Aragorn and Arwen"
+    }
+   ]
+  },
+  "base-ettenmoors": {
+   "summary": "High, wild moors north of Rivendell where the Hoarwell rises. Trolls live there. Gandalf crossed them on his way from Weathertop.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "I.12 Flight to the Ford"
+    },
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    }
+   ]
+  },
+  "base-field-of-celebrant": {
+   "summary": "Grassland south of Lothlórien between the Limlight and the Anduin. Eorl the Young and his riders saved the army of Gondor here in 2510.",
+   "sources": [
+    {
+     "work": "TT",
+     "ref": "III.6 The King of the Golden Hall"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    },
+    {
+     "work": "App",
+     "ref": "A.II The House of Eorl"
+    }
+   ]
+  },
+  "base-lake-evendim": {
+   "summary": "Lake in the Hills of Evendim, north of the Shire, called Nenuial by the Elves. The Brandywine flows from it, and Annúminas stood on its shore.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.2 The Council of Elrond"
+    },
+    {
+     "work": "RK",
+     "ref": "VI.9 The Grey Havens"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  },
+  "base-nen-hithoel": {
+   "summary": "Long, oval lake on the Anduin between the Argonath and the falls of Rauros. The Fellowship broke on its shore.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.9 The Great River"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-long-lake": {
+   "summary": "Deep lake south of the Lonely Mountain. The Running River and the Forest River flow into it, and Lake-town stands in it.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "10 A Warm Welcome"
+    }
+   ]
+  },
+  "base-dimrill-stair": {
+   "summary": "Steep path beside a torrent, down from the Redhorn Gate to the Dimrill Dale.",
+   "sources": [
+    {
+     "work": "FR",
+     "ref": "II.3 The Ring Goes South"
+    },
+    {
+     "work": "FR",
+     "ref": "II.6 Lothlórien"
+    }
+   ]
+  },
+  "base-high-pass": {
+   "summary": "Pass across the Misty Mountains east of Rivendell. Goblins caught Bilbo and the Dwarves here. Later the Beornings kept it open and took tolls.",
+   "sources": [
+    {
+     "work": "H",
+     "ref": "4 Over Hill and Under Hill"
+    },
+    {
+     "work": "FR",
+     "ref": "II.1 Many Meetings"
+    }
+   ]
+  },
+  "base-bay-of-umbar": {
+   "summary": "Bay in front of the haven of Umbar. The story does not name the bay itself.",
+   "sources": [
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    },
+    {
+     "work": "App",
+     "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
+    }
+   ]
+  },
+  "base-ice-bay-of-forochel": {
+   "summary": "Cold bay in the far North. King Arvedui drowned here when ice crushed his ship, and two of the palantíri were lost with him.",
+   "sources": [
+    {
+     "work": "App",
+     "ref": "A.I.(iii) Eriador, Arnor, and the Heirs of Isildur"
+    },
+    {
+     "work": "Maps",
+     "ref": "The West of Middle-earth at the End of the Third Age"
+    }
+   ]
+  }
+ },
+ "features": {
+  "type": "FeatureCollection",
+  "features": []
+ },
+ "routes": []
+}

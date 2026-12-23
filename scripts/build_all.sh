@@ -15,11 +15,15 @@ done
 cd $ROOT
 $PY scripts/build_base.py $GJ
 $PY scripts/fix_anduin.py
+$PY scripts/fix_lines.py
+$PY scripts/round_lines.py
+$PY scripts/build_edge.py
 mkdir -p web/tiles
 $PY scripts/build_dem.py $GJ all
 $PY scripts/build_terrain.py
 $PY scripts/build_minas_tirith.py
 $PY scripts/build_ruins.py
 $PY scripts/build_towns.py
+$PY scripts/build_falls.py
 $PY scripts/validate_gazetteer.py
 $PY scripts/build_index.py

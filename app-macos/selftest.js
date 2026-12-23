@@ -1,5 +1,7 @@
-const me = window.__me;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+for (let i = 0; i < 300 && !window.__me; i++) await sleep(200);
+const me = window.__me;
+if (!me) return "NOT READY visibility=" + document.visibilityState + " focus=" + document.hasFocus();
 const settle = async (limit) => {
   const start = performance.now();
   while (me.map.isMoving() && performance.now() - start < limit) await sleep(100);
