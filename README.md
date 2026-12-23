@@ -85,3 +85,13 @@ Stages are `shape` (runs on its own for inspection, 10 s), `erode`, `elevation`,
 - Every text-derived place has a positioning level: `canon-map`, `text-derived` or `inferred`, with a note. Schema: `docs/gazetteer-schema.md`.
 - Scale: the ME-GIS frame is about 1.65 times smaller than the distances Tolkien states. `scripts/geo.py` holds this factor, and the app reads it from `meta.json`. A survey of 13 clean distance statements gives a median of 1.65. Where one scale cannot fit the text, the place moves to fit the text, or the conflict is written in the place's position note (for example, the map is about a tenth too wide between the Anduin and Fangorn for the Three Hunters' 45 leagues).
 - The relief is modelled from the mountain crest contours plus synthesized texture. It is not a survey.
+
+## Licence
+
+The code is under the MIT licence (`LICENSE`). The licence does not cover material that belongs to others:
+
+- Quotes, names and story content from J.R.R. Tolkien's works, including those in `web/data/gazetteer/`.
+- ME-GIS data, including the lines in `scripts/line_fixes.json` that started from it. Ask the ME-GIS owners before you use it.
+- MapLibre GL JS (`web/vendor/MAPLIBRE-LICENSE.txt`) and the Noto Sans fonts (`web/fonts/OFL.txt`), which keep their own licences.
+
+This is a fan project. It is not affiliated with or endorsed by the Tolkien Estate or Middle-earth Enterprises.
