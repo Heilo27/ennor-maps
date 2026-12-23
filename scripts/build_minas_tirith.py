@@ -514,6 +514,7 @@ def gate_on_ring(fid, p, note, positioning, place_id=None, sources=SRC):
 
 gp_ne = gate_on_ring("mt-rammas-gate-ne", (9.99, 7.44), "Guarded gate of the walled causeway from Osgiliath, between embattled towers (RK V.1, line 227).", "text-derived", "gondor-causeway-forts")
 gp_n = gate_on_ring("mt-rammas-gate-north", (2.06, 5.03), "Gate of the Rammas Echor where the Anorien road enters (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
+gp_s = gate_on_ring("mt-rammas-gate-south", (-0.66, -3.65), "Gate of the Rammas Echor where the road to the south passes the out-wall. The text names a north-gate but no south gate, so this one is inferred from the road.", "inferred", None, SRC)
 gp_g = gate_on_ring("mt-rammas-grimbold-breach", (3.94, 5.59), "Gap in the Rammas Echor where Grimbold's company held the line before the host of Mordor broke in (RK V.5).", "inferred", None, [{"work": "RK", "ref": "V.5 The Ride of the Rohirrim"}])
 
 new_roads = {

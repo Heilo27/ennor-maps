@@ -503,7 +503,7 @@ def build_pelargir():
     river = frame_geom(t.site, mapping(river_near(at("gondor-pelargir"), "Anduin", 2)))
     water = river.buffer(0.045)
     ang = math.degrees(math.atan2(0.17, 1.09))
-    turn = lambda g: affinity.rotate(g, ang, origin=(0, 0))
+    turn = lambda g: affinity.rotate(affinity.translate(g, 0, -0.05), ang, origin=(0, 0))
     ring = turn(ellipse(0.42, 0.06, 0.36, 0.33, 0, 180))
     front = turn(LineString([(0.06, 0.06), (0.78, 0.06)]))
     inside = Polygon(list(ring.coords))
@@ -518,7 +518,7 @@ def build_pelargir():
         t.add("quays", w, 0, 2, turn(box(0.1 + 0.08 * i, 0.012, 0.11 + 0.08 * i, 0.05)), kind="wall")
     basin = turn(box(0.33, 0.066, 0.51, 0.13))
     t.flat("haven", "water", basin, turn(box(0.4, 0.04, 0.44, 0.07)))
-    c0 = affinity.rotate(Point(0.42, 0.06), ang, origin=(0, 0))
+    c0 = turn(Point(0.42, 0.06))
     streets = [LineString([(c0.x, c0.y), (p.x, p.y)]) for p in gates] + [turn(ellipse(0.42, 0.06, k, k * 0.92, 0, 180)) for k in (0.17, 0.265)]
     streets = [s.difference(basin.buffer(0.01)) for s in streets]
     for st in streets:
