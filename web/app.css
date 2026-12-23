@@ -491,8 +491,15 @@ body[data-panel="directions"] #topbar { display: none; }
 .zoom-controls { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
 .zoom-controls .control-card { box-shadow: var(--shadow-2); }
 .compass-btn { width: 40px; height: 40px; border-radius: 8px; }
-.compass-needle { display: inline-flex; color: var(--red); transition: transform 0.1s; }
-.compass-needle svg { fill: currentColor; }
+.compass-btn { touch-action: none; cursor: grab; }
+.compass-btn:active { cursor: grabbing; }
+.compass-needle { display: inline-flex; pointer-events: none; }
+.needle-north { fill: var(--red); }
+.needle-south { fill: #9aa0a6; }
+.compass-card { display: flex; align-items: center; }
+.rotate-btn { width: 32px; height: 40px; border-radius: 8px; }
+.rotate-btn svg { width: 18px; height: 18px; }
+.rotate-cw svg { transform: scaleX(-1); }
 .zoom-pair { display: flex; flex-direction: column; }
 .zoom-btn { border-radius: 8px; }
 .tilt-btn { width: 40px; height: 40px; border-radius: 8px; font: 500 13px/1 var(--font); color: var(--blue); }
@@ -637,6 +644,7 @@ body[data-panel="directions"] #topbar { display: none; }
   body[data-panel="directions"] #bottom-left, body[data-panel="directions"] #bottom-right { display: none; }
   body.sheet-collapsed #bottom-left, body.sheet-collapsed #bottom-right { bottom: 104px; }
   .layers-btn-text { display: none; }
+  .rotate-btn { display: none; }
   .layers-btn { width: 48px; padding: 0; justify-content: center; }
   .attribution-text { display: none; }
   #attribution { padding: 2px 10px; }

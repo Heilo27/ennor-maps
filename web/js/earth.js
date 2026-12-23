@@ -1,4 +1,5 @@
 import { EARTH_ONLY_LAYERS } from "./buildings.js";
+import { createSightline } from "./sightline.js";
 
 const FLAT_LAYERS = [
   "land", "hills", "volcanic", "stonefields", "forests", "clearings", "wetlands", "wetlands-hatch",
@@ -28,6 +29,7 @@ export function createEarth(map, base) {
   let active = false;
   let prepared = false;
   const listeners = new Set();
+  const sightline = createSightline(map);
   const seaColor = () => map.getPaintProperty("sea", "background-color");
   let flatSea = null;
   const flatLines = {};
@@ -60,7 +62,7 @@ export function createEarth(map, base) {
       id: "earth-hillshade", type: "hillshade", source: "earth-dem", layout: { visibility: "none" },
       paint: {
         "hillshade-exaggeration": 0.25, "hillshade-shadow-color": "#1b1f2a", "hillshade-highlight-color": "#fff6df",
-        "hillshade-accent-color": "#3b3a34", "hillshade-illumination-direction": 315,
+        "hillshade-accent-color": "#3b3a34", "hillshade-illumination-direction": 315, "hillshade-illumination-anchor": "map",
       },
     }, "streams");
   };
@@ -88,9 +90,8 @@ export function createEarth(map, base) {
       }
     }
     map.setMaxPitch(MAX_PITCH);
-    map.dragRotate.enable();
-    map.touchZoomRotate.enableRotation();
     map.setTerrain({ source: "earth-dem", exaggeration: EXAGGERATION });
+    sightline.start();
     map.setSky({
       "sky-color": "#6f9fd8", "horizon-color": "#dfe8ef", "fog-color": "#c9d5de",
       "sky-horizon-blend": 0.6, "horizon-fog-blend": 0.7, "fog-ground-blend": 0.25,
@@ -103,6 +104,7 @@ export function createEarth(map, base) {
   const exit = () => {
     if (!active) return;
     active = false;
+    sightline.stop();
     map.setTerrain(null);
     map.setSky(undefined);
     for (const id of FLAT_LAYERS) setVisible(id, true);
@@ -112,10 +114,8 @@ export function createEarth(map, base) {
     map.setPaintProperty("sea", "background-color", flatSea);
     for (const [id, opacity] of Object.entries(flatLines)) map.setPaintProperty(id, "line-opacity", opacity);
     for (const [key, value] of Object.entries(flatFills)) map.setPaintProperty(...key.split("|"), value);
-    map.dragRotate.disable();
-    map.touchZoomRotate.disableRotation();
     map.setMaxPitch(0);
-    map.easeTo({ pitch: 0, bearing: 0, duration: 400 });
+    map.easeTo({ pitch: 0, duration: 400 });
     emit();
   };
 
@@ -140,7 +140,6 @@ export function createEarth(map, base) {
   }, true);
 
   const guardContextMenu = (show) => {
-    if (!active) return show();
     if (!gesture.pressed) {
       if (!gesture.moved) show();
       return;

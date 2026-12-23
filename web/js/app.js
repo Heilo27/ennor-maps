@@ -59,23 +59,20 @@ async function main() {
     maxBounds: MAX_BOUNDS,
     attributionControl: false,
     renderWorldCopies: false,
-    dragRotate: false,
     maxPitch: 0,
-    pitchWithRotate: true,
     doubleClickZoom: true,
     fadeDuration: 150,
   };
   if (parsed.view) {
     mapOptions.center = [parsed.view.lng, parsed.view.lat];
     mapOptions.zoom = parsed.view.zoom;
+    mapOptions.bearing = parsed.view.bearing;
   } else {
     mapOptions.bounds = INITIAL_BOUNDS;
     mapOptions.fitBoundsOptions = { padding: 8 };
   }
   const map = new maplibregl.Map(mapOptions);
   const mapReady = new Promise((resolve) => map.once("load", resolve));
-  map.touchZoomRotate.disableRotation();
-  map.keyboard.disableRotation();
   registerIcons(map);
   const earth = createEarth(map, base);
   map.on("error", (event) => {
@@ -173,7 +170,7 @@ async function main() {
 
   hash = createHashSync(map, {
     onExternal: (next) => {
-      if (next.view) map.jumpTo({ center: [next.view.lng, next.view.lat], zoom: next.view.zoom });
+      if (next.view) map.jumpTo({ center: [next.view.lng, next.view.lat], zoom: next.view.zoom, bearing: next.view.bearing });
       const place = next.place ? core.byId.get(next.place) : null;
       if (place) openPlace(place, { fly: false });
       else if (placeCard.current()) closeCard();

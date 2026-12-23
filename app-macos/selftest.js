@@ -13,6 +13,14 @@ const get = async (u) => {
     return "ERR " + e;
   }
 };
+me.map.jumpTo({ bearing: 0 });
+me.map.rotateTo(135, { duration: 200 });
+await settle(4000);
+const flatBearing = me.map.getBearing();
+const flatPitch = me.map.getPitch();
+document.querySelector(".compass-btn").click();
+await settle(4000);
+const bearingAfterReset = me.map.getBearing();
 const entered = await me.earth.enter();
 await settle(8000);
 const pitchAfterEnter = me.map.getPitch();
@@ -27,6 +35,7 @@ await settle(8000);
 const gl = me.map.getCanvas();
 return JSON.stringify({
   entered, active: me.earth.isActive(), terrain: !!me.map.getTerrain(), loaded: me.map.loaded(),
+  flatBearing, flatPitch, bearingAfterReset,
   pitchAfterEnter, pitchAfterFlatten, pitchAfterTilt, pitchAfterJump: me.map.getPitch(),
   imagery: await get("tiles/imagery/10/508/513.webp"),
   imageryFmt: await get("tiles/imagery/11/1017/1027.webp"),

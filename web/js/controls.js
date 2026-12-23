@@ -1,20 +1,64 @@
 import { h, icon, iconButton } from "./ui.js";
-import { milesFromDeg, fmtLeagues, clamp } from "./geo.js";
+import { milesBetween, fmtLeagues, clamp } from "./geo.js";
 import { loadLand } from "./data.js";
 import { POI_LAYERS, AREA_LAYERS } from "./style.js";
 const reliefOpacity = (peak) => ["interpolate", ["linear"], ["zoom"], 9.5, peak, 12, peak * 0.35, 13.5, 0];
+
+const ROTATE_STEP = 45;
+const DIAL_SLOP = 4;
+const DIAL_HUB = 6;
+
+function installDial(map, dial) {
+  let grab = null;
+  let turned = false;
+  const angleOf = (event) => {
+    const r = dial.getBoundingClientRect();
+    return (Math.atan2(event.clientY - (r.top + r.height / 2), event.clientX - (r.left + r.width / 2)) * 180) / Math.PI;
+  };
+  dial.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
+    dial.setPointerCapture(event.pointerId);
+    const r = dial.getBoundingClientRect();
+    const central = Math.hypot(event.clientX - r.left - r.width / 2, event.clientY - r.top - r.height / 2) < DIAL_HUB;
+    grab = { x: event.clientX, y: event.clientY, angle: angleOf(event), bearing: map.getBearing(), central };
+    turned = false;
+  });
+  dial.addEventListener("pointermove", (event) => {
+    if (!grab) return;
+    if (!turned) {
+      if (Math.hypot(event.clientX - grab.x, event.clientY - grab.y) <= DIAL_SLOP) return;
+      turned = true;
+      if (grab.central) grab.angle = angleOf(event);
+      map.stop();
+    }
+    map.setBearing(grab.bearing - (angleOf(event) - grab.angle));
+  });
+  for (const type of ["pointerup", "pointercancel"]) dial.addEventListener(type, () => { grab = null; });
+  dial.addEventListener("click", () => {
+    if (!turned) map.resetNorth({ duration: 300 });
+    turned = false;
+  });
+}
 
 export function createZoomControls(map, earth) {
   const zoomIn = iconButton("add", "Zoom in", () => map.zoomIn(), "zoom-btn");
   const zoomOut = iconButton("remove", "Zoom out", () => map.zoomOut(), "zoom-btn");
   const needle = h("span", { class: "compass-needle" });
-  needle.append(icon("trip", 22));
-  const compass = h("button", { type: "button", class: "icon-btn compass-btn", title: "Reset north", "aria-label": "Reset north", onclick: () => map.resetNorthPitch({ duration: 300 }) }, needle);
+  needle.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="needle-north" d="M12 2 8 12h8z"/><path class="needle-south" d="M12 22 8 12h8z"/></svg>';
+  const compass = h("button", { type: "button", class: "icon-btn compass-btn", title: "Drag to rotate, click for north up", "aria-label": "Reset north" }, needle);
+  installDial(map, compass);
+  const turn = (step) => {
+    const notch = map.getBearing() / ROTATE_STEP;
+    const next = step > 0 ? Math.floor(notch + 0.01) + 1 : Math.ceil(notch - 0.01) - 1;
+    map.rotateTo(next * ROTATE_STEP, { duration: 300 });
+  };
+  const turnLeft = iconButton("rotate", "Rotate counterclockwise", () => turn(1), "rotate-btn");
+  const turnRight = iconButton("rotate", "Rotate clockwise", () => turn(-1), "rotate-btn rotate-cw");
   const tilt = h("button", { type: "button", class: "icon-btn tilt-btn", title: "Toggle 3D tilt", "aria-label": "Toggle 3D tilt", onclick: () => earth.toggleTilt() });
   const tiltCard = h("div", { class: "control-card", hidden: true }, tilt);
   const root = h("div", { class: "zoom-controls" },
     tiltCard,
-    h("div", { class: "control-card" }, compass),
+    h("div", { class: "control-card compass-card" }, turnLeft, compass, turnRight),
     h("div", { class: "control-card zoom-pair" }, zoomIn, h("span", { class: "zoom-sep" }), zoomOut));
 
   const sync = () => {
@@ -54,10 +98,11 @@ export function createScaleBar(map) {
 
   const update = () => {
     const canvas = map.getCanvas();
+    const x = canvas.clientWidth / 2;
     const y = canvas.clientHeight / 2;
-    const a = map.unproject([0, y]);
-    const b = map.unproject([maxPx, y]);
-    const miles = milesFromDeg(Math.abs(b.lng - a.lng));
+    const a = map.unproject([x - maxPx / 2, y]);
+    const b = map.unproject([x + maxPx / 2, y]);
+    const miles = milesBetween([a.lng, a.lat], [b.lng, b.lat]);
     if (!(miles > 0)) return;
     const nice = niceNumber(miles);
     bar.style.width = `${clamp((nice / miles) * maxPx, 20, maxPx)}px`;
