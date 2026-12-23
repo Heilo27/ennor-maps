@@ -1,4 +1,5 @@
 import { ruinLayers, NOT_RUIN } from "./ruins.js";
+import { siteFlatLayers, siteExtrusionLayers, NOT_SITE } from "./buildings.js";
 
 export const COLORS = {
   water: "#9fd3f5",
@@ -133,7 +134,9 @@ export function buildStyle(base) {
         layout: { "line-join": "round" },
         paint: { "line-color": "#7d7468", "line-width": ["interpolate", ["exponential", 1.4], ["zoom"], 9.5, 0.8, 13, 2.5, 17, 7] } },
       ...mtLineLayers(),
+      ...siteFlatLayers(),
       ...ruinLayers(),
+      ...siteExtrusionLayers(),
       { id: "route-case", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" },
         paint: { "line-color": "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 4, 5, 12, 11] } },
       { id: "route-line", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" },
@@ -242,12 +245,12 @@ function mtLineLayers() {
     { id: "detail-mt-quay", type: "line", source: "detail", filter: ["==", ["get", "part"], "quay"], minzoom: 12,
       paint: { "line-color": "#7d7468", "line-width": ["interpolate", ["linear"], ["zoom"], 12, 1, 16, 5] } },
     { id: "detail-mt-building-fill", type: "fill", source: "detail",
-      filter: ["all", ["==", ["get", "kind"], "building"], ["has", "sub"], ["==", ["geometry-type"], "Polygon"]], minzoom: 13,
+      filter: ["all", ["==", ["get", "kind"], "building"], ["has", "sub"], NOT_SITE, ["==", ["geometry-type"], "Polygon"]], minzoom: 13,
       paint: { "fill-color": ["match", ["get", "sub"],
         "grand", "#f2eadb", "hall", "#e8d9b2", "dome", "#dbe3ea", "gatehouse", "#c5b9a3", "rgatehouse", "#b6aa92",
         "farm", "#d8c3a0", ["match", ["get", "tone"], 0, "#ece2d0", 1, "#e8dcc7", 2, "#f0e8d8", "#e4d8c2"]] } },
     { id: "detail-mt-building-edge", type: "line", source: "detail",
-      filter: ["all", ["==", ["get", "kind"], "building"], ["has", "sub"], ["==", ["geometry-type"], "Polygon"]], minzoom: 13.5,
+      filter: ["all", ["==", ["get", "kind"], "building"], ["has", "sub"], NOT_SITE, ["==", ["geometry-type"], "Polygon"]], minzoom: 13.5,
       paint: { "line-color": ["match", ["get", "sub"], "farm", "#a58d68", "#a39580"], "line-width": ["interpolate", ["linear"], ["zoom"], 13.5, 0.3, 17, 1.1] } },
     { id: "detail-mt-gatetower", type: "fill", source: "detail", filter: SUB("gatetower"), minzoom: 12.5,
       paint: { "fill-color": "#cfc4ae", "fill-outline-color": "#5a5044" } },

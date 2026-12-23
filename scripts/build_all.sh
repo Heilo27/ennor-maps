@@ -20,5 +20,6 @@ $PY scripts/build_dem.py $GJ all
 $PY scripts/build_terrain.py
 $PY scripts/build_minas_tirith.py
 $PY scripts/build_ruins.py
+$PY scripts/build_towns.py
 $PY scripts/validate_gazetteer.py
 $PY scripts/build_index.py

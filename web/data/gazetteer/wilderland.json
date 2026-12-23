@@ -446,7 +446,8 @@
         }
       ],
       "position_note": "Midpoint of the great bridge from the western shore of the base Long Lake to the town; the text gives no length.",
-      "quote": "A great bridge made of wood ran out to where on huge piles made of forest trees was built a busy wooden town"
+      "quote": "A great bridge made of wood ran out to where on huge piles made of forest trees was built a busy wooden town",
+      "state": "ruined"
     },
     {
       "id": "wild-lake-town-market",
@@ -467,7 +468,9 @@
         }
       ],
       "position_note": "Centre of the town, which stands out on the lake in the calm bay north of the Forest River's mouth ('Not far from the mouth of the Forest River', H 10).",
-      "quote": "a wide circle of quiet water surrounded by the tall piles"
+      "quote": "a wide circle of quiet water surrounded by the tall piles",
+      "state": "ruined",
+      "details": "In 3018 only the ruined piles of the old town stand in the water here, with the bones of Smaug on the lake floor among them. The new town lies further north on the shore."
     },
     {
       "id": "wild-lake-town-masters-house",
@@ -491,7 +494,8 @@
           "ref": "14 Fire and Water"
         }
       ],
-      "position_note": "On the market-pool, its great steps going down to the lake (H 10); which side of the pool is not stated."
+      "position_note": "On the market-pool, its great steps going down to the lake (H 10); which side of the pool is not stated.",
+      "state": "ruined"
     },
     {
       "id": "wild-dale-ruins",
@@ -507,7 +511,7 @@
         1.51447
       ],
       "positioning": "text-derived",
-      "summary": "The town of Dale in the valley before the Mountain: destroyed by Smaug in 2770, left in grey ruins, and rebuilt by Bard after the Battle of Five Armies, when men gathered to him from the Lake and from South and West and the valley was tilled again.",
+      "summary": "The town of Dale in the valley before the Mountain: destroyed by Smaug in 2770 and left in grey ruins, then rebuilt by Bard after the Battle of Five Armies, when men gathered to him from the Lake and from South and West and the valley was tilled again.",
       "sources": [
         {
           "work": "H",
@@ -533,13 +537,21 @@
           "text": "Smaug takes Erebor and destroys Dale."
         },
         {
-          "date": "TA 2941",
-          "text": "After the Battle of Five Armies Bard rebuilds the town in Dale."
+          "date": "TA 2944",
+          "text": "Bard rebuilds Dale and becomes King."
+        },
+        {
+          "date": "TA 3007",
+          "text": "Brand son of Bain becomes King in Dale."
+        },
+        {
+          "date": "TA 3019",
+          "text": "Battle of Dale in March: King Brand and King Dáin Ironfoot fall."
         }
       ],
-      "state": "ruined",
+      "state": "rebuilt",
       "quote": "Bard had rebuilt the town in Dale",
-      "details": "The story of the War of the Ring finds Dale rebuilt, with Bard II, Brand's son, King in Dale. The map draws the town as it stood in the tale of the Hobbit before the rebuilding: the grey ruins of ancient houses, towers and walls in the wide valley, the fallen bridge over the river and the post on Ravenhill."
+      "details": "In the War of the Ring Dale is a rich town again under King Brand, Bard's grandson; Glóin praises its waterways, fountains and pools and its stone-paved roads of many colours. The map draws that town; its plan is invented. When Bilbo and the dwarves came in 2941 they saw only the grey ruins of ancient houses, towers and walls, a fallen bridge in the river and the old watch-post on Ravenhill."
     },
     {
       "id": "wild-front-gate",
@@ -1905,7 +1917,8 @@
           "ref": "10 A Warm Welcome"
         }
       ],
-      "quote": "led them over the bridge through the gates and into the market-place of the town"
+      "quote": "led them over the bridge through the gates and into the market-place of the town",
+      "state": "ruined"
     },
     {
       "id": "wild-lake-town-new",
@@ -1925,7 +1938,8 @@
           "work": "H",
           "ref": "14 Fire and Water"
         }
-      ]
+      ],
+      "details": "In 3018 this is the Lake-town that stands: rebuilt after 2941 and more prosperous than before. The map draws it on decks and piles after the old town; its plan is invented."
     },
     {
       "id": "wild-mirrormere",
@@ -2830,7 +2844,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -2890,7 +2907,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -2950,7 +2970,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3010,7 +3033,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3070,7 +3096,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3130,7 +3159,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3190,7 +3222,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3250,7 +3285,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3310,7 +3348,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3370,7 +3411,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3422,7 +3466,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3474,7 +3521,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3526,7 +3576,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3578,7 +3631,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3630,7 +3686,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3682,7 +3741,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3734,7 +3796,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3786,7 +3851,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3838,7 +3906,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3890,7 +3961,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3942,7 +4016,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -3994,7 +4071,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4046,7 +4126,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4098,7 +4181,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4150,7 +4236,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4202,7 +4291,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4254,7 +4346,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4306,7 +4401,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4358,7 +4456,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4410,7 +4511,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4462,7 +4566,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4514,7 +4621,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4566,7 +4676,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4618,7 +4731,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4670,7 +4786,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4722,7 +4841,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4774,7 +4896,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4826,7 +4951,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4878,7 +5006,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4930,7 +5061,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -4982,7 +5116,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5034,7 +5171,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5086,7 +5226,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5138,7 +5281,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5190,7 +5336,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5242,7 +5391,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5294,7 +5446,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5346,7 +5501,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5398,7 +5556,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5450,7 +5611,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5502,7 +5666,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5554,7 +5721,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5606,7 +5776,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5658,7 +5831,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5710,7 +5886,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5762,7 +5941,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5814,7 +5996,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5866,7 +6051,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5918,7 +6106,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -5970,7 +6161,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6022,7 +6216,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6074,7 +6271,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6126,7 +6326,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6178,7 +6381,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6230,7 +6436,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6282,7 +6491,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6334,7 +6546,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6386,7 +6601,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6438,7 +6656,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6490,7 +6711,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6612,7 +6836,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6646,7 +6873,10 @@
               "ref": "14 Fire and Water"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6680,7 +6910,10 @@
               "ref": "14 Fire and Water"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6714,7 +6947,10 @@
               "ref": "14 Fire and Water"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6748,7 +6984,10 @@
               "ref": "14 Fire and Water"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6918,7 +7157,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-market"
+          "place_id": "wild-lake-town-market",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -6952,7 +7194,10 @@
               "ref": "14 Fire and Water"
             }
           ],
-          "place_id": "wild-lake-town-bridge"
+          "place_id": "wild-lake-town-bridge",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -7036,7 +7281,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-masters-house"
+          "place_id": "wild-lake-town-masters-house",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {
@@ -7066,7 +7314,10 @@
               "ref": "10 A Warm Welcome"
             }
           ],
-          "place_id": "wild-lake-town-masters-house"
+          "place_id": "wild-lake-town-masters-house",
+          "state": "ruined",
+          "sub": "site",
+          "mat": "sunken"
         }
       },
       {

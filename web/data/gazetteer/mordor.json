@@ -1371,6 +1371,8 @@
        "ref": "VI.1 The Tower of Cirith Ungol"
       }
      ],
+     "sub": "site",
+     "mat": "ungol",
      "place_id": "mordor-cirith-ungol-tower"
     },
     "geometry": {

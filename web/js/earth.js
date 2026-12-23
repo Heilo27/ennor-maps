@@ -1,6 +1,9 @@
+import { EARTH_ONLY_LAYERS } from "./buildings.js";
+
 const FLAT_LAYERS = [
   "land", "hills", "volcanic", "stonefields", "forests", "clearings", "wetlands", "wetlands-hatch",
   "detail-area", "detail-wood", "detail-marsh", "relief", "lakes", "detail-water", "detail-land",
+  "detail-mt-mountain", "detail-mt-rock", "detail-mt-shoulder", "detail-mt-hachure", "detail-mt-cliff", "detail-mt-castshadow",
 ];
 const EARTH_FILLS = {
   "detail-ruin-water": { "fill-color": "#6f9fae" },
@@ -69,6 +72,7 @@ export function createEarth(map, base) {
     prepare();
     active = true;
     for (const id of FLAT_LAYERS) setVisible(id, false);
+    for (const id of EARTH_ONLY_LAYERS) setVisible(id, true);
     setVisible("earth-imagery", true);
     setVisible("earth-hillshade", true);
     flatSea = seaColor();
@@ -102,6 +106,7 @@ export function createEarth(map, base) {
     map.setTerrain(null);
     map.setSky(undefined);
     for (const id of FLAT_LAYERS) setVisible(id, true);
+    for (const id of EARTH_ONLY_LAYERS) setVisible(id, false);
     setVisible("earth-imagery", false);
     setVisible("earth-hillshade", false);
     map.setPaintProperty("sea", "background-color", flatSea);
