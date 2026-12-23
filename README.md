@@ -78,7 +78,7 @@ Stages are `shape` (runs on its own for inspection, 10 s), `erode`, `elevation`,
 
 ## Data and honesty rules
 
-- Base: [ME-GIS](https://github.com/andrewheiss/ME-GIS) (ME-DEM project). Its README asks users to request permission for use and approves most personal and educational uses. This repo does not commit the derived base data.
+- Base: [ME-GIS](https://github.com/andrewheiss/ME-GIS) (ME-DEM project). Its README asks users to request permission for use and approves most personal and educational uses. This repo does not commit the base data; the build downloads it. `scripts/line_fixes.json` holds our corrected versions of 59 river and road lines, which started from ME-GIS lines.
 - Names invented for MERP (the role-playing game) are filtered out. Terrain geometry from MERP is kept.
 - When Tolkien's text and a map disagree, the text wins. Places, site plans and journey paths follow the text's stated distances and directions, and the base map gives way.
 - Every summary, date, quote and source is checked against the text of The Hobbit, The Lord of the Rings (with its Appendices) and The Silmarillion. Quotes are verbatim. Dates follow Appendix B. Unfinished Tales is not on this machine. Its facts come from online summaries and recall, and each such source is marked "not checked against the book". Where it disagrees with The Lord of the Rings, The Lord of the Rings wins.
