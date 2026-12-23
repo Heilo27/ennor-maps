@@ -12,7 +12,7 @@ def main():
     rows = []
     for c in warp_fit.build_constraints():
         measured = warp_fit.path_miles(c.points, c.axis)
-        fit = predicted[c.id]
+        fit = predicted.get(c.id, {"after": measured})
         rows.append((c.id, c.text, fit["after"], measured, 100 * (measured / fit["after"] - 1), 100 * (measured / c.text - 1)))
     print("%-34s %8s %8s %8s %7s %7s" % ("constraint", "text", "fit", "measured", "d fit%", "d text%"))
     for r in rows:

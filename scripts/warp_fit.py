@@ -29,6 +29,10 @@ CLASS_PARAMS = {
 }
 
 STATEMENT = {
+    "shire-moors-marshes": ("narrator", "and fifty"),
+    "trollshaws-ravine": ("narrator", "A mile further on"),
+    "moria-westgate-hall": ("estimate", "some"),
+    "mordor-spring-isenmouthe": ("narrator", "twenty miles away"),
     "shire-fardowns-bridge": ("narrator", "stretched"),
     "shire-bridge-bagend": ("estimate", "a good"),
     "shire-bridge-frogmorton": ("estimate", "about"),
@@ -226,6 +230,8 @@ def path_miles(points, axis=""):
     d = np.diff(points, axis=0)
     if axis == "ns":
         return K * abs(d[:, 1].sum())
+    if axis == "ew":
+        return K * abs(d[:, 0].sum())
     return K * np.hypot(d[:, 0], d[:, 1]).sum()
 
 
