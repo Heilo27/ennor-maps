@@ -117,8 +117,8 @@ def validate_file(path, land, all_ids):
             err(errors, where, f"positioning must be one of {sorted(POSITIONING)}")
         if p.get("positioning") != "canon-map" and not p.get("position_note"):
             err(errors, where, "non canon-map positions need a position_note explaining the derivation")
-        if not isinstance(p.get("rank"), int) or not 1 <= p.get("rank", 0) <= 8:
-            err(errors, where, "rank must be an int 1..8")
+        if not isinstance(p.get("rank"), int) or not 1 <= p.get("rank", 0) <= 10:
+            err(errors, where, "rank must be an int 1..10")
         c = p.get("coords")
         if not (isinstance(c, list) and len(c) == 2 and all(isinstance(v, (int, float)) for v in c)):
             err(errors, where, "coords must be [lon, lat]")
