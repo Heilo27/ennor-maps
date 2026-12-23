@@ -58,7 +58,7 @@ export function createJourneys(ctx) {
   const byId = new Map(routes.map((r) => [r.id, r]));
   let selected = null;
   let selectedLeg = null;
-  let overlay = true;
+  const shown = new Set(routes.map((r) => r.id));
   let progress = 0;
   let playing = false;
   let speed = 1;
@@ -76,7 +76,7 @@ export function createJourneys(ctx) {
     const features = [];
     const stops = [];
     const visible = routes
-      .filter((r) => (selected ? r.id === selected.id || overlay : overlay))
+      .filter((r) => shown.has(r.id) || r.id === selected?.id)
       .sort((a, b) => Number(a.id === selected?.id) - Number(b.id === selected?.id));
     for (const route of visible) {
       const isSelected = selected?.id === route.id;
@@ -296,8 +296,11 @@ export function createJourneys(ctx) {
     ctx.onSelect?.(null);
   }
 
-  function setOverlay(on) {
-    overlay = Boolean(on);
+  function setShown(ids, on) {
+    for (const id of ids) {
+      if (on) shown.add(id);
+      else shown.delete(id);
+    }
     drawRoutes();
   }
 
@@ -308,7 +311,9 @@ export function createJourneys(ctx) {
     open,
     close,
     select,
-    setOverlay,
+    setShown,
+    isShown: (id) => shown.has(id),
+    list: () => routes.map(({ id, name, color }) => ({ id, name: name ?? id, color })),
     draw: drawRoutes,
     selectedId: () => selected?.id ?? null,
     hasRoutes: () => routes.length > 0,

@@ -60,7 +60,7 @@ This app is for personal use only. It is not for the App Store: the content is d
 
 ## Features
 
-Search, place cards with sources and dated events, journeys with a timeline and playback, directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map, Terrain and Earth modes, map rotation, and a scale bar in miles and leagues.
+Search, place cards with sources and dated events, journeys with a timeline and playback, a switch in the Layers menu for each journey (a hidden journey still shows while it is open), directions over Tolkien's roads with travel-time estimates, measure distance, right-click "What's here?", Map, Terrain and Earth modes, map rotation, and a scale bar in miles and leagues.
 
 ### Rotation
 

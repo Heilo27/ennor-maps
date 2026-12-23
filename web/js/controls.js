@@ -162,9 +162,45 @@ async function paintThumb(canvas, base, mode) {
   await Promise.allSettled(loads);
 }
 
+function journeySection(journeys) {
+  const routes = journeys.list();
+  if (!routes.length) return null;
+  const count = h("span", { class: "toggle-sub" });
+  const all = h("input", { type: "checkbox", "aria-label": "All journeys" });
+  const rows = routes.map((route) => {
+    const [title, ...rest] = route.name.split(": ");
+    const input = h("input", { type: "checkbox" });
+    input.addEventListener("change", () => {
+      journeys.setShown([route.id], input.checked);
+      sync();
+    });
+    const row = h("label", { class: "toggle-row journey-toggle" },
+      h("span", { class: "swatch", style: { background: route.color } }),
+      h("span", { class: "toggle-text" }, h("span", { text: title }), rest.length ? h("span", { class: "toggle-sub", text: rest.join(": ") }) : null),
+      input, h("span", { class: "switch" }));
+    return { id: route.id, input, row };
+  });
+  const sync = () => {
+    for (const { id, input } of rows) input.checked = journeys.isShown(id);
+    const on = rows.filter(({ input }) => input.checked).length;
+    all.checked = on > 0;
+    count.textContent = on === rows.length ? "All shown" : on === 0 ? "None shown" : `${on} of ${rows.length} shown`;
+  };
+  all.addEventListener("change", () => {
+    journeys.setShown(routes.map((r) => r.id), all.checked);
+    sync();
+  });
+  sync();
+  return h("div", { class: "journey-toggles", role: "group", "aria-label": "Journeys" },
+    h("label", { class: "toggle-row journey-toggle" },
+      h("span", { class: "toggle-text" }, h("span", { class: "layers-title", text: "Journeys" }), count),
+      all, h("span", { class: "switch" })),
+    rows.map(({ row }) => row));
+}
+
 export function createLayerSwitcher(ctx) {
   const { map, base, earth } = ctx;
-  const state = { earth: false, terrain: false, detail: true, journeys: true, labels: true };
+  const state = { earth: false, terrain: false, detail: true, labels: true };
   const originalFilters = new Map();
   for (const id of [...POI_LAYERS, ...AREA_LAYERS]) originalFilters.set(id, map.getFilter(id));
   const detailLayers = () => map.getStyle().layers.filter((l) => l.id.startsWith("detail-")).map((l) => l.id);
@@ -238,8 +274,8 @@ export function createLayerSwitcher(ctx) {
     h("div", { class: "layer-options" }, mapOption, terrainOption, earthOption),
     h("div", { class: "layers-head" }, h("span", { class: "layers-title", text: "Map details" })),
     toggleRow("detail", "Text-derived detail", applyDetail),
-    toggleRow("journeys", "Journeys overlay", () => ctx.journeys.setOverlay(state.journeys)),
-    toggleRow("labels", "Labels", applyLabels));
+    toggleRow("labels", "Labels", applyLabels),
+    journeySection(ctx.journeys));
 
   const handle = h("button", { type: "button", class: "layers-btn control-card", "aria-expanded": "false", "aria-label": "Layers", title: "Layers" },
     icon("layers", 22), h("span", { class: "layers-btn-text", text: "Layers" }));
