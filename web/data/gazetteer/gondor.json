@@ -514,8 +514,8 @@
       "kind": "ruin",
       "rank": 2,
       "coords": [
-        1.303,
-        -3.30079
+        1.30297,
+        -3.3139
       ],
       "positioning": "text-derived",
       "summary": "Ruined former chief city of Gondor, on either side of the Anduin, of which Gondor held only the near half in March 3019.",
@@ -537,7 +537,7 @@
           "ref": "B The Tale of Years"
         }
       ],
-      "position_note": "\"pointing down to the middle of the great curve of the Anduin\" (RK V.1 Minas Tirith). Pippin looks eastward from the City; the point lies on the base Anduin at the middle of its curve east of the City, about 6 miles beyond the Causeway Forts gate. Not moved.",
+      "position_note": "\"pointing down to the middle of the great curve of the Anduin\" (RK V.1 Minas Tirith). Set on the Great Bridge, the middle of the city on both banks.",
       "details": "The ruin lies on both banks of the Anduin. Gondor won it back in the youth of Denethor as an outpost, to hold as an outpost and \"to rebuild the bridge for the passage of our arms\". The Fell Riders won back the crossings less than a year before the war; Boromir drove the enemy back from the western shore, and Gondor held still the near half.",
       "events": [
         {
@@ -1049,8 +1049,8 @@
       "kind": "city",
       "rank": 2,
       "coords": [
-        0.64593,
-        -4.13302
+        0.64579,
+        -4.13258
       ],
       "positioning": "canon-map",
       "summary": "Ancient haven of Gondor on the Anduin, the Númenórean haven above the delta, where the main fleet of the Corsairs of Umbar lay in March 3019.",
@@ -1078,7 +1078,8 @@
           "date": "TA 3019 Mar 13",
           "text": "Aragorn reaches Pelargir and captures the fleet."
         }
-      ]
+      ],
+      "position_note": "Set on the north bank of Anduin."
     },
     {
       "id": "gondor-linhir",
@@ -1265,8 +1266,8 @@
       "kind": "city",
       "rank": 2,
       "coords": [
-        -1.31717,
-        -4.25545
+        -1.30889,
+        -4.25439
       ],
       "positioning": "canon-map",
       "summary": "Castle of Prince Imrahil by the sea in the great fief of Belfalas.",
@@ -1284,7 +1285,8 @@
           "ref": "A.I.(iv) Gondor and the Heirs of Anárion"
         }
       ],
-      "details": "Imrahil came to the City with a company of knights and seven hundreds of men at arms, under a banner of the Ship and the Silver Swan."
+      "details": "Imrahil came to the City with a company of knights and seven hundreds of men at arms, under a banner of the Ship and the Silver Swan.",
+      "position_note": "Set on the coast, for the text gives a castle by the sea whose walls the sea washes."
     },
     {
       "id": "gondor-belfalas",
@@ -1662,8 +1664,8 @@
       "kind": "landmark",
       "rank": 4,
       "coords": [
-        1.14801,
-        -3.40006
+        1.17073,
+        -3.3975
       ],
       "positioning": "inferred",
       "summary": "The road by which the Captains of the Outlands come up to the Great Gate of Minas Tirith across the paved space where all ways to the City meet; the chief highway out of the City turns south, then bends swiftly to skirt the hills.",
@@ -1673,7 +1675,7 @@
           "ref": "V.1 Minas Tirith"
         }
       ],
-      "position_note": "\"All eyes were turned southwards\" at the paved space beyond the Great Gate as Forlong came up the road (RK V.1 Minas Tirith); the chief highway turns south from the City. Placed on the base road about 3 miles south-west of the Great Gate, inside the Rammas Echor."
+      "position_note": "\"All eyes were turned southwards\" at the paved space beyond the Great Gate as Forlong came up the road (RK V.1 Minas Tirith). Set on the road about 2 miles south of the Great Gate, inside the Rammas Echor. The road is drawn along the low ground between Mindolluin and the Anduin."
     },
     {
       "id": "gondor-emyn-muil",
@@ -1867,8 +1869,8 @@
       "kind": "field",
       "rank": 5,
       "coords": [
-        1.1547,
-        -3.39407
+        1.1925,
+        -3.3905
       ],
       "positioning": "inferred",
       "summary": "Fair, fertile townlands of the Pelennor, with wide tilth, orchards and homesteads with oast, garner, fold and byre, and many rills running down to the Anduin.",
@@ -1878,7 +1880,7 @@
           "ref": "V.1 Minas Tirith"
         }
       ],
-      "position_note": "On the long slopes and terraces below the City falling to the Anduin (RK V.1); exact location not given."
+      "position_note": "On the long slopes and terraces below the City falling to the Anduin (RK V.1); exact location not given. Set on the low ground between the City and the Harlond."
     },
     {
       "id": "gondor-southward-road",
@@ -2488,28 +2490,164 @@
               -3.54879
             ],
             [
-              0.99165,
-              -3.52185
+              0.97813,
+              -3.54
             ],
             [
-              1.02074,
-              -3.49396
+              0.97858,
+              -3.53958
             ],
             [
-              1.04992,
-              -3.46586
+              0.97948,
+              -3.53874
             ],
             [
-              1.0791,
-              -3.43588
+              0.98083,
+              -3.53749
             ],
             [
-              1.11871,
-              -3.41055
+              0.98264,
+              -3.53581
             ],
             [
-              1.15829,
-              -3.38483
+              0.98759,
+              -3.53456
+            ],
+            [
+              0.9957,
+              -3.53372
+            ],
+            [
+              1.00697,
+              -3.5333
+            ],
+            [
+              1.02138,
+              -3.5333
+            ],
+            [
+              1.0352,
+              -3.53039
+            ],
+            [
+              1.04842,
+              -3.52456
+            ],
+            [
+              1.06104,
+              -3.51582
+            ],
+            [
+              1.07305,
+              -3.50417
+            ],
+            [
+              1.08232,
+              -3.49363
+            ],
+            [
+              1.08885,
+              -3.48421
+            ],
+            [
+              1.09263,
+              -3.4759
+            ],
+            [
+              1.09365,
+              -3.4687
+            ],
+            [
+              1.09529,
+              -3.46228
+            ],
+            [
+              1.09752,
+              -3.45662
+            ],
+            [
+              1.10035,
+              -3.45174
+            ],
+            [
+              1.10378,
+              -3.44763
+            ],
+            [
+              1.10764,
+              -3.44343
+            ],
+            [
+              1.11193,
+              -3.43915
+            ],
+            [
+              1.11665,
+              -3.43478
+            ],
+            [
+              1.1218,
+              -3.43032
+            ],
+            [
+              1.12695,
+              -3.42681
+            ],
+            [
+              1.1321,
+              -3.42424
+            ],
+            [
+              1.13725,
+              -3.42261
+            ],
+            [
+              1.14241,
+              -3.42192
+            ],
+            [
+              1.14756,
+              -3.42012
+            ],
+            [
+              1.15271,
+              -3.41721
+            ],
+            [
+              1.15786,
+              -3.41318
+            ],
+            [
+              1.16301,
+              -3.40804
+            ],
+            [
+              1.16672,
+              -3.40302
+            ],
+            [
+              1.16899,
+              -3.39812
+            ],
+            [
+              1.16982,
+              -3.39334
+            ],
+            [
+              1.16921,
+              -3.38869
+            ],
+            [
+              1.16876,
+              -3.38519
+            ],
+            [
+              1.16845,
+              -3.38286
+            ],
+            [
+              1.1683,
+              -3.3817
             ]
           ]
         }

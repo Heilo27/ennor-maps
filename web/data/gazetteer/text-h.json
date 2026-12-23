@@ -689,7 +689,7 @@
    "rank": 7,
    "coords": [
     -1.0844,
-    0.49457
+    0.4795
    ],
    "positioning": "inferred",
    "position_note": "Text: a good path led to the very brink of the river, and over it ran only a narrow bridge of stone without a parapet, no wider than a pony could walk. Taken as the same crossing as the existing Rivendell bridge east of the glade.",
@@ -709,8 +709,8 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    -1.08501,
-    0.49169
+    -1.08539,
+    0.47959
    ],
    "positioning": "inferred",
    "position_note": "Text: the river flowed fast and noisily, as mountain-streams do of a summer evening when the sun has been on the snow far above. Placed on the Bruinen below the bridge.",
@@ -3125,11 +3125,11 @@
    "kind": "landmark",
    "rank": 7,
    "coords": [
-    2.23729,
-    1.49353
+    2.2497,
+    1.4994
    ],
    "positioning": "inferred",
-   "position_note": "Text: at the feet of Ravenhill the river, after winding a wide loop over the valley of Dale, turned from the Mountain on its road to the Lake, flowing swift and noisily; its bank was bare and rocky, tall and steep above the stream, foaming and splashing among many boulders. Placed by the existing river west of Dale.",
+   "position_note": "Text: at the feet of Ravenhill the river, after winding a wide loop over the valley of Dale, turned from the Mountain on its road to the Lake, flowing swift and noisily; its bank was bare and rocky, tall and steep above the stream, foaming and splashing among many boulders. Placed where the river leaves its loop round Dale.",
    "summary": "The bare, rocky, tall and steep river bank, with the stream foaming and splashing among many boulders on its road to the Lake.",
    "quote": "its bank was bare and rocky, tall and steep above the stream",
    "sources": [
@@ -3854,35 +3854,14 @@
    ]
   },
   {
-   "id": "h-old-dale-bridge",
-   "name": "Fallen old bridge, its stones now boulders in the shallows",
-   "alt_names": [],
-   "kind": "bridge",
-   "rank": 7,
-   "coords": [
-    2.26974,
-    1.48687
-   ],
-   "positioning": "inferred",
-   "position_note": "Text: the river loops suddenly east across Dale in front of the ruined town; at that point there was a bridge leading to steep stairs on the right bank; the bridge had fallen and its stones lay as boulders in the shallow noisy stream, which they forded. Placed on the existing river east of the dell.",
-   "summary": "The old bridge across the Running River had fallen; its stones lay as boulders in the shallow stream.",
-   "quote": "At that point there was once a bridge, leading to steep stairs that climbed up the right bank",
-   "sources": [
-    {
-     "work": "H",
-     "ref": "XIII Not at Home"
-    }
-   ]
-  },
-  {
    "id": "h-old-bridge-steps",
    "name": "Ancient steps up the right bank",
    "alt_names": [],
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.26274,
-    1.48396
+    2.249,
+    1.5186
    ],
    "positioning": "inferred",
    "position_note": "Text: beyond the ford they found the ancient steps and climbed the high bank to strike the old road leading toward Ravenhill. Placed on the south bank near the old bridge.",
@@ -3902,8 +3881,8 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    2.24972,
-    1.47711
+    2.243,
+    1.5135
    ],
    "positioning": "inferred",
    "position_note": "Text: after the ford they climbed the steps, struck the old road, and soon came to a deep dell sheltered among the rocks where they rested and breakfasted on cram. Placed south-west of the old bridge along the road toward Ravenhill.",
@@ -4091,8 +4070,8 @@
    "kind": "stair",
    "rank": 7,
    "coords": [
-    2.26276,
-    1.48447
+    2.2487,
+    1.5182
    ],
    "positioning": "text-derived",
    "position_note": "Text: the ponies were brought only to the head of the steps above the old bridge, then unloaded and sent back south.",
@@ -4190,27 +4169,6 @@
    ]
   },
   {
-   "id": "h-new-lake-town-site",
-   "name": "New Lake-town higher up the shore",
-   "alt_names": [],
-   "kind": "town",
-   "rank": 8,
-   "coords": [
-    2.37074,
-    1.10982
-   ],
-   "positioning": "inferred",
-   "position_note": "Text: after the burning the people rebuilt the town, but not in the same place; they removed northward higher up the shore, dreading the water where the dragon lay. Placed north of the old site on the west shore.",
-   "summary": "The town was rebuilt not in the same place but northward higher up the shore.",
-   "quote": "They removed northward higher up the shore",
-   "sources": [
-    {
-     "work": "H",
-     "ref": "XV The Gathering of the Clouds"
-    }
-   ]
-  },
-  {
    "id": "h-gate-inner-chamber",
    "name": "Inner chamber just within the Gate",
    "alt_names": [],
@@ -4238,8 +4196,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    2.25026,
-    1.49835
+    2.2503,
+    1.5006
    ],
    "positioning": "inferred",
    "position_note": "Text: Bilbo left the newly made path, climbed down to the lower course of the stream, and forded the shallow but already broad bed in the dark, falling in near the far bank. Placed on the existing river below the falls.",
@@ -4280,8 +4238,8 @@
    "kind": "ford",
    "rank": 8,
    "coords": [
-    2.24829,
-    1.49839
+    2.25,
+    1.5
    ],
    "positioning": "inferred",
    "position_note": "Text: on leaving the camp Bilbo was guided to a safe ford and set across dry, then climbed back toward the Gate.",
@@ -4617,7 +4575,7 @@
    "rank": 8,
    "coords": [
     -1.08443,
-    0.49458
+    0.47952
    ],
    "positioning": "text-derived",
    "position_note": "Text: the elves led them across the water to the house of Elrond; there they were welcomed and Gandalf told the tale.",
@@ -4700,11 +4658,11 @@
    "kind": "bridge",
    "rank": 8,
    "coords": [
-    -4.32365,
-    0.41865
+    -4.33159,
+    0.40704
    ],
    "positioning": "inferred",
-   "position_note": "Text: Bilbo and Gandalf crossed the bridge and passed the mill by the river and came right back to Bilbo's own door. Placed on the Water just east of Bag End.",
+   "position_note": "Text: Bilbo and Gandalf crossed the bridge and passed the mill by the river and came right back to Bilbo's own door. The same bridge and mill as at Hobbiton, so set there.",
    "summary": "They crossed the bridge, passed the mill by the river, and came to Bilbo's door.",
    "quote": "And so they crossed the bridge and passed the mill by the river",
    "sources": [

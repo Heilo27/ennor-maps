@@ -448,8 +448,8 @@
       "kind": "tomb",
       "rank": 8,
       "coords": [
-        -1.76323,
-        -2.12116
+        -1.76376,
+        -2.1194
       ],
       "positioning": "inferred",
       "position_note": "Text: Legolas, Gimli and Merry went down from the broken gate and passed the mounds of the fallen on the greensward beside the road before standing on the Dike. Placed beside the existing road from the Hornburg to the Dike, on the gore.",
@@ -490,8 +490,8 @@
       "kind": "stone",
       "rank": 8,
       "coords": [
-        -1.06329,
-        -2.70356
+        -1.0764,
+        -2.70355
       ],
       "positioning": "inferred",
       "position_note": "Text: under the black trees of the Dimholt they found a hollow opening at the mountain's root, and right in their path stood a single mighty stone; the horses would not pass until led about it. Placed on the line between the existing Dimholt wood and the Dark Door.",
@@ -511,7 +511,7 @@
       "kind": "valley",
       "rank": 8,
       "coords": [
-        -1.06246,
+        -1.0745,
         -2.70357
       ],
       "positioning": "inferred",
@@ -532,7 +532,7 @@
       "kind": "gate",
       "rank": 8,
       "coords": [
-        -1.06153,
+        -1.07304,
         -2.70358
       ],
       "positioning": "inferred",
@@ -2232,8 +2232,8 @@
       "kind": "harbour",
       "rank": 6,
       "coords": [
-        0.64593,
-        -4.13302
+        0.64579,
+        -4.13258
       ],
       "positioning": "inferred",
       "position_note": "Text: at Pelargir lay the main fleet of Umbar, fifty great ships and smaller vessels beyond count; some ships had put off down the River or toward the far shore and many small craft were ablaze. Aragorn's host took the havens and manned the captured ships. Placed at the existing city of Pelargir; the text gives no separate coordinates.",

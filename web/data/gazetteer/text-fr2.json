@@ -89,11 +89,11 @@
    "kind": "valley",
    "rank": 7,
    "coords": [
-    -1.08046,
-    0.49474
+    -1.0802,
+    0.4813
    ],
    "positioning": "inferred",
-   "position_note": "Text places the ravine south of Bilbo's room and the garden. Placed south of the house.",
+   "position_note": "Text places the ravine south of Bilbo's room and the garden. Set on the Bruinen south of the house.",
    "summary": "The ravine of the Bruinen below the house. Bilbo's room looked south across it to stars above steep-climbing woods.",
    "quote": "looked south across the ravine of the Bruinen",
    "sources": [
@@ -110,10 +110,10 @@
    "rank": 7,
    "coords": [
     -1.0844,
-    0.49457
+    0.4795
    ],
    "positioning": "inferred",
-   "position_note": "Text says only that they crossed a bridge at dusk and then wound up steep paths. Placed southwest of the house, on the way to the Ford and the southward turn. Low confidence.",
+   "position_note": "Text says only that they crossed a bridge at dusk and then wound up steep paths. Placed on the Bruinen southwest of the house. Low confidence.",
    "summary": "The bridge the Company crossed at dusk before climbing long steep paths out of the cloven vale.",
    "sources": [
     {

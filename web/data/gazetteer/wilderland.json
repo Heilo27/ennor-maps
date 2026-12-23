@@ -1140,8 +1140,8 @@
       "kind": "hill",
       "rank": 5,
       "coords": [
-        0.64557,
-        -2.27761
+        0.6364,
+        -2.28242
       ],
       "positioning": "text-derived",
       "summary": "The Hill of Sight, called the Hill of the Eye of the Men of Númenor, on the west side of the River at the southern end of Nen Hithoel; Aragorn said high seats were built on it and on Amon Lhaw in the days of the great kings, where watch was kept.",
@@ -1159,7 +1159,7 @@
           "ref": "III.1 The Departure of Boromir"
         }
       ],
-      "position_note": "“Upon the left stands Amon Lhaw, and upon the right is Amon Hen” (FR II.9 The Great River), seen pointing south at the lake’s “far southern end” where “rose three peaks”. Placed 0.8 mi west of the Parth Galen lawn, behind it, on the west shore.",
+      "position_note": "“Upon the left stands Amon Lhaw, and upon the right is Amon Hen” (FR II.9 The Great River). Set on the summit where the high seat stands (FR II.10); the lawn of Parth Galen lies at its foot to the east.",
       "details": "Parth Galen lies at its feet. A path, the ruin of an old road with stairs hewn in the steep places, climbs through the trees; a little spring crosses it near the top. The summit is a wide flat circle paved with mighty flags, ringed by a crumbling battlement, with a high seat in the middle. Frodo wore the Ring on the seat and felt the Eye.",
       "quote": "the Hill of the Eye of the Men of Númenor"
     },
@@ -1189,7 +1189,7 @@
           "ref": "III.1 The Departure of Boromir"
         }
       ],
-      "position_note": "The high seat stands on the summit of Amon Hen, reached by a path and many steps from the lawn at its foot (FR II.10 The Breaking of the Fellowship). Kept at its previous offset from Amon Hen, about 1 mi north-west of the hill point.",
+      "position_note": "The high seat stands on the summit of Amon Hen, reached by a path and many steps from the lawn at its foot (FR II.10 The Breaking of the Fellowship).",
       "details": "Frodo, wearing the Ring, saw east into wide uncharted lands, north the Great River like a ribbon and the Misty Mountains, west the pastures of Rohan and Orthanc, and south the falls of Rauros and the Ethir Anduin. The Eye of Mordor became aware of him. Aragorn later sat in the high seat to look out, but the sun seemed darkened and the world dim and remote. The North Stair and the high seat upon Amon Hen were made in the days of the great kings; Frodo came to them by the dwindling ruins of an old road and stairs split by tree roots. Amon Lhaw, the Hill of Hearing, across the river, had a high seat too.",
       "quote": "set upon four carven pillars, was a high seat, reached by a stair of many steps",
       "state": "ruined"
@@ -1927,11 +1927,11 @@
       "kind": "town",
       "rank": 6,
       "coords": [
-        2.35605,
-        1.08412
+        2.354,
+        1.095
       ],
       "positioning": "inferred",
-      "position_note": "The Lake-men built anew 'not in the same place. They removed northward higher up the shore' (H 14); no distance is given.",
+      "position_note": "The Lake-men built anew 'not in the same place. They removed northward higher up the shore' (H 14); no distance is given. Set off the west shore, north of the ruins.",
       "summary": "After Smaug destroyed Esgaroth the Lake-men planned a new town, fairer and larger, north of the old one, for they dreaded the water where the dragon lay.",
       "sources": [
         {

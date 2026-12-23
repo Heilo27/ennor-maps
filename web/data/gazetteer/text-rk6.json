@@ -894,27 +894,6 @@
    ]
   },
   {
-   "id": "rk6-md-road-abyss-bridge",
-   "name": "Iron bridge over the abyss at Barad-dûr's west gate",
-   "alt_names": [],
-   "kind": "bridge",
-   "rank": 7,
-   "coords": [
-    2.41608,
-    -3.03943
-   ],
-   "positioning": "inferred",
-   "summary": "A vast bridge of iron over a deep abyss, west of the huge western gate of the Dark Tower, from which Sauron's Road entered the plain.",
-   "position_note": "Text: out from the Dark Tower's huge western gate the road came over a deep abyss by a vast bridge of iron. Placed just west of the gate on the line of the existing road.",
-   "quote": "over a deep abyss by a vast bridge of iron",
-   "sources": [
-    {
-     "work": "RK",
-     "ref": "VI.3 Mount Doom"
-    }
-   ]
-  },
-  {
    "id": "rk6-md-sauron-road-league",
    "name": "League of road between the chasms",
    "alt_names": [],

@@ -1148,8 +1148,8 @@
       "kind": "wood",
       "rank": 6,
       "coords": [
-        -1.06554,
-        -2.70354
+        -1.079,
+        -2.7035
       ],
       "positioning": "inferred",
       "summary": "The dark wood under the mountain before the Dark Door.",
@@ -1159,7 +1159,7 @@
           "ref": "V.2 The Passing of the Grey Company"
         }
       ],
-      "position_note": "1.5 mi west of the Dwimorberg, at the end of the avenue: “Those who dared to follow that road came soon to the black Dimholt under Dwimorberg” (RK V.3 The Muster of Rohan). Moved rigidly with Dunharrow, 22 mi up-valley of Edoras; the Snowbourn line is drawn down this valley from below the Starkhorn (RK V.3: the white Snowbourn rushed down the dale to Edoras), and the text's ride times govern (see Dunharrow)."
+      "position_note": "At the end of the avenue of stones, under the mountain: “Those who dared to follow that road came soon to the black Dimholt under Dwimorberg” (RK V.3). Set on the lower slopes about 3 miles west of the summit of the Dwimorberg."
     },
     {
       "id": "rohan-dark-door",
@@ -1168,7 +1168,7 @@
       "kind": "gate",
       "rank": 6,
       "coords": [
-        -1.06149,
+        -1.073,
         -2.70358
       ],
       "positioning": "inferred",
