@@ -2737,6 +2737,67 @@
       ]
      ]
     }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "id": "eriador-sarn-ford-road",
+     "name": "Old road over Sarn Ford",
+     "kind": "road",
+     "positioning": "inferred",
+     "note": "Text: waggon-loads of pipe-weed went away down the old road out of the Southfarthing, over Sarn Ford way (RK VI.8). The text gives no course; it is drawn from Longbottom over the ford to the Greenway.",
+     "sources": [
+      {
+       "work": "RK",
+       "ref": "VI.8 The Scouring of the Shire"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       -4.33996,
+       0.0135
+      ],
+      [
+       -4.27,
+       0.004
+      ],
+      [
+       -4.2,
+       0.006
+      ],
+      [
+       -4.13,
+       -0.008
+      ],
+      [
+       -4.0764,
+       -0.01409
+      ],
+      [
+       -4.0,
+       -0.028
+      ],
+      [
+       -3.9,
+       -0.07
+      ],
+      [
+       -3.78,
+       -0.105
+      ],
+      [
+       -3.66,
+       -0.15
+      ],
+      [
+       -3.56081,
+       -0.17282
+      ]
+     ]
+    }
    }
   ]
  },
