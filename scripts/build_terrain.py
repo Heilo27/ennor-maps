@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 gdal.UseExceptions()
-from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE, PLAIN
+from terrain_specs import RANGES, SUMMITS, VOLCANO, SUMMIT_NAMES, WALL, GAPS, DALES, INDIVIDUAL, GORGE, ISLANDS, RELAX, EASE, PLAIN, VALES, PADS, TORS
 import geo
 cv2.setNumThreads(1)
 Pool = multiprocessing.get_context("fork").Pool
@@ -348,20 +348,52 @@ def apply_summit(b, spec, seed):
     np.maximum(sub, np.where(sub > 0, spec["h"] * t ** spec["p"] * factor, 0.0), out=sub)
 
 
-def apply_volcano(b, v):
-    cx, cy = px_of(*v["pt"])
+def disc_window(pt, r_km):
+    cx, cy = px_of(*pt)
     cx -= X0
     cy -= Y0
-    r = v["mound_r"] * 1000.0 / MPX
-    xa, xb, ya, yb = int(cx - r - 2), int(cx + r + 3), int(cy - r - 2), int(cy + r + 3)
+    r = r_km * 1000.0 / MPX
+    xa, xb = max(int(cx - r - 2), 0), min(int(cx + r + 3), NX)
+    ya, yb = max(int(cy - r - 2), 0), min(int(cy + r + 3), NY)
     yy, xx = np.mgrid[ya:yb, xa:xb]
-    dk = np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) * (MPX / 1000.0)
-    dd = np.maximum(dk, v["rim_r"])
-    z = v["mound_h"] * np.clip(1.0 - dd / v["mound_r"], 0.0, 1.0) ** 1.6
-    z += v["cone_h"] * np.clip((1.0 - dd / v["cone_r"]) / (1.0 - v["rim_r"] / v["cone_r"]), 0.0, 1.0) ** 1.1
-    z = np.where(dk < v["rim_r"], v["rim_total"] - v["crater_depth"] * (1.0 - (dk / v["rim_r"]) ** 2), z)
+    return xa, xb, ya, yb, np.hypot(xx + 0.5 - cx, yy + 0.5 - cy) * (MPX / 1000.0)
+
+
+def apply_volcano(b, v, seed, crown=False):
+    xa, xb, ya, yb, dk = disc_window(v["pt"], v["mound_r"])
+    w, h = xb - xa, yb - ya
+    noise = np.clip(fbm(w, h, xa + X0, ya + Y0, 14.0, 4, 0, seed) / HALF, -1.0, 1.0)
+    out = np.clip((dk - v["cone_r"]) / (v["mound_r"] - v["cone_r"]), 0.0, 1.0)
+    rough = 1.0 + v["rough"] * noise * 4.0 * out * (1.0 - out)
+    z = v["plain_h"] + v["mound_h"] * (1.0 - out) ** v["mound_q"] * rough
+    z += v["cone_h"] * np.clip((v["cone_r"] - dk) / (v["cone_r"] - v["rim_r"]), 0.0, 1.0)
+    z += v["jag"] * noise * np.exp(-((dk - v["rim_r"]) / 0.2) ** 2)
+    z -= v["crater_depth"] * np.clip(1.0 - dk / v["rim_r"], 0.0, 1.0)
     sub = b[ya:yb, xa:xb]
-    np.copyto(sub, np.maximum(sub, z).astype(np.float32), where=sub > 0)
+    keep = np.maximum(sub, z)
+    if crown:
+        keep = lerp(z, keep, smooth(dk, v["cone_r"] * 1.2, v["cone_r"] * 2.5))
+    np.copyto(sub, keep.astype(np.float32), where=sub > 0)
+
+
+def apply_pads(fin):
+    for spec in PADS:
+        xa, xb, ya, yb, dk = disc_window(spec["pt"], spec["r_km"])
+        sub = fin[ya:yb, xa:xb]
+        z = lerp(np.float32(spec["level"]), sub, smooth(dk, spec["flat_km"], spec["r_km"]))
+        np.copyto(sub, z.astype(np.float32), where=sub > 0)
+    return len(PADS)
+
+
+def apply_tors(fin):
+    for k, spec in enumerate(TORS):
+        xa, xb, ya, yb, dk = disc_window(spec["pt"], spec["r_km"])
+        t = np.clip((dk - spec["flat_km"]) / (spec["r_km"] - spec["flat_km"]), 0.0, 1.0)
+        noise = np.clip(fbm(xb - xa, yb - ya, xa + X0, ya + Y0, 7.0, 3, 0, 51 + k) / HALF, -1.0, 1.0)
+        z = spec["foot"] + (spec["top"] - spec["foot"]) * (1.0 - t) ** spec["p"] * (1.0 + 0.5 * noise * t * (1.0 - t))
+        sub = fin[ya:yb, xa:xb]
+        np.copyto(sub, np.maximum(sub, z).astype(np.float32), where=sub > 0)
+    return len(TORS)
 
 
 def apply_dale(b, spec, seed):
@@ -462,7 +494,9 @@ def shape_base(raw):
         apply_ease(b, spec)
     for k, spec in enumerate(SUMMITS):
         apply_summit(b, spec, SHAPE_SEED + 201 + k)
-    apply_volcano(b, VOLCANO)
+    for k, spec in enumerate(VALES):
+        apply_dale(b, spec, SHAPE_SEED + 501 + k)
+    apply_volcano(b, VOLCANO, SHAPE_SEED + 601)
     return b
 
 
@@ -470,7 +504,7 @@ def shape_digest():
     h = hashlib.sha1()
     with open(os.path.join(HERE, "terrain_specs.py"), "rb") as f:
         h.update(f.read())
-    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, px_array, Guide):
+    for fn in (shape_base, snap_polyline, apply_range, apply_wall, apply_dale, individualize, apply_gap, relax_massifs, apply_ease, apply_summit, apply_volcano, disc_window, px_array, Guide):
         h.update(inspect.getsource(fn).encode())
     return h.hexdigest()
 
@@ -899,6 +933,8 @@ def stage_elevation():
     knee = 4600.0
     fin[:] = np.where(fin > knee, knee + 1200.0 * np.tanh((fin - knee) / 1200.0), fin)
     log("plain", apply_plain(fin, read_geojson("rivers"), places))
+    apply_volcano(fin, VOLCANO, SHAPE_SEED + 601, crown=True)
+    log("tors", apply_tors(fin), "pads", apply_pads(fin))
     cut_gorges(fin, read_geojson("rivers"))
     carve_rivers(fin, w, lc)
     log("pinned summits", pin_summits(fin))
